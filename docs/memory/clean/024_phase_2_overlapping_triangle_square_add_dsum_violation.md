@@ -1,4 +1,4 @@
-# 024_phase_2_overlapping_triangle_square_add_dsum_violation — Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys
+# 024_phase_2_overlapping_triangle_square_add_dsum_violation — Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys
 
 Web sources archived: 49 (see /memory/sources.json)
 

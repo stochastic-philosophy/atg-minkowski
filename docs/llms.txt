@@ -3,6 +3,14 @@
 Tämä on ulkoinen tutkimusmuisti. Lue ensin CURRENT_STATE.md ja päätöspuu,
 ja hae yksittäisiä vaiheita /memory/clean/-polusta (ilman pitkiä ajatteluketjuja ja raakoja hakukatkelmia).
 
+## Työskentelyperiaate umpikujissa (katso tarkemmin CURRENT_STATE.md kohta 7)
+Valmista matematiikkaa tähän ongelmaan ei todennäköisesti ole. Jos tutkimus törmää umpikujaan,
+älä tyydy toteamaan ongelmaa avoimeksi: luonnostele rohkeasti uusia esitystapoja, epäintuitiivisia
+konstruktioita sekä analogioita euklidisen/hyperbolisen geometrian ja lineaaristen/epälineaaristen
+systeemien matemaattisista työkaluista (esim. duaalisuudet, tropikaalinen algebra, geodeettiset
+virtaukset, subadditiivinen ergoditeoria, faasisiirtymät, renormalisointi). Erota aina selkeästi
+vakiintunut tulos omasta spekulatiivisesta konstruktiosta ja ehdota konkreettinen falsifiointitesti.
+
 ## Keskeiset tiedostot
 - Tilannekuva: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
 - Koneluettava hakemisto (JSON): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
@@ -29,11 +37,9 @@ ja hae yksittäisiä vaiheita /memory/clean/-polusta (ilman pitkiä ajatteluketj
 - [016] Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md
 - [017] Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/017_phase_2_path_a_selection_restricted_hyperbolic_configurations.md
 - [018] Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md
-- [019] Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/019_phase_2_asymmetric_add_dsum_crofton_subadditivity.md
+- [019] Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/019_phase_2_asymmetric_add_dsum_crofton_subadditivity.md
 - [020] Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/020_phase_2_add_dsum_geometric_classification.md
-- [021] Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/021_phase_2_lean_numerical_mapping_add_dsum.md
-- [022] Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/022_phase_2_add_dsum_lean_mapping_recap_and_kgons.md
-- [023] Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/023_phase_2_regular_kgon_crofton_width_mapping.md
-- [024] Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/024_phase_2_overlapping_triangle_square_add_dsum_violation.md
-- [CURRENT_STATE (1)] CURRENT STATE (1) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/CURRENT_STATE (1).md
-- [CURRENT_STATE (2)] CURRENT STATE (2) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/CURRENT_STATE (2).md
+- [021] Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/021_phase_2_lean_numerical_mapping_add_dsum.md
+- [022] Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/022_phase_2_add_dsum_lean_mapping_recap_and_kgons.md
+- [023] Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/023_phase_2_regular_kgon_crofton_width_mapping.md
+- [024] Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/024_phase_2_overlapping_triangle_square_add_dsum_violation.md

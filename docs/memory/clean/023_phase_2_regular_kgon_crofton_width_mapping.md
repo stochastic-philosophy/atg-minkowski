@@ -1,4 +1,4 @@
-# 023_phase_2_regular_kgon_crofton_width_mapping — Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)
+# 023_phase_2_regular_kgon_crofton_width_mapping — Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus
 
 Web sources archived: 60 (see /memory/sources.json)
 

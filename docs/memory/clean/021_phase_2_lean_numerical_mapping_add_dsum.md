@@ -1,4 +1,4 @@
-# 021_phase_2_lean_numerical_mapping_add_dsum — Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)
+# 021_phase_2_lean_numerical_mapping_add_dsum — Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)
 
 Web sources archived: 25 (see /memory/sources.json)
 

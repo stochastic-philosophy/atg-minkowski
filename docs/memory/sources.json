@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:38:24.355686+00:00",
+  "updated_at": "2026-12-25T20:52:46.796365+00:00",
   "unique_sources": 592,
   "sources": [
     {
@@ -56,7 +56,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -66,17 +66,17 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -131,7 +131,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -141,22 +141,22 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -211,7 +211,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -221,22 +221,22 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -286,7 +286,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -296,22 +296,22 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -381,12 +381,12 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -436,7 +436,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -446,17 +446,17 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -501,7 +501,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -511,22 +511,22 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -574,7 +574,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -584,12 +584,12 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -647,7 +647,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -690,7 +690,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -700,12 +700,12 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -753,7 +753,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -763,7 +763,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -813,12 +813,12 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -856,22 +856,22 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -909,12 +909,12 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -947,17 +947,17 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -985,17 +985,17 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1023,17 +1023,17 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1071,7 +1071,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -1144,7 +1144,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -1200,7 +1200,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -1210,7 +1210,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1243,7 +1243,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1273,7 +1273,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -1311,7 +1311,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -1418,12 +1418,12 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1474,12 +1474,12 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -1502,12 +1502,12 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1535,7 +1535,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -1581,17 +1581,17 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -1614,12 +1614,12 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1647,7 +1647,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1675,7 +1675,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1698,12 +1698,12 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1733,7 +1733,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -1802,7 +1802,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -1873,7 +1873,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1896,7 +1896,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -1944,7 +1944,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -1990,7 +1990,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -2013,7 +2013,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2058,12 +2058,12 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2086,7 +2086,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2245,12 +2245,12 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -2470,7 +2470,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2488,7 +2488,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -2508,7 +2508,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -2690,7 +2690,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -2708,7 +2708,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2741,12 +2741,12 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2764,7 +2764,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -2782,7 +2782,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -2800,7 +2800,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -2818,7 +2818,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2890,7 +2890,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -2908,7 +2908,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -2941,7 +2941,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -3054,7 +3054,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -3072,7 +3072,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -3090,7 +3090,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -3108,7 +3108,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -3144,7 +3144,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -3200,7 +3200,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -3254,7 +3254,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -3293,7 +3293,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -3432,7 +3432,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -3497,7 +3497,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -3512,7 +3512,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -3564,7 +3564,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -3655,7 +3655,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -3791,7 +3791,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -3804,7 +3804,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -3843,7 +3843,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -3923,7 +3923,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -3938,7 +3938,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -3951,7 +3951,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -3977,7 +3977,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -3990,7 +3990,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -4003,7 +4003,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -4029,7 +4029,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -4042,7 +4042,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -4055,7 +4055,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -4081,7 +4081,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -4094,7 +4094,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -4133,7 +4133,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -4146,7 +4146,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -4304,7 +4304,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -4566,7 +4566,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -4579,7 +4579,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -4761,7 +4761,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -4800,7 +4800,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -4813,7 +4813,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -4878,7 +4878,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -4943,7 +4943,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -4969,7 +4969,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -5049,7 +5049,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -5088,7 +5088,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -5181,7 +5181,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -5196,7 +5196,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -5222,7 +5222,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -5248,7 +5248,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -5328,7 +5328,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -5473,7 +5473,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -5525,7 +5525,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6218,7 +6218,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6231,7 +6231,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6244,7 +6244,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6259,7 +6259,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6272,7 +6272,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6285,7 +6285,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -6298,7 +6298,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -6352,7 +6352,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -6404,7 +6404,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -6417,7 +6417,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -6683,7 +6683,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -6800,7 +6800,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -6813,7 +6813,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -7521,7 +7521,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7547,7 +7547,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -7562,7 +7562,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7601,7 +7601,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7614,7 +7614,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7694,7 +7694,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7785,7 +7785,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7798,7 +7798,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -7824,7 +7824,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -7837,7 +7837,7 @@
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys"
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         }
       ]
     },
@@ -7850,7 +7850,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -7902,7 +7902,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8112,7 +8112,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -8231,7 +8231,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8244,7 +8244,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8309,7 +8309,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -8361,7 +8361,7 @@
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
           "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus"
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
         }
       ]
     },
@@ -8491,7 +8491,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8660,7 +8660,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8686,7 +8686,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8768,7 +8768,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -9264,7 +9264,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -9277,7 +9277,7 @@
         {
           "id": "021_phase_2_lean_numerical_mapping_add_dsum",
           "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (hypRegularSquare ja 3 sijaintitapausta)"
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         }
       ]
     },
@@ -9290,7 +9290,7 @@
         {
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin"
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -9303,7 +9303,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -9316,7 +9316,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -9329,7 +9329,7 @@
         {
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6)"
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },

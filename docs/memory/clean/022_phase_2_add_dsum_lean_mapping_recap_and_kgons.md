@@ -1,4 +1,4 @@
-# 022_phase_2_add_dsum_lean_mapping_recap_and_kgons — Vaihe 2: Lean-kartoituksen yhteenveto ja siirtymä säännöllisiin k-goneihin
+# 022_phase_2_add_dsum_lean_mapping_recap_and_kgons — Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin
 
 Web sources archived: 21 (see /memory/sources.json)
 

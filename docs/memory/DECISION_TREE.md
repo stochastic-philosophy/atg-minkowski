@@ -38,18 +38,15 @@ Lähde: `decision_tree.json`. Tila: `[VALITTU]`, `[TUTKIMATTA]`, `[UMPIKUJA]`, `
   ├── [TUTKIMATTA] Polku B: Ehdolliset Strassen-rajat CroftonSpectralSystem-oletuksen alla (Rinnakkainen linja; rakentuu Polun A tulosten päälle)
   └── [TUTKIMATTA] Yleinen teoria: Yleinen karakterisaatio kaikille add_dsum-konfiguraatioille (Eto 2026) (Aidosti avoin ongelma; dokumentoitu muttei pysäytä etenemistä)
 
-## 018 (018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md) — Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetrinen testi
-  ├── [VALITTU → 019] Epäsymm. testi: Epäsymmetrinen add_dsum-testi (kolmio + neliö, erillään vs. päällekkäin) (Toteutettu kohdissa 019–020: paljasti Crofton-leveyden subadditiivisuuden roolin)
-  └── [TUTKIMATTA] Alkulukurikkomus: Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisessa tasossa (Testaa preflat- ja flat-luokkien aritmeettista rajaa)
+## 018 (018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md) — Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetriset testit
+  ├── [VALITTU → 019] Epäsymm. testi: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja subadditiivisuuden analyysi (Toteutettu kohdissa 019–020: paljasti erillisten ja leikkaavien peitteiden jaon)
+  └── [TUTKIMATTA] Alkulukurikkomus: Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa (Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla)
 
-## 020 (020_phase_2_add_dsum_geometric_classification.md) — Geometrinen luokittelu → Lean-kartoitus ja säännölliset k-gonit
-  ├── [VALITTU → 021] Lean & k-gonit: Lean-työkalujen kartoitus (hypRegularSquare) ja säännölliset k-gonit (k=3–6) (Eteni kohdissa 021–023; kaava W_C(k,θ) ja k-riippuvuus päällekkäisyydessä)
-  └── [TUTKIMATTA] Ehdollinen raja: Tarkka geometrinen välttämätön ehto Luokan 2 (leikkaavat peitteet) sisällä (Kartoitus antoi riittävän mekanismin muttei yleistä rajapintaa)
+## 020 (020_phase_2_add_dsum_geometric_classification.md) — Geometrinen luokittelu: erilliset (additiivinen) vs. leikkaavat (subadditiivinen) peitteet
+  ├── [VALITTU → 021] Lean & k-gonit: Numeerinen Lean-kartoitus ja säännölliset k-gonit (k=3–6) → päällekkäistesti (Toteutettu kohdissa 021–024; johti eksplisiittiseen rikkoutumiskynnykseen kohdassa 024)
+  └── [TUTKIMATTA] Vain erilliset: Rajoitettu hyperbolinen spektri vain erillisille (additiivisille) konfiguraatioille (Turvallinen aliluokka, jossa W_C on additiivinen ja add_dsum toteutuu)
 
-## 023 (023_phase_2_regular_kgon_crofton_width_mapping.md) — Säännöllisten k-gonien Crofton-leveys → eksplisiittinen päällekkäisyystesti
-  ├── [VALITTU → 024] Kolmio+neliö: Osittain päällekkäisen kolmion ja neliön eksplisiittinen rikkoutumislaskelma (Toteutettu kohdassa 024: kynnys F > 2 ln 2 rajalla ε → 0)
-  └── [TUTKIMATTA] k-gonin kynnys: Lean 4:n idealCWThreshold (k^k - k + 1) ja äärellisten k-gonien numeerinen kartoitus (smithian/atg -repositorion k-gonien eksaktien rajojen suora vertailu)
-
-## 024 (024_phase_2_overlapping_triangle_square_add_dsum_violation.md) — Päällekkäisyysrikkomus (F > 2 ln 2) → verifiointi ja siirtymä kohti Vaihetta 3
-  ├── [TUTKIMATTA] ⊕ vs ⊗ tarkistus: Suoran summan (⊕) ja tensoritulon (⊗) additiivisuuden sekä tarkan ε-kynnyksen verifiointi (Colab/Lean) (Kohdassa 024 oletettiin F(T₁⊕T₂)=F₁+F₂ (tensoritulon sääntö); tarkistettava aidolle suoralle summalle ja eksaktille rajalle 2(2+ε)/(2-ε)·ln 2)
-  └── [TUTKIMATTA] Vaihe 3 (F_time): Paluu Minkowskin kaksikomponenttiseen funktionaaliin (F_space, F_time) ja Lorentz-kovarianssiin (Yhdistää hyperbolisen Crofton-sektorin tulokset Minkowskin kausaaliseen rakenteeseen)
+## 024 (024_phase_2_overlapping_triangle_square_add_dsum_violation.md) — Päällekkäinen kolmio + neliö (w=2): eksplisiittinen rikkoutumiskynnys F > ~2 ln 2
+  ├── [TUTKIMATTA] Koneellinen tark.: Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto (Tarkistettava: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2)
+  ├── [TUTKIMATTA] Kaus. eristys: Kausaalinen eristysehto tai rajoitettu leikkaus add_dsum-ehdon pelastamiseksi (Tutkii, riittääkö kausaalinen eristys fysikaalisesti mielekkääseen hyperboliseen spektriin)
+  └── [TUTKIMATTA] Vaihe 3: 2-komp.: Paluu kaksikomponenttiseen Minkowskin funktionaaliin F = (F_space, F_time) (Kytkee hyperbolisen avaruudellisen sektorin aikamaiseen komponenttiin)

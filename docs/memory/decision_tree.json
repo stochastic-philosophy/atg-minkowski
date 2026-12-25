@@ -195,79 +195,65 @@
     {
       "id": "018",
       "file": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md",
-      "title": "Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetrinen testi",
+      "title": "Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetriset testit",
       "branches": [
         {
           "option": "Epäsymm. testi",
-          "label": "Epäsymmetrinen add_dsum-testi (kolmio + neliö, erillään vs. päällekkäin)",
+          "label": "Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja subadditiivisuuden analyysi",
           "status": "chosen",
           "target": "019",
-          "note": "Toteutettu kohdissa 019–020: paljasti Crofton-leveyden subadditiivisuuden roolin"
+          "note": "Toteutettu kohdissa 019–020: paljasti erillisten ja leikkaavien peitteiden jaon"
         },
         {
           "option": "Alkulukurikkomus",
-          "label": "Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisessa tasossa",
+          "label": "Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa",
           "status": "unexplored",
-          "note": "Testaa preflat- ja flat-luokkien aritmeettista rajaa"
+          "note": "Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla"
         }
       ]
     },
     {
       "id": "020",
       "file": "020_phase_2_add_dsum_geometric_classification.md",
-      "title": "Geometrinen luokittelu → Lean-kartoitus ja säännölliset k-gonit",
+      "title": "Geometrinen luokittelu: erilliset (additiivinen) vs. leikkaavat (subadditiivinen) peitteet",
       "branches": [
         {
           "option": "Lean & k-gonit",
-          "label": "Lean-työkalujen kartoitus (hypRegularSquare) ja säännölliset k-gonit (k=3–6)",
+          "label": "Numeerinen Lean-kartoitus ja säännölliset k-gonit (k=3–6) → päällekkäistesti",
           "status": "chosen",
           "target": "021",
-          "note": "Eteni kohdissa 021–023; kaava W_C(k,θ) ja k-riippuvuus päällekkäisyydessä"
+          "note": "Toteutettu kohdissa 021–024; johti eksplisiittiseen rikkoutumiskynnykseen kohdassa 024"
         },
         {
-          "option": "Ehdollinen raja",
-          "label": "Tarkka geometrinen välttämätön ehto Luokan 2 (leikkaavat peitteet) sisällä",
+          "option": "Vain erilliset",
+          "label": "Rajoitettu hyperbolinen spektri vain erillisille (additiivisille) konfiguraatioille",
           "status": "unexplored",
-          "note": "Kartoitus antoi riittävän mekanismin muttei yleistä rajapintaa"
-        }
-      ]
-    },
-    {
-      "id": "023",
-      "file": "023_phase_2_regular_kgon_crofton_width_mapping.md",
-      "title": "Säännöllisten k-gonien Crofton-leveys → eksplisiittinen päällekkäisyystesti",
-      "branches": [
-        {
-          "option": "Kolmio+neliö",
-          "label": "Osittain päällekkäisen kolmion ja neliön eksplisiittinen rikkoutumislaskelma",
-          "status": "chosen",
-          "target": "024",
-          "note": "Toteutettu kohdassa 024: kynnys F > 2 ln 2 rajalla ε → 0"
-        },
-        {
-          "option": "k-gonin kynnys",
-          "label": "Lean 4:n idealCWThreshold (k^k - k + 1) ja äärellisten k-gonien numeerinen kartoitus",
-          "status": "unexplored",
-          "note": "smithian/atg -repositorion k-gonien eksaktien rajojen suora vertailu"
+          "note": "Turvallinen aliluokka, jossa W_C on additiivinen ja add_dsum toteutuu"
         }
       ]
     },
     {
       "id": "024",
       "file": "024_phase_2_overlapping_triangle_square_add_dsum_violation.md",
-      "title": "Päällekkäisyysrikkomus (F > 2 ln 2) → verifiointi ja siirtymä kohti Vaihetta 3",
+      "title": "Päällekkäinen kolmio + neliö (w=2): eksplisiittinen rikkoutumiskynnys F > ~2 ln 2",
       "branches": [
         {
-          "option": "⊕ vs ⊗ tarkistus",
-          "label": "Suoran summan (⊕) ja tensoritulon (⊗) additiivisuuden sekä tarkan ε-kynnyksen verifiointi (Colab/Lean)",
+          "option": "Koneellinen tark.",
+          "label": "Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto",
           "status": "unexplored",
-          "note": "Kohdassa 024 oletettiin F(T₁⊕T₂)=F₁+F₂ (tensoritulon sääntö); tarkistettava aidolle suoralle summalle ja eksaktille rajalle 2(2+ε)/(2-ε)·ln 2"
+          "note": "Tarkistettava: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2"
         },
         {
-          "option": "Vaihe 3 (F_time)",
-          "label": "Paluu Minkowskin kaksikomponenttiseen funktionaaliin (F_space, F_time) ja Lorentz-kovarianssiin",
+          "option": "Kaus. eristys",
+          "label": "Kausaalinen eristysehto tai rajoitettu leikkaus add_dsum-ehdon pelastamiseksi",
           "status": "unexplored",
-          "note": "Yhdistää hyperbolisen Crofton-sektorin tulokset Minkowskin kausaaliseen rakenteeseen"
+          "note": "Tutkii, riittääkö kausaalinen eristys fysikaalisesti mielekkääseen hyperboliseen spektriin"
+        },
+        {
+          "option": "Vaihe 3: 2-komp.",
+          "label": "Paluu kaksikomponenttiseen Minkowskin funktionaaliin F = (F_space, F_time)",
+          "status": "unexplored",
+          "note": "Kytkee hyperbolisen avaruudellisen sektorin aikamaiseen komponenttiin"
         }
       ]
     }

@@ -1,4 +1,4 @@
-# 019_phase_2_asymmetric_add_dsum_crofton_subadditivity — Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-subadditiivisuus
+# 019_phase_2_asymmetric_add_dsum_crofton_subadditivity — Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus
 
 Web sources archived: 42 (see /memory/sources.json)
 
