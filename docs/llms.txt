@@ -1,0 +1,31 @@
+# Aritmeettinen tensorigeometria (Minkowski) — Tutkimusarkisto (DeepSeek + Gemini + Colab)
+
+Tämä on ulkoinen tutkimusmuisti. Lue ensin CURRENT_STATE.md ja päätöspuu,
+ja hae yksittäisiä vaiheita /memory/clean/-polusta (ilman pitkiä ajatteluketjuja ja raakoja hakukatkelmia).
+
+## Keskeiset tiedostot
+- Tilannekuva: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
+- Koneluettava hakemisto (JSON): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
+- Koottu lähdeluettelo (JSON): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
+- Päätöspuu (Markdown): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Päätöspuu (JSON): https://stochastic-philosophy.github.io/atg-minkowski/memory/decision_tree.json
+
+## Kaikki merkinnät (clean Markdown)
+- [001] Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/001_arithmetic_tensor_geometry_in_a_nutshell.md
+- [002] Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/002_explicitly_euclidean_geometry.md
+- [003] Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/003_minkowski_arithmetic_tensor_geometry_roadmap.md
+- [004] Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/004_phase_1_euclidean_core_arithmetic_tensor_geometry.md
+- [005] Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/005_phase_2_indefinite_metric_breakdown_tensor_geometry.md
+- [006] Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/006_phase_2_new_geometric_functional.md
+- [007] Vaihe 2: Laskuesimerkit, kandidaatti D:n kumoutuminen ja kolme avointa ongelmaa (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/007_phase_2_concrete_calculation_examples.md
+- [008] Vaihe 2: Minkowskin keskileveyden korvike (kandidaatit A–D) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/008_phase_2_minkowski_analog_of_mean_width.md
+- [009] Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/009_phase_2_hyperbolic_crofton.md
+- [010] Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/010_phase_2_hyperbolic_valuation.md
+- [011] Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.md
+- [012] Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane.md
+- [013] Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.md
+- [014] Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law.md
+- [015] Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis.md
+- [016] Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md
+- [017] Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/017_phase_2_path_a_selection_restricted_hyperbolic_configurations.md
+- [018] Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md

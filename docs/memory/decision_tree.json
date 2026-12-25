@@ -1,0 +1,215 @@
+{
+  "project": "ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC",
+  "range": "001–018",
+  "nodes": [
+    {
+      "id": "006",
+      "file": "006_phase_2_new_geometric_functional.md",
+      "title": "Uuden geometrisen funktionaalin kandidaatit (A–D)",
+      "branches": [
+        {
+          "option": "A",
+          "label": "Itseisarvollinen intervalli |d²|^(1/2) log d",
+          "status": "dead_end",
+          "note": "Kausaalinen rakenne katoaa ja kolmioepäyhtälö rikkoutuu rajusti"
+        },
+        {
+          "option": "B",
+          "label": "Etumerkillinen intervalli (reaalinen/imaginaarinen)",
+          "status": "unexplored",
+          "note": "Lorentz-skalaari, mutta additiivisuus ei siirry itseisarvolle"
+        },
+        {
+          "option": "C",
+          "label": "Kompleksinen / kaksikomponenttinen hinta F ∈ C tai (F_space, F_time)",
+          "status": "unexplored",
+          "note": "Lupaava; palaa esiin kohdassa 007 summalain vaatimuksena"
+        },
+        {
+          "option": "D",
+          "label": "Avaruudellinen projektio / parien summa (kausaalinen kustannus)",
+          "status": "superseded",
+          "target": "007",
+          "connects_next": true,
+          "note": "Valittiin testattavaksi; kumottiin kohdassa 007 (≥3 pistettä ei redusoidu euklidiseen)"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "file": "007_phase_2_concrete_calculation_examples.md",
+      "title": "D kaatuu laskuesimerkeillä → kolme avointa pääongelmaa",
+      "branches": [
+        {
+          "option": "Ongelma 1",
+          "label": "Minkowskin keskileveyden korvike (Lorentz-invariantti, euklidinen reduktio)",
+          "status": "chosen",
+          "target": "008",
+          "note": "Koko rakennelman kulmakivi"
+        },
+        {
+          "option": "Ongelma 2",
+          "label": "Kaksikomponenttisen / kompleksisen summalain muotoilu",
+          "status": "unexplored",
+          "note": "Aikamainen komponentti tarvitaan estämään ilmaisten termien pinoaminen"
+        },
+        {
+          "option": "Ongelma 3",
+          "label": "Strassenin spektrin kompleksinen tai vektoriarvoinen laajennus",
+          "status": "unexplored",
+          "note": "Kompleksisuusteorian kysymys; odottaa ongelmia 1–2"
+        },
+        {
+          "option": "Timantti (a)",
+          "label": "Kompaktisuus rajauksella (kausaalinen timantti)",
+          "status": "dead_end",
+          "note": "Rikkoo Lorentz-invarianssin: tulos riippuu valitusta timantista"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "file": "008_phase_2_minkowski_analog_of_mean_width.md",
+      "title": "Minkowskin keskileveyden kandidaatit (A–D) + varasuunnitelma",
+      "branches": [
+        {
+          "option": "A",
+          "label": "Avaruudellinen halkaisija max √d²",
+          "status": "dead_end",
+          "note": "Liian karkea: ei erota kollineaarisia ja ei-kollineaarisia konfiguraatioita"
+        },
+        {
+          "option": "B",
+          "label": "Nollasuuntien geometrinen keskiarvo √(W_+ W_-)",
+          "status": "dead_end",
+          "note": "Antaa kolmiolle 1,366 (euklidinen 1,5); nollasuunnat eivät määrää ≥2D-geometriaa"
+        },
+        {
+          "option": "C",
+          "label": "Hyperbolinen integraaligeometria (Crofton-kaava & valuaatioteoria)",
+          "status": "chosen",
+          "target": "009",
+          "note": "Ainoa Lorentz-invariantti ja geometrisesti rikas kandidaatti"
+        },
+        {
+          "option": "D",
+          "label": "Lepokoordinaatisto (T^μν) + euklidinen keskileveys",
+          "status": "unexplored",
+          "note": "Hajoaa degeneroituneissa tapauksissa; vain rajoitettuun käyttöön"
+        },
+        {
+          "option": "Varapolku",
+          "label": "Rajoitettu teoria (vain avaruudelliset hyperpinnat)",
+          "status": "unexplored",
+          "note": "Pragmaattinen varasuunnitelma (esim. holografiset siivut)"
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "file": "010_phase_2_hyperbolic_valuation.md",
+      "title": "Hyperbolinen Hadwigerin lause → virittäjien valinta",
+      "branches": [
+        {
+          "option": "W₁",
+          "label": "Ensimmäinen hyperbolinen quermassintegraali W₁",
+          "status": "superseded",
+          "target": "011",
+          "connects_next": true,
+          "note": "Valittiin testattavaksi; kohdassa 011 todettiin Crofton-leveyden korvaavan W₁:n"
+        },
+        {
+          "option": "W_k / χ",
+          "label": "Muut quermassintegraalit (W_{n-1}) ja Eulerin karakteristika χ",
+          "status": "dead_end",
+          "note": "χ ei skaalaudu; kaarevuustermit dominoivat pienessä mittakaavassa"
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "file": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.md",
+      "title": "Kurssinkorjaus: olemassa oleva hyperbolinen Crofton-leveys (Lean 4)",
+      "branches": [
+        {
+          "option": "Crofton W_C",
+          "label": "Hyperbolinen Crofton-leveys Liouville–Santaló-mitalla (SL₂(R)-invariantti)",
+          "status": "chosen",
+          "target": "012",
+          "note": "Eksakti kalibrointi croftonDist = dist; todistettu ≤4 pisteelle"
+        },
+        {
+          "option": "Koko taso",
+          "label": "Kokonaisen hyperbolisen tason hintafunktion olemassaolo (>4 pistettä)",
+          "status": "unexplored",
+          "note": "Avoin ongelma Sekinal/atg-theory Chapter V:ssä"
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "file": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.md",
+      "title": "Kausaalinen summalaki hyperbolisessa Crofton-kehyksessä",
+      "branches": [
+        {
+          "option": "add_dsum",
+          "label": "Lean-formalisaation CroftonSpectralSystem.add_dsum -rakenteen analyysi",
+          "status": "chosen",
+          "target": "014",
+          "note": "Selvittää positiivisuusehdon ja summalain itsenäisyyden"
+        },
+        {
+          "option": "Kaus. konveks.",
+          "label": "Kausaalinen konveksisuus ja valuaatio-ominaisuus ilman translaatioinvarianssia",
+          "status": "unexplored",
+          "note": "Avoin lisärakenne-ehdokas summalain kytkemiseksi Crofton-mittaan"
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "file": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md",
+      "title": "Eteneminen ilman yleistä add_dsum-teoriaa: Polku A vs. Polku B",
+      "branches": [
+        {
+          "option": "Polku A",
+          "label": "Rajoitetut konfiguraatiot, joissa add_dsum todistettu (hypRegularSquare, 2 pistettä)",
+          "status": "chosen",
+          "target": "017",
+          "note": "Valittu kohdassa 017: konkreettiset, tarkistettavat tulokset ensin"
+        },
+        {
+          "option": "Polku B",
+          "label": "Ehdolliset Strassen-rajat CroftonSpectralSystem-oletuksen alla",
+          "status": "unexplored",
+          "note": "Rinnakkainen linja; rakentuu Polun A tulosten päälle"
+        },
+        {
+          "option": "Yleinen teoria",
+          "label": "Yleinen karakterisaatio kaikille add_dsum-konfiguraatioille (Eto 2026)",
+          "status": "unexplored",
+          "note": "Aidosti avoin ongelma; dokumentoitu muttei pysäytä etenemistä"
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "file": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md",
+      "title": "Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → seuraavat testit",
+      "branches": [
+        {
+          "option": "Epäsymm. testi",
+          "label": "Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi eri s-parametrin neliötä)",
+          "status": "unexplored",
+          "note": "Ehdotettu seuraava konkreettinen askel kohdassa 018"
+        },
+        {
+          "option": "Alkulukurikkomus",
+          "label": "Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa",
+          "status": "unexplored",
+          "note": "Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla"
+        }
+      ]
+    }
+  ]
+}

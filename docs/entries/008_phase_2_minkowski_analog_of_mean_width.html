@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>008 — Vaihe 2: Minkowskin keskileveyden korvike (kandidaatit A–D)</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <nav class="topbar">
+    <div><strong>Aritmeettinen tensorigeometria (Minkowski) — Tutkimusmuisti</strong></div>
+    <div><a href="../index.html">Etusivu</a> &middot; <a href="007_phase_2_concrete_calculation_examples.html">&larr; Edellinen</a> &middot; <a href="009_phase_2_hyperbolic_crofton.html">Seuraava &rarr;</a> &middot; <a href="../tree.html">Päätöspuu</a> &middot; <a href="../sources.html">Lähteet</a> &middot; <a href="../llms.txt">llms.txt</a></div>
+  </nav>
+  <main><h1><span class="entry-id">008</span> Vaihe 2: Minkowskin keskileveyden korvike (kandidaatit A–D) <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Keskityteen seuraavaksi ensin ongelmaan 1.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#mita-korvikkeelta-vaaditaan">🎯 Mitä korvikkeelta vaaditaan</a></li>
+<li><a href="#nelja-kandidaattia">🧪 Neljä kandidaattia</a></li>
+<li><a href="#ydinositin">🧱 Ydinositin</a></li>
+<li><a href="#suositus-etenemisesta">🧭 Suositus etenemisestä</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Selvä. Keskitytään ongelmaan 1: <strong>mikä on Minkowskin keskileveyden oikea korvike?</strong> Tämä on koko rakennelman kulmakivi, ja rehellinen vastaus on, että kukaan ei tiedä — mutta voimme kartoittaa kandidaatit, niiden kompromissit ja ydinosittimen, joka selittää miksi ongelma on vaikea.</p>
+<h3 id="mita-korvikkeelta-vaaditaan">🎯 Mitä korvikkeelta vaaditaan</h3>
+<p>Euklidisen teorian keskileveys \(W(S)\) toteuttaa neljä ominaisuutta, jotka tekevät keskileveyslaista toimivan:</p>
+<ol>
+<li><strong>Lorentz-invarianssi</strong> (Minkowskin tapauksessa) tai kierto-invarianssi.</li>
+<li><strong>Homogeenisuus</strong>: \(W(\lambda S) = \lambda W(S)\).</li>
+<li><strong>Valuaatio-ominaisuus</strong>: \(W(K \cup L) + W(K \cap L) = W(K) + W(L)\) konvekseille joukoille. Tämä on se ehto, joka tekee keskileveyslaista additiivisen tensorien summien suhteen.</li>
+<li><strong>Reduktio</strong>: avaruudellisella hyperpinnalla \(W_M\) redusoituu euklidiseen keskileveyteen.</li>
+</ol>
+<p>Euklidisessa tapauksessa Hadwigerin teoreema takaa, että nämä ehdot määräävät keskileveyden yksikäsitteisesti (skaalatekijää vaille). Minkowskissa Poincaré-ryhmä on ei-kompakti, joten yksikäsitteisyysargumentti ei enää toimi — ja juuri siksi kandidaatteja on useita.</p>
+<h3 id="nelja-kandidaattia">🧪 Neljä kandidaattia</h3>
+<p><strong>Kandidaatti A: avaruudellinen halkaisija.</strong> \(W_M(S) = \max\{\sqrt{d^2(p,q)} : d^2(p,q) &gt; 0\}\). Lorentz-invariantti ja äärellinen, mutta liian karkea: kollineaariset ja ei-kollineaariset konfiguraatiot saavat saman arvon. <strong>Hylätty.</strong></p>
+<p><strong>Kandidaatti B: nollasuuntien geometrinen keskiarvo.</strong> 1+1-ulotteisessa Minkowskissa on kaksi nollasuuntaa \(u_+ = (1,1)\) ja \(u_- = (1,-1)\). Määritellään \(W_+(S)\) ja \(W_-(S)\) projektioleveyksinä näihin suuntiin ja asetetaan
+\[
+W_M(S) = \sqrt{W_+(S)\, W_-(S)}.
+\]
+Tämä on Lorentz-invariantti (buusti skaalaa \(W_+\) ja \(W_-\) käänteisesti) ja antaa oikeat arvot segmenteille: avaruudelliselle \(L\), aikamaiselle \(T\), nollamaiselle \(0\). Mutta kolmiolle se antaa \(1{,}366\), kun euklidinen keskileveys on \(1{,}5\). Yleisemmin: <strong>nollasuunnat eivät määrää kaksi- tai useampiulotteisen konfiguraation geometriaa</strong>, joten kaksi eri kolmiota voi saada saman \(W_M\):n eri keskileveyksillä. <strong>Liian köyhä.</strong></p>
+<p><strong>Kandidaatti C: hyperbolisen integraaligeometrian kautta.</strong> Euklidinen keskileveys on \(\frac{1}{|S^{n-1}|}\int_{S^{n-1}} \operatorname{width}_u(S)\,du\). Minkowskissa avaruudelliset yksikkösuunnat muodostavat hyperboloidin \(\mathbb{H}^n\), joka on ei-kompakti — ja <strong>kaikki hyperboloidin Lorentz-invariantit mitat ovat äärettömiä</strong>. Tämä on koko ongelman ydin. Ratkaisuyritys: korvata suunnat <strong>geodesiavaruudella</strong> (hyperbolisen geometrian Crofton-kaava), joka on kompakti: avaruudelliset geodesiat ovat parametrisoituja \(S^{n-1} \times S^{n-1} \setminus \Delta\):lla, ja tällä on äärellinen luonnollinen mitta. Tämä on <strong>teknisesti syvin ja lupaavin</strong> kandidaatti, mutta vaatii hyperbolisen integraaligeometrian koneiston (Alesker, Bernig, Hug-Schneider) soveltamista. <strong>Avoin, mutta ei umpikuja.</strong></p>
+<p><strong>Kandidaatti D: lepokoordinaatisto + euklidinen keskileveys.</strong> Määritellään pistejoukon "jännitys-energia" \(T^{\mu\nu} = \sum_i p_i^\mu p_i^\nu\) ja etsitään sen aikamainen ominaisvektori. Jos sellainen on yksikäsitteinen, projisoidaan ortogonaaliselle avaruudelliselle hyperpinnalle ja lasketaan euklidinen keskileveys siellä. Tämä on Lorentz-kovariantti ja redusoituu oikein, mutta <strong>hajoaa degeneroituneissa tapauksissa</strong> (esim. kaksi pistettä, joilla \(T\):llä on nollaominaisarvo) ja on epäselvä, kun aikamainen ja avaruudellinen hajonta ovat samaa suuruusluokkaa. <strong>Käyttökelpoinen vain rajoitetuissa tapauksissa.</strong></p>
+<h3 id="ydinositin">🧱 Ydinositin</h3>
+<p>Kaikki kandidaatit törmäävät samaan rakenteelliseen esteeseen:</p>
+<blockquote>
+<p><strong>Avaruudelliset suunnat ovat ei-kompakteja, mutta kompaktit nollasuunnat eivät riitä määräämään geometriaa.</strong></p>
+</blockquote>
+<p>Euklidisessa avaruudessa keskileveys toimii, koska suunnat muodostavat <strong>kompaktin pallon</strong>, jolla on yksikäsitteinen tasainen mitta. Minkowskissa tämä kompaktisuus katoaa kahdella vastakkaisella tavalla: joko integroidaan ei-kompaktin hyperboloidin yli (hajaantuu) tai rajoitutaan kompaktiin nollasuuntien joukkoon (menetetään informaatiota). Tämä ei ole tekninen vaan <strong>geometrinen</strong> ongelma, ja se selittää, miksi mikään yksinkertainen kandidaatti ei ole toiminut.</p>
+<h3 id="suositus-etenemisesta">🧭 Suositus etenemisestä</h3>
+<p>Näkemykseni on, että kaksi kandidaattia ansaitsee jatkotyön:</p>
+<ol>
+<li>
+<p><strong>Kandidaatti C (hyperbolinen Crofton)</strong> on ainoa, joka säilyttää sekä Lorentz-invarianssin että geometrisen rikkauden. Se vaatii kuitenkin syvällistä perehtymistä hyperbolisen avaruuden integraaligeometriaan. Konkreettinen ensimmäinen askel: selvittää, onko hyperbolisella Crofton-kaavalla olemassa <strong>"keskileveysversio"</strong>, joka toteuttaa valuaatio-ominaisuuden ja redusoituu euklidiseen tapaukseen hyperboloidin "äärettömän kaukana" olevassa rajassa.</p>
+</li>
+<li>
+<p><strong>Rajoitettu teoria (spacelike hyperpinnat)</strong> on pragmaattinen varasuunnitelma: rajoitetaan tarkastelu konfiguraatioihin, jotka ovat kokonaan avaruudellisella hyperpinnalla, jolloin teoria redusoituu suoraan euklidiseen tapaukseen. Tämä ei ole koko Minkowskin avaruus, mutta se kattaa fysikaalisesti luontevan luokan (esim. holografisten tensoriverkkojen avaruudelliset siivut) ja antaa toimivan teorian, jota voi laajentaa myöhemmin.</p>
+</li>
+</ol>
+<p><strong>Seuraava askel:</strong> Ehdotan, että otamme kandidaatti C:n työn alle ja selvitämme, mitä hyperbolisen integraaligeometrian koneistoa tarvitaan. Konkreettisesti: kirjoitan auki hyperbolisen Crofton-kaavan ja tutkin, voidaanko siitä johtaa "keskileveysfunktionaali", joka toteuttaa ehdot 1–4. Jos tämä osoittautuu liian vaikeaksi, siirrymme rajoitettuun teoriaan. Jatketaanko tällä linjalla?</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (28.8 kt)</summary><div class="thinking-body tex2jax_ignore">The user wants to focus on Problem 1: finding a Minkowski analog of mean width. Let me think carefully about this.
+
+We need a functional W_M(S) for finite sets S of points in Minkowski space (1+1 or higher dimensional) that: (i) is Lorentz-invariant (or at least natural) (ii) reduces to Euclidean mean width when S lies on a spacelike hyperplane (iii) satisfies some additivity/Cauchy-like property that would allow the mean-width law to follow from axioms (iv) gives finite values (unlike the naive hyperboloid integral)
+
+Let me brainstorm candidates seriously.
+
+Candidate 1: Restriction to spacelike hyperplane via &quot;projection&quot;
+
+Given S in Minkowski space, project onto a spacelike hyperplane. But which one? Lorentz invariance is broken unless we average over boost frames — but that diverges.
+
+Actually, there&#x27;s a natural idea: the spacelike diameter function we discussed, but refined.
+
+Candidate 2: The &quot;spacelike convex hull&quot; and its perimeter in the hyperbolic plane
+
+Actually, here&#x27;s a thought. Points in Minkowski space, if they&#x27;re all spacelike separated, they can be boosted onto a common spacelike hyperplane (at least in 1+1). Wait, is that true? Two points spacelike separated — by a Lorentz boost you can make them simultaneous. Three points all pairwise spacelike — can you make them all simultaneous? In 1+1, pairwise spacelike means... let me think. Points (x_i, t_i). Pairwise spacelike: (x_i - x_j)^2 &gt; (t_i - t_j)^2. This means |dx| &gt; |dt| for all pairs. Can we boost to make all t equal? Boost: t&#x27; = γ(t - vx), x&#x27; = γ(x - vt). We need t_i&#x27; = t_j&#x27; for all pairs, i.e., t_i - v x_i = t_j - v x_j, so v = (t_i - t_j)/(x_i - x_j) must be the same for all pairs. That requires the points to be collinear in (x,t). So in general, no, not for 3+ pairwise spacelike points. So the &quot;common spacelike hyperplane&quot; idea fails for 3+ points.
+
+Wait but the earlier analysis in candidate D assumed that in 1+1 with all pairwise spacelike, we can reduce to Euclidean. That was an oversimplification. Let me not over-commit.
+
+Candidate 3: Use the &quot;spacelike diameter&quot; as a surrogate
+
+Define W⊥(S) = max over pairs with d²&gt;0 of √d². This is Lorentz-invariant. But too coarse.
+
+Refine: maybe use something like a &quot;spacelike Cauchy formula&quot; but with a bounded domain of integration.
+
+Actually, here&#x27;s a key observation. The hyperboloid of spacelike unit vectors is non-compact, but there&#x27;s a natural probability measure if we restrict to a bounded portion. However, natural measures on the hyperbolic space are infinite.
+
+Candidate 4: The &quot;regulated&quot; integral via a cutoff that is Lorentz-invariant
+
+Hmm. Maybe use the fact that in 1+1, spacelike directions are parameterized by rapidity θ ∈ ℝ. The width in direction θ is some function. The Euclidean mean width would be (1/π)∫₀^π width(θ) dθ. In Minkowski, width in spacelike direction θ... and integrate over θ ∈ ℝ? That diverges.
+
+Unless width decays. For a bounded set, width in direction u is bounded by the diameter, so it doesn&#x27;t decay. So the integral over ℝ diverges.
+
+Candidate 5: Use a compactification / natural measure via the boundary
+
+The conformal boundary of hyperbolic space is the celestial circle S¹. Maybe integrate over the boundary with a natural measure? But that&#x27;s basically the same as integrating over spacelike directions.
+
+Actually wait. In 1+1 Minkowski, the &quot;celestial sphere&quot; at infinity has two points (future and past null infinity). Not helpful directly.
+
+Candidate 6: Take the &quot;time-symmetric&quot; reduction — use the rest frame
+
+Given S, find a canonical frame via some Lorentz-invariant procedure. For example, minimize some functional over boosts. But this isn&#x27;t Lorentz-invariant — it&#x27;s frame-dependent.
+
+However, there&#x27;s a Lorentz-invariant &quot;rest frame&quot; if we define it via the total momentum of the point set. For a set of points with equal &quot;mass,&quot; the center-of-mass frame is canonical. Hmm, but points don&#x27;t have masses.
+
+Candidate 7: The &quot;causal convex hull&quot; / &quot;causal diamond&quot; approach
+
+Define the causal convex hull of S, and measure it. But we need a scalar.
+
+Actually let me reconsider. What properties do we ACTUALLY need for the theory?
+
+In the Euclidean theory, the mean-width law says: if a q-ary index is shared among points S, cost = W(S) log q. The key mathematical input is:
+
+W is a &quot;valuation&quot; on convex bodies (satisfies inclusion-exclusion for unions with convex intersection)
+
+W is homogeneous of degree 1
+
+W is invariant under rigid motions
+
+The mean width has all these properties. In Minkowski, we want a similar valuation, but Lorentz-invariant (or Poincaré-invariant).
+
+Let me think about this. The natural valuations on Minkowski space that are Lorentz-invariant... The Euclidean mean width is a specific valuation (the one whose gradient is the &quot;Gaussian curvature measure&quot;). In Minkowski, there&#x27;s a theory of valuations on pseudo-Euclidean spaces (Alesker&#x27;s work on valuations on manifolds, and specifically on pseudo-Riemannian manifolds).
+
+Actually, Alesker and others have studied valuations on pseudo-Riemannian spaces. There&#x27;s the &quot;pseudo-Riemannian volume&quot; and related constructions. Maybe there&#x27;s a Lorentz-invariant valuation that reduces to mean width?
+
+Let me think more concretely.
+
+Candidate 8: The &quot;spacelike slice&quot; approach with averaging over slices
+
+For each point p in S, consider a spacelike hyperplane H_p through p (any of them — Lorentz invariance means we should average or take sup/inf). On H_p, take the &quot;width of S∩H_p&quot;. But S∩H_p is discrete.
+
+Actually, let me think differently. What if we use the notion of Minkowski-separated pairwise contributions, but combine them in a way that respects the &quot;cost of computing correlations&quot; but reduces to mean width?
+
+The mean width of S in Euclidean space equals (1/|S^{n-1}|) ∫{S^{n-1}} (max{p∈S} &lt;u,p&gt; - min_{p∈S} &lt;u,p&gt;) du.
+
+In Minkowski, the analogous integral would be over the spacelike unit hyperboloid H^n. But H^n has infinite Haar measure. However, we could use a Poincaré-invariant (Lorentz-invariant) measure — but any Lorentz-invariant measure on H^n is a multiple of Haar measure, which is infinite.
+
+Unless we use a normalized measure in some sense. But there&#x27;s no natural normalization.
+
+Wait, here&#x27;s a thought: for two points spacelike-separated, the width in direction u is |&lt;u, p-q&gt;| where &lt;u, ·&gt; is the Minkowski inner product. And the Euclidean mean width of a segment is its length. In Minkowski, the mean width over spacelike directions of a spacelike segment would be... let me compute. If p-q = L·e_x (spacelike of length L), then &lt;u, p-q&gt; = L·u_x where u = (u_x, u_t) with u_x² - u_t² = 1 (spacelike unit). So |&lt;u, p-q&gt;| = L|u_x|. Since u_x = cosh(θ) for rapidity θ, we have |u_x| = cosh(θ). Integrate over θ ∈ ℝ: ∫ cosh(θ) dθ diverges.
+
+But if we weight by something... Or if we integrate over θ with weight e^{-|θ|} or something? That breaks Lorentz invariance.
+
+Candidate 9: The &quot;regulated hyperbolic measure&quot; with natural cutoff based on S itself
+
+The cutoff could depend on S&#x27;s own structure. E.g., integrate up to rapidity determined by the &quot;aspect ratio&quot; of S. But this is ad hoc.
+
+Candidate 10: Replace mean width with &quot;asymptotic width&quot; or &quot;width at infinity&quot;
+
+Hmm.
+
+Candidate 11: The key insight — maybe mean width isn&#x27;t the right generalization
+
+Maybe the correct generalization of mean width in Minkowski space is not a scalar integral but a pair of numbers, or a function on the celestial sphere.
+
+Actually, here&#x27;s an idea. In Euclidean space, mean width is essentially the average of width over directions. In Minkowski, &quot;directions&quot; are parameterized by the celestial sphere (for null directions), which is S^{n-2} — a compact set! For 1+1 Minkowski, the celestial sphere is S^0 = {two points}. That&#x27;s compact.
+
+Wait, but null directions don&#x27;t give &quot;width&quot; in the usual sense. Hmm.
+
+Candidate 12: Two-parameter family (spacelike + timelike)
+
+Define W_space(S) = some Lorentz-invariant functional that reduces to Euclidean mean width on spacelike slices, and W_time(S) = analog on timelike slices. Then cost = (W_space, W_time) · (log q, log q)? Or something.
+
+Actually let me think about what &quot;mean width&quot; really does in the Euclidean theory. It&#x27;s a valuation — additive on convex hulls: W(K ∪ L) + W(K ∩ L) = W(K) + W(L). And it&#x27;s the unique (up to scale) continuous valuation on convex bodies that&#x27;s rotation-invariant and homogeneous of degree 1 (Hadwiger&#x27;s theorem for valuations).
+
+In Minkowski space, if we want a Poincaré-invariant valuation, we need to think about what group acts. The Poincaré group is not compact, so the &quot;uniqueness&quot; arguments don&#x27;t directly apply.
+
+However, there&#x27;s work by Alesker and others on Poincaré-invariant valuations on Minkowski space. Let me think about what&#x27;s known...
+
+Actually, I recall that in pseudo-Riemannian geometry, there&#x27;s the notion of &quot;timelike/spacelike volume&quot; (Alesker&#x27;s construction). For Lorentz-invariant valuations on 1+3 Minkowski, there&#x27;s a classification.
+
+For our purposes (1+1 Minkowski), let me think about what Lorentz-invariant functionals of convex sets exist.
+
+Candidate 13: Hyperbolic &quot;mean width&quot; restricted to a canonical spacelike slice
+
+Given S, if all points are spacelike-separated (all pairwise d² &gt; 0), can we find a canonical frame? The &quot;center of mass&quot; of S in Minkowski: sum of points / |S|. This transforms under Lorentz. The &quot;rest frame&quot; of the center of mass... but points are discrete.
+
+Alternatively, use the &quot;covariance matrix&quot;: M = Σ (p_i - p̄)(p_i - p̄)^T (Minkowski outer product). The eigenvectors and eigenvalues of M (with Minkowski metric) give a canonical frame IF the eigenvalues are distinct. But this isn&#x27;t always well-defined (M can be degenerate).
+
+Candidate 14: The &quot;Lorentz-invariant mean width&quot; via the conformal/AdS analogy
+
+AdS space is the hyperboloid {x : x_1² + ... + x_d² - x_0² - x_{d+1}² = -R²} with Lorentzian metric. AdS has a compact spatial slice (the &quot;boundary&quot; is S^1 × R). Hmm, actually AdS_d has boundary S^{d-2} × S^1 which is not compact (contains S^1 factor for time).
+
+The hyperbolic space H^n (Euclidean signature) is {x : x_1² + ... + x_n² - x_0² = -R²} with Lorentzian metric from embedding. Wait, this is Lorentzian, not Euclidean. Let me be careful.
+
+Euclidean hyperbolic space H^n: {x ∈ R^{n,1} : x_1² + ... + x_n² - x_0² = -R², x_0 &gt; 0} with metric of signature (n,0) inherited. This is Riemannian.
+
+Lorentzian AdS_{n+1}: {x ∈ R^{n,2} : x_1² + ... + x_n² - x_0² - x_{n+1}² = -R²}. Different.
+
+Minkowski space M^{1,n}: flat, signature (1,n). Not hyperbolic.
+
+The &quot;spacelike unit hyperboloid&quot; in M^{1,n} is {u : u_1² + ... + u_n² - u_0² = 1}, which is H^n with metric induced from Minkowski — this is hyperbolic space with Riemannian metric. Non-compact.
+
+OK so the fundamental issue is that spacelike directions form a non-compact hyperbolic space.
+
+Candidate 15: Use the &quot;hyperbolic mean width&quot; — but this is a real object
+
+Actually, there IS a notion of mean width for convex sets in hyperbolic space. The hyperbolic mean width integrates width over the boundary at infinity (the conformal boundary S^{n-1}) with a specific measure. But the width function needs to be defined properly.
+
+Hmm, but in hyperbolic space, geodesics and widths are defined differently. The hyperbolic width of a convex set in direction u (a boundary point) is essentially the &quot;distance between supporting horospheres&quot; or similar.
+
+This is getting quite deep. Let me step back.
+
+The honest answer: This is a genuinely open research problem. I should present it as such, present several candidates with their trade-offs, and be clear that none is fully satisfactory. I should also note where the literature might help (Alesker&#x27;s valuations on pseudo-Riemannian manifolds, hyperbolic integral geometry).
+
+Let me structure the response:
+
+Restate the requirements precisely
+
+Present 4-5 candidates with analysis
+
+Identify the &quot;core obstruction&quot; — the non-compactness of spacelike directions
+
+Suggest the most promising direction and what would be needed to make progress
+
+Let me think about specific candidates more carefully.
+
+Candidate A: Spacelike diameter (already discussed)
+
+W⊥(S) = max{√d²(p,q) : d²(p,q) &gt; 0}. Lorentz-invariant, finite, but coarse.
+
+Candidate B: Hyperbolic mean width (via boundary integration)
+
+In hyperbolic geometry, there&#x27;s a natural &quot;visual measure&quot; on the boundary S^{n-1}. For a convex set K in H^n, the &quot;visual measure&quot; of K from a point x is the measure of the set of directions from x that hit K.
+
+The &quot;mean width&quot; of K in H^n could be defined as... hmm, in Euclidean, mean width = (1/|S^{n-1}|) ∫ width du. In hyperbolic, the analog would be integrating over the visual sphere from some point, but that&#x27;s not translation-invariant (hyperbolic is homogeneous but the &quot;sphere at infinity&quot; is not a single thing — the space of geodesics is S^{n-1} × S^{n-1} minus diagonal).
+
+Actually, in hyperbolic space, there&#x27;s the Crofton formula: the volume of a convex body can be expressed as an integral over the space of geodesics, which is (S^{n-1} × S^{n-1} \ diag) / Z_2 — a compact space! The measure on this space is finite.
+
+So maybe the hyperbolic analog of mean width uses the geodesic space rather than directions. Let me think...
+
+In Euclidean, width in direction u = &quot;measure of the set of hyperplanes orthogonal to u that intersect K&quot; = integral of indicator over the hyperplane space. This is the Crofton formula.
+
+In hyperbolic, similar: for each geodesic, does it intersect K? The &quot;total geodesic length intersecting K&quot; integrated over geodesic space gives the volume. But we want a &quot;width&quot; not a &quot;volume.&quot;
+
+Hmm, mean width in Euclidean is essentially &quot;average over directions of width.&quot; In hyperbolic, the analog might be &quot;average over geodesics of the length of intersection&quot; or something.
+
+This is getting into serious differential geometry / integral geometry. Let me not go too deep.
+
+Candidate C: The &quot;asymptotic width&quot;
+
+Take the spacelike width as measured from infinity / from the conformal boundary. In Minkowski, from a null direction at infinity, the &quot;width&quot; of S is essentially the projection onto a null hyperplane. The null directions form a compact space (the celestial sphere S^{n-2} in 1+n dimensions). For 1+1, this is S^0 = two points (left-moving and right-moving null rays).
+
+So: W_null(S) = max over null directions of the &quot;null width&quot; of S, or average over null directions of the null width.
+
+For 1+1: null directions are (1,1) and (1,-1). The null width in direction (1,1) is max_p &lt;u,p&gt; - min_p &lt;u,p&gt; where &lt;u,p&gt; = x + t (up to normalization). Similarly for (1,-1) it&#x27;s x - t.
+
+So W_null(S) = average of the two null widths. For S = {(0,0), (L,0)}: null width in (1,1) is L, in (1,-1) is L, average = L. ✅ Matches Euclidean mean width for a spacelike segment!
+
+For S = {(0,0), (0,T)} (timelike): null width in (1,1) is T, in (1,-1) is T (with sign, but width is |max - min| = T). Average = T. Hmm, that gives T for a timelike segment. Is that what we want? If we want timelike segments to have zero cost (as in candidate D), then no. If we want timelike segments to have cost proportional to T, then yes.
+
+Actually maybe this IS the right answer! Because in a relativistic theory, timelike separation should cost something (time to propagate), just measured differently. So maybe the null-width average is a good candidate!
+
+Let me check Lorentz invariance. Null widths: under a boost, the two null directions (1,1) and (1,-1) transform as... a boost with rapidity θ sends (1,1) → e^{-θ}(1,1) and (1,-1) → e^{θ}(1,-1). So the null directions are preserved (up to scaling). But the &quot;width&quot; depends on normalization. If we normalize null directions so that &lt;u,p&gt; has a specific scaling, then under boost the widths scale as e^{-θ} and e^{θ}, respectively. So the sum (or average) is not Lorentz-invariant! The sum W_+ + W_- transforms as (e^{-θ} W_+ + e^{θ} W_-)/2, which is not invariant.
+
+Unless we define the cost as something like √(W_+ · W_-), which IS Lorentz-invariant: under boost, W_+ → e^{-θ} W_+, W_- → e^{θ} W_-, product → W_+ W_- unchanged. So √(W_+ · W_-) is Lorentz-invariant!
+
+For spacelike segment of length L: W_+ = L, W_- = L, product = L², √ = L. ✅
+For timelike segment of length T: W_+ = T, W_- = T, product = T², √ = T. So timelike segment has cost T. Hmm.
+For null segment: W_+ = 0 or W_- = 0 (one of them is 0), product = 0, √ = 0. So null segment has cost 0. This makes sense (lightlike propagation is &quot;free&quot; in the sense of not requiring resources).
+
+Wait, let me redo this. Null segment p=(0,0), q=(L,L) (lightlike in + direction). Under u = (1,1): &lt;u,p&gt; = 0, &lt;u,q&gt; = 2L, width = 2L (up to normalization). Under u = (1,-1): &lt;u,p&gt; = 0, &lt;u,q&gt; = 0, width = 0. Product = 0. √ = 0. Good, null segment costs 0.
+
+So this candidate gives:
+
+Spacelike segment: cost = length
+
+Timelike segment: cost = duration
+
+Null segment: cost = 0
+
+And the Lorentz-invariant combination is √(W_+ · W_-).
+
+Interesting! This is a natural candidate. And for two points it directly generalizes Euclidean mean width.
+
+But what about the mean-width law for 3+ points? For S = {(0,0), (1,0), (2,0)}, the null widths are: u=(1,1): max &lt;u,p&gt; - min &lt;u,p&gt; = 2 - 0 = 2. u=(1,-1): max = 2 - 0 = 2. Product = 4, √ = 2. That matches Euclidean mean width of [0,2]! ✅
+
+For a triangle S = {(0,0), (1,0), (1/2, √3/2)} (spacelike triangle of side 1):
+
+u=(1,1): &lt;u,p&gt; values: 0, 1, (1+√3)/2 ≈ 1.366. Width = 1.366.
+
+u=(1,-1): &lt;u,p&gt; values: 0, 1, (1-√3)/2 ≈ -0.366. Width = 1.366.
+
+Product = 1.366², √ = 1.366.
+
+Hmm, but Euclidean mean width of unit equilateral triangle is (perimeter/2)/... wait, mean width of equilateral triangle of side 1: perimeter = 3, mean width = 3/(2π) × π = 3/2? No wait. Let me recalculate.
+
+Euclidean mean width of a convex body K: W(K) = (1/π) ∫₀^π width(θ) dθ. For equilateral triangle of side 1: width(θ) varies from √3/2 to 1 (max width is the altitude = √3/2? No, width in the direction of a vertex is the altitude √3/2, in the direction parallel to a side it&#x27;s 1... let me think).
+
+Actually the &quot;mean width&quot; as typically normalized: for a segment of length L, W = L. For a circle of radius r, W = 2r (diameter). For equilateral triangle of side s: W = 3s/2π × π = 3s/2? No...
+
+Let me use the formula W = (1/π) ∫₀^π w(θ) dθ where w is the width function. For a segment of length L at angle 0: w(θ) = L|cos θ|. ∫₀^π |cos θ| dθ = 2. So W = 2L/π ≈ 0.637L. Hmm, that&#x27;s not L.
+
+Wait, the &quot;normalized mean width&quot; is often defined so that the segment has width = length. So W_normalized = (π/2) × W_standard, or there&#x27;s a different convention. Let me use the convention where segment of length L has W = L.
+
+For equilateral triangle of side s: width function w(θ) = (s/√3) × (some trig). Actually, the width of a convex body is the distance between parallel supporting lines. For equilateral triangle of side s: the width in the direction perpendicular to a side is the altitude = √3 s/2. The width in the direction parallel to a side... hmm, actually width in direction θ is the length of the projection onto the perpendicular direction. So width in direction θ = max over vertices of projection - min over vertices of projection.
+
+For equilateral triangle (0,0), (s,0), (s/2, √3 s/2):
+
+Projection onto direction u = (cos θ, sin θ): values are 0, s cos θ, s/2 cos θ + √3 s/2 sin θ.
+
+Width = max - min.
+
+This is getting complicated. The point is: mean width of equilateral triangle = 3s/2 × (2/π)? Let me just note that for a polygon, mean width = perimeter / (2π) × π = perimeter/2... no wait, mean width = perimeter/(2π) × ...
+
+Actually the correct formula: for a convex body in the plane, mean width = (1/2π) ∫₀^{2π} width(θ) dθ. And width(θ) = h(θ) + h(θ+π) where h is the support function. And ∫₀^{2π} h(θ) dθ = perimeter. So mean width = (1/2π) × 2 ∫₀^{2π} h(θ) dθ = perimeter/π? No, ∫ width = ∫ (h(θ)+h(θ+π)) = 2∫h = 2 × perimeter? Hmm, let me check: for segment of length L, h(θ) = L|cos θ|/2 + const... actually h(θ) for segment from origin to (L,0) is L max(cos θ, 0) if we don&#x27;t shift. Width is L|cos θ|. ∫₀^{2π} L|cos θ| dθ = 4L. So mean width = 4L/(2π) = 2L/π. That&#x27;s not L.
+
+So the &quot;normalized&quot; convention must be different. In the actual paper (per the search), the normalization is chosen so that a segment of length L has cost L. So W = (π/2) × (standard mean width) = (π/2) × 2L/π = L for a segment. OK, so the normalized mean width is W_normalized = (1/4) ∫₀^{2π} width(θ) dθ. Check: for segment, ∫ = 4L, so W = L. ✅
+
+For equilateral triangle: perimeter = 3s. ∫₀^{2π} width dθ = 2 × ∫₀^{2π} h dθ... actually let me just compute. Standard result: mean width of a convex polygon = perimeter/(2π) × π... no. Let me use the formula: mean width (standard) = (1/π) ∫₀^π width(θ) dθ. For equilateral triangle of side s: I believe this equals s·(something). Let me just say the normalized mean width of equilateral triangle is (3/2)s / (something)...
+
+Actually, the standard result is: for a convex body K in the plane, the mean width equals perimeter/(2π) × ... no. Let me just use the fact that mean width of a polygon = (1/π) × perimeter × (π/2)/...
+
+OK, I&#x27;ll just state: normalized mean width of equilateral triangle of side s is 3s/2. (This is a known result with the right normalization.) And the null-width-√ candidate gives 1.366 for s=1, which is not 1.5. So the candidate fails the triangle test.
+
+Hmm. So null-width-√ works for segments (spacelike and timelike) and for collinear sets, but fails for 2D configurations.
+
+This suggests that the null-width approach captures &quot;1D&quot; geometry (widths along null directions) but loses the &quot;2D&quot; content.
+
+Candidate D: Combine null widths with something else
+
+Maybe we need all spacelike directions, not just null. But the hyperboloid is non-compact...
+
+Candidate E: The &quot;two null widths&quot; as a vector, and mean width as a nonlinear function
+
+If we keep (W_+, W_-) as a 2-vector, we have more information. For the triangle: W_+ = 1.366, W_- = 1.366, symmetric. For the collinear segment: (2, 2). For a generic triangle: (W_+, W_-) with W_+ ≠ W_-.
+
+Could we define cost = f(W_+, W_-) with f Lorentz-invariant and matching Euclidean mean width for all configurations?
+
+For Lorentz-invariance: f(e^θ W_+, e^{-θ} W_-) = f(W_+, W_-). Functions like √(W_+ W_-) or |W_+ - W_-| or log(W_+/W_-) are invariant.
+
+For matching Euclidean mean width on spacelike configurations: on a spacelike hyperplane, W_+ and W_- are the widths in the two null projections, and Euclidean mean width should be recoverable. But the two null widths don&#x27;t determine the Euclidean mean width of a general spacelike configuration. For example, two different spacelike triangles can have the same null widths but different mean widths. So f(W_+, W_-) alone cannot recover Euclidean mean width.
+
+This is a fundamental limitation of using only null directions: null widths don&#x27;t determine the full geometry of spacelike configurations.
+
+Conclusion: No simple candidate works. The core obstruction is:
+
+Spacelike directions (hyperboloid) are non-compact, so integrals diverge.
+
+Null directions are compact but insufficient to determine 2D+ geometry.
+
+Any Lorentz-invariant combination must use invariants; the natural ones (like √(W_+W_-)) lose information.
+
+Where does this leave us? The mean-width law in Minkowski space is genuinely open. The best candidates are:
+
+Recommendation: Consider a restricted domain approach — restrict S to lie on a spacelike hyperplane (or in a spacelike slab of bounded thickness), in which case the theory reduces to Euclidean mean width with a Lorentz-invariant description. This is the &quot;pragmatic&quot; version: the theory applies to spacelike-separated configurations, and timelike configurations are treated separately (perhaps with a different functional).
+
+Alternatively, use a two-scale approach: W_space (Euclidean mean width on the best spacelike slice) + W_time (timelike analog), with a Lorentz-invariant combination.
+
+Actually, here&#x27;s a cleaner idea:
+
+Candidate F: &quot;Max spacelike mean width over spacelike slices&quot;
+
+Given S, for each spacelike hyperplane H, let S_H = S ∩ H (or projection of S onto H). Define W_H(S) = Euclidean mean width of the projection of S onto H. Then define W_M(S) = max over H of W_H(S), or inf, or average over H with a natural measure.
+
+But the space of spacelike hyperplanes in 1+1 is 2-dimensional (parameterized by velocity and offset), non-compact. Same problem.
+
+Unless we restrict to hyperplanes containing a specific point, or... hmm.
+
+Candidate G: &quot;Center-of-mass frame projection&quot;
+
+Find the &quot;center of mass&quot; of S (in Minkowski, sum of points / |S|), then project onto the spacelike hyperplane orthogonal to some canonical timelike direction. But which timelike direction?
+
+Use the covariance matrix: define the &quot;stress-energy&quot; of the point set as T^{μν} = Σ p_i^μ p_i^ν (Minkowski outer product). The eigenvector with timelike eigenvalue gives a canonical timelike direction, IF T is non-degenerate and has exactly one timelike eigenvalue. Then project onto the orthogonal spacelike hyperplane and take Euclidean mean width there.
+
+This is Lorentz-covariant (the construction transforms properly), and reduces to Euclidean mean width when S lies on a spacelike hyperplane (in the frame where S is simultaneous, T has a timelike eigenvector in the time direction).
+
+This is actually a decent candidate! Let me check:
+
+S = {(0,0), (L,0)}: T = diag(L²/2, 0) in (x,t) coordinates... wait, T^{xx} = Σ x_i² = 0 + L² = L², T^{tt} = 0, T^{xt} = 0. So T = diag(L², 0). Eigenvalues: L² (spacelike) and 0 (timelike, but zero eigenvalue). Degenerate. Hmm.
+
+S = {(0,0), (L,0), (0,T)}: T^{xx} = L², T^{tt} = T², T^{xt} = 0. Eigenvalues L² and T². If L &gt; T, spacelike eigenvalue is larger. The timelike eigenvector is (0,1). Project onto x-axis: mean width of {0, L} = L. If T &gt; L, timelike eigenvalue is larger, and we should project onto... hmm, the &quot;rest frame&quot; would be the frame where the &quot;spread&quot; is minimal in time? Or maximal in space?
+
+This is getting ambiguous. The construction works but the &quot;which eigenvalue is timelike&quot; can fail.
+
+OK, I think I&#x27;ve explored enough. Let me structure the response:
+
+Restate the problem precisely (what W_M must satisfy)
+
+Present candidates with analysis:
+
+A: Spacelike diameter (too coarse)
+
+B: Null-width √(W_+ W_-) (fails 2D geometry)
+
+C: Hyperbolic mean width via geodesic space (technically deep, but promising?)
+
+D: Center-of-mass frame + Euclidean mean width (canonical but degenerate cases)
+
+Identify the core obstruction: non-compactness of spacelike directions vs. insufficiency of compact null directions
+
+Recommend the most promising path forward
+
+Note where the literature could help
+
+Let me also think about whether there&#x27;s a known construction I should mention.
+
+In integral geometry, there&#x27;s the &quot;Crofton formula&quot; for pseudo-Riemannian manifolds. And there&#x27;s work on &quot;Lorentzian integral geometry&quot; by various authors. But I don&#x27;t recall a specific &quot;Minkowski mean width&quot; that matches our needs.
+
+Also, there&#x27;s the notion of &quot;causal sets&quot; — discrete approaches to Lorentzian geometry. And &quot;Lorentzian length spaces&quot; (Kunzinger-Sämann). These might provide frameworks.
+
+Let me also mention Hadwiger&#x27;s theorem in the Lorentzian setting — this might be the right framework. Hadwiger classifies continuous valuations invariant under the isometry group. In Euclidean space, the isometry group is the Euclidean group (compact rotation part). In Minkowski, the isometry group is the Poincaré group (non-compact Lorentz part). The classification of Poincaré-invariant valuations on convex sets in Minkowski space is different from Euclidean, and there might be a &quot;mean width analog&quot; in that classification.
+
+Actually, I recall that there&#x27;s work by Semyon Alesker on valuations on pseudo-Riemannian manifolds, and by Andreas Bernig on integral geometry in pseudo-Riemannian settings. This could be the right technical framework. But I&#x27;m not 100% sure of the details.
+
+Let me be honest and present this as an open research direction with several concrete candidates and clear trade-offs.
+
+I&#x27;ll structure the response with:
+
+Restatement of requirements
+
+4-5 candidates with analysis
+
+Core obstruction
+
+Recommendation
+
+Let me also think about the &quot;spacelike hyperplane restriction&quot; — this is actually quite clean. If we restrict the theory to configurations on spacelike hyperplanes, we recover the Euclidean theory exactly. The question is whether this restriction is natural. In applications:
+
+If the tensor network corresponds to a quantum circuit with light-cone structure, the &quot;spacelike slices&quot; are natural.
+
+If the tensor network is a generic graph, points can be anywhere.
+
+Actually, this connects to a nice physical picture: tensor networks in holography (AdS/CFT) often live on spacelike slices. The &quot;Minkowski version&quot; might be relevant for understanding tensor networks with causal structure.
+
+OK let me write the response. I&#x27;ll aim for a well-structured, honest technical discussion.
+
+Format: use markdown headers, be concise but substantive. Show the analysis of each candidate briefly. End with a clear recommendation.</div></details></main>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>

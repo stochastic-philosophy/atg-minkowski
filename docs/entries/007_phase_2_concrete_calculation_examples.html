@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>007 — Vaihe 2: Laskuesimerkit, kandidaatti D:n kumoutuminen ja kolme avointa ongelmaa</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <nav class="topbar">
+    <div><strong>Aritmeettinen tensorigeometria (Minkowski) — Tutkimusmuisti</strong></div>
+    <div><a href="../index.html">Etusivu</a> &middot; <a href="006_phase_2_new_geometric_functional.html">&larr; Edellinen</a> &middot; <a href="008_phase_2_minkowski_analog_of_mean_width.html">Seuraava &rarr;</a> &middot; <a href="../tree.html">Päätöspuu</a> &middot; <a href="../sources.html">Lähteet</a> &middot; <a href="../llms.txt">llms.txt</a></div>
+  </nav>
+  <main><h1><span class="entry-id">007</span> Vaihe 2: Laskuesimerkit, kandidaatti D:n kumoutuminen ja kolme avointa ongelmaa <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Jatketaan ehdotuksesi mukaisesti.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#1-konkreettiset-esimerkit">1. Konkreettiset esimerkit</a></li>
+<li><a href="#2-korjattu-maaritelma-ja-sen-todellinen-este">2. Korjattu määritelmä ja sen todellinen este</a></li>
+<li><a href="#3-yritys-kausaalinen-summalaki">3. Yritys: kausaalinen summalaki</a></li>
+<li><a href="#4-missa-olemme-nyt">4. Missä olemme nyt</a></li>
+<li><a href="#5-avoimet-ongelmat-jotka-meidan-on-ratkaistava">5. Avoimet ongelmat, jotka meidän on ratkaistava</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Selvä. Tehdään ensin <strong>konkreettiset laskuesimerkit</strong>, koska ne paljastavat kandidaatti D:n heikkouden nopeammin kuin aksioomien pyörittely. Sen jälkeen korjaamme määritelmän ja yritämme muotoilla kausaalisen summalain. Käytän 1+1-ulotteista Minkowskin avaruutta, jossa allekirjoitus on \((+,-)\) ja \(d^2 = \Delta x^2 - \Delta t^2\). Tämä on omaa tutkimuksellista luonnosteluamme, ei vakiintunutta tulosta.</p>
+<hr />
+<h3 id="1-konkreettiset-esimerkit">1. Konkreettiset esimerkit</h3>
+<p><strong>Esimerkki 1 — kaksi avaruudellisesti erotettua pistettä.</strong> \(p=(0,0)\), \(q=(L,0)\). \(d^2 = L^2 &gt; 0\), joten \(F = L \log_2 q\). Tämä on identtinen euklidisen tapauksen kanssa. ✅</p>
+<p><strong>Esimerkki 2 — kaksi aikamaisesti erotettua pistettä.</strong> \(p=(0,0)\), \(q=(0,T)\). \(d^2 = -T^2 &lt; 0\), joten \(F = 0\). Kausaalinen tulkinta: korrelaatio voidaan toteuttaa viestimällä, joten se ei maksa "avaruudellista resurssia". ✅</p>
+<p><strong>Esimerkki 3 — valokartio.</strong> \(p=(0,0)\), \(q=(L,L)\). \(d^2 = 0\), \(F = 0\). Rajatapaus käyttäytyy jatkuvasti. ✅</p>
+<p><strong>Esimerkki 4 — kolme pistettä samalla avaruudellisella viivalla.</strong> \(p=(0,0)\), \(q=(1,0)\), \(r=(2,0)\), ja kaikki jakavat yhden \(q\)-arvoisen indeksin.</p>
+<p>Tässä törmätään ongelmaan. Kandidaatti D antaisi parien summana
+\[
+F_{\text{pari}} = \big(d(p,q) + d(q,r) + d(p,r)\big)\log_2 q = (1+1+2)\log_2 q = 4\log_2 q.
+\]
+Euklidinen keskileveyslaki antaa sen sijaan janan \([0,2]\) normalisoiduksi keskileveydeksi \(W = 2\) (janan pituus), joten
+\[
+F_{\text{keskileveys}} = 2 \log_2 q.
+\]
+Ero on tekijä 2. Tasasivuisella kolmiolla (sivu 1) ero on vielä pahempi: parien summa \(= 3\), keskileveys \(=\) puolet ympärysmitasta \(= 3/2\).</p>
+<p><strong>Johtopäätös:</strong> kandidaatti D <strong>ei redusoidu euklidiseen keskileveyslakiin</strong> yli kahden pisteen konfiguraatioissa. Se on siis väärä määritelmä, ei vain epätäydellinen. Hyvä että testasimme — tämä olisi muuten jäänyt huomaamatta.</p>
+<hr />
+<h3 id="2-korjattu-maaritelma-ja-sen-todellinen-este">2. Korjattu määritelmä ja sen todellinen este</h3>
+<p>Oikea yleistys ei ole parien summa vaan <strong>keskileveys sellaisenaan</strong>, rajoitettuna avaruudellisiin suuntiin. Euklidisessa avaruudessa pätee Cauchyn kaava:
+\[
+W(S) = \frac{1}{|S^{n-1}|} \int_{S^{n-1}} \operatorname{width}_u(S)\, du,
+\]
+missä integroidaan yksikköpallon yli ja \(\operatorname{width}_u\) on projektion leveys suunnassa \(u\). Tämä on koko keskileveyslaitoksen geometrinen sydän: <strong>keskiarvo yli kaikkien suuntien kompaktissa avaruudessa</strong>.</p>
+<p>Minkowskin avaruudessa avaruudellisten yksikkösuuntien joukko ei ole pallo vaan <strong>hyperboloidi</strong> \(\mathbb{H}^n = \{u : \eta(u,u) = 1\}\), joka on <strong>ei-kompakti</strong>. Siksi integraali
+\[
+\int_{\mathbb{H}^n} \operatorname{width}_u(S)\, d\mu(u)
+\]
+<strong>hajaantuu</strong> — ei ole olemassa kanonista äärellistä mittaa, joka jakaisi hyperboloidin tasaisesti. Tämä on koko yrityksen keskeinen matemaattinen este, ja se on rakenteellinen, ei tekninen: euklidisen teorian keskileveyslaki nojaa suuntien kompaktisuuteen, jota Minkowskin avaruudessa ei ole.</p>
+<p><strong>Kaksi mahdollista ulospääsyä:</strong></p>
+<p><strong>(a) Kompaktisuus pakotetaan rajauksella.</strong> Rajoitetaan tarkastelu <strong>kausaaliseen timanttiin</strong> tai muuhun rajoitettuun alueeseen, jolloin suunnat rajautuvat kompaktiksi joukoksi ja integraali suppenee. Tämä säilyttää keskileveyden rakenteen mutta rikkoo Lorentz-invarianssin: tulos riippuu valitusta timantista.</p>
+<p><strong>(b) Korvataan keskileveys invariantilla surrogaatilla.</strong> Määritellään
+\[
+W_\perp(S) := \max\{\, \sqrt{d^2(p,q)} \;:\; p,q \in S,\ d^2(p,q) &gt; 0 \,\},
+\]
+eli \(S\):n <strong>avaruudellinen halkaisija</strong>. Tämä on aidosti Lorentz-invariantti (se on maksimi invariantista suureesta), mutta karkea: se unohtaa konfiguraation sisärakenteen. Esimerkiksi kolme kollineaarista pistettä ja kaksi ääripistettä antavat saman arvon, vaikka niiden sisäinen rakenne eroaa. Euklidiseen tapaukseen se redusoituu vain kaksiulotteisille konfiguraatioille.</p>
+<p>Kumpikaan ei ole tyydyttävä. Tämä on rehellinen välitulos: <strong>emme tiedä, mikä Minkowskin keskileveyden oikea korvike on.</strong> Se on avoin ongelma, ja luultavasti koko projektin vaikein kohta.</p>
+<hr />
+<h3 id="3-yritys-kausaalinen-summalaki">3. Yritys: kausaalinen summalaki</h3>
+<p>Euklidisessa teoriassa summalaki voidaan kirjoittaa spektripisteelle \(\varphi(T) = \exp(F(T)/W(S))\) muodossa
+\[
+\varphi(T_1 + T_2) \le \varphi(T_1) + \varphi(T_2),
+\]
+eli \(\varphi\) on subadditiivinen. Tämä on se ehto, joka takaa upotuksen Strassenin asymptoottiseen spektriin.</p>
+<p>Yritetään samaa Minkowskissa. Heti törmätään <strong>uuteen ongelmaan</strong>: koska aikamaisille pareille \(F = 0\), saamme \(\varphi = \exp(0) = 1\) jokaiselle aikamaisesti sijoitetulle tensorille. Jos nyt summaamme \(N\) aikamaisesti eristettyä tensorin kopiota, saamme
+\[
+\varphi(T_1 + \dots + T_N) \le N,
+\]
+eli hinta kasvaa <strong>logaritmisesti</strong> summattujen termien lukumäärässä. Tämä on liian löysä: funktionaali ei enää rajoita tehokkaasti laskennallista monimutkaisuutta, koska "ilmaisia" aikamaisia termejä voi pinota rajatta. Kausaalinen rakenne tekee funktionaalista <strong>liian sallivan</strong>.</p>
+<p>Tästä seuraa mielestäni tärkeä havainto: <strong>Minkowskin versio ei voi olla yksikomponenttinen skalaari.</strong> Aikamainen informaatio ei ole ilmaista — se vain maksaa eri valuutassa (peräkkäiset operaatiot, aika), kun taas avaruudellinen informaatio maksaa punoutumisena. Luonteva muoto olisi <strong>vektoriarvoinen tai kompleksiarvoinen funktionaali</strong>
+\[
+F = (F_{\text{space}}, F_{\text{time}}) \in \mathbb{R}^2 \quad \text{tai} \quad F \in \mathbb{C},
+\]
+jossa \(F_{\text{space}}\) on avaruudellinen korrelaatiokustannus ja \(F_{\text{time}}\) on peräkkäisen laskennan kustannus. Summalaki pitäisi silloin muotoilla komponenteittain — ja juuri \(F_{\text{time}}\)-komponentti estäisi sen, että aikamaiset termit olisivat ilmaisia.</p>
+<p>Tämä on kiehtovaa, koska se palaa aiempaan kandidaatti C:hen (kompleksinen hinta), mutta nyt <strong>perustellusti</strong>: kompleksisuus ei ole matemaattinen kikka vaan seurausta siitä, että Minkowskin geometriassa on kaksi laadullisesti erilaista suuntaa.</p>
+<hr />
+<h3 id="4-missa-olemme-nyt">4. Missä olemme nyt</h3>
+<table>
+<thead>
+<tr>
+<th>Vaihe</th>
+<th>Tulos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peruslait 1–3</td>
+<td>Säilyvät sellaisenaan (metriikasta riippumattomia)</td>
+</tr>
+<tr>
+<td>EPR-arvo</td>
+<td>Muokattu: avaruudellinen \(\sqrt{d^2}\log d\), aikamainen \(0\)</td>
+</tr>
+<tr>
+<td>Keskileveyslaki</td>
+<td><strong>Ei seuraa</strong> — Cauchyn kaava hajaantuu hyperboloidilla</td>
+</tr>
+<tr>
+<td>Summalaki</td>
+<td><strong>Ei toimi skalaarilla</strong> — aikamaiset termit ovat ilmaisia</td>
+</tr>
+<tr>
+<td>Johtopäätös</td>
+<td>Tarvitaan <strong>vektoriarvoinen/kompleksinen</strong> funktionaali ja uusi keskileveyden korvike</td>
+</tr>
+</tbody>
+</table>
+<h3 id="5-avoimet-ongelmat-jotka-meidan-on-ratkaistava">5. Avoimet ongelmat, jotka meidän on ratkaistava</h3>
+<ol>
+<li><strong>Minkowskin keskileveyden määritelmä.</strong> Onko olemassa Lorentz-invarianttia funktionaalia, joka (i) redusoituu euklidiseen keskileveyteen avaruudellisilla hyperpinnoilla ja (ii) toteuttaa Cauchyn kaavan kaltaisen additiivisuuden? Kandidaatteja: rajattu timantti + normalisointi, "painotettu keskileveys" kausaalisen rakenteen mukaan, tai kokonaan uusi invariantti.</li>
+<li><strong>Kaksikomponenttisen summalain muotoilu.</strong> Miten \(\varphi = \exp(F/W)\) yleistyy, kun \(F \in \mathbb{C}\)? Onko olemassa kompleksinen "spektripiste" Strassenin spektrin kompleksisessa laajennuksessa?</li>
+<li><strong>Strassen-yhteyden säilyttäminen.</strong> Jos funktionaali on kompleksiarvoinen, mitä "upotus spektriin" edes tarkoittaa? Tarvitaanko Strassenin spektrin kompleksinen tai vektoriarvoinen versio?</li>
+</ol>
+<p>Kaksi ensimmäistä ovat geometrian ja funktionaalianalyysin ongelmia, kolmas on puhtaasti kompleksisuusteorian ongelma.</p>
+<p><strong>Seuraava askel:</strong> Ehdotan, että keskitymme ongelmaan 1, koska se on koko rakennelman kulmakivi — ilman toimivaa keskileveyden korviketta mikään muu ei etene. Voin seuraavaksi hahmotella kolme konkreettista kandidaattia Minkowskin keskileveydeksi ja testata niitä samoilla laskuesimerkeillä, joilla kandidaatti D kaatui. Jatketaanko tällä linjalla?</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (11.9 kt)</summary><div class="thinking-body tex2jax_ignore">The user says &quot;Jatketaan ehdotuksesi mukaisesti&quot; — continue according to my suggestion. I suggested two steps: 1) causal sum law, 2) concrete calculation examples. My suggestion was to ask which one. Since they say &quot;continue according to your suggestion,&quot; I should pick. I think a sensible approach: do concrete calculation examples first to test candidate D, then formulate causal sum law. Actually I could do both: start with concrete examples (step 2) to build intuition, then formulate causal sum law (step 1). Let me do both in this response, structured.
+
+Let me be mathematically careful and coherent. I&#x27;ll work in 1+1D Minkowski for concreteness, signature (+,−) so d² = Δx² − Δt².
+
+Candidate D: F(T;x) = Σ_{p,q} max(0, d²(p,q))^{1/2} c_{pq}(T).
+
+Wait — there&#x27;s an issue: this is a sum over pairs, which is not the same structure as the mean-width law. In the Euclidean theory, the mean width law says F = W(S) log q for a shared index among points S. Mean width is not a sum of pairwise distances. So candidate D as defined (sum of pairwise distances) is actually NOT consistent with the Euclidean mean-width law. Let me check: for two points, mean width = distance, and pairwise sum = distance. OK for 2 points. For 3 points forming equilateral triangle side 1: mean width = 3/2 (half perimeter). Pairwise sum = 3 distances = 3. So they differ. So my candidate D is inconsistent with the Euclidean reduction.
+
+Hmm. This is a real issue I should catch and fix — good, it shows honest mathematical work. Let me address it: the pairwise-sum formula is a &quot;first attempt&quot; that fails the Euclidean reduction for ≥3 points. So I should correct it: use the mean-width prescription restricted to the spatial hyperplane, i.e., for a set S of points sharing an index, cost = W_spatial(S) log q where W_spatial is the mean width of the projection onto the spatial hyperplane... but wait, in 1+1D the spatial hyperplane is a line, so mean width of a set of points on a line = diameter (in 1D, mean width = length of the interval = max−min). That&#x27;s manageable.
+
+Actually, let me think about the general structure. In the Euclidean theory, the fundamental object is: a set S of points in Euclidean space, and the cost is W(S) log q, where W(S) is normalized mean width. The mean width has the property W({p,q}) = |p−q|, and W is monotone, subadditive-ish, and homogeneous.
+
+For Minkowski generalization, the natural object is: given a set S of points in Minkowski space, define a &quot;spacelike mean width&quot; W_⊥(S). The cleanest definition: W_⊥(S) = mean width of the orthogonal projection of S onto a spacelike hyperplane... but that&#x27;s frame-dependent (breaks Lorentz invariance) unless we take something invariant.
+
+Alternative: use the Lorentz-invariant notion based on spacelike separations. Hmm. There is a known object: for a set S in Minkowski space, consider all spacelike pairs; define W(S) via a &quot;Cauchy formula&quot; analog: mean width = (1/|S^{n-1}|) ∫ width(u) du over unit spacelike directions u. In Minkowski with signature (1,n), unit spacelike directions form a hyperboloid H^n (not compact!). So the integral diverges / needs regularization. That&#x27;s a genuine obstruction: the space of spacelike directions is non-compact, unlike the sphere. This is a beautiful, real mathematical point: the Cauchy mean-width formula requires integration over a compact space of directions; in Minkowski space the spacelike direction space is the hyperboloid H^n which is non-compact, so the naive generalization diverges.
+
+That&#x27;s the key structural obstruction for the Minkowski generalization. I should highlight this. Then possible fixes: (a) restrict to a bounded region / causal diamond, giving compactness; (b) use a &quot;causal&quot; weight function (e.g., integrate only over a compact window of directions, or use a cutoff tied to the configuration&#x27;s causal structure); (c) use a different functional (e.g., longest spacelike chain, or the &quot;spacelike diameter&quot; only), which is Lorentz-invariant but not a mean width.
+
+Let me structure the answer:
+
+Part A: Concrete examples (step 2) — to build intuition and test candidate D.
+
+Example 1: 2 points spacelike separated, distance L: F = L log q. Good.
+
+Example 2: 2 points timelike: F = 0. Good (causal).
+
+Example 3: 3 points: check Euclidean reduction. Show pairwise-sum fails vs mean width (3 vs 3/2). So candidate D must be revised.
+
+Example 4: a triangle with one timelike edge: compute both versions.
+
+Example 5: lightlike: F = 0.
+
+Part B: The corrected functional — define via spacelike mean width using Cauchy formula, and show the non-compactness obstruction.
+
+Part C: Causal sum law attempt.
+
+Actually the user asked to continue; I&#x27;ll do both: examples first (short), then the corrected definition and the obstruction, then the causal sum law discussion. That&#x27;s a lot but fine. Keep it organized, in Finnish, moderate length with headers. Since this is a research-planning conversation, markdown headers and math are appropriate.
+
+Let me be careful with numbers.
+
+Setup: 1+1D Minkowski, signature (+,−), coordinates (x, t), d² = Δx² − Δt².
+
+Example 1: p=(0,0), q=(L,0). d² = L² &gt; 0. Spacelike. F = L log q. ✓
+
+Example 2: p=(0,0), q=(0,T). d² = −T² &lt; 0. Timelike. F = 0.
+
+Example 3: lightlike p=(0,0), q=(L,L): d² = L² − L² = 0 → F = 0.
+
+Example 4 (3 points, spacelike, on t=0 line): p=(0,0), q=(1,0), r=(2,0). All on a spacelike line.
+
+Pairwise-sum version: d(p,q)=1, d(q,r)=1, d(p,r)=2 → sum = 4, times log q. (Careful: in the pairwise sum I&#x27;d count all pairs; if c_{pq} for a 3-way shared index isn&#x27;t well defined, need care.)
+
+Euclidean mean width in 1D of {0,1,2} = diameter = 2. In 2D Euclidean, mean width of the segment [0,2] × {0} = ... mean width of a segment of length 2 in R²: normalized mean width equals length = 2 (since for a segment, mean width = length, as the projection width averaged over directions: average of |cos θ|·2 = 2·(2/π) ... hmm, normalization matters).
+
+Let me be careful about normalization of mean width. Standard: mean width w(K) = (1/|S^{n-1}|) ∫_{S^{n-1}} h_K(u) + h_K(-u) du ... For a segment of length L in R^n, the mean width (in the &quot;average projection length&quot; sense) = L · (average of |cos θ|) = L · Γ(n/2)/(√π Γ((n+1)/2)). For n=2: average |cos θ| = 2/π. So mean width = 2L/π. Hmm, but the theory says &quot;normalized so that for a segment W(S) equals the length&quot;. So they use a normalization factor. Fine — the theory defines normalized mean width such that W(segment) = length. For equilateral triangle side 1 in the plane, half perimeter = 3/2, and indeed mean width of a convex body in the plane = perimeter/(2π), so normalized (multiply by π) gives perimeter/2 = 3/2. ✓ Consistent: normalized mean width = (π/...) such that segment = length and triangle = perimeter/2. Indeed for planar convex K, mean width = P/(2π), so multiplying by π gives P/2. And for a segment of length L, P → 2L, so P/2 = L. ✓ Great, so normalized mean width in the plane = perimeter/2.
+
+So in 2D Euclidean: W(triangle side 1) = 3/2. Pairwise sum = 3. Different. Confirmed.
+
+So the pairwise-sum functional D is inconsistent with the Euclidean mean-width law for ≥3 points. Good catch — I must present it as a correction.
+
+Now, corrected functional: for a set S sharing an index of arity q, cost = W(S) log q where W is the &quot;spacelike normalized mean width.&quot;
+
+Definition attempt: W_⊥(S) = (1/2) · &quot;perimeter&quot; of the spacelike convex hull? In 1+1D, spacelike hyperplane is a line, so a set of points on a spacelike line: W = length of the interval = max−min of the spatial coordinate. But points not on a common spacelike line can&#x27;t all be projected invariantly.
+
+So in 1+1D, the spacelike sets are collinear on spacelike lines; the mean width is the diameter. Then the functional: F = (max x − min x) log q when all points on a common spacelike line. That&#x27;s Lorentz-invariant? No — the &quot;spacelike line&quot; depends on the frame. Hmm, but the quantity &quot;diameter of the set of points on a spacelike line&quot; — the spatial extent — depends on the frame unless the points are simultaneous... Right. For a set of points on a spacelike line, the proper length of the segment between extremes: for two points, the proper distance √d² is invariant. For more points on a spacelike line, the length between extremes is √d²(extremes) which is invariant as long as the extremes are spacelike separated. Actually √(d²) of the extreme pair is frame-invariant. And if points are collinear and spacelike separated pairwise, the extreme pair&#x27;s proper distance is the diameter. So it&#x27;s invariant! But the identification of &quot;extreme pair&quot; and &quot;collinear spacelike&quot; is frame-dependent in general. For 2 points it&#x27;s fine.
+
+The real general statement: the Lorentz-invariant content is the collection of proper distances √d²(p_i,p_j) for spacelike pairs. A functional built only from these is invariant. The &quot;spacelike diameter&quot; D_⊥(S) = max over spacelike pairs of √(d²) is invariant. That&#x27;s a candidate replacement for mean width: W_⊥(S) := spacelike diameter. But it&#x27;s crude: it ignores interior structure.
+
+Then the honest conclusion: the Cauchy-type mean-width formula cannot be transplanted because the unit spacelike direction space is the hyperboloid H^n, non-compact, so the average over directions diverges. This is a real, citable obstruction. Fixes: cutoffs, causal diamonds, or accept a crude invariant (spacelike diameter / longest spacelike chain).
+
+Then causal sum law: attempt.
+
+Euclidean sum law: for T = Σ_i T_i (with placements), F(Σ T_i) ≤ max_i F(T_i) + small error term. In the Euclidean theory the sum law is roughly: if T = T_1 + T_2 then exp(F(T)/W) ≤ exp(F(T_1)/W) + exp(F(T_2)/W) — i.e., the spectral point functional is subadditive in a multiplicative sense. That&#x27;s the natural formulation: φ(T) = exp(F(T)/W(S)) should be a &quot;spectral point&quot; and hence satisfies φ(T_1 + T_2) ≤ φ(T_1) + φ(T_2).
+
+For Minkowski: the corresponding condition would be φ(T_1 + T_2) ≤ φ(T_1) + φ(T_2) with φ = exp(F/W_⊥), but the problem is F=0 for timelike-separated terms, so exp(F/W) = 1, and sums of many such &quot;free&quot; terms: φ would stay ≤ number of terms. That means the sum law would allow exponential growth in the number of timelike summands, which is exactly what we don&#x27;t want — the causal structure would be &quot;too permissive,&quot; meaning the functional is not strong enough to bound complexity. That&#x27;s an insight: the causal functional is &quot;too weak&quot; because it assigns 0 to timelike correlations, and sums can be free.
+
+Hmm, interesting. But that&#x27;s actually physically meaningful: timelike separated things can be computed sequentially at no &quot;space&quot; cost, but they still cost time/operations. So the Minkowski functional might need to be two-valued: a pair (F_space, F_time), i.e., complex or vector-valued, with the sum law acting on both components. That&#x27;s the natural conclusion: the Minkowski generalization is naturally a 2-component (or complex) functional, and it&#x27;s the &quot;time component&quot; that restores the sum law&#x27;s strength.
+
+I like this: conclusion is that the Minkowski version is naturally complex/vector-valued, and the sum law should be formulated on the magnitude of the &quot;spacelike part&quot; while a separate &quot;timelike part&quot; controls the sequential structure. This connects with candidate C from earlier.
+
+So the structure:
+
+Concrete examples (5 quick ones).
+
+Discovery: pairwise-sum fails Euclidean reduction (numerical demonstration).
+
+Corrected object: spacelike mean width → the Cauchy formula obstruction (non-compact direction space H^n).
+
+Two ways out: cutoff/causal diamond, or invariant surrogates (spacelike diameter, longest spacelike chain).
+
+Causal sum law: attempt and its failure mode (F=0 makes sums free), leading to the conclusion that the functional must be vector-valued / complex.
+
+What we still need (open problems list).
+
+Keep it reasonably concise but substantive. Finnish. Use headers and a small table maybe. Length: medium-long, it&#x27;s technical. Let me write.
+
+Avoid overclaiming: these are our own research attempts, not established results. Note that.
+
+I&#x27;ll write it now.</div></details></main>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>

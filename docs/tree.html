@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Päätöspuu — Aritmeettinen tensorigeometria (Minkowski)</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="shortcut icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <nav class="topbar">
+    <div><strong>Aritmeettinen tensorigeometria (Minkowski) — Tutkimusmuisti</strong></div>
+    <div><a href="./index.html">Etusivu</a> &middot; <a href="./tree.html">Päätöspuu</a> &middot; <a href="./sources.html">Lähteet</a> &middot; <a href="./llms.txt">llms.txt</a></div>
+  </nav>
+  <main>
+<h1>Tutkimuksen päätöspuu (001–018)</h1>
+<p>Klikkaa mitä tahansa solmua avataksesi kyseisen vaiheen kontekstin.
+   Koneluettava muoto: <a href="memory/DECISION_TREE.md"><code>DECISION_TREE.md</code></a> &middot;
+   <a href="memory/decision_tree.json"><code>decision_tree.json</code></a></p>
+
+<div id="mermaid-error" style="color:#f87171;font-family:monospace;margin-bottom:0.75rem;"></div>
+<div class="content-card" style="overflow-x:auto;">
+  <pre class="mermaid tex2jax_ignore">
+flowchart TD
+  classDef decision fill:#1b2234,stroke:#6ea8fe,stroke-width:2px,color:#e2e6f0;
+  classDef chosen fill:#122b22,stroke:#34d399,stroke-width:2px,color:#d1fae5;
+  classDef unexplored fill:#1c1f2b,stroke:#f59e0b,stroke-dasharray:5 5,color:#fde68a;
+  classDef dead_end fill:#2d161b,stroke:#f87171,stroke-width:1.5px,color:#fecaca;
+  classDef superseded fill:#2a1f16,stroke:#fb923c,stroke-dasharray:3 3,color:#fed7aa;
+  N_006[&quot;006: Uuden geometrisen funktionaalin kandidaatit (A–D)&quot;]:::decision
+  click N_006 &quot;entries/006_phase_2_new_geometric_functional.html&quot; &quot;Avaa 006_phase_2_new_geometric_functional.md&quot;
+  B_006_0[&quot;A: Itseisarvollinen intervalli |d²|^(1/2) log d&quot;]:::dead_end
+  N_006 --&gt; B_006_0
+  B_006_1[&quot;B: Etumerkillinen intervalli (reaalinen/imaginaarinen)&quot;]:::unexplored
+  N_006 --&gt; B_006_1
+  B_006_2[&quot;C: Kompleksinen / kaksikomponenttinen hinta F ∈ C tai (F_s...&quot;]:::unexplored
+  N_006 --&gt; B_006_2
+  B_006_3[&quot;D: Avaruudellinen projektio / parien summa (kausaalinen ku... → 007&quot;]:::superseded
+  N_006 --&gt; B_006_3
+  B_006_3 -.-&gt; N_007
+  click B_006_3 &quot;entries/007_phase_2_concrete_calculation_examples.html&quot; &quot;Avaa 007_phase_2_concrete_calculation_examples&quot;
+  N_007[&quot;007: D kaatuu laskuesimerkeillä → kolme avointa pääongelmaa&quot;]:::decision
+  click N_007 &quot;entries/007_phase_2_concrete_calculation_examples.html&quot; &quot;Avaa 007_phase_2_concrete_calculation_examples.md&quot;
+  B_007_0[&quot;Ongelma 1: Minkowskin keskileveyden korvike (Lorentz-invariantti, ... → 008&quot;]:::chosen
+  N_007 --&gt; B_007_0
+  B_007_0 ==&gt; N_008
+  click B_007_0 &quot;entries/008_phase_2_minkowski_analog_of_mean_width.html&quot; &quot;Avaa 008_phase_2_minkowski_analog_of_mean_width&quot;
+  B_007_1[&quot;Ongelma 2: Kaksikomponenttisen / kompleksisen summalain muotoilu&quot;]:::unexplored
+  N_007 --&gt; B_007_1
+  B_007_2[&quot;Ongelma 3: Strassenin spektrin kompleksinen tai vektoriarvoinen la...&quot;]:::unexplored
+  N_007 --&gt; B_007_2
+  B_007_3[&quot;Timantti (a): Kompaktisuus rajauksella (kausaalinen timantti)&quot;]:::dead_end
+  N_007 --&gt; B_007_3
+  N_008[&quot;008: Minkowskin keskileveyden kandidaatit (A–D) + varasuunnitelma&quot;]:::decision
+  click N_008 &quot;entries/008_phase_2_minkowski_analog_of_mean_width.html&quot; &quot;Avaa 008_phase_2_minkowski_analog_of_mean_width.md&quot;
+  B_008_0[&quot;A: Avaruudellinen halkaisija max √d²&quot;]:::dead_end
+  N_008 --&gt; B_008_0
+  B_008_1[&quot;B: Nollasuuntien geometrinen keskiarvo √(W_+ W_-)&quot;]:::dead_end
+  N_008 --&gt; B_008_1
+  B_008_2[&quot;C: Hyperbolinen integraaligeometria (Crofton-kaava &amp; valua... → 009&quot;]:::chosen
+  N_008 --&gt; B_008_2
+  B_008_2 ==&gt; N_010
+  click B_008_2 &quot;entries/009_phase_2_hyperbolic_crofton.html&quot; &quot;Avaa 009_phase_2_hyperbolic_crofton&quot;
+  B_008_3[&quot;D: Lepokoordinaatisto (T^μν) + euklidinen keskileveys&quot;]:::unexplored
+  N_008 --&gt; B_008_3
+  B_008_4[&quot;Varapolku: Rajoitettu teoria (vain avaruudelliset hyperpinnat)&quot;]:::unexplored
+  N_008 --&gt; B_008_4
+  N_010[&quot;010: Hyperbolinen Hadwigerin lause → virittäjien valinta&quot;]:::decision
+  click N_010 &quot;entries/010_phase_2_hyperbolic_valuation.html&quot; &quot;Avaa 010_phase_2_hyperbolic_valuation.md&quot;
+  B_010_0[&quot;W₁: Ensimmäinen hyperbolinen quermassintegraali W₁ → 011&quot;]:::superseded
+  N_010 --&gt; B_010_0
+  B_010_0 -.-&gt; N_011
+  click B_010_0 &quot;entries/011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.html&quot; &quot;Avaa 011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry&quot;
+  B_010_1[&quot;W_k / χ: Muut quermassintegraalit (W_{n-1}) ja Eulerin karakteri...&quot;]:::dead_end
+  N_010 --&gt; B_010_1
+  N_011[&quot;011: Kurssinkorjaus: olemassa oleva hyperbolinen Crofton-leveys (Lean 4)&quot;]:::decision
+  click N_011 &quot;entries/011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.html&quot; &quot;Avaa 011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.md&quot;
+  B_011_0[&quot;Crofton W_C: Hyperbolinen Crofton-leveys Liouville–Santaló-mitalla (... → 012&quot;]:::chosen
+  N_011 --&gt; B_011_0
+  B_011_0 ==&gt; N_013
+  click B_011_0 &quot;entries/012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane.html&quot; &quot;Avaa 012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane&quot;
+  B_011_1[&quot;Koko taso: Kokonaisen hyperbolisen tason hintafunktion olemassaolo...&quot;]:::unexplored
+  N_011 --&gt; B_011_1
+  N_013[&quot;013: Kausaalinen summalaki hyperbolisessa Crofton-kehyksessä&quot;]:::decision
+  click N_013 &quot;entries/013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.html&quot; &quot;Avaa 013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.md&quot;
+  B_013_0[&quot;add_dsum: Lean-formalisaation CroftonSpectralSystem.add_dsum -rak... → 014&quot;]:::chosen
+  N_013 --&gt; B_013_0
+  B_013_0 ==&gt; N_016
+  click B_013_0 &quot;entries/014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law.html&quot; &quot;Avaa 014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law&quot;
+  B_013_1[&quot;Kaus. konveks.: Kausaalinen konveksisuus ja valuaatio-ominaisuus ilman ...&quot;]:::unexplored
+  N_013 --&gt; B_013_1
+  N_016[&quot;016: Eteneminen ilman yleistä add_dsum-teoriaa: Polku A vs. Polku B&quot;]:::decision
+  click N_016 &quot;entries/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.html&quot; &quot;Avaa 016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md&quot;
+  B_016_0[&quot;Polku A: Rajoitetut konfiguraatiot, joissa add_dsum todistettu (... → 017&quot;]:::chosen
+  N_016 --&gt; B_016_0
+  B_016_0 ==&gt; N_018
+  click B_016_0 &quot;entries/017_phase_2_path_a_selection_restricted_hyperbolic_configurations.html&quot; &quot;Avaa 017_phase_2_path_a_selection_restricted_hyperbolic_configurations&quot;
+  B_016_1[&quot;Polku B: Ehdolliset Strassen-rajat CroftonSpectralSystem-oletuks...&quot;]:::unexplored
+  N_016 --&gt; B_016_1
+  B_016_2[&quot;Yleinen teoria: Yleinen karakterisaatio kaikille add_dsum-konfiguraatio...&quot;]:::unexplored
+  N_016 --&gt; B_016_2
+  N_018[&quot;018: Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → seuraavat testit&quot;]:::decision
+  click N_018 &quot;entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html&quot; &quot;Avaa 018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md&quot;
+  B_018_0[&quot;Epäsymm. testi: Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi...&quot;]:::unexplored
+  N_018 --&gt; B_018_0
+  B_018_1[&quot;Alkulukurikkomus: Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsi...&quot;]:::unexplored
+  N_018 --&gt; B_018_1
+  </pre>
+</div>
+
+<h2>Avoimet paluupisteet (12 tutkimatonta haaraa)</h2>
+<table>
+  <thead><tr><th>Lähtökohta</th><th>Haara</th><th>Kuvaus</th><th>Konteksti</th></tr></thead>
+  <tbody><tr><td><a href="entries/006_phase_2_new_geometric_functional.html"><code>006</code></a></td><td><strong>B</strong></td><td>Etumerkillinen intervalli (reaalinen/imaginaarinen)<br><span style="color:var(--muted);font-size:0.84rem;">Lorentz-skalaari, mutta additiivisuus ei siirry itseisarvolle</span></td><td><a href="memory/clean/006_phase_2_new_geometric_functional.md">raw .md</a></td></tr>
+<tr><td><a href="entries/006_phase_2_new_geometric_functional.html"><code>006</code></a></td><td><strong>C</strong></td><td>Kompleksinen / kaksikomponenttinen hinta F ∈ C tai (F_space, F_time)<br><span style="color:var(--muted);font-size:0.84rem;">Lupaava; palaa esiin kohdassa 007 summalain vaatimuksena</span></td><td><a href="memory/clean/006_phase_2_new_geometric_functional.md">raw .md</a></td></tr>
+<tr><td><a href="entries/007_phase_2_concrete_calculation_examples.html"><code>007</code></a></td><td><strong>Ongelma 2</strong></td><td>Kaksikomponenttisen / kompleksisen summalain muotoilu<br><span style="color:var(--muted);font-size:0.84rem;">Aikamainen komponentti tarvitaan estämään ilmaisten termien pinoaminen</span></td><td><a href="memory/clean/007_phase_2_concrete_calculation_examples.md">raw .md</a></td></tr>
+<tr><td><a href="entries/007_phase_2_concrete_calculation_examples.html"><code>007</code></a></td><td><strong>Ongelma 3</strong></td><td>Strassenin spektrin kompleksinen tai vektoriarvoinen laajennus<br><span style="color:var(--muted);font-size:0.84rem;">Kompleksisuusteorian kysymys; odottaa ongelmia 1–2</span></td><td><a href="memory/clean/007_phase_2_concrete_calculation_examples.md">raw .md</a></td></tr>
+<tr><td><a href="entries/008_phase_2_minkowski_analog_of_mean_width.html"><code>008</code></a></td><td><strong>D</strong></td><td>Lepokoordinaatisto (T^μν) + euklidinen keskileveys<br><span style="color:var(--muted);font-size:0.84rem;">Hajoaa degeneroituneissa tapauksissa; vain rajoitettuun käyttöön</span></td><td><a href="memory/clean/008_phase_2_minkowski_analog_of_mean_width.md">raw .md</a></td></tr>
+<tr><td><a href="entries/008_phase_2_minkowski_analog_of_mean_width.html"><code>008</code></a></td><td><strong>Varapolku</strong></td><td>Rajoitettu teoria (vain avaruudelliset hyperpinnat)<br><span style="color:var(--muted);font-size:0.84rem;">Pragmaattinen varasuunnitelma (esim. holografiset siivut)</span></td><td><a href="memory/clean/008_phase_2_minkowski_analog_of_mean_width.md">raw .md</a></td></tr>
+<tr><td><a href="entries/011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.html"><code>011</code></a></td><td><strong>Koko taso</strong></td><td>Kokonaisen hyperbolisen tason hintafunktion olemassaolo (&gt;4 pistettä)<br><span style="color:var(--muted);font-size:0.84rem;">Avoin ongelma Sekinal/atg-theory Chapter V:ssä</span></td><td><a href="memory/clean/011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry.md">raw .md</a></td></tr>
+<tr><td><a href="entries/013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.html"><code>013</code></a></td><td><strong>Kaus. konveks.</strong></td><td>Kausaalinen konveksisuus ja valuaatio-ominaisuus ilman translaatioinvarianssia<br><span style="color:var(--muted);font-size:0.84rem;">Avoin lisärakenne-ehdokas summalain kytkemiseksi Crofton-mittaan</span></td><td><a href="memory/clean/013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.md">raw .md</a></td></tr>
+<tr><td><a href="entries/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.html"><code>016</code></a></td><td><strong>Polku B</strong></td><td>Ehdolliset Strassen-rajat CroftonSpectralSystem-oletuksen alla<br><span style="color:var(--muted);font-size:0.84rem;">Rinnakkainen linja; rakentuu Polun A tulosten päälle</span></td><td><a href="memory/clean/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md">raw .md</a></td></tr>
+<tr><td><a href="entries/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.html"><code>016</code></a></td><td><strong>Yleinen teoria</strong></td><td>Yleinen karakterisaatio kaikille add_dsum-konfiguraatioille (Eto 2026)<br><span style="color:var(--muted);font-size:0.84rem;">Aidosti avoin ongelma; dokumentoitu muttei pysäytä etenemistä</span></td><td><a href="memory/clean/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md">raw .md</a></td></tr>
+<tr><td><a href="entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html"><code>018</code></a></td><td><strong>Epäsymm. testi</strong></td><td>Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi eri s-parametrin neliötä)<br><span style="color:var(--muted);font-size:0.84rem;">Ehdotettu seuraava konkreettinen askel kohdassa 018</span></td><td><a href="memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md">raw .md</a></td></tr>
+<tr><td><a href="entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html"><code>018</code></a></td><td><strong>Alkulukurikkomus</strong></td><td>Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa<br><span style="color:var(--muted);font-size:0.84rem;">Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla</span></td><td><a href="memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md">raw .md</a></td></tr></tbody>
+</table>
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: false, theme: 'dark', securityLevel: 'loose' });
+  try {
+    await mermaid.run({ querySelector: '.mermaid' });
+  } catch (err) {
+    document.getElementById('mermaid-error').textContent = 'Mermaid-virhe: ' + err.message;
+    console.error(err);
+  }
+</script>
+</main>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>
