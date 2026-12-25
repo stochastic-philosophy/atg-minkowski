@@ -15,7 +15,7 @@
 <body>
   <nav class="topbar">
     <div><strong>Aritmeettinen tensorigeometria (Minkowski) — Tutkimusmuisti</strong></div>
-    <div><a href="../index.html">Etusivu</a> &middot; <a href="024_phase_2_overlapping_triangle_square_add_dsum_violation.html">&larr; Edellinen</a> &middot; <a href="../tree.html">Päätöspuu</a> &middot; <a href="../sources.html">Lähteet</a> &middot; <a href="../llms.txt">llms.txt</a></div>
+    <div><a href="../index.html">Etusivu</a> &middot; <a href="024_phase_2_overlapping_triangle_square_add_dsum_violation.html">&larr; Edellinen</a> &middot; <a href="CURRENT_STATE (2).html">Seuraava &rarr;</a> &middot; <a href="../tree.html">Päätöspuu</a> &middot; <a href="../sources.html">Lähteet</a> &middot; <a href="../llms.txt">llms.txt</a></div>
   </nav>
   <main><h1><span class="entry-id">CURRENT_STATE (1)</span> CURRENT STATE (1) <span class="badge">theory</span></h1>
 <nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
@@ -26,6 +26,7 @@
 <li><a href="#4-keskeiset-lahteet-ja-formalisaatiot">4. Keskeiset lähteet ja formalisaatiot</a></li>
 <li><a href="#5-rinnakkaiset-avoimet-paluupisteet">5. Rinnakkaiset avoimet paluupisteet</a></li>
 <li><a href="#6-avoimet-askeleet-seuraava-istunto">6. Avoimet askeleet (seuraava istunto)</a></li>
+<li><a href="#7-tyoskentelyperiaate-umpikujat-uudelleenmuotoilu-ja-uuden-matematiikan-luonnostelu">7. Työskentelyperiaate: Umpikujat, uudelleenmuotoilu ja uuden matematiikan luonnostelu</a></li>
 </ul>
 </div>
 </nav>
@@ -72,6 +73,14 @@
 <li><strong>Kohdan 024 tarkistus ja formalisointi (kriittinen välitarkistus):</strong> Tarkistetaan tarkasti, miten suoran summan $T_1 \oplus T_2$ sijoitus (yhteinen $y$ vs. yhdistetty pistejoukko) ja <code>CroftonSpectralSystem.add_dsum</code> on määritelty Leanissa ja Eto (2026):ssa, ja erotetaan $F$:n tensoritulo-additiivisuus ($\otimes$) suoran summan ($\oplus$) käyttäytymisestä. Samalla voidaan laskea numeerisesti eksakti hyperbolinen yhdisteen ympärysmitta Colabissa / Pythonissa.</li>
 <li><strong>Alkulukurikkomuksen kartoitus:</strong> Selvitetään, miten Eton (2026) kahden alkuluvun rikkomus liittyy geometriseen päällekkäisyyteen tai Crofton-leikkausrank-integraaliin.</li>
 <li><strong>Kaksikomponenttisen Minkowskin funktionaalin paluu (Vaihe 3):</strong> Nyt kun hyperbolisen avaruudellisen sektorin (<code>Crofton</code> + <code>add_dsum</code>) rajoite on tunnistettu, palataan kysymykseen aikamaisesta komponentista $F_{\text{time}}$ ja kausaalisen eristyksen roolista täydessä Lorentz-kovariantissa teoriassa.</li>
+</ol>
+<h2 id="7-tyoskentelyperiaate-umpikujat-uudelleenmuotoilu-ja-uuden-matematiikan-luonnostelu">7. Työskentelyperiaate: Umpikujat, uudelleenmuotoilu ja uuden matematiikan luonnostelu</h2>
+<p>Tämä on tutkiva kehitysohjelma, ei pelkkä kirjallisuuskatsaus. Valmista, suoraan sovellettavaa matematiikkaa ei todennäköisesti ole vielä olemassa. Jos tutkimus törmää umpikujaan tai rakenteelliseen esteeseen (kuten tunnettujen aksioomien rikkoutumiseen), <strong>älä pysähdy pelkkään "tämä on avoin ongelma" -toteamukseen</strong>, vaan siirry tutkivaan ja konstruktiiviseen moodiin:</p>
+<ol>
+<li><strong>Tavoitteen tai esitystavan uudelleenmuotoilu:</strong> Arvioi, vaatiiko este nykyisen käsitteen (esim. Crofton-leveyden tai summalain) vaihtamista uuteen esitystapaan, heikennettyyn/muokattuun aksioomajoukkoon tai kokonaan uuden matemaattisen objektin määrittelemiseen.</li>
+<li><strong>Rohkeat ja epäintuitiiviset kokeilut:</strong> Ehdota avoimesti myös ratkaisuja, jotka eivät ensisilmäyksellä näytä intuitiivisesti oikeilta tai vakiintuneen teorian mukaisilta (esim. poikkeavat mitta-, allekirjoitus-, normalisointi- tai korvausrakenteet).</li>
+<li><strong>Rakenneanalogiat muilta aloilta:</strong> Hae aktiivisesti innovatiivisia analogioita sekä euklidisen ja hyperbolisen geometrian että lineaaristen ja epälineaaristen systeemien matemaattisista työkaluista (esim. integraaligeometria, kartio- ja operaattoriduaalisuus, tropikaalinen / max-plus-algebra, epälineaarinen analyysi, geodeettiset virtaukset, subadditiivinen ergoditeoria, termodynaaminen formalismi, faasisiirtymät ja renormalisointi).</li>
+<li><strong>Episteeminen kuri ja testattavuus:</strong> Erota aina selkeästi toisistaan <em>(a) vakiintunut/kirjallisuudesta löytyvä tulos</em> ja <em>(b) oma spekulatiivinen konstruktio tai analogia</em>. Liitä jokaiseen uuteen ehdotukseen vähintään yksi konkreettinen pienois- tai vastaesimerkki (esim. 2–4 pisteen konfiguraatio tai laskettava rajatapaus), jolla idea voidaan välittömästi testata tai kumota.</li>
 </ol></div></main>
   <script>hljs.highlightAll();</script>
 </body>

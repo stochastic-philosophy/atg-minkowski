@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:49:24.270537+00:00",
+  "updated_at": "2026-12-25T20:33:56.822470+00:00",
   "notebooks": [],
   "attachments": [],
   "unique_sources": 592,
@@ -375,6 +375,21 @@
       "notebooks": [],
       "html_url": "https://stochastic-philosophy.github.io/atg-minkowski/entries/CURRENT_STATE (1).html",
       "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/CURRENT_STATE (1).md",
+      "has_thinking": false,
+      "has_sources": false,
+      "source_count": 0
+    },
+    {
+      "id": "CURRENT_STATE (2)",
+      "short_id": "CURRENT_STATE (2)",
+      "num": 9999,
+      "title": "CURRENT STATE (2)",
+      "filename": "CURRENT_STATE (2).md",
+      "type": "theory",
+      "attachments": [],
+      "notebooks": [],
+      "html_url": "https://stochastic-philosophy.github.io/atg-minkowski/entries/CURRENT_STATE (2).html",
+      "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/CURRENT_STATE (2).md",
       "has_thinking": false,
       "has_sources": false,
       "source_count": 0

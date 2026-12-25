@@ -36,3 +36,4 @@ ja hae yksittäisiä vaiheita /memory/clean/-polusta (ilman pitkiä ajatteluketj
 - [023] Vaihe 2: Hyperbolisten säännöllisten k-gonien Crofton-leveyden kartoitus (k = 3–6) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/023_phase_2_regular_kgon_crofton_width_mapping.md
 - [024] Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/024_phase_2_overlapping_triangle_square_add_dsum_violation.md
 - [CURRENT_STATE (1)] CURRENT STATE (1) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/CURRENT_STATE (1).md
+- [CURRENT_STATE (2)] CURRENT STATE (2) (theory): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/CURRENT_STATE (2).md
