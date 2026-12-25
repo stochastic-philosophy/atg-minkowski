@@ -1,85 +1,7 @@
 {
-  "updated_at": "2026-12-25T20:52:46.796365+00:00",
-  "unique_sources": 592,
+  "updated_at": "2026-12-25T21:14:18.776317+00:00",
+  "unique_sources": 654,
   "sources": [
-    {
-      "site": "alphaXiv",
-      "date": "2026/12/22",
-      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
-      "urls": [],
-      "entries": [
-        {
-          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
-          "short_id": "003",
-          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
-        },
-        {
-          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
-          "short_id": "004",
-          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
-        },
-        {
-          "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
-          "short_id": "005",
-          "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
-        },
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        },
-        {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
-        },
-        {
-          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
-          "short_id": "015",
-          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
-        },
-        {
-          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
-          "short_id": "016",
-          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
-        },
-        {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        },
-        {
-          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
-          "short_id": "018",
-          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
-        },
-        {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
-        },
-        {
-          "id": "020_phase_2_add_dsum_geometric_classification",
-          "short_id": "020",
-          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
-        },
-        {
-          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
-          "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
-        },
-        {
-          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
-          "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
     {
       "site": "palomar-registry.org",
       "date": "2026/12/20",
@@ -157,6 +79,16 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -237,6 +169,179 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "alphaXiv",
+      "date": "2026/12/22",
+      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
+      "urls": [],
+      "entries": [
+        {
+          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
+          "short_id": "003",
+          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        },
+        {
+          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
+          "short_id": "004",
+          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        },
+        {
+          "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
+          "short_id": "005",
+          "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
+        },
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
+          "short_id": "015",
+          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
+        },
+        {
+          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
+          "short_id": "016",
+          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
+        },
+        {
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
+        },
+        {
+          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
+          "short_id": "018",
+          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "020_phase_2_add_dsum_geometric_classification",
+          "short_id": "020",
+          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        },
+        {
+          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
+          "short_id": "021",
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
+        },
+        {
+          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
+          "short_id": "022",
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "paperswithlean.com",
+      "date": "2026/12/22",
+      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
+      "urls": [
+        "https://paperswithlean.com"
+      ],
+      "entries": [
+        {
+          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
+          "short_id": "003",
+          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        },
+        {
+          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
+          "short_id": "004",
+          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        },
+        {
+          "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
+          "short_id": "005",
+          "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
+          "short_id": "015",
+          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
+        },
+        {
+          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
+          "short_id": "016",
+          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
+        },
+        {
+          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
+          "short_id": "018",
+          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "020_phase_2_add_dsum_geometric_classification",
+          "short_id": "020",
+          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        },
+        {
+          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
+          "short_id": "021",
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
+        },
+        {
+          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
+          "short_id": "022",
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -312,6 +417,11 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -387,17 +497,30 @@
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
           "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
     {
-      "site": "paperswithlean.com",
+      "site": "arXiv",
       "date": "2026/12/22",
-      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
-      "urls": [
-        "https://paperswithlean.com"
-      ],
+      "title": "THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0",
+      "urls": [],
       "entries": [
+        {
+          "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
+          "short_id": "001",
+          "title": "Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet"
+        },
+        {
+          "id": "002_explicitly_euclidean_geometry",
+          "short_id": "002",
+          "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
+        },
         {
           "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
           "short_id": "003",
@@ -414,29 +537,19 @@
           "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
         },
         {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
         },
         {
-          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
-          "short_id": "015",
-          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
+          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
+          "short_id": "011",
+          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
         },
         {
-          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
-          "short_id": "016",
-          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
-        },
-        {
-          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
-          "short_id": "018",
-          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
-        },
-        {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
         },
         {
           "id": "020_phase_2_add_dsum_geometric_classification",
@@ -444,19 +557,24 @@
           "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
         },
         {
-          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
-          "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
-        },
-        {
-          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
-          "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
-        },
-        {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -527,6 +645,11 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -590,122 +713,16 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "arXiv",
-      "date": "2026/12/22",
-      "title": "THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0",
-      "urls": [],
-      "entries": [
-        {
-          "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
-          "short_id": "001",
-          "title": "Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet"
         },
         {
-          "id": "002_explicitly_euclidean_geometry",
-          "short_id": "002",
-          "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         },
         {
-          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
-          "short_id": "003",
-          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
-        },
-        {
-          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
-          "short_id": "004",
-          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
-        },
-        {
-          "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
-          "short_id": "005",
-          "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
-        },
-        {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
-        },
-        {
-          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
-          "short_id": "011",
-          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
-        },
-        {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        },
-        {
-          "id": "020_phase_2_add_dsum_geometric_classification",
-          "short_id": "020",
-          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "arXiv",
-      "date": "2026/12/22",
-      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
-      "urls": [],
-      "entries": [
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        },
-        {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
-        },
-        {
-          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
-          "short_id": "015",
-          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
-        },
-        {
-          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
-          "short_id": "016",
-          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
-        },
-        {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        },
-        {
-          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
-          "short_id": "018",
-          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
-        },
-        {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
-        },
-        {
-          "id": "020_phase_2_add_dsum_geometric_classification",
-          "short_id": "020",
-          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
-        },
-        {
-          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
-          "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -759,6 +776,69 @@
           "id": "020_phase_2_add_dsum_geometric_classification",
           "short_id": "020",
           "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "2026/12/22",
+      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
+      "urls": [],
+      "entries": [
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
+          "short_id": "015",
+          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
+        },
+        {
+          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
+          "short_id": "016",
+          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
+        },
+        {
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
+        },
+        {
+          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
+          "short_id": "018",
+          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "020_phase_2_add_dsum_geometric_classification",
+          "short_id": "020",
+          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        },
+        {
+          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
+          "short_id": "021",
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
@@ -876,6 +956,140 @@
       ]
     },
     {
+      "site": "arXiv",
+      "date": "2026/08/07",
+      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry - On the Ambartzumian-Pleijel identity in hyperbolic geometry",
+      "urls": [],
+      "entries": [
+        {
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        },
+        {
+          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
+          "short_id": "012",
+          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        },
+        {
+          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
+          "short_id": "018",
+          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
+          "short_id": "023",
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "SciRate",
+      "date": "2026/12/23",
+      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
+      "urls": [],
+      "entries": [
+        {
+          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
+          "short_id": "004",
+          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        },
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
+        },
+        {
+          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
+          "short_id": "021",
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
+        },
+        {
+          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
+          "short_id": "022",
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "DNB, Katalog der Deutschen Nationalbibliothek",
+      "date": "",
+      "title": "[\\mathbb{E}\\left[f(C_{0})\\right] =\\mathbb{E}\\int_{\\mathcal{K}_{h}^{d}}f(K)\\mathds{1}\\{p\\in K\\}\\,X^{ \\prime}(dK)] [=\\gamma_{X^...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
+          "short_id": "011",
+          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        },
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
+        },
+        {
+          "id": "020_phase_2_add_dsum_geometric_classification",
+          "short_id": "020",
+          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        },
+        {
+          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
+          "short_id": "023",
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
       "site": "DNB, Katalog der Deutschen Nationalbibliothek",
       "date": "",
       "title": "holds",
@@ -962,120 +1176,6 @@
       ]
     },
     {
-      "site": "SciRate",
-      "date": "2026/12/23",
-      "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
-      "urls": [],
-      "entries": [
-        {
-          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
-          "short_id": "004",
-          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
-        },
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        },
-        {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        },
-        {
-          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
-          "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
-        },
-        {
-          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
-          "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "arXiv",
-      "date": "2026/08/07",
-      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry - On the Ambartzumian-Pleijel identity in hyperbolic geometry",
-      "urls": [],
-      "entries": [
-        {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
-        },
-        {
-          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
-          "short_id": "012",
-          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
-        },
-        {
-          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
-          "short_id": "018",
-          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
-        },
-        {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
-        },
-        {
-          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
-          "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "DNB, Katalog der Deutschen Nationalbibliothek",
-      "date": "",
-      "title": "[\\mathbb{E}\\left[f(C_{0})\\right] =\\mathbb{E}\\int_{\\mathcal{K}_{h}^{d}}f(K)\\mathds{1}\\{p\\in K\\}\\,X^{ \\prime}(dK)] [=\\gamma_{X^...",
-      "urls": [],
-      "entries": [
-        {
-          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
-          "short_id": "011",
-          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
-        },
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        },
-        {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
-        },
-        {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        },
-        {
-          "id": "020_phase_2_add_dsum_geometric_classification",
-          "short_id": "020",
-          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
-        },
-        {
-          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
-          "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
-        }
-      ]
-    },
-    {
       "site": "集智斑图",
       "date": "",
       "title": "攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？ - 攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？",
@@ -1110,6 +1210,49 @@
           "id": "020_phase_2_add_dsum_geometric_classification",
           "short_id": "020",
           "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "36Kr",
+      "date": "2026/12/12",
+      "title": "OpenAI重磅发布！AI已创造出人类难以理解的全新数学理论",
+      "urls": [],
+      "entries": [
+        {
+          "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
+          "short_id": "001",
+          "title": "Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet"
+        },
+        {
+          "id": "002_explicitly_euclidean_geometry",
+          "short_id": "002",
+          "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
+        },
+        {
+          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
+          "short_id": "003",
+          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        },
+        {
+          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
+          "short_id": "004",
+          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        },
+        {
+          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
+          "short_id": "011",
+          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1149,9 +1292,9 @@
       ]
     },
     {
-      "site": "36Kr",
+      "site": "机器之心",
       "date": "2026/12/12",
-      "title": "OpenAI重磅发布！AI已创造出人类难以理解的全新数学理论",
+      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了 ｜ 机器之心",
       "urls": [],
       "entries": [
         {
@@ -1170,14 +1313,47 @@
           "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
         },
         {
-          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
-          "short_id": "004",
-          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
-        },
-        {
           "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
           "short_id": "011",
           "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "Semantic Scholar",
+      "date": "2014/10/14",
+      "title": "[PDF] On the Ambartzumian-Pleijel identity in hyperbolic geometry | Semantic Scholar",
+      "urls": [],
+      "entries": [
+        {
+          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
+          "short_id": "012",
+          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        },
+        {
+          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
+          "short_id": "018",
+          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+        },
+        {
+          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
+          "short_id": "023",
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -1211,6 +1387,72 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        }
+      ]
+    },
+    {
+      "site": "HAL Thèses",
+      "date": "",
+      "title": "[\\arcsin\\Big{(}\\cosh(x+\\frac{a}{2})\\,\\cosh\\,y\\Big{)}+\\arcsin\\Big{(}\\cosh\\,y\\,\\cosh (x-\\frac{a}{2})\\Big{)}=d",
+      "urls": [],
+      "entries": [
+        {
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        },
+        {
+          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
+          "short_id": "012",
+          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "HAL Thèses",
+      "date": "",
+      "title": "[\\nu(U)=\\int_{Gr_{2}(\\mathbb{H}^{n})}\\operatorname{Vol}_{2}(E\\cap U)\\,d\\mu_{Gr_{ 2}(\\mathbb{H}^{n})}(E)]",
+      "urls": [],
+      "entries": [
+        {
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        },
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1279,6 +1521,72 @@
           "id": "020_phase_2_add_dsum_geometric_classification",
           "short_id": "020",
           "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        }
+      ]
+    },
+    {
+      "site": "Newcastle University",
+      "date": "",
+      "title": "Distances in Hyperbolic Spaces and Negative Definite Kernels",
+      "urls": [],
+      "entries": [
+        {
+          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
+          "short_id": "012",
+          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        },
+        {
+          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
+          "short_id": "015",
+          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "TIB – Leibniz",
+      "date": "",
+      "title": "A far- reaching extension of the Steiner formula to sets of positive reach in hyperbolic space was established by Kohlmann [4], ...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        },
+        {
+          "id": "010_phase_2_hyperbolic_valuation",
+          "short_id": "010",
+          "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1372,58 +1680,30 @@
       ]
     },
     {
-      "site": "机器之心",
-      "date": "2026/12/12",
-      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了 ｜ 机器之心",
+      "site": "arXiv",
+      "date": "1997/07/27",
+      "title": "Crofton formulae and geodesic distance in hyperbolic spaces - μℌ(Σx△Σy)=μ𝔖{S∈𝔖:S∩[xy]≠∅}",
       "urls": [],
       "entries": [
         {
-          "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
-          "short_id": "001",
-          "title": "Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet"
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
         },
-        {
-          "id": "002_explicitly_euclidean_geometry",
-          "short_id": "002",
-          "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
-        },
-        {
-          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
-          "short_id": "003",
-          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
-        },
-        {
-          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
-          "short_id": "011",
-          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
-        }
-      ]
-    },
-    {
-      "site": "Semantic Scholar",
-      "date": "2014/10/14",
-      "title": "[PDF] On the Ambartzumian-Pleijel identity in hyperbolic geometry | Semantic Scholar",
-      "urls": [],
-      "entries": [
         {
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
         },
         {
-          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
-          "short_id": "018",
-          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
         },
         {
-          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
-          "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1484,58 +1764,30 @@
       ]
     },
     {
-      "site": "HAL Thèses",
+      "site": "arXiv",
       "date": "",
-      "title": "[\\arcsin\\Big{(}\\cosh(x+\\frac{a}{2})\\,\\cosh\\,y\\Big{)}+\\arcsin\\Big{(}\\cosh\\,y\\,\\cosh (x-\\frac{a}{2})\\Big{)}=d",
+      "title": "(c) A relation of $\\mathcal{R}^{\\text{sq}^+}$ holds for $\\lesssim$ for all $n$ if and only if $\\log \\varphi(W) \\le \\max(\\log \\va...",
       "urls": [],
       "entries": [
         {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
+          "short_id": "015",
+          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
         },
         {
-          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
-          "short_id": "012",
-          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+          "id": "020_phase_2_add_dsum_geometric_classification",
+          "short_id": "020",
+          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
         },
         {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
+          "short_id": "021",
+          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
         },
         {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "HAL Thèses",
-      "date": "",
-      "title": "[\\nu(U)=\\int_{Gr_{2}(\\mathbb{H}^{n})}\\operatorname{Vol}_{2}(E\\cap U)\\,d\\mu_{Gr_{ 2}(\\mathbb{H}^{n})}(E)]",
-      "urls": [],
-      "entries": [
-        {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
-        },
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        },
-        {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
-        },
-        {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -1596,20 +1848,17 @@
       ]
     },
     {
-      "site": "Newcastle University",
+      "site": "Science Explorer (SciX)",
       "date": "",
-      "title": "Distances in Hyperbolic Spaces and Negative Definite Kernels",
-      "urls": [],
+      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
+      "urls": [
+        "https://arxiv.org/abs/1410.4052"
+      ],
       "entries": [
         {
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
-        },
-        {
-          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
-          "short_id": "015",
-          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
         },
         {
           "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
@@ -1620,34 +1869,11 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "TIB – Leibniz",
-      "date": "",
-      "title": "A far- reaching extension of the Steiner formula to sets of positive reach in hyperbolic space was established by Kohlmann [4], ...",
-      "urls": [],
-      "entries": [
-        {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
         },
         {
-          "id": "010_phase_2_hyperbolic_valuation",
-          "short_id": "010",
-          "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
-        },
-        {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1738,6 +1964,34 @@
       ]
     },
     {
+      "site": "集智斑图",
+      "date": "",
+      "title": "攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？ - 12 月 11 日那篇讲得更直白：控制器把自己那份 位程序当作只读输入，用一个固定程序把这些位复制进初始化行的检查即可，“It need not run the computation whose trace the rows describe”[3]； ...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "002_explicitly_euclidean_geometry",
+          "short_id": "002",
+          "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
+        },
+        {
+          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
+          "short_id": "003",
+          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        },
+        {
+          "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
+          "short_id": "005",
+          "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "环球科学",
       "date": "2026/12/21",
       "title": "AI开创了一门新数学，大二就能学，用它证明黎曼猜想仅需一百多页",
@@ -1757,6 +2011,78 @@
           "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
           "short_id": "003",
           "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        }
+      ]
+    },
+    {
+      "site": "GitHub",
+      "date": "2026/12/20",
+      "title": "Sekinal/atg-theory - Sekinal/atg-theory",
+      "urls": [],
+      "entries": [
+        {
+          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
+          "short_id": "011",
+          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        },
+        {
+          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
+          "short_id": "014",
+          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "Introduction",
+      "date": "2026/12/20",
+      "title": "It is worth noting that, since in the situation of multiflows, the threads are not necessarily locally parallel, there are vario...",
+      "urls": [
+        "https://arxiv.org/abs/2609.21471v4",
+        "https://github.com/smithian/atg"
+      ],
+      "entries": [
+        {
+          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
+          "short_id": "011",
+          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        },
+        {
+          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
+          "short_id": "016",
+          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
+        },
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "Quanta Magazine",
+      "date": "2026/12/20",
+      "title": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
+      "urls": [],
+      "entries": [
+        {
+          "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
+          "short_id": "001",
+          "title": "Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet"
+        },
+        {
+          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
+          "short_id": "004",
+          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1853,6 +2179,77 @@
       ]
     },
     {
+      "site": "arXiv",
+      "date": "2026/09/06",
+      "title": "Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\\mu(K)+\\mu(L)=\\mu(K\\cup L)+\\mu(K\\cap L)",
+      "urls": [],
+      "entries": [
+        {
+          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
+          "short_id": "011",
+          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        },
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "2014/10/14",
+      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
+      "urls": [],
+      "entries": [
+        {
+          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
+          "short_id": "012",
+          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        },
+        {
+          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
+          "short_id": "019",
+          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "napstic.cn",
+      "date": "2014/10/14",
+      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
+      "urls": [
+        "https://napstic.cn"
+      ],
+      "entries": [
+        {
+          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
+          "short_id": "013",
+          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        },
+        {
+          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
+          "short_id": "022",
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
       "site": "arxiv.org",
       "date": "2013/02/22",
       "title": "Crofton formulae and geodesic distance in hyperbolic spaces",
@@ -1903,7 +2300,7 @@
     {
       "site": "arXiv",
       "date": "1997/07/27",
-      "title": "Crofton formulae and geodesic distance in hyperbolic spaces - μℌ(Σx△Σy)=μ𝔖{S∈𝔖:S∩[xy]≠∅}",
+      "title": "Crofton formulae and geodesic distance in hyperbolic spaces - Crofton formulae and geodesic distance in hyperbolic spaces This research was supported by the Australian Research Council. Type...",
       "urls": [],
       "entries": [
         {
@@ -1917,9 +2314,9 @@
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
         },
         {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -1972,25 +2369,25 @@
       ]
     },
     {
-      "site": "arXiv",
+      "site": "DNB, Katalog der Deutschen Nationalbibliothek",
       "date": "",
-      "title": "(c) A relation of $\\mathcal{R}^{\\text{sq}^+}$ holds for $\\lesssim$ for all $n$ if and only if $\\log \\varphi(W) \\le \\max(\\log \\va...",
+      "title": "The first equality is due to the result above that there is almost surely at most one cell containing (C)",
       "urls": [],
       "entries": [
         {
-          "id": "015_phase_2_hyperbolic_configurations_crofton_add_dsum_analysis",
-          "short_id": "015",
-          "title": "Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen"
+          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
+          "short_id": "017",
+          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
         },
         {
-          "id": "020_phase_2_add_dsum_geometric_classification",
-          "short_id": "020",
-          "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
+          "short_id": "024",
+          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
         },
         {
-          "id": "021_phase_2_lean_numerical_mapping_add_dsum",
-          "short_id": "021",
-          "title": "Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -2046,24 +2443,22 @@
       "site": "Science Explorer (SciX)",
       "date": "",
       "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
-      "urls": [
-        "https://arxiv.org/abs/1410.4052"
-      ],
+      "urls": [],
       "entries": [
         {
-          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
-          "short_id": "012",
-          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
+          "short_id": "018",
+          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
         },
         {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
+          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
+          "short_id": "023",
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         },
         {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -2135,86 +2530,6 @@
           "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
           "short_id": "017",
           "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        }
-      ]
-    },
-    {
-      "site": "集智斑图",
-      "date": "",
-      "title": "攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？ - 12 月 11 日那篇讲得更直白：控制器把自己那份 位程序当作只读输入，用一个固定程序把这些位复制进初始化行的检查即可，“It need not run the computation whose trace the rows describe”[3]； ...",
-      "urls": [],
-      "entries": [
-        {
-          "id": "002_explicitly_euclidean_geometry",
-          "short_id": "002",
-          "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
-        },
-        {
-          "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
-          "short_id": "003",
-          "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
-        },
-        {
-          "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
-          "short_id": "005",
-          "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
-        }
-      ]
-    },
-    {
-      "site": "GitHub",
-      "date": "2026/12/20",
-      "title": "Sekinal/atg-theory - Sekinal/atg-theory",
-      "urls": [],
-      "entries": [
-        {
-          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
-          "short_id": "011",
-          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
-        },
-        {
-          "id": "014_phase_2_lean_crofton_add_dsum_hyperbolic_sum_law",
-          "short_id": "014",
-          "title": "Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto"
-        }
-      ]
-    },
-    {
-      "site": "Introduction",
-      "date": "2026/12/20",
-      "title": "It is worth noting that, since in the situation of multiflows, the threads are not necessarily locally parallel, there are vario...",
-      "urls": [
-        "https://arxiv.org/abs/2609.21471v4",
-        "https://github.com/smithian/atg"
-      ],
-      "entries": [
-        {
-          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
-          "short_id": "011",
-          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
-        },
-        {
-          "id": "016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory",
-          "short_id": "016",
-          "title": "Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)"
-        }
-      ]
-    },
-    {
-      "site": "Quanta Magazine",
-      "date": "2026/12/20",
-      "title": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
-      "urls": [],
-      "entries": [
-        {
-          "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
-          "short_id": "001",
-          "title": "Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet"
-        },
-        {
-          "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
-          "short_id": "004",
-          "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
         }
       ]
     },
@@ -2367,24 +2682,6 @@
       ]
     },
     {
-      "site": "arXiv",
-      "date": "2026/09/06",
-      "title": "Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\\mu(K)+\\mu(L)=\\mu(K\\cup L)+\\mu(K\\cap L)",
-      "urls": [],
-      "entries": [
-        {
-          "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
-          "short_id": "011",
-          "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
-        },
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        }
-      ]
-    },
-    {
       "site": "Observatoire de Paris",
       "date": "2026/08/30",
       "title": "Hadwiger’s Theorem on hyperbolic space - Remark 4.17.",
@@ -2458,6 +2755,42 @@
     },
     {
       "site": "arXiv",
+      "date": "2023/02/28",
+      "title": "Salem numbers, spectral radii and growth rates of hyperbolic Coxeter groups - We have the following equality in p1,…,pk≥2p_{1},\\dots,p_{k}\\geq 2ℤ[t]:\\mathbb{Z}[t]:",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "SpringerLink",
+      "date": "2022/03/30",
+      "title": "SALEM NUMBERS, SPECTRAL RADII AND GROWTH RATES OF HYPERBOLIC COXETER GROUPS - Transformation Groups",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
       "date": "2015/05/19",
       "title": "Integral Geometry and Holography - (43):δθiL,δθiR\\delta\\theta_{i}^{L},\\delta\\theta_{i}^{R}",
       "urls": [],
@@ -2471,44 +2804,6 @@
           "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
           "short_id": "024",
           "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
-      "site": "arXiv",
-      "date": "2014/10/14",
-      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
-      "urls": [],
-      "entries": [
-        {
-          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
-          "short_id": "012",
-          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
-        },
-        {
-          "id": "019_phase_2_asymmetric_add_dsum_crofton_subadditivity",
-          "short_id": "019",
-          "title": "Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus"
-        }
-      ]
-    },
-    {
-      "site": "napstic.cn",
-      "date": "2014/10/14",
-      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
-      "urls": [
-        "https://napstic.cn"
-      ],
-      "entries": [
-        {
-          "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
-          "short_id": "013",
-          "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
-        },
-        {
-          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
-          "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
         }
       ]
     },
@@ -2585,24 +2880,6 @@
       ]
     },
     {
-      "site": "arXiv",
-      "date": "1997/07/27",
-      "title": "Crofton formulae and geodesic distance in hyperbolic spaces - Crofton formulae and geodesic distance in hyperbolic spaces This research was supported by the Australian Research Council. Type...",
-      "urls": [],
-      "entries": [
-        {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
-        },
-        {
-          "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
-          "short_id": "012",
-          "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
-        }
-      ]
-    },
-    {
       "site": "Acceldata",
       "date": "",
       "title": "Acceldata - Prerequisites",
@@ -2655,6 +2932,24 @@
           "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
           "short_id": "011",
           "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        }
+      ]
+    },
+    {
+      "site": "Archive ouverte HAL",
+      "date": "",
+      "title": "_Case (n\\geq 4)_: the growth rates of cocompact hyperbolic Coxeter groups are not Salem numbers anymore",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -2805,24 +3100,6 @@
       ]
     },
     {
-      "site": "DNB, Katalog der Deutschen Nationalbibliothek",
-      "date": "",
-      "title": "The first equality is due to the result above that there is almost surely at most one cell containing (C)",
-      "urls": [],
-      "entries": [
-        {
-          "id": "017_phase_2_path_a_selection_restricted_hyperbolic_configurations",
-          "short_id": "017",
-          "title": "Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot"
-        },
-        {
-          "id": "024_phase_2_overlapping_triangle_square_add_dsum_violation",
-          "short_id": "024",
-          "title": "Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys"
-        }
-      ]
-    },
-    {
       "site": "Durham University",
       "date": "",
       "title": "Perimeter length of the convex hull of hyperbolic Brownian motion",
@@ -2855,6 +3132,24 @@
           "id": "020_phase_2_add_dsum_geometric_classification",
           "short_id": "020",
           "title": "Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)"
+        }
+      ]
+    },
+    {
+      "site": "ETH Zürich",
+      "date": "",
+      "title": "Figure 8: The state space of the multi-resource theory of thermodynamics and conserved angular momenta (along the (x) and (z\\...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -3005,6 +3300,24 @@
       ]
     },
     {
+      "site": "Max Planck Institute for Mathematics",
+      "date": "",
+      "title": "Let us define now the Radon transform that is used here",
+      "urls": [],
+      "entries": [
+        {
+          "id": "009_phase_2_hyperbolic_crofton",
+          "short_id": "009",
+          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        },
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
       "site": "Polska Akademia Nauk",
       "date": "",
       "title": "The following algebraic structures (ideas/concepts) of growing complexity, from the most simple to the most complex, can be iden...",
@@ -3095,20 +3408,22 @@
       ]
     },
     {
-      "site": "Science Explorer (SciX)",
+      "site": "ScienceDirect.com",
       "date": "",
-      "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
-      "urls": [],
+      "title": "GROUP ACTIONS ON TREES AND THE COMPACTIFICATION OF THE SPACE OF CLASSES OF (SO(n, 1)) -REPRESENTATIONS",
+      "urls": [
+        "https://ScienceDirect.com"
+      ],
       "entries": [
         {
-          "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
-          "short_id": "018",
-          "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
+          "id": "010_phase_2_hyperbolic_valuation",
+          "short_id": "010",
+          "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
         },
         {
-          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
-          "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -3131,6 +3446,42 @@
       ]
     },
     {
+      "site": "SNU Open Repository and Archive",
+      "date": "",
+      "title": "[M_{C}^{0}M_{B}^{0}M_{A}^{0}|W^{\\prime}\\rangle^{\\otimes 2}=\\frac{1}{3}\\langle|00 ,00,00\\rangle+|01,10,11\\rangle\\rangle=\\sqrt{\\f...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "Stanford Undergraduate Research Institute in Mathematics",
+      "date": "",
+      "title": "According to Otis Chodosh ([6]), an unpublished result as of August 2026 extends this result to the unit disk, and combined with...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
+          "short_id": "023",
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "Stony Brook Department of Mathematics",
       "date": "",
       "title": "Proof of (3.1)",
@@ -3149,6 +3500,24 @@
       ]
     },
     {
+      "site": "Technische Universität Berlin - TU Berlin",
+      "date": "",
+      "title": "Given a unit vector (u = u(\\theta) = (\\cos \\theta ,\\sin \\theta)\\in \\mathbb{S}^{1}\\subset \\mathbb{R}^{2}) ,the orthogonal proje...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
+          "short_id": "022",
+          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "UIS",
       "date": "",
       "title": "[x^i = x^i(\\tilde{x}^j(x^m)) \\Rightarrow \\frac{\\partial x^i}{\\partial x^l} = \\frac{\\partial x^i}{\\partial \\tilde{x}^k} \\frac{\\p...",
@@ -3163,6 +3532,42 @@
           "id": "005_phase_2_indefinite_metric_breakdown_tensor_geometry",
           "short_id": "005",
           "title": "Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen"
+        }
+      ]
+    },
+    {
+      "site": "Université de Fribourg",
+      "date": "",
+      "title": "Transformation Groups",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "Univerzita Karlova",
+      "date": "",
+      "title": "Plugging (p = 1) , the mean distance between two random points in the unit disk in various configurations is shown in Table 1....",
+      "urls": [],
+      "entries": [
+        {
+          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
+          "short_id": "023",
+          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        },
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -3380,6 +3785,19 @@
       ]
     },
     {
+      "site": "arXiv",
+      "date": "2026/12/20",
+      "title": "All about entanglement cost - Moreover, for every fixed,ε∈(0,1)\\varepsilon\\in(0,1)",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "GitHub",
       "date": "2026/12/20",
       "title": "Hana-ame/arithmetic-tensor-geometry",
@@ -3530,6 +3948,21 @@
       ]
     },
     {
+      "site": "hexagonmath.org",
+      "date": "2026/12/16",
+      "title": "Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices",
+      "urls": [
+        "https://arxiv.org/abs/1302.5790"
+      ],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "GitHub",
       "date": "2026/12/15",
       "title": "[Target] Arithmetic prices of placed tensors, part I: transference, ranks under two errors and adelic covering, the two-error comparison and crossing rule, block discounts, and prices over valued fields with the product formula for tensors as a predicate · Issue #35956 · TauCetiProject/TauCetiRoadmapJobs - Source: the manuscript Arithmetic tensor geometry, Theorem 2.1, is (c) for p = 2, and the example after its Theorem 6.1 is (e); ...",
@@ -3595,6 +4028,19 @@
       ]
     },
     {
+      "site": "MathOverflow",
+      "date": "2026/12/14",
+      "title": "How are the two recent AI-developed approaches to diophantine problems related?",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "36Kr",
       "date": "2026/12/13",
       "title": "OpenAI新研究证明π与e代数独立 仅21页论文攻克数学百年难题",
@@ -3630,6 +4076,19 @@
           "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
           "short_id": "004",
           "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        }
+      ]
+    },
+    {
+      "site": "GitHub",
+      "date": "2026/12/11",
+      "title": "math/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex at 0a7d702ba75db81ba09de7600adeefcd637588c1 · openai/math · GitHub - The assertions apply along any",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -4504,6 +4963,19 @@
       ]
     },
     {
+      "site": "arXiv",
+      "date": "2026/08/06",
+      "title": "On the growth of a Coxeter group - Moreover, E10E_{10} is an algebraic integer of degree τ\\tau over 127127, with minimal polynomialℚ\\mathbb{Q}",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "GitHub",
       "date": "2026/07/29",
       "title": "TauCetiRoadmap/TauCetiRoadmap/AdicSpacesPartII/README.md at 60972cff79e9c55401613c34537c983a498cba84 · roed-math/TauCetiRoadmap - Checks",
@@ -4701,6 +5173,21 @@
       ]
     },
     {
+      "site": "GitHub",
+      "date": "2026/05/18",
+      "title": "ericrenone/Crofton-Is-All-You-Need",
+      "urls": [
+        "https://github.com/ericrenone/Crofton-Is-All-You-Need"
+      ],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
       "site": "arXiv",
       "date": "2026/04/04",
       "title": "Causality, the Kovtun-Son-Starinets bound, and a novel sum rule for spectral densities - ∂p⟂∂T|a\\displaystyle\\frac{\\partial p_{\\perp}}{\\partial T}\\Big|_{a} | =\\displaystyle= | −2πρAd(d−1)2Γ(d)∫0∞dμμ2K0(μρ)\\displaystyl...",
@@ -4723,6 +5210,19 @@
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        }
+      ]
+    },
+    {
+      "site": "Observatoire de Paris",
+      "date": "2025/12/08",
+      "title": "Instructions for reporting errors - Therefore, full universality can be achieved given stabilizer operations and an appropriate supply of magic states",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -4801,6 +5301,19 @@
           "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
           "short_id": "022",
           "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "2025/05/19",
+      "title": "Second Law of Entanglement Manipulation with Entanglement Battery - Let us discuss the consequences of constraining the amount of entanglement in the battery by the relative entropy of entanglemen...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -4922,6 +5435,32 @@
       ]
     },
     {
+      "site": "Springer",
+      "date": "2022/11/29",
+      "title": "Resource Theory of Heat and Work with Non-commuting Charges - Annales Henri Poincaré - $$\\begin{aligned} - \\min \\{S(\\sigma _{S^k}),kS(\\tau (\\underline{a}))\\} \\le S(B^k|S^k)_\\xi \\le k S(\\tau (\\underline{a})), \\end{al...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "When Historical Fiction Meets Present-Day War: Marsha Forchuk Skrypuch’s Kidnapped from Ukraine Series and the Russia–Ukraine War - Children's Literature in Education",
+      "date": "2022/11/29",
+      "title": "Resource Theory of Heat and Work with Non-commuting Charges - Annales Henri Poincaré - $$\\begin{aligned} - \\min \\{S(\\sigma _{S^k}),kS(\\tau (\\underline{a}))\\} \\le S(B^k|S^k)_\\xi \\le k S(\\tau (\\underline{a})), \\end{al...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "arXiv",
       "date": "2022/11/12",
       "title": "Hyperbolic pp-sum and Horospherical pp-Brunn-Minkowski theory in hyperbolic space - Inserting (3.33) into (7.55) therefore yields⟨(Dh,0),X−ν⟩=0\\langle\\left(Dh,0\\right),X-\\nu\\rangle=0",
@@ -4931,6 +5470,19 @@
           "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
           "short_id": "013",
           "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        }
+      ]
+    },
+    {
+      "site": "Cambridge University Press & Assessment",
+      "date": "2022/10/27",
+      "title": "Crofton formulas in pseudo-Riemannian space forms Compositio Mathematica Cambridge Core",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -4970,6 +5522,19 @@
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
           "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        }
+      ]
+    },
+    {
+      "site": "Cambridge Core",
+      "date": "2022/04/05",
+      "title": "Hyperbolic Coxeter groups of minimal growth rates in higher dimensions | Canadian Mathematical Bulletin | Cambridge Core - Our systems are now restored following recent technical disruption, and we’re working hard to catch up on publishing",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -5128,6 +5693,19 @@
           "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
           "short_id": "003",
           "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        }
+      ]
+    },
+    {
+      "site": "Observatoire de Paris",
+      "date": "2017/11/27",
+      "title": "Coherence and entanglement measures based on Rényi relative entropies - | (107)",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -5342,6 +5920,19 @@
           "id": "009_phase_2_hyperbolic_crofton",
           "short_id": "009",
           "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        }
+      ]
+    },
+    {
+      "site": "Internet Archive",
+      "date": "2003/03/18",
+      "title": "Efficient fundamental cycles of cusped hyperbolic manifolds : Thilo Kuessner : Free Download, Borrow, and Streaming : Internet Archive",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -6303,6 +6894,136 @@
       ]
     },
     {
+      "site": "arXiv",
+      "date": "",
+      "title": "A system of axioms for Minkowski spacetime - - (SUM0):⊢Opp(x,t,z,w)∧Opp(x,t,z′,w′)→≡(z,w,z′,w′)\\vdash Opp(x,t,z,w)\\land Opp(x,t,z^{\\prime},w^{\\prime})\\rightarrow\\;\\;\\equiv(z...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "ArXiv",
+      "date": "",
+      "title": "Let (S(\\Omega)\\subset\\mathrm{Sing}_{\\Lambda}(G)) be the collection of equilibria accumulated by the future trajectories of poi...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "ArXiv",
+      "date": "",
+      "title": "Cubical simplicial volume of (3)-manifolds",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "",
+      "title": "On the total volume of the double hyperbolic space - Definition 4.2.",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "",
+      "title": "Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - \\hfil\\hfil\\lx@intercol&(1+t)I&&{\\vdots}&{\\vdots}&&\\ast&\\",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "",
+      "title": "1Introduction - Finally, an arbitrary entanglement measure is written as Ex,U(⋯)E_{x,U}^{(\\cdots)} without the subscript, and the capacity is wr...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "",
+      "title": "Growth rates of 3-dimensional hyperbolic Coxeter groups are Perron numbers - 2,2,m_{1}]}-\\dfrac{2t^{m_{2}+1}}{[2,2,m_{2}]}",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "",
+      "title": "Hyperbolic Coxeter groups and minimal growth rates in dimensions four and five - }+t^{10}-t^{11}+t^{14}-t^{15}+t^{16}-2t^{17}+2t^{18}-t^{19}+t^{20}\\",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "arXiv",
+      "date": "",
+      "title": "Cone Types and Spectral Radius of Hyperbolic Triangle Groups and Hyperbolic Tessellations - Theorem 4.3.",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "ArXiv",
+      "date": "",
+      "title": "(where at the right hand appears the von N eum ann entropy)",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "BME",
       "date": "",
       "title": "(v) On the semiring of graphs [Zui19], the independence number is a lower functional (equal to the abstract subrank), while the ...",
@@ -6312,6 +7033,21 @@
           "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
           "short_id": "004",
           "title": "Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri"
+        }
+      ]
+    },
+    {
+      "site": "boma.mpim-bonn.mpg.de",
+      "date": "",
+      "title": "A _proof_ of the right hand estimate can be given by looking at the concrete description of ([M\\times N]=[M]\\times[N]) in term...",
+      "urls": [
+        "https://boma.mpim-bonn.mpg.de"
+      ],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -6353,6 +7089,19 @@
           "id": "023_phase_2_regular_kgon_crofton_width_mapping",
           "short_id": "023",
           "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+        }
+      ]
+    },
+    {
+      "site": "Cambridge University Press & Assessment",
+      "date": "",
+      "title": "Canad",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -7036,6 +7785,19 @@
       ]
     },
     {
+      "site": "HAL Thèses",
+      "date": "",
+      "title": "The finite Coxeter groups have polynomial growth functions",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "Harvard University",
       "date": "",
       "title": "Next, we show continuity of (V_{n,k})",
@@ -7045,6 +7807,19 @@
           "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
           "short_id": "013",
           "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        }
+      ]
+    },
+    {
+      "site": "Harvard University",
+      "date": "",
+      "title": "[\\int_{\\mu}\\omega=\\int_{C^{1}(\\Delta[k],M)}\\left(\\int_{\\Delta[k]}\\sigma^{*} \\omega\\right)\\,d\\mu",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
         }
       ]
     },
@@ -7327,6 +8102,19 @@
       ]
     },
     {
+      "site": "Internet Archive",
+      "date": "",
+      "title": "Full text of \"Mathematical Omnibus: Thirty Lectures on Classic Mathematics\" - Namely, we assume that the outer curve, T, has a constant width",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
       "site": "Introduction",
       "date": "",
       "title": "[\\begin{array}{rl} & {\\partial_{\\rho}g_{\\mu \\nu} - \\partial_{\\mu}g_{\\nu \\rho} - \\partial_{\\nu}g_{\\rho \\mu} + g_{\\nu \\lambda}T^{...",
@@ -7448,6 +8236,19 @@
       ]
     },
     {
+      "site": "KAKEN",
+      "date": "",
+      "title": "Coxeter群の増大度とCoxeter元のスペクトル半径の間のMcKay対応",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "King's College London",
       "date": "",
       "title": "[g_{ab}v^{a}v^{b}=\\eta_{\\mu\\nu}v^{\\mu}v^{\\nu}+\\frac{1}{|m_{i}|^{2}}\\geq 0\\ ,]",
@@ -7461,6 +8262,19 @@
       ]
     },
     {
+      "site": "KIT - Fakultät für Mathematik",
+      "date": "",
+      "title": "[\\mathfrak{cs}^{*}_{\\widetilde{N}}(A)=\\mathfrak{cs}^{*}_{\\widetilde{Q_{+}}(a,c )}(\\widehat{A_{+}})\\times\\mathfrak{cs}^{*}_{\\wid...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "KIT - Karlsruher Institut für Technologie",
       "date": "",
       "title": "The number (\\Phi (K)) can be interpreted as the invariant measure of all hyperspheres hitting (K) (see (2) for an explanatio...",
@@ -7470,6 +8284,19 @@
           "id": "009_phase_2_hyperbolic_crofton",
           "short_id": "009",
           "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
+        }
+      ]
+    },
+    {
+      "site": "Kyoto University Research Information Repository",
+      "date": "",
+      "title": "On 3-dimensional hyperbolic Coxeter pyramids",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -7619,6 +8446,19 @@
       ]
     },
     {
+      "site": "Mathematical Sciences Publishers",
+      "date": "",
+      "title": "In Section 3 we compared the typical growth rates of two metrics (d, d* \\in \\mathcal{D}_{\\Gamma}) by studying two related limi...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "Mathematics Stack Exchange",
       "date": "",
       "title": "Revision 553ace7a-e014-4002-9f26-261e0d52c2ff",
@@ -7628,19 +8468,6 @@
           "id": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test",
           "short_id": "018",
           "title": "Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi"
-        }
-      ]
-    },
-    {
-      "site": "Max Planck Institute for Mathematics",
-      "date": "",
-      "title": "Let us define now the Radon transform that is used here",
-      "urls": [],
-      "entries": [
-        {
-          "id": "009_phase_2_hyperbolic_crofton",
-          "short_id": "009",
-          "title": "Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria"
         }
       ]
     },
@@ -7708,6 +8535,19 @@
           "id": "010_phase_2_hyperbolic_valuation",
           "short_id": "010",
           "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
+        }
+      ]
+    },
+    {
+      "site": "MPI-PKS",
+      "date": "",
+      "title": "this inclusion of the factor ( c ) is natural given the occurrence of ( ct ) in the equation for a light ray and the importa...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -7816,6 +8656,21 @@
       ]
     },
     {
+      "site": "ocu-omu.repo.nii.ac.jp",
+      "date": "",
+      "title": "3 Growth rates of cocompact hyperbolic Coxeter groups",
+      "urls": [
+        "https://ocu-omu.repo.nii.ac.jp"
+      ],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
       "site": "OEIS",
       "date": "",
       "title": "[\\chi=2\\sqrt{\\cot\\left(\\frac{\\alpha}{2}\\right)\\cot\\left(\\frac{\\beta}{2}\\right) \\tan\\left(\\frac{\\alpha+\\beta}{2}\\right)}=2\\sqrt{...",
@@ -7877,6 +8732,19 @@
           "id": "002_explicitly_euclidean_geometry",
           "short_id": "002",
           "title": "Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys"
+        }
+      ]
+    },
+    {
+      "site": "Physik - Universität Greifswald",
+      "date": "",
+      "title": "In der Formulierung mit der Summenkonvention geht es uns um den Vektor (x) mit den Komponenten (x^\\mu = (x^1, x^2) = (x, y))",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -8037,17 +8905,15 @@
       ]
     },
     {
-      "site": "ScienceDirect.com",
+      "site": "Science Explorer (SciX)",
       "date": "",
-      "title": "GROUP ACTIONS ON TREES AND THE COMPACTIFICATION OF THE SPACE OF CLASSES OF (SO(n, 1)) -REPRESENTATIONS",
-      "urls": [
-        "https://ScienceDirect.com"
-      ],
+      "title": "Cauchy's Surface Area Formula in the Funk Geometry",
+      "urls": [],
       "entries": [
         {
-          "id": "010_phase_2_hyperbolic_valuation",
-          "short_id": "010",
-          "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -8100,6 +8966,32 @@
           "id": "010_phase_2_hyperbolic_valuation",
           "short_id": "010",
           "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
+        }
+      ]
+    },
+    {
+      "site": "Semantic Scholar",
+      "date": "",
+      "title": "Proof of the upper bound in Theorem 1.1. Let us assume that we use (k) times the channel in our protocol",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "Semantic Scholar",
+      "date": "",
+      "title": "Taking an infimum over elements in (\\mathcal{T}^{\\prime}) gives (R_{\\mathrm{H}}(\\rho)\\leq R_{\\mathrm{S}}(\\rho)) , concluding...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -8236,15 +9128,41 @@
       ]
     },
     {
-      "site": "Stanford Undergraduate Research Institute in Mathematics",
+      "site": "Springer",
       "date": "",
-      "title": "According to Otis Chodosh ([6]), an unpublished result as of August 2026 extends this result to the unit disk, and combined with...",
+      "title": "[A_{\\mu} = g_{\\mu \\nu}A^{\\nu}\\Rightarrow \\left\\{ \\begin{array}{l l}{A_{0} = g_{00}A^{0} = A^{0},}\\ {A_{i} = g_{ii}A^{i} = -A^{...",
       "urls": [],
       "entries": [
         {
-          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
-          "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "Springer",
+      "date": "",
+      "title": "Two tensors of the same order and type (contravariant, covariant, mixed), may be added or subtracted",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
+      "site": "Springer",
+      "date": "",
+      "title": "Our approach is sketched this way: we define a triangle- tiling graph (\\Gamma) that we use as a host graph and show that it is...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -8258,6 +9176,21 @@
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        }
+      ]
+    },
+    {
+      "site": "stochastic-philosophy.github.io",
+      "date": "",
+      "title": "Aritmeettinen tensorigeometria (Minkowski) — Tutkimusarkisto ja AI-muisti",
+      "urls": [
+        "https://stochastic-philosophy.github.io"
+      ],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -8301,19 +9234,6 @@
       ]
     },
     {
-      "site": "Technische Universität Berlin - TU Berlin",
-      "date": "",
-      "title": "Given a unit vector (u = u(\\theta) = (\\cos \\theta ,\\sin \\theta)\\in \\mathbb{S}^{1}\\subset \\mathbb{R}^{2}) ,the orthogonal proje...",
-      "urls": [],
-      "entries": [
-        {
-          "id": "022_phase_2_add_dsum_lean_mapping_recap_and_kgons",
-          "short_id": "022",
-          "title": "Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin"
-        }
-      ]
-    },
-    {
       "site": "Technische Universität Wien | TU Wien",
       "date": "",
       "title": "[\\big{|}D(T\\varphi_{j}\\circ\\xi_{\\varepsilon}\\circ\\varphi_{j}^{-1})\\big{(}\\varphi _{j}\\circ\\Phi^{\\varepsilon}\\circ(\\operatornam...",
@@ -8349,6 +9269,19 @@
           "id": "011_phase_2_behavior_of_hyperbolic_W1_tensor_geometry",
           "short_id": "011",
           "title": "Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n"
+        }
+      ]
+    },
+    {
+      "site": "Technische Universität Wien | TU Wien",
+      "date": "",
+      "title": "[\\widetilde{\\mathrm{Cr}}_i:C^{-\\infty}(\\mathrm{Gr}_{i,n})\\to \\mathbf{Val}_i^{+, -\\infty},\\quad \\widetilde{\\mathrm{Kl}}_i:\\mathb...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -8587,6 +9520,19 @@
       ]
     },
     {
+      "site": "Universiteit van Amsterdam",
+      "date": "",
+      "title": "[\\mathcal{S}_{AB}\\coloneqq\\operatorname{conv}\\left\\{\\left|\\psi \\rangle\\",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "University of Oxford",
       "date": "",
       "title": "The cost of the first phase is independent on the constraint relations of (I) ; in fact, it is (\\mathrm{O}(| \\mathcal{H}_I|...",
@@ -8596,6 +9542,19 @@
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        }
+      ]
+    },
+    {
+      "site": "University of Oxford",
+      "date": "",
+      "title": "we define a subcomplex (\\mathcal{D}_{j}) of (\\mathcal{D}) : (\\mathcal{D}_{j}) is the maximal connected subcomplex in (\\ma...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -8622,6 +9581,19 @@
           "id": "013_phase_2_crofton_width_tensor_sum_hyperbolic_locations",
           "short_id": "013",
           "title": "Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä"
+        }
+      ]
+    },
+    {
+      "site": "Università di Padova",
+      "date": "",
+      "title": "We define (\\epsilon_{n}\\coloneqq|\\Lambda_{n}(\\rho^{\\otimes n})-\\rho^{\\prime\\otimes\\lfloor rn \\rfloor}|_{1}); then we have:",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -8665,6 +9637,45 @@
       ]
     },
     {
+      "site": "Université de Fribourg",
+      "date": "",
+      "title": "In case (i), we know by Example 4 that (P) is of dimension four and equals either one of the five Coxeter simplices or one of ...",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "Université de Fribourg",
+      "date": "",
+      "title": "Since (P) is compact (and hence of finite volume), the Vinberg graph (\\Sigma (P)) is connected",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "Université de Fribourg",
+      "date": "",
+      "title": "[\\tau_{\\Gamma}\\geq \\tau_{\\Gamma_{9}}\\approx 1.138078, \\quad (5.7)]",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
       "site": "UNIVERSITÉ LIBRE DE BRUXELLES - ULB",
       "date": "",
       "title": "The width of a convex body",
@@ -8674,19 +9685,6 @@
           "id": "010_phase_2_hyperbolic_valuation",
           "short_id": "010",
           "title": "Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit"
-        }
-      ]
-    },
-    {
-      "site": "Univerzita Karlova",
-      "date": "",
-      "title": "Plugging (p = 1) , the mean distance between two random points in the unit disk in various configurations is shown in Table 1....",
-      "urls": [],
-      "entries": [
-        {
-          "id": "023_phase_2_regular_kgon_crofton_width_mapping",
-          "short_id": "023",
-          "title": "Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus"
         }
       ]
     },
@@ -8782,6 +9780,21 @@
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        }
+      ]
+    },
+    {
+      "site": "wiese.itp.unibe.ch",
+      "date": "",
+      "title": "Here (\\vec{d}) is a displacement vector and (O) is again an orthogonal rotation or reflection matrix",
+      "urls": [
+        "https://wiese.itp.unibe.ch"
+      ],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },
@@ -8886,6 +9899,47 @@
           "id": "012_phase_2_definition_of_crofton_width_in_the_hyperbolic_plane",
           "short_id": "012",
           "title": "Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit"
+        }
+      ]
+    },
+    {
+      "site": "zbMATH",
+      "date": "",
+      "title": "Dare, Emil",
+      "urls": [],
+      "entries": [
+        {
+          "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+          "short_id": "027",
+          "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa"
+        }
+      ]
+    },
+    {
+      "site": "zbMATH",
+      "date": "",
+      "title": "Howarth, Megan; Nagnibeda, Tatiana Cone types and spectral radius of hyperbolic triangle groups and hyperbolic tessellations",
+      "urls": [],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
+        }
+      ]
+    },
+    {
+      "site": "zbmath.org",
+      "date": "",
+      "title": "Salem numbers, spectral radii and growth rates of hyperbolic Coxeter groups",
+      "urls": [
+        "https://oai.zbmath.org/v1/oai:zbmath.org:76933442023-06-07T12:55:54Z1120Stratos"
+      ],
+      "entries": [
+        {
+          "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+          "short_id": "028",
+          "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti"
         }
       ]
     },
@@ -9334,6 +10388,19 @@
       ]
     },
     {
+      "site": "Zenodo",
+      "date": "",
+      "title": "The inverse metric tensor (g^{\\mu\\nu}) is of the same size as the metric tensor (g_{\\mu\\nu})",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
+        }
+      ]
+    },
+    {
       "site": "Высшая школа экономики",
       "date": "",
       "title": "Mixed Geometry Tensor Factorization",
@@ -9447,6 +10514,19 @@
           "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
           "short_id": "003",
           "title": "Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)"
+        }
+      ]
+    },
+    {
+      "site": "国家科技图书文献中心",
+      "date": "",
+      "title": "NSTL国家科技图书文献中心",
+      "urls": [],
+      "entries": [
+        {
+          "id": "025_phase_2_alternative_frameworks_and_analogies",
+          "short_id": "025",
+          "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)"
         }
       ]
     },

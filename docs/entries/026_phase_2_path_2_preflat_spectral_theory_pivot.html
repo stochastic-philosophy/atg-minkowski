@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>026 — Vaihe 2: Kurssinmuutos Polulle 2 — itsenäinen preflat-spektriteoria</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <nav class="topbar">
+    <div><strong>Aritmeettinen tensorigeometria (Minkowski) — Tutkimusmuisti</strong></div>
+    <div><a href="../index.html">Etusivu</a> &middot; <a href="025_phase_2_alternative_frameworks_and_analogies.html">&larr; Edellinen</a> &middot; <a href="027_phase_2_preflat_definition_and_hyperbolic_spectrum.html">Seuraava &rarr;</a> &middot; <a href="../tree.html">Päätöspuu</a> &middot; <a href="../sources.html">Lähteet</a> &middot; <a href="../llms.txt">llms.txt</a></div>
+  </nav>
+  <main><h1><span class="entry-id">026</span> Vaihe 2: Kurssinmuutos Polulle 2 — itsenäinen preflat-spektriteoria <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Valitaan näistä kahdesta se polku kumpi mielestäsi mielenkiintoisempi. Tuolla on sivustolla tuo "päätöspuu" ominaisuus ja ajatus on, että valintatilanteissa on mahdollisuus ottaa sivupolkujakin ja palata myöhemmin alkuun päin eli tukimus voi luonnollisesti rönsyilä varsinkin kun valmista matematiikkaa ei välttämättä vielä ole tutkimuskysymyksessämme ja emme kenties tiedä valintatilanteissa, mikä olisi ollut olennaista.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#miksi-polku-2-on-mielenkiintoisempi">🧭 Miksi polku 2 on mielenkiintoisempi</a></li>
+<li><a href="#mita-polku-2-konkreettisesti-tarkoittaa">🧩 Mitä polku 2 konkreettisesti tarkoittaa</a></li>
+<li><a href="#analogioita-muista-hyperbolisista-ongelmista">🔗 Analogioita muista hyperbolisista ongelmista</a></li>
+<li><a href="#ensimmaiset-konkreettiset-askeleet-polulla-2">🛠️ Ensimmäiset konkreettiset askeleet polulla 2</a></li>
+<li><a href="#milloin-tiedamme-etta-polku-2-on-umpikuja">🧭 Milloin tiedämme, että polku 2 on umpikuja?</a></li>
+<li><a href="#yhteenveto">💎 Yhteenveto</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Valitsen <strong>polun 2</strong> eli tavoitteen uudelleenmuotoilun, ja jätän polun 1 (Funk-geometria, pseudoriemannin Crofton-jakautumat) sivupoluksi, jolle voimme palata päätöspuun kautta. Perustelen valinnan, hahmottelen mitä polku 2 konkreettisesti tarkoittaa ja nostan esiin analogioita, joista voi olla hyötyä.</p>
+<h3 id="miksi-polku-2-on-mielenkiintoisempi">🧭 Miksi polku 2 on mielenkiintoisempi</h3>
+<p><strong>Polku 1 on jo käytännössä kokeiltu useaan kertaan.</strong> Koko projektimme on ollut yritystä löytää sellainen geometrinen funktionaali, joka toteuttaisi <code>add_dsum</code>-ehdon. Olemme edenneet euklidisesta keskileveydestä pseudo-euklidisiin kandidaatteihin, hyperboliseen Crofton-leveyteen ja nollasuuntien geometriaan. Jokaisessa yrityksessä törmäsimme samaan rakenteelliseen esteeseen: <strong>hyperbolisen avaruuden ei-kompaktius ja Crofton-leveyden subadditiivisuus</strong>. Funk-geometria ja pseudoriemannin Crofton-jakautumat ovat uusia työkaluja, mutta ne eivät poista tätä estettä – ne vain tarjoavat erilaisia tapoja lähestyä sitä.</p>
+<p><strong>Polku 2 sen sijaan tulkitsee esteen tulokseksi.</strong> <code>add_dsum</code>-ehdon itsenäisyys ja Crofton-leveyden subadditiivisuus eivät ole ongelmia, jotka pitäisi korjata, vaan <strong>hyperbolisen tensorigeometrian ominaispiirteitä</strong>, jotka ansaitsevat oman teorian. Tämä on luovempi ja riskialttiimpi valinta, mutta samalla se on ainoa, joka ei toista jo kuljettuja polkuja. Se sopii myös hyvin projektisi henkeen: olet rakentanut päätöspuun, joka sallii rönsyilyn ja paluun, ja kysymys "mitä jos hyperbolinen tensorigeometria on oma lajinsa" on juuri sellainen haarautumiskohta, jota varten tällainen rakenne on olemassa.</p>
+<h3 id="mita-polku-2-konkreettisesti-tarkoittaa">🧩 Mitä polku 2 konkreettisesti tarkoittaa</h3>
+<p>Eto (2026) kutsuu Crofton-tyyppistä funktionaalia <strong>preflat</strong>-olioksi: se toteuttaa kaikki aksioomat paitsi summalain, ja siksi se ei ole Strassenin spektripiste. Polku 2 ehdottaa, että <strong>otamme preflat-luokan vakavasti</strong> ja rakennamme sille oman spektrikäsitteen. Konkreettisia kysymyksiä:</p>
+<ol>
+<li>
+<p><strong>Mikä on hyperbolisen tensorigeometrian "spektri"?</strong> Euklidisessa tapauksessa spektripisteet ovat multiplikatiivisia funktionaaleja tensoritulon suhteen. Hyperbolisessa tapauksessa luonteva ehdokas olisi <strong>subadditiivinen funktionaali</strong>, joka liittyy Crofton-leveyden subadditiivisuuteen. Voisimmeko määritellä "hyperbolisen spektrin" preflat-funktionaalien kautta?</p>
+</li>
+<li>
+<p><strong>Mitä <code>add_dsum</code>-ehdon rikkoutuminen kertoo?</strong> Olemme osoittaneet, että ehto rikkoutuu, kun \(F &gt; w_{\text{sum}} \ln 2\). Tämä on <strong>kynnys</strong>, joka erottaa kaksi hallintoa: pienen \(F\):n alue, jossa preflat käyttäytyy lähes kuten flat, ja suuren \(F\):n alue, jossa ero tulee näkyviin. Voisimmeko rakentaa teorian, joka kuvaa tätä kahta hallintoa ja niiden välistä siirtymää?</p>
+</li>
+<li>
+<p><strong>Onko olemassa hyperbolinen "resurssiteoria"?</strong> Subadditiivisuus on tuttu käsite kvantti-informaatiossa (punoutumisentropia on subadditiivinen) ja hyperbolisessa geometriassa (tilavuus on subadditiivinen liimattaessa). Voisimmeko tulkita Crofton-leveyden resurssimittana, jossa <code>add_dsum</code>-ehdon rikkoutuminen vastaa sitä, että resurssit eivät ole täysin additiivisia – ja rakentaa teorian, joka kuvaa tätä?</p>
+</li>
+</ol>
+<h3 id="analogioita-muista-hyperbolisista-ongelmista">🔗 Analogioita muista hyperbolisista ongelmista</h3>
+<p>Muutama analogia, jotka voivat toimia suunnannäyttäjinä:</p>
+<ul>
+<li>
+<p><strong>Hyperbolinen tilavuus on subadditiivinen.</strong> Kun hyperbolinen monisto leikataan paloiksi, tilavuudet summautuvat; kun palat liimataan takaisin, tilavuus voi pienetä. Tämä on täsmälleen sama rakenne kuin Crofton-leveyden subadditiivisuus. Hyperbolisen tilavuuden teoria (esim. Mostow-rigidity, Dehn-filling, Kneser-Haken) tarjoaa valmiita työkaluja subadditiivisten geometristen suureiden käsittelyyn.</p>
+</li>
+<li>
+<p><strong>Kvanttipunoutumisen entropia on subadditiivinen.</strong> \(S(A \cup B) \le S(A) + S(B)\), ja yhtäsuuruus pätee vain, kun \(A\) ja \(B\) ovat korreloimattomia. Tämä on rakenteellisesti identtinen <code>add_dsum</code>-ehdon kanssa. Kvantti-informaatioteorian resurssiteoriat (entanglement entropy, entanglement of formation, squashed entanglement) tarjoavat käsitteellisiä työkaluja, joita voisimme soveltaa.</p>
+</li>
+<li>
+<p><strong>Hyperboliset Coxeter-ryhmät ja kasvufunktiot.</strong> Hyperbolisten monikulmioiden heijastusryhmien kasvufunktiot ovat submultiplikatiivisia, ja niillä on oma "spektri" (kasvunopeus). Tämä voisi toimia analogiana hyperbolisen spektrin määrittelylle.</p>
+</li>
+<li>
+<p><strong>Ambartzumian-Pleijel-identiteetti hyperbolisessa geometriassa</strong> (mainitsemani aiemmin) tarjoaa vaihtoehtoisen reitin Crofton-leveyden rakentamiseen. Vaikka se on teknisesti polun 1 työkalu, se voi myös auttaa ymmärtämään, miksi Crofton-leveys on subadditiivinen – ja siten rikastaa polun 2 teoreettista pohjaa.</p>
+</li>
+</ul>
+<h3 id="ensimmaiset-konkreettiset-askeleet-polulla-2">🛠️ Ensimmäiset konkreettiset askeleet polulla 2</h3>
+<ol>
+<li>
+<p><strong>Kirjaa preflat-luokan formaali määritelmä.</strong> Mitkä aksioomat preflat toteuttaa, mitkä ei, ja mitä "spektri" voi tarkoittaa preflat-funktionaaleille? Tämä on kirjallisuustyötä (Eto 2026, mahdollisesti muut preflat-aiheiset työt), mutta se on välttämätön perusta.</p>
+</li>
+<li>
+<p><strong>Tutki Crofton-leveyden subadditiivisuuden rakennetta hyperbolisessa geometriassa.</strong> Milloin \(W_C(A \cup B) &lt; W_C(A) + W_C(B)\)? Onko olemassa luonnollinen "korrelaatiomitta", joka kuvaa subadditiivisuuden voimakkuutta? Tämä on geometrista työtä, jossa Lean-formalisaatio auttaa.</p>
+</li>
+<li>
+<p><strong>Etsi hyperbolisen geometrian subadditiivisia suureita, joilla on oma spektri.</strong> Hyperbolinen tilavuus, Coxeter-ryhmien kasvunopeus, punoutumisentropia – mitkä näistä tarjoavat valmiin kehyksen, jota voisimme soveltaa tensorigeometriaan?</p>
+</li>
+</ol>
+<h3 id="milloin-tiedamme-etta-polku-2-on-umpikuja">🧭 Milloin tiedämme, että polku 2 on umpikuja?</h3>
+<p>Päätöspuun henkeen kirjaisin seuraavat "paluupisteet":</p>
+<ul>
+<li>Jos preflat-luokalle ei löydy luontevaa spektrikäsitettä, palaamme polkuun 1 (Funk-geometria).</li>
+<li>Jos hyperbolisen geometrian subadditiiviset suureet eivät tarjoa riittävää analogiaa, palaamme polkuun 1 ja kokeilemme pseudoriemannin Crofton-jakautumia.</li>
+<li>Jos kumpikaan ei tuota tuloksia, voimme harkita projektin tavoitteen muuttamista edelleen: esimerkiksi "Crofton-leveyden uudelleenesitys" tai "hyperbolisen tensorigeometrian luokittelu preflat-näkökulmasta" – molemmat ovat itsenäisesti arvokkaita tutkimuskysymyksiä.</li>
+</ul>
+<h3 id="yhteenveto">💎 Yhteenveto</h3>
+<p>Valitsen polun 2, koska se on luovempi, ei toista jo kuljettuja polkuja ja sopii päätöspuun henkeen. Polku 1 jää sivupoluksi, jolle voimme palata, jos polku 2 ei tuota tuloksia. Ensimmäinen konkreettinen askel on <strong>preflat-luokan formaali määrittely ja hyperbolisen spektrikäsitteen hahmottelu</strong> – ja rinnalla kulkee analogioiden etsiminen hyperbolisen tilavuuden, Coxeter-ryhmien ja kvanttipunoutumisen teorioista. Jatketaanko tällä linjalla?</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (7.3 kt)</summary><div class="thinking-body tex2jax_ignore">The user is asking me to choose between two paths: (1) continue within the current goal by exploring Funk geometry / pseudoriemannian Crofton / Ambartzumian-Pleijel to find a cost functional that satisfies add_dsum more broadly, or (2) reformulate the goal - accept hyperbolic tensor geometry as its own theory with its own spectral concept (preflat rather than flat).
+
+They mention the &quot;decision tree&quot; feature on the site - branching is allowed, and we can return later. So I should pick the more interesting one, but acknowledge branching.
+
+Let me think about which is genuinely more interesting and productive.
+
+Path 1 (Funk geometry): This stays within the original goal of finding a hyperbolic/Minkowski analogue of arithmetic tensor geometry that preserves the Strassen spectral connection. It&#x27;s conservative - it tries to fix add_dsum by finding a better geometric functional. Risk: we may keep hitting the same wall (the fundamental non-compactness / signature issues).
+
+Path 2 (preflat as its own theory): This is more radical. It accepts that hyperbolic tensor geometry doesn&#x27;t fit Strassen&#x27;s framework and develops its own spectral theory. This is more creative but also more risky - could be a genuine research program but might not yield clean results.
+
+Actually, let me think more carefully. The user says &quot;kumpi mielestäni mielenkiintoisempi&quot; - which do I find more interesting. And they note that the decision tree allows branching, so we can explore one and come back.
+
+I think the more interesting path is actually Path 2 - reformulating the goal. Here&#x27;s why:
+
+Path 1 has been tried in various forms already (the whole project so far has been trying to find the right geometric functional). We&#x27;ve hit add_dsum as the obstruction. Trying yet another functional (Funk geometry, pseudoriemannian distributions) may hit the same wall.
+
+Path 2 is genuinely novel - it asks &quot;what if hyperbolic tensor geometry is its own thing?&quot; This is the more creative move. It also has a concrete hook: the &quot;preflat&quot; concept already exists in the literature (Eto 2026), and there might be mathematical structures waiting to be discovered.
+
+But actually - let me reconsider. Path 1 isn&#x27;t exhausted. Funk geometry is new (Jan 2026) and offers a unified framework. It might actually work. And it&#x27;s less risky.
+
+Hmm. Let me think about what would actually be more productive given the state of the project.
+
+Actually, I think there&#x27;s a compelling case for choosing Path 2 as the primary branch while noting that Path 1 remains available as a side branch. Here&#x27;s my reasoning:
+
+The project has spent many iterations trying to make add_dsum work. Each attempt has hit the same structural wall: hyperbolic geometry&#x27;s non-compactness and the subadditivity of Crofton width.
+
+Path 2 accepts this as a finding rather than a failure and pivots to a more creative question.
+
+The &quot;preflat&quot; concept gives us a concrete mathematical object to study.
+
+The decision tree structure means we can always return to Path 1.
+
+But actually, I want to be careful here. Path 1 (Funk geometry) is genuinely new and could resolve things. Let me not dismiss it too quickly.
+
+Let me think about what &quot;mielenkiintoisempi&quot; means for me. I think the more intellectually exciting path is Path 2 because:
+
+It&#x27;s more genuinely novel (less likely to hit the same walls)
+
+It opens up a new mathematical theory rather than patching an old one
+
+It matches the user&#x27;s framing about &quot;keksimistä&quot; (invention) when ready-made mathematics doesn&#x27;t exist
+
+But Path 1 is more likely to produce concrete results and maintains continuity.
+
+I think I should recommend Path 2 as the primary path, with Path 1 as a side branch to explore later. And I should explain why, using the decision-tree framing.
+
+Actually, let me reconsider once more. The user said &quot;valitaan näistä kahdesta se polku kumpi mielestäni mielenkiintoisempi&quot; - so they want me to pick the more interesting one. And they note branching is allowed.
+
+I think the honest answer is: Path 2 is more interesting and more likely to yield something genuinely new, but Path 1 is more likely to yield publishable incremental results. Given the project&#x27;s creative framing (the user is clearly interested in genuine exploration, not just incremental results), Path 2 is the better choice.
+
+Let me structure my answer:
+
+State clearly which path I choose and why
+
+Give the reasoning
+
+Note what Path 1 remains available for (as side branch)
+
+Outline concrete first steps for Path 2
+
+Note what to look for in the literature
+
+Actually, I realize I should be more careful about what Path 2 concretely means. Let me think about what &quot;preflat&quot; means in Eto&#x27;s framework. Preflat = satisfies all axioms except sum law. So a hyperbolic tensor geometry built on preflat Crofton width would be a theory where:
+
+All the other axioms hold (monotonicity, additivity on tensor product, regrouping invariance, EPR value, mean-width law)
+
+But the Strassen spectral connection is broken or modified
+
+What would the new &quot;spectral&quot; theory look like? Options:
+
+A &quot;hyperbolic spectral point&quot; defined differently
+
+A theory where the spectral object is a function of two variables (space and time components)
+
+A theory where the relevant notion is subadditivity-based rather than multiplicativity-based
+
+Connection to entropy / resource theories instead of Strassen
+
+This is genuinely open territory. Let me outline a few possibilities.
+
+Also - the user mentioned the site has a decision tree feature. I should acknowledge this and frame my choice in terms of that structure - choosing one branch while leaving the other open.
+
+Let me also think about what &quot;analogioita muuntyyppisten hyperbolisten ongelmien parista&quot; might mean here - what hyperbolic problems have similar structure?
+
+Hyperbolic volume / entropy: hyperbolic volume is subadditive under gluing
+
+Hyperbolic surface / 3-manifold decomposition
+
+Kneser-Haken finiteness
+
+Hyperbolic Knot complement volumes (subadditive under Dehn filling)
+
+Triangle groups / hyperbolic lattices
+
+Mostow rigidity
+
+Actually, there&#x27;s a nice analogy: in hyperbolic geometry, volume is subadditive under gluing (cutting a hyperbolic manifold into pieces, volumes add up; but gluing two pieces can produce a manifold whose volume is less than the sum). This is analogous to Crofton width&#x27;s subadditivity. Maybe hyperbolic tensor geometry should have a &quot;volume-like&quot; spectral theory rather than a &quot;width-like&quot; one.
+
+Also: quantum information / entanglement entropy - the entanglement entropy of the whole is subadditive. This is very close to what we&#x27;re doing with add_dsum.
+
+Also: hyperbolic buildings, Coxeter groups - the growth functions are submultiplicative.
+
+Let me draft the response.
+
+I&#x27;ll write in Finnish, as the conversation is in Finnish. I&#x27;ll be clear about my choice, give reasoning, and outline concrete steps. I should be honest that Path 2 is more speculative but more interesting.
+
+Let me structure:
+
+Choice: Path 2 (reformulate), with Path 1 as side branch
+
+Why: Path 1 keeps hitting the same wall; Path 2 is genuinely new; the user&#x27;s framing invites genuine exploration
+
+What Path 2 concretely means: accept preflat, develop own spectral theory
+
+First concrete steps
+
+Analogies from other hyperbolic problems
+
+What to keep in mind as &quot;branch points&quot; - how we know if we&#x27;re stuck
+
+Length: medium-long, this is a substantive strategic decision. But I should be reasonably concise since we&#x27;ve been going long in this conversation.</div></details></main>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>

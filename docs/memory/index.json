@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T20:52:46.812387+00:00",
+  "updated_at": "2026-12-25T21:14:18.798205+00:00",
   "notebooks": [],
   "attachments": [],
-  "unique_sources": 592,
+  "unique_sources": 654,
   "entries": [
     {
       "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
@@ -363,6 +363,66 @@
       "has_thinking": true,
       "has_sources": true,
       "source_count": 49
+    },
+    {
+      "id": "025_phase_2_alternative_frameworks_and_analogies",
+      "short_id": "025",
+      "num": 25,
+      "title": "Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)",
+      "filename": "025_phase_2_alternative_frameworks_and_analogies.md",
+      "type": "theory",
+      "attachments": [],
+      "notebooks": [],
+      "html_url": "https://stochastic-philosophy.github.io/atg-minkowski/entries/025_phase_2_alternative_frameworks_and_analogies.html",
+      "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/025_phase_2_alternative_frameworks_and_analogies.md",
+      "has_thinking": true,
+      "has_sources": true,
+      "source_count": 42
+    },
+    {
+      "id": "026_phase_2_path_2_preflat_spectral_theory_pivot",
+      "short_id": "026",
+      "num": 26,
+      "title": "Vaihe 2: Kurssinmuutos Polulle 2 — itsenäinen preflat-spektriteoria",
+      "filename": "026_phase_2_path_2_preflat_spectral_theory_pivot.md",
+      "type": "theory",
+      "attachments": [],
+      "notebooks": [],
+      "html_url": "https://stochastic-philosophy.github.io/atg-minkowski/entries/026_phase_2_path_2_preflat_spectral_theory_pivot.html",
+      "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/026_phase_2_path_2_preflat_spectral_theory_pivot.md",
+      "has_thinking": true,
+      "has_sources": false,
+      "source_count": 0
+    },
+    {
+      "id": "027_phase_2_preflat_definition_and_hyperbolic_spectrum",
+      "short_id": "027",
+      "num": 27,
+      "title": "Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa",
+      "filename": "027_phase_2_preflat_definition_and_hyperbolic_spectrum.md",
+      "type": "theory",
+      "attachments": [],
+      "notebooks": [],
+      "html_url": "https://stochastic-philosophy.github.io/atg-minkowski/entries/027_phase_2_preflat_definition_and_hyperbolic_spectrum.html",
+      "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/027_phase_2_preflat_definition_and_hyperbolic_spectrum.md",
+      "has_thinking": true,
+      "has_sources": true,
+      "source_count": 37
+    },
+    {
+      "id": "028_phase_2_coxeter_growth_rate_analogy_test",
+      "short_id": "028",
+      "num": 28,
+      "title": "Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti",
+      "filename": "028_phase_2_coxeter_growth_rate_analogy_test.md",
+      "type": "theory",
+      "attachments": [],
+      "notebooks": [],
+      "html_url": "https://stochastic-philosophy.github.io/atg-minkowski/entries/028_phase_2_coxeter_growth_rate_analogy_test.html",
+      "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/028_phase_2_coxeter_growth_rate_analogy_test.md",
+      "has_thinking": true,
+      "has_sources": true,
+      "source_count": 40
     }
   ]
 }
