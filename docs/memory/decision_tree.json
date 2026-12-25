@@ -1,6 +1,6 @@
 {
   "project": "ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC",
-  "range": "001–018",
+  "range": "001–024",
   "nodes": [
     {
       "id": "006",
@@ -195,19 +195,79 @@
     {
       "id": "018",
       "file": "018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md",
-      "title": "Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → seuraavat testit",
+      "title": "Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetrinen testi",
       "branches": [
         {
           "option": "Epäsymm. testi",
-          "label": "Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi eri s-parametrin neliötä)",
-          "status": "unexplored",
-          "note": "Ehdotettu seuraava konkreettinen askel kohdassa 018"
+          "label": "Epäsymmetrinen add_dsum-testi (kolmio + neliö, erillään vs. päällekkäin)",
+          "status": "chosen",
+          "target": "019",
+          "note": "Toteutettu kohdissa 019–020: paljasti Crofton-leveyden subadditiivisuuden roolin"
         },
         {
           "option": "Alkulukurikkomus",
-          "label": "Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa",
+          "label": "Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisessa tasossa",
           "status": "unexplored",
-          "note": "Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla"
+          "note": "Testaa preflat- ja flat-luokkien aritmeettista rajaa"
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "file": "020_phase_2_add_dsum_geometric_classification.md",
+      "title": "Geometrinen luokittelu → Lean-kartoitus ja säännölliset k-gonit",
+      "branches": [
+        {
+          "option": "Lean & k-gonit",
+          "label": "Lean-työkalujen kartoitus (hypRegularSquare) ja säännölliset k-gonit (k=3–6)",
+          "status": "chosen",
+          "target": "021",
+          "note": "Eteni kohdissa 021–023; kaava W_C(k,θ) ja k-riippuvuus päällekkäisyydessä"
+        },
+        {
+          "option": "Ehdollinen raja",
+          "label": "Tarkka geometrinen välttämätön ehto Luokan 2 (leikkaavat peitteet) sisällä",
+          "status": "unexplored",
+          "note": "Kartoitus antoi riittävän mekanismin muttei yleistä rajapintaa"
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "file": "023_phase_2_regular_kgon_crofton_width_mapping.md",
+      "title": "Säännöllisten k-gonien Crofton-leveys → eksplisiittinen päällekkäisyystesti",
+      "branches": [
+        {
+          "option": "Kolmio+neliö",
+          "label": "Osittain päällekkäisen kolmion ja neliön eksplisiittinen rikkoutumislaskelma",
+          "status": "chosen",
+          "target": "024",
+          "note": "Toteutettu kohdassa 024: kynnys F > 2 ln 2 rajalla ε → 0"
+        },
+        {
+          "option": "k-gonin kynnys",
+          "label": "Lean 4:n idealCWThreshold (k^k - k + 1) ja äärellisten k-gonien numeerinen kartoitus",
+          "status": "unexplored",
+          "note": "smithian/atg -repositorion k-gonien eksaktien rajojen suora vertailu"
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "file": "024_phase_2_overlapping_triangle_square_add_dsum_violation.md",
+      "title": "Päällekkäisyysrikkomus (F > 2 ln 2) → verifiointi ja siirtymä kohti Vaihetta 3",
+      "branches": [
+        {
+          "option": "⊕ vs ⊗ tarkistus",
+          "label": "Suoran summan (⊕) ja tensoritulon (⊗) additiivisuuden sekä tarkan ε-kynnyksen verifiointi (Colab/Lean)",
+          "status": "unexplored",
+          "note": "Kohdassa 024 oletettiin F(T₁⊕T₂)=F₁+F₂ (tensoritulon sääntö); tarkistettava aidolle suoralle summalle ja eksaktille rajalle 2(2+ε)/(2-ε)·ln 2"
+        },
+        {
+          "option": "Vaihe 3 (F_time)",
+          "label": "Paluu Minkowskin kaksikomponenttiseen funktionaaliin (F_space, F_time) ja Lorentz-kovarianssiin",
+          "status": "unexplored",
+          "note": "Yhdistää hyperbolisen Crofton-sektorin tulokset Minkowskin kausaaliseen rakenteeseen"
         }
       ]
     }

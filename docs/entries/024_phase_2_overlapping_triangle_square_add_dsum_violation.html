@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>024 — Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <nav class="topbar">
+    <div><strong>Aritmeettinen tensorigeometria (Minkowski) — Tutkimusmuisti</strong></div>
+    <div><a href="../index.html">Etusivu</a> &middot; <a href="023_phase_2_regular_kgon_crofton_width_mapping.html">&larr; Edellinen</a> &middot; <a href="CURRENT_STATE (1).html">Seuraava &rarr;</a> &middot; <a href="../tree.html">Päätöspuu</a> &middot; <a href="../sources.html">Lähteet</a> &middot; <a href="../llms.txt">llms.txt</a></div>
+  </nav>
+  <main><h1><span class="entry-id">024</span> Vaihe 2: Osittain päällekkäisen kolmion ja neliön add_dsum-rikkomuskynnys <span class="badge">theory</span> <span class="badge badge-src">49 lähdettä</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Testataan add_dsum-ehtoa konkreettisella hyperbolisella kolmiolla ja neliöllä, jotka on sijoitettu osittain päällekkäin, ja lasketaan eksplisiittisesti, rikkoutuuko subadditiivisuus – ja jos rikkoutuu, missä geometrisissa olosuhteissa.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#lahtokohta-crofton-leveys-ja-add_dsum-ehto">📐 Lähtökohta: Crofton-leveys ja add_dsum-ehto</a></li>
+<li><a href="#konkreettinen-esimerkki-hyperbolinen-kolmio-ja-nelio">🧮 Konkreettinen esimerkki: hyperbolinen kolmio ja neliö</a></li>
+<li><a href="#osittain-paallekkainen-sijoitus">🧩 Osittain päällekkäinen sijoitus</a></li>
+<li><a href="#subadditiivisuuden-testi">⚖️ Subadditiivisuuden testi</a></li>
+<li><a href="#geometriset-olosuhteet-rikkoutumiselle">🧭 Geometriset olosuhteet rikkoutumiselle</a></li>
+<li><a href="#yhteenveto">💎 Yhteenveto</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Konkreettinen laskelma hyperbolisella kolmiolla ja neliöllä osoittaa, että <code>add_dsum</code>-ehto <strong>ei ole universaali laki hyperbolisessa geometriassa</strong>. Se voi rikkoutua, kun kaksi konfiguraatiota asetetaan niin, että niiden konveksit peitteet ovat lähes päällekkäisiä ja yhdisteen Crofton-leveys on lähellä yksittäisten konfiguraatioiden leveyttä. Rikkoutumisen ehto on eksplisiittinen ja geometrinen.</p>
+<h3 id="lahtokohta-crofton-leveys-ja-add_dsum-ehto">📐 Lähtökohta: Crofton-leveys ja <code>add_dsum</code>-ehto</h3>
+<p>Hyperbolisessa tasossa Crofton-leveys \(W_C(S)\) on <strong>puoli konveksin peitteen ympärysmittaa</strong>. <code>add_dsum</code>-ehto on muotoiltu spektripisteelle
+\[
+R_y(T) = \exp\!\left(\frac{F(T;y)}{w(y)}\right),
+\]
+missä \(w(y) = W_C(S)\) on konfiguraation Crofton-leveys. Ehto vaatii, että \(R_y\) on <strong>subadditiivinen suorien summien suhteen</strong>:
+\[
+R_y(T_1 \oplus T_2) \le R_y(T_1) + R_y(T_2).
+\]
+Eto (2026) toteaa suoraan, että Crofton-tyyppinen funktionaali <strong>rikkoo tämän ehdon</strong> ja että kysymys siitä, seuraako se täysistä aksioomista, on avoin. Seuraava laskelma näyttää, <strong>missä geometrisissa olosuhteissa</strong> rikkoutuminen tapahtuu.</p>
+<h3 id="konkreettinen-esimerkki-hyperbolinen-kolmio-ja-nelio">🧮 Konkreettinen esimerkki: hyperbolinen kolmio ja neliö</h3>
+<p>Valitaan kaksi hyperbolista monikulmiota, joilla on <strong>sama Crofton-leveys</strong>, jotta vertailu on mahdollisimman selkeä.</p>
+<ul>
+<li><strong>Tasasivuinen hyperbolinen kolmio</strong>, jonka sivun pituus on \(a\). Sen Crofton-leveys on puolet ympärysmitasta:
+  \[
+  W_C(\triangle) = \frac{3a}{2} = 1{,}5a.
+  \]</li>
+<li><strong>Säännöllinen hyperbolinen neliö</strong>, jonka sivun pituus on \(b\). Sen Crofton-leveys on:
+  \[
+  W_C(\square) = \frac{4b}{2} = 2b.
+  \]</li>
+</ul>
+<p>Asetetaan \(a = \frac{4}{3}\) ja \(b = 1\). Tällöin
+\[
+W_C(\triangle) = 1{,}5 \times \frac{4}{3} = 2, \qquad W_C(\square) = 2 \times 1 = 2.
+\]
+Molempien Crofton-leveys on siis \(w_1 = w_2 = 2\). Tämä on hyperbolisessa tasossa mahdollista: on olemassa tasasivuisia hyperbolisia kolmioita, joiden sivu on \(4/3\), ja säännöllisiä hyperbolisia neliöitä, joiden sivu on \(1\).</p>
+<h3 id="osittain-paallekkainen-sijoitus">🧩 Osittain päällekkäinen sijoitus</h3>
+<p>Asetetaan kolmio ja neliö hyperboliseen tasoon niin, että ne <strong>leikkaavat toisiaan, mutta kumpikaan ei sisällä toista</strong>. Tällöin niiden yhdisteen konveksin peitteen ympärysmitta on <strong>pienempi kuin ympärysmittojen summa</strong>, mutta <strong>suurempi tai yhtä suuri kuin kummankin yksittäisen monikulmion ympärysmitta</strong>. Crofton-leveydelle pätee siis
+\[
+w_{\text{sum}} := W_C(\triangle \oplus \square) \in [\,2,\,4\,].
+\]
+Kun konfiguraatiot ovat <strong>lähes päällekkäisiä</strong>, yhdisteen peite on lähellä suuremman monikulmion peitettä, joten \(w_{\text{sum}}\) on lähellä arvoa \(2\). Merkitään \(w_{\text{sum}} = 2 + \varepsilon\), missä \(\varepsilon &gt; 0\) on pieni.</p>
+<h3 id="subadditiivisuuden-testi">⚖️ Subadditiivisuuden testi</h3>
+<p>Oletetaan yksinkertaisuuden vuoksi, että geometrinen funktionaali \(F\) on <strong>additiivinen tensoritulossa</strong> (yksi aksioomista) ja että molemmilla konfiguraatioilla on sama arvo \(F_1 = F_2 = F &gt; 0\). Silloin
+\[
+R_y(T_1) = R_y(T_2) = \exp\!\left(\frac{F}{2}\right), \qquad
+R_y(T_1 \oplus T_2) = \exp\!\left(\frac{F + F}{w_{\text{sum}}}\right) = \exp\!\left(\frac{2F}{2 + \varepsilon}\right).
+\]
+Subadditiivisuusehto on
+\[
+\exp\!\left(\frac{2F}{2 + \varepsilon}\right) \le 2 \exp\!\left(\frac{F}{2}\right).
+\]
+Kun \(\varepsilon\) on hyvin pieni, vasen puoli on lähellä \(\exp(F)\), ja ehto pelkistyy likimäärin muotoon
+\[
+\exp(F) \lesssim 2 \exp\!\left(\frac{F}{2}\right)
+\quad \Longleftrightarrow \quad
+\exp\!\left(\frac{F}{2}\right) \lesssim 2
+\quad \Longleftrightarrow \quad
+F \lesssim 2 \ln 2 \approx 1{,}386.
+\]
+Tarkemmin: jos \(w_{\text{sum}} = 2 + \varepsilon\), rikkoutumisen kriittinen kynnys on
+\[
+F &gt; (2 + \varepsilon) \ln 2.
+\]
+Kun \(\varepsilon \to 0\), kynnys lähestyy arvoa \(2 \ln 2 \approx 1{,}386\).</p>
+<p><strong>Johtopäätös:</strong> <code>add_dsum</code>-ehto <strong>rikkoutuu</strong>, kun
+\[
+F &gt; (2 + \varepsilon) \ln 2,
+\]
+toisin sanoen kun geometrisen funktionaalin arvo \(F\) ylittää kynnyksen, joka on suoraan verrannollinen yhdisteen Crofton-leveyteen \(w_{\text{sum}}\). Koska aritmeettisessa tensorigeometriassa \(F\) voi olla mielivaltaisen suuri (se mittaa tensorin "hintaa"), on olemassa konfiguraatioita, joissa ehto varmasti rikkoutuu.</p>
+<h3 id="geometriset-olosuhteet-rikkoutumiselle">🧭 Geometriset olosuhteet rikkoutumiselle</h3>
+<p>Laskelma paljastaa kolme välttämätöntä ehtoa:</p>
+<ol>
+<li><strong>Yhdisteen Crofton-leveys on lähellä yksittäistä leveyttä.</strong> Tämä tapahtuu, kun konveksit peitteet ovat <strong>lähes päällekkäisiä</strong> – kolmio ja neliö jakavat suuren osan pinta-alastaan tai ovat muuten geometrisesti hyvin lähekkäin.</li>
+<li><strong>Yksittäiset leveydet ovat samaa suuruusluokkaa.</strong> Jos toinen monikulmio on paljon suurempi, \(w_{\text{sum}}\) on lähellä suuremman leveyttä, ja rikkoutuminen vaatii vastaavasti suuremman \(F\):n. Symmetrisin tapaus on \(w_1 \approx w_2\).</li>
+<li><strong>Geometrisen funktionaalin arvo \(F\) ylittää kynnyksen \((w_{\text{sum}}) \ln 2\).</strong> Tämä on <strong>ei-geometrinen</strong> ehto: se riippuu tensorin aritmeettisesta sisällöstä. Geometria määrää kynnyksen, mutta \(F\) ratkaisee, ylittyykö se.</li>
+</ol>
+<p>Nämä ehdot ovat <strong>riittäviä</strong> rikkoutumiselle, eivät välttämättä välttämättömiä. Ne kuitenkin osoittavat, että rikkoutuminen ei ole patologinen poikkeus, vaan seuraus siitä, että Crofton-leveys on <strong>subadditiivinen</strong> ja että eksponentiaalinen spektripiste reagoi tähän subadditiivisuuteen herkästi, kun \(F\) on riittävän suuri.</p>
+<h3 id="yhteenveto">💎 Yhteenveto</h3>
+<p>Konkreettinen hyperbolinen kolmio ja neliö, joiden Crofton-leveydet ovat \(2\) ja jotka asetetaan lähes päällekkäin, osoittavat, että <code>add_dsum</code>-ehto <strong>rikkoutuu</strong>, kun \(F &gt; w_{\text{sum}} \ln 2\). Tämä on eksplisiittinen geometrinen–aritmeettinen kynnys: geometria (konfiguraatioiden läheisyys ja niiden Crofton-leveydet) määrää kynnyksen, ja tensorin aritmeettinen "hinta" \(F\) ratkaisee, ylittyykö se. Tulos on yhdenmukainen Eto (2026) havainnon kanssa siitä, että Crofton-tyyppinen funktionaali rikkoo summalain, ja se antaa sille konkreettisen geometrisen tulkinnan. Lean-formalisaation työkalut (<code>croftonWidth_triple</code>, <code>hypRegularSquare</code>) tarjoavat valmiin kehyksen näiden laskelmien koneelliseen tarkistamiseen.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (17.8 kt)</summary><div class="thinking-body tex2jax_ignore">Käyttäjä haluaa konkreettisen laskennallisen testin hyperbolisen kolmion ja neliön osittain päällekkäisestä konfiguraatiosta ja add_dsum-ehdon rikkoutumisesta. Tarvitsen tähän hyperbolisen Crofton-leveyden kaavat, esimerkiksi hyperbolisen kolmion ja neliön leveydet, sekä ymmärrystä siitä, miten add_dsum-ehto on muotoiltu. Aiemmassa keskustelussa on viitattu Lean-formalisointiin ja Eto (2026) -artikkeliin. Minun on etsittävä näitä tietoja. Haen samanaikaisesti useilla hakulauseilla.
+
+Löytyi 36 verkkosivua
+Hakutulokset viittaavat siihen, että hyperbolinen Crofton-leveys on puoli konveksin peitteen ympärysmittaa. Tarvitsen konkreettisia kaavoja hyperboliselle kolmiolle ja neliölle. Hakutuloksissa ei kuitenkaan ole suoria kaavoja. Minun on ehkä käytettävä hyperbolisen geometrian trigonometriaa. Aiemmassa keskustelussa on jo esitetty kaava säännölliselle k-gonille: W C = k cosh
+⁡ − 1 ( cos
+⁡ ( π / k) / sin
+⁡ ( θ / 2)) W C
+
+=kcosh −1 (cos(π/k)/sin(θ/2)). Tämä pätee säännöllisille monikulmioille. Kolmio ja neliö ovat säännöllisiä, joten voin käyttää tätä kaavaa. Tarvitsen kuitenkin myös tietoa siitä, miten add_dsum-ehto on määritelty ja miten subadditiivisuus toimii. Hakutulokset viittaavat Eto (2026) -artikkeliin, jossa todetaan, että Crofton-tyyppinen funktionaali rikkoo summalain. Lisäksi Lean-formalisointi saattaa sisältää määritelmiä. Avaan joitakin linkkejä saadakseni lisätietoja.
+
+Selaa 1 sivua smithian-rr/atg
+Löytyi 27 verkkosivua
+Eto (2026) -artikkelin mukaan Crofton-tyyppinen funktionaali rikkoo summalain ja siten add_dsum-ehdon. Tämä tarkoittaa, että subadditiivisuus ei päde yleisesti, ja on olemassa konfiguraatioita, joissa se rikkoutuu. Tehtävänä on löytää konkreettinen esimerkki hyperbolisesta kolmiosta ja neliöstä, jotka ovat osittain päällekkäin. Tarvitsen kaavat niiden Crofton-leveyksille. Aiemmin mainittiin, että Crofton-leveys on puoli konveksin peitteen ympärysmittaa. Hyperboliselle kolmiolle ja neliölle tarvitsen ympärysmittakaavat. Voinko käyttää säännöllisen monikulmion kaavaa? Kyllä, jos oletetaan, että kolmio ja neliö ovat säännöllisiä. Aiemmassa keskustelussa esitettiin kaava: W C = k cosh
+⁡ − 1 ( cos
+⁡ ( π / k) / sin
+⁡ ( θ / 2)) W C
+
+=kcosh −1 (cos(π/k)/sin(θ/2)). Tässä θ on sisäkulma. Säännölliselle kolmiolle θ=π/3 ja neliölle θ = π / 2 θ=π/2. Voidaan kuitenkin myös valita eri kokoisia monikulmioita. Tarvitsen konkreettisia lukuja. Voin laskea Crofton-leveydet käyttämällä hyperbolisen geometrian kaavoja. Lisäksi minun on määriteltävä, mitä &quot;osittain päällekkäin&quot; tarkoittaa: niiden konveksit peitteet leikkaavat, mutta kumpikaan ei sisällä toista. Tässä tapauksessa yhdisteen konveksin peitteen ympärysmitta on pienempi kuin ympärysmittojen summa, joten Crofton-leveys on subadditiivinen. Add_dsum-ehto liittyy funktioon R y ( T) = exp
+⁡ ( F ( T; y) / w ( y)) R y
+
+(T)=exp(F(T;y)/w(y)). Subadditiivisuus tarkoittaa R y ( T 1
+⊕ T 2) ≤ R y ( T 1) + R y ( T 2) R y
+
+(T 1
+
+⊕T 2
+
+)≤R y
+
+(T 1
+
+)+R y
+
+(T 2
+
+). Jos w ( y) w(y) on subadditiivinen, tämä voi rikkoutua. Etsin konkreettista esimerkkiä. Voin laskea arvot ja osoittaa, että epäyhtälö ei päde. Tarvitsen kuitenkin tarkat kaavat. Hyperbolisen kolmion ja neliön ympärysmitta voidaan laskea hyperbolisen trigonometrian avulla. Säännölliselle hyperboliselle kolmiolle, jonka sivu on a a, ympärysmitta on 3 a 3a. Neliölle, jonka sivu on a a, ympärysmitta on 4 a 4a. Crofton-leveys on puolet ympärysmitasta: kolmiolle 1.5 a 1.5a, neliölle 2 a 2a. Mutta hyperbolisessa geometriassa sivun pituus ja kulma liittyvät toisiinsa. Voimme valita monikulmiot, joilla on sama sivun pituus tai sama pinta-ala. Käytetään aiemmin mainittua kaavaa: W C = k cosh
+⁡ − 1 ( cos
+⁡ ( π / k) / sin
+⁡ ( θ / 2)) W C
+
+=kcosh −1 (cos(π/k)/sin(θ/2)). Tämä antaa Crofton-leveyden suoraan. Olkoon θ = π / 3 θ=π/3 kolmiolle ja θ=π/2 neliölle. Lasketaan arvot. Kolmiolle: k=3, θ = π / 3 θ=π/3.
+cos
+⁡ ( π / 3) = 0.5 cos(π/3)=0.5, sin
+⁡ ( π / 6) = 0.5 sin(π/6)=0.5.
+cos
+⁡ ( π / k) / sin
+⁡ ( θ / 2) = 0.5 / 0.5 = 1 cos(π/k)/sin(θ/2)=0.5/0.5=1.
+cosh
+⁡ − 1 ( 1) = 0 cosh −1 (1)=0. Tämä antaa W C = 3
+∗ 0 = 0 W C
+
+=3∗0=0, mikä on väärin. Kaava ei selvästikään toimi tällä tavalla. Ehkä θ on ulkokulma? Tai kaava on erilainen. Aiemmassa keskustelussa mainittiin: &quot;hyperbolisen säännöllisen k k-gonin, jonka sisäkulma on θ, ympärysmitta on P ( k, θ) = 2 k cosh
+⁡ − 1 ( cos
+⁡ ( π / k) / sin
+⁡ ( θ / 2))
+P(k,θ)=2kcosh −1 (cos(π/k)/sin(θ/2))&quot;. Ja Crofton-leveys on W C = k cosh
+⁡ − 1 ( cos
+⁡ ( π / k) / sin
+⁡ ( θ / 2)) W C
+
+=kcosh −1 (cos(π/k)/sin(θ/2)). Tämä kaava saattaa kuitenkin olla väärä, tai siinä on eri parametrit. Hyperbolisessa geometriassa säännöllisen monikulmion ympärysmitta riippuu sen koosta, ei pelkästään kulmista. Kaava saattaa olla ideaalimonikulmioille, joilla on tietyt kulmat. Ehkä θ onkin kulma, joka liittyy kokoon? Itse asiassa hyperbolisessa geometriassa säännöllisen monikulmion kulmat ja sivun pituus liittyvät toisiinsa: mitä suurempi monikulmio, sitä pienemmät kulmat. Kaava saattaa olla oikea, mutta tarvitsen tietyn kokoisen monikulmion. Voin valita esimerkiksi säännöllisen hyperbolisen kolmion, jonka kulmat ovat π / 4 π/4 tai jotain. Mutta minun on ehkä parasta käyttää yksinkertaisempia esimerkkejä, kuten hyperbolista suorakulmaista kolmiota ja neliötä, joiden sivut ovat hyperbolisia geodeettisia viivoja. Crofton-leveys on puolet ympärysmitasta. Voin valita konkreettiset sivun pituudet, esimerkiksi a=1. Hyperboliselle neliölle, jonka sivu on 1, ympärysmitta on 4, joten W C = 2 W C
+
+=2. Hyperboliselle tasasivuiselle kolmiolle, jonka sivu on 1, ympärysmitta on 3, joten W C = 1.5 W C
+
+=1.5. Nämä ovat yksinkertaisia. Mutta ovatko ne hyperbolisessa tasossa mahdollisia? Kyllä, hyperbolisessa tasossa on olemassa tasasivuisia kolmioita, joiden sivun pituus on 1, ja säännöllisiä neliöitä, joiden sivun pituus on 1. Joten W C W C
+
+  voidaan laskea suoraan. Osittain päällekkäin: jos asetamme ne niin, että ne leikkaavat, yhdisteen konveksin peitteen ympärysmitta on pienempi kuin 1.5 + 2 = 3.5. Se voi olla esimerkiksi 2.5. Sitten
+w w on subadditiivinen. Mutta add_dsum-ehto ei välttämättä riko pelkän subadditiivisuuden vuoksi; täytyy myös ottaa huomioon eksponentiaalinen funktio.
+R y ( T) = exp
+⁡ ( F ( T; y) / w ( y)) R y
+
+(T)=exp(F(T;y)/w(y)). Jos F on additiivinen tensoritulossa, niin F ( T 1
+⊕ T 2) = F ( T 1) + F ( T 2)
+F(T 1
+
+⊕T 2
+
+)=F(T 1
+
+)+F(T 2
+
+). Oletetaan yksinkertaisuuden vuoksi, että F ( T 1) = F ( T 2) = 1
+F(T 1
+
+)=F(T 2
+
+)=1. Silloin R y ( T 1) = exp
+⁡ ( 1 / w 1) R y
+
+(T 1
+
+)=exp(1/w 1
+
+), R y ( T 2) = exp
+⁡ ( 1 / w 2) R y
+
+(T 2
+
+)=exp(1/w 2
+
+). Ja R y ( T 1
+⊕ T 2) = exp
+⁡ ( ( 1 + 1) / ( w 1 + w 2)) = exp
+⁡ ( 2 / ( w 1 + w 2)) R y
+
+(T 1
+
+⊕T 2
+
+)=exp((1+1)/(w 1
+
++w 2
+
+))=exp(2/(w 1
+
++w 2
+
+)). Subadditiivisuus: exp
+⁡ ( 2 / ( w 1 + w 2)) ≤ exp
+⁡ ( 1 / w 1) + exp
+⁡ ( 1 / w 2) exp(2/(w 1
+
++w 2
+
+))≤exp(1/w 1
+
+)+exp(1/w 2
+
+). Valitaan w 1 = 1.5 w 1
+
+=1.5, w 2 = 2 w 2
+
+=2. Silloin vasen puoli on exp
+⁡ ( 2 / 3.5) ≈ exp
+⁡ ( 0.571) ≈ 1.77 exp(2/3.5)≈exp(0.571)≈1.77. Oikea puoli on exp
+⁡ ( 1 / 1.5) + exp
+⁡ ( 1 / 2) ≈ exp
+⁡ ( 0.667) + exp
+⁡ ( 0.5) ≈ 1.948 + 1.649 = 3.597 exp(1/1.5)+exp(1/2)≈exp(0.667)+exp(0.5)≈1.948+1.649=3.597. Tämä ei riko epäyhtälöä; vasen puoli on pienempi. Itse asiassa subadditiivisuus näyttää pätevän tässä tapauksessa. Ehkä rikkoutuminen tapahtuu, kun w w on hyvin pieni? Tai kun F ei ole additiivinen? Eto (2026) sanoo, että Crofton-tyyppinen funktionaali rikkoo summalain. Se tarkoittaa, että on olemassa jokin konfiguraatio, jossa epäyhtälö ei päde. Ehkä kyse on siitä, että F ei ole additiivinen tensoritulossa? Tai summalaki koskee eri asiaa: se saattaa liittyä tensorien suoraan summaan, ei konfiguraatioiden yhdistämiseen. Lean-formalisaatiossa add_dsum saattaa viitata tensorien suoraan summaan. Aiemmassa keskustelussa puhuttiin &quot;kahden identtisen neliön&quot; tapauksesta, jossa W sum = 2 W sum
+
+=2W ja φ ( T 1
+⊕ T 2) = φ ( T) φ(T 1
+
+⊕T 2
+
+)=φ(T), mikä on triviaalisti subadditiivinen. Mutta jos konfiguraatiot ovat erilaisia ja niiden leveydet eivät ole additiivisia, voi syntyä ongelmia. Tarvitsen konkreettisen esimerkin, jossa epäyhtälö ei päde. Voin yrittää etsiä lisää tietoa Eto (2026) -artikkelista tai Lean-formalisaatiosta. Avaan Eto-artikkelin PDF:n ja etsin kohtia, joissa käsitellään summalakia ja Crofton-funktionaalia.
+
+Selaa 1 sivua arxiv.org
+Etsi avainsana sum law
+Crofton subadditive
+Eto-artikkeli vahvistaa, että Crofton-tyyppinen funktionaali rikkoo summalain. Konkreettista esimerkkiä ei kuitenkaan anneta suoraan. Minun on rakennettava se itse. Tarvitsen hyperbolisen kolmion ja neliön, jotka ovat osittain päällekkäin, ja laskettava niiden Crofton-leveydet sekä yhdisteen leveys. Sitten voin testata add_dsum-ehtoa olettaen jonkinlaisen F-arvon. Voidaan olettaa, että F on yhtä suuri kuin Crofton-leveys? Ei, F on eri funktionaali. Aritmeettisessa tensorigeometriassa F on &quot;geometrinen funktionaali&quot;, joka liittyy tensorin &quot;hintaan&quot;. Crofton-leveys w(y) on konfiguraation leveys. Summalaki koskee funktionaalia R_y(T) = exp(F(T;y)/w(y)). Jotta voisin testata subadditiivisuutta, minun on tiedettävä F(T1), F(T2) ja F(T1⊕T2). Yksinkertaisin oletus on, että F on additiivinen tensoritulossa: F(T1⊕T2) = F(T1) + F(T2). Tämä on yksi aksioomista. Silloin R_y(T1⊕T2) = exp((F1+F2)/(w1+w2)). Subadditiivisuus: exp((F1+F2)/(w1+w2)) ≤ exp(F1/w1) + exp(F2/w2). Tämä epäyhtälö ei välttämättä päde, jos w1+w2 on paljon pienempi kuin w1 ja w2 erikseen, mutta w1+w2 on aina suurempi kuin max(w1,w2), joten eksponentti pienenee. Itse asiassa exp((F1+F2)/(w1+w2)) on yleensä pienempi kuin kumpikaan exp(F1/w1) tai exp(F2/w2), joten epäyhtälö näyttää pätevän helposti. Rikkoutuminen voi tapahtua, jos F1 ja F2 ovat erimerkkisiä? Tai jos F ei ole additiivinen? Tai jos w on subadditiivinen siten, että w1+w2 on paljon pienempi kuin w1+w2? Ei, w1+w2 on aina suurempi kuin w1 ja w2, joten se on additiivinen. Subadditiivisuus tarkoittaa w(T1⊕T2) ≤ w(T1)+w(T2). Tässä tapauksessa w1+w2 on yhdisteen leveys, joka on pienempi tai yhtä suuri kuin w1+w2. Jos se on pienempi, eksponentti on suurempi, joten R_y(T1⊕T2) voi olla suurempi. Mutta kuinka paljon suurempi? Tarvitaan tapaus, jossa exp((F1+F2)/w_sum) &gt; exp(F1/w1) + exp(F2/w2). Tämä vaatisi, että w_sum on hyvin pieni verrattuna w1 ja w2, mikä on mahdollista, jos konfiguraatiot ovat hyvin päällekkäisiä. Esimerkiksi jos kolmio ja neliö ovat lähes identtisiä, w_sum ≈ w1 ≈ w2, jolloin exp((F1+F2)/w) ≈ exp(F1/w) * exp(F2/w), mikä on suurempi kuin exp(F1/w) + exp(F2/w) tietyille arvoille. Esimerkiksi jos F1=1, F2=1, w=1, niin exp(2) ≈ 7.39, kun taas exp(1)+exp(1) ≈ 5.44. Tässä epäyhtälö ei päde. Joten jos kolmio ja neliö ovat lähes päällekkäisiä ja niillä on sama leveys, subadditiivisuus voi rikkoutua. Mutta hyperbolisessa geometriassa kolmiolla ja neliöllä on eri leveydet, joten tarvitsen konkreettiset arvot. Voidaan valita kolmio ja neliö, joilla on sama Crofton-leveys. Esimerkiksi kolmio, jonka sivu on 4/3, ja neliö, jonka sivu on 1, antavat molemmille W C = 2 W C
+
+=2. Sitten jos ne ovat lähes päällekkäisiä, yhdisteen leveys on noin 2. Silloin R y ( T 1
+⊕ T 2) = exp
+⁡ ( ( 1 + 1) / 2) = exp
+⁡ ( 1) ≈ 2.718 R y
+
+(T1⊕T2)=exp((1+1)/2)=exp(1)≈2.718, kun taas R y ( T 1) + R y ( T 2) = exp
+⁡ ( 1 / 2) + exp
+⁡ ( 1 / 2) ≈ 1.648 + 1.648 = 3.297 R y
+
+(T1)+R y
+
+(T2)=exp(1/2)+exp(1/2)≈1.648+1.648=3.297. Tässä epäyhtälö pätee (2.718 &lt; 3.297). Joten se ei riko. Tarvitaan suurempi F/w-suhde. Jos F1=2, F2=2, w=2, niin exp(4/2)=exp(2)≈7.39, ja exp(2/2)+exp(2/2)=exp(1)+exp(1)≈5.44, joten epäyhtälö ei päde. Joten jos F-arvot ovat riittävän suuria suhteessa w:hen, rikkoutuminen tapahtuu. Aritmeettisessa tensorigeometriassa F liittyy tensorin &quot;hintaan&quot;, joka voi olla suuri. Joten on täysin mahdollista, että on olemassa konfiguraatioita, joissa subadditiivisuus rikkoutuu. Tehtävänä on laskea eksplisiittisesti, missä geometrisissa olosuhteissa näin tapahtuu. Voin esittää yleisen analyysin ja antaa esimerkin. Tarvitsen kuitenkin hyperbolisen kolmion ja neliön Crofton-leveydet. Voidaan käyttää yksinkertaisia arvoja: olkoon kolmio tasasivuinen hyperbolinen kolmio, jonka sivu on a a, ja neliö säännöllinen hyperbolinen neliö, jonka sivu on b b. Crofton-leveydet ovat W C (
+△) = 1.5 a W C
+
+(△)=1.5a ja W C (
+□) = 2 b W C
+
+(□)=2b. Jos valitaan a=1, b = 1 b=1, saadaan W
+△ = 1.5 W
+△
+
+=1.5, W
+□ = 2 W
+□
+
+=2. Jos ne asetetaan osittain päällekkäin, yhdisteen leveys W sum W sum
+
+  on jossain 2:n ja 3.5:n välillä. Oletetaan
+W sum = 2.5 W sum
+
+=2.5. Sitten testataan subadditiivisuutta olettaen F = 1
+F=1 kummallekin.
+R 1 = exp
+⁡ ( 1 / 1.5) ≈ 1.948 R 1
+
+=exp(1/1.5)≈1.948, R 2 = exp
+⁡ ( 1 / 2) ≈ 1.649 R 2
+
+=exp(1/2)≈1.649, summa R 1 + R 2 ≈ 3.597 R 1
+
++R 2
+
+≈3.597.
+R sum = exp
+⁡ ( ( 1 + 1) / 2.5) = exp
+⁡ ( 0.8) ≈ 2.225 R sum
+
+=exp((1+1)/2.5)=exp(0.8)≈2.225. Tämä on pienempi kuin 3.597, joten epäyhtälö pätee. Jotta se rikkoutuisi, tarvitaan suurempi F tai pienempi W_sum. Jos F = 2
+F=2, niin R 1 = exp
+⁡ ( 2 / 1.5) ≈ 3.79 R 1
+
+=exp(2/1.5)≈3.79, R 2 = exp
+⁡ ( 2 / 2) = e ≈ 2.718 R 2
+
+=exp(2/2)=e≈2.718, summa ≈ 6.51.
+R sum = exp
+⁡ ( 4 / 2.5) = exp
+⁡ ( 1.6) ≈ 4.953 R sum
+
+=exp(4/2.5)=exp(1.6)≈4.953. Tämä on pienempi kuin 6.51, joten epäyhtälö pätee edelleen. Jos W sum W sum
+
+  on hyvin pieni, esimerkiksi 1.5, niin
+R sum = exp
+⁡ ( 4 / 1.5) = exp
+⁡ ( 2.667) ≈ 14.39 R sum
+
+=exp(4/1.5)=exp(2.667)≈14.39, mikä on suurempi kuin 6.51, joten epäyhtälö rikkoutuu. Joten rikkoutuminen tapahtuu, kun yhdisteen leveys on riittävän pieni verrattuna yksittäisiin leveisiin. Tämä tapahtuu, kun konveksit peitteet ovat lähes identtisiä. Hyperbolisessa geometriassa on mahdollista asettaa kolmio ja neliö niin, että ne ovat lähes päällekkäisiä, mutta niiden muodot eroavat. Esimerkiksi kolmio voi olla neliön sisällä, mutta se ei ole &quot;osittain päällekkäin&quot; - tarkoitin, että ne leikkaavat, mutta kumpikaan ei sisällä toista. Voimme asettaa ne niin, että ne jakavat suuren alueen. Silloin yhdisteen konveksin peitteen ympärysmitta on lähellä suuremman monikulmion ympärysmittaa. Jos neliö on suurempi, W sum W sum
+
+  on lähellä 2:ta. Silloin
+W sum W sum
+
+  ei ole paljon pienempi kuin 2. Jotta
+W sum W sum
+
+  olisi paljon pienempi kuin molemmat, tarvitaan, että molemmat ovat samankokoisia ja niiden yhdisteen peite on paljon pienempi. Se on vaikeaa, koska yhdisteen peite sisältää molemmat, joten sen ympärysmitta on vähintään suuremman monikulmion ympärysmitta. Itse asiassa konveksin peitteen ympärysmitta on monotoninen: jos
+A
+⊂ B
+A⊂B, niin W ( A) ≤ W ( B)
+W(A)≤W(B). Joten W ( T 1
+⊕ T 2) ≥ max
+⁡ ( W ( T 1), W ( T 2))
+W(T1⊕T2)≥max(W(T1),W(T2)). Näin ollen W sum W sum
+
+  on aina vähintään suuremman yksittäisen leveyden suuruinen. Se ei voi olla paljon pienempi kuin molemmat. Se on enintään suurempi kuin suurempi, ja pienimmillään se on suuremman suuruinen. Joten
+W sum W sum
+
+  on välillä
+max
+⁡ ( w 1, w 2) max(w1,w2) ja w1+w2. Rikkoutuminen voi tapahtua, jos W sum W sum
+
+  on lähellä
+max
+⁡ ( w 1, w 2) max(w1,w2) ja F 1 / w 1
+F1/w1 ja F 2 / w 2
+F2/w2 ovat suuria. Esimerkiksi jos w1=w2=w ja W sum ≈ w W sum
+
+≈w, niin R sum ≈ exp
+⁡ ( ( F 1 + F 2) / w) R sum
+
+≈exp((F1+F2)/w). Jos F 1 = F 2 = F
+F1=F2=F, niin R sum ≈ exp
+⁡ ( 2 F / w) R sum
+
+≈exp(2F/w), kun taas R 1 + R 2 = 2 exp
+⁡ ( F / w)
+R1+R2=2exp(F/w). Epäyhtälö exp
+⁡ ( 2 F / w) ≤ 2 exp
+⁡ ( F / w) exp(2F/w)≤2exp(F/w) on tosi vain, jos exp
+⁡ ( F / w) ≤ 2 exp(F/w)≤2, eli F / w ≤ ln
+⁡ 2 ≈ 0.693
+F/w≤ln2≈0.693. Jos F / w
+&gt; ln
+⁡ 2
+F/w&gt;ln2, epäyhtälö rikkoutuu. Joten kriittinen ehto on F / w
+&gt; ln
+⁡ 2
+F/w&gt;ln2. Tämä on konkreettinen tulos. Hyperbolisessa tapauksessa voimme valita kolmion ja neliön, joilla on sama leveys w w. Esimerkiksi kolmio, jonka sivu on 4 / 3 4/3, ja neliö, jonka sivu on 1 1, antavat molemmille w = 2 w=2. Sitten jos ne ovat lähes päällekkäisiä, W sum ≈ 2 W sum
+
+≈2. Silloin rikkoutuminen tapahtuu, jos F / 2
+&gt; ln
+⁡ 2
+F/2&gt;ln2, eli F
+&gt; 2 ln
+⁡ 2 ≈ 1.386
+F&gt;2ln2≈1.386. Aritmeettisessa tensorigeometriassa F voi olla suuri, joten tämä on täysin mahdollista. Voidaan myös laskea tarkemmin, kun W sum W sum
+
+  on hieman suurempi kuin 2, esimerkiksi 2.1. Silloin kriittinen F on
+F
+&gt; W sum ln
+⁡ 2 ≈ 2.1 × 0.693 ≈ 1.456
+F&gt;W sum
+
+ln2≈2.1×0.693≈1.456. Joten jo melko pienet F-arvot riittävät rikkomaan subadditiivisuuden. Tämä on eksplisiittinen geometrinen ehto: kun kaksi monikulmiota ovat lähes päällekkäisiä ja niiden yhdisteen leveys on lähellä yksittäistä leveyttä, subadditiivisuus rikkoutuu, jos F ylittää kynnyksen W sum ln
+⁡ 2 W sum
+
+ln2. Tämä vastaa Eto (2026) väitettä, että Crofton-tyyppinen funktionaali rikkoo summalain. Voin siis vastata käyttäjälle tällä analyysillä ja antaa konkreettisen esimerkin. Minun on kuitenkin varmistettava, että käyttämäni käsitteet ovat oikein. Crofton-leveys on puoli ympärysmittaa, kyllä. Hyperbolisessa tasossa on olemassa tasasivuisia kolmioita ja säännöllisiä neliöitä, joilla on tietyt sivun pituudet. Voidaan käyttää yksinkertaisia arvoja. Lisäksi voidaan viitata Lean-formalisaatioon, joka tukee näitä laskelmia. Vastauksessa voidaan mainita, että hypRegularSquare ja croftonWidth_triple ovat käytettävissä. Johtopäätös: subadditiivisuus rikkoutuu, kun monikulmiot ovat lähes päällekkäisiä ja F/w-suhde ylittää ln 2. Tämä on geometrinen olosuhde. Voin myös mainita, että tämä on yhdenmukainen Eto (2026) kanssa. Nyt laadin vastauksen.</div></details>
+<details class="sources"><summary>DeepSeek-lähteet (49 kpl, 24.9 kt)</summary><div class="sources-body tex2jax_ignore"><div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">la talli, és igual a dues vegades la longitud d’aquesta poligonal</div><div class="source-snippet">## 9 Geometria Integral Hiperbolica Demostra concretament que la fórmula de Crofton hiperbòlica té el mateix aspecte que l’euclidiana, és a dir integral estesa al conjunt de rectes hiperbòliques que tallen el convex (convex hiperbòlic). Aquí n és el nombre de talls i L la longitud hiperbòlica de la bora. _C_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/08/07</span></div><div class="source-title">On the Ambartzumian-Pleijel identity in hyperbolic geometry - On the Ambartzumian-Pleijel identity in hyperbolic geometry</div><div class="source-snippet"># On the Ambartzumian-Pleijel identity in hyperbolic geometry ###### Abstract We describe a hyperbolic version of the Ambartzumian-Pleijel identity. We use this identity to prove the hyperbolic Crofton formula and the hyperbolic isoperimetric inequality. This identity also provides a way to compute the chord length distribution for an ideal polygon in the hyperbolic plane. ###### Remark 1. Corollary 1 is called the Crofton’s formula. In [4],</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Semantic Scholar</span> <span class="source-date">2014/10/14</span></div><div class="source-title">[PDF] On the Ambartzumian-Pleijel identity in hyperbolic geometry | Semantic Scholar</div><div class="source-snippet"># On the Ambartzumian-Pleijel identity in hyperbolic geometry author={Xu Binbin}, journal={arXiv: Metric Geometry}, year={2014}, We describe a hyperbolic version of the Ambartzumian-Pleijel identity. We use this identity to prove the hyperbolic Crofton formula and the hyperbolic isoperimetric inequality. This identity also provides a way to compute the chord length distribution for an ideal polygon in the hyperbolic plane. - A. Cabo</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Science Explorer (SciX)</span> <a class="badge" href="https://arxiv.org/abs/1410.4052" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://arxiv.org/abs/1410.4052" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></div><div class="source-snippet">## On the Ambartzumian-Pleijel identity in hyperbolic geometry ### Abstract We describe a hyperbolic version of the Ambartzumian-Pleijel identity. We use this identity to prove the hyperbolic Crofton formula and the hyperbolic isoperimetric inequality. This identity also provides a way to compute the chord length distribution for an ideal polygon in the hyperbolic plane. ### Details Publication Date | October 2014 DOI arXiv | <a href="https://arxiv.org/abs/1410.4052" target="_blank" rel="noopener">arXiv:1410.4052</a></div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Scuola Normale Superiore</span></div><div class="source-title">Footnote 6: While of course ({\rm dS}_{2}={\rm AdS}_{2}) up to exchanging time and space, the higher-dimensional equivalent of...</div><div class="source-snippet">Indeed, becomes The identity (2.32) is the sought inversion of the Crofton formula, allowing to compute the corresponding Crofton 2-form starting from an asymptotically hyperbolic metric. The segment of line of half-aperture (\theta) stretching between two points on the cutoff surface is twice the leg of a hyperbolic right triangle with a vertex in the origin, an opposite angle of (\theta), and a hypotenuse of (\Lambda). Thus, by hyperbolic trigonometry its length is</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Newcastle University</span></div><div class="source-title">Distances in Hyperbolic Spaces and Negative Definite Kernels</div><div class="source-snippet"># 1 Crofton Formula [M. W. Crofton, *Trans. Royal Soc. London*, **158** (1868).] (\mathcal{L}) has an essentially unique (G)-invariant measure (\mu): ### Corollary. 2 Hyperbolic Spaces: ( H_{\mathbb{F}}^n, \mathbb{F} = \mathbb{R}, C, \mathbb{H} ). Distance in ( H_{\mathbb{F}}^n ): # Proposition.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">palomar-registry.org</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://palomar-registry.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://palomar-registry.org" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4 prove full SL(2, R) Mobius invariance of finite-set croftonWidth, derive exact finite regular k-gon perimeter widths (4 &lt;= k, 0 &lt; r &lt; 1),... and prove the sharp ideal hyperbolic k-gon geometric threshold iff at idealCWThreshold k :</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">Tota (\lambda)-geodèsica ((0 &lt; \lambda \leq 1))(l^\lambda) determina dues regions en el pla, una és convexa i l’altra no</div><div class="source-snippet">**Formula de Cauchy-Crofton** La formula de Cauchy-Crofton mesura, amb multiplicitat, les rectes que tallen una corba (\gamma) de longitud L. És a dir, si n és el nombre de punts de tall de la recta G amb (\gamma) [\int_{G\cap\gamma\neq\emptyset}ndG=2L.] (4) [\int_{G}\sigma dG=\pi F.] (5)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">大连理工大学教师主页</span> <span class="source-date">2022/10/08</span></div><div class="source-title">大连理工大学主页平台管理系统 Hou, Zhong Hua 双曲空间中的 Crofton 公式 Home</div><div class="source-snippet">双曲空间中的 Crofton 公式 Journal:大连理工大学学报 It can be used to compute the approximated value of the length of a complicated plane curve segment. The Crofton formula for arbitrary curve segment in the n dimensional real hyperbolic space is concerned. At first, the n dimensional real hyperbolic space H+n(-1) is considered as the set of all h-unit time-like vectors in the n+1 dimensional Minkowski space R1n+1. Then,...Finally,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">TIB – Leibniz</span></div><div class="source-title">A far- reaching extension of the Steiner formula to sets of positive reach in hyperbolic space was established by Kohlmann [4], ...</div><div class="source-snippet">CLASSICAL KINEMATIC FORMULAS IN HYPERBOLIC SPACE The general Cauchy- Crofton formula states that for (r\leq k\leq d) Combining Gauss- Bonnet and Crofton formulas yields the hyperbolic Cauchy- Crofton relations In particular, ## REFERENCES [2] A. Bernig, D. Faifman, G. Solanes, Crofton formulas in pseudo- Riemannian space forms, Compos. Math.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">HAL Thèses</span></div><div class="source-title">[\arcsin\Big{(}\cosh(x+\frac{a}{2})\,\cosh\,y\Big{)}+\arcsin\Big{(}\cosh\,y\,\cosh (x-\frac{a}{2})\Big{)}=d</div><div class="source-snippet">In a talk in Cagliari, Let (P) be a compact polyhedron or submanifold of dimension (l\leq n) in (\mathbb{M}^{n}), where (\mathbb{M}^{n}=\mathbb{S}^{n}\,{\rm or}\,\mathbb{H}^{n}), (n\geq 2). Let (Gr_{k}(\mathbb{M}^{n})) be the space of (k)-dimensional totally geodesic connected maximal subspaces (E) in (\mathbb{M}^{n}).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Repositorio de Tesis DGBSDI</span></div><div class="source-title">It is convenient first to analyze the case at constant time since the geometry in the bulk is represented by the hyperbolic plan...</div><div class="source-snippet">The metric of the hyperbolic plane is given by (\omega (\alpha ,\phi)) is a 2- form defined in kinematic space called the Crofton form, and (n_{\gamma}(\alpha ,\phi)) is the number of intersections that each geodesic has with the curve (\gamma) . [\omega (\alpha ,\phi) = -\frac{1}{\sin^{2}\alpha} d\alpha \wedge d\phi . \quad (2.84)]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ETH Zürich</span></div><div class="source-title">Proposition 40.1 For every hyperbolic triangle (T) , there exists a 120- tripod (Y) such that</div><div class="source-snippet">Proposition 40.1 For every hyperbolic triangle (T) , there exists a 120- tripod (Y) such that [\max_{z\in T}\mathrm{dist}_H(z,Y)\leq d_{thin}] [b\coloneqq d_{H}(X,A^{\prime}) = d_{\mathrm{thin}},\quad c\coloneqq d_{H}(O,A^{\prime}) = \frac{\log(3)}{2}.] This reads</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Eberly College of Science</span></div><div class="source-title">There is a Crofton formula on the sphere which is the exact analog of that in the plane</div><div class="source-snippet">There is a Crofton formula on the sphere which is the exact analog of that in the plane....Then we have (l(\gamma)=\frac{1}{4}\int_{x\in S}n_{\gamma}(x)dx), where (dx) is the usual measure on the sphere (which is (\sin(\phi)d\phi d\theta)). In one case we will end up at a point (\frac{\pi}{2}-\rho) away from the center of (\Gamma),</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">www-library.desy.de</span> <a class="badge" href="https://www-library.desy.de" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://www-library.desy.de" target="_blank" rel="noopener">of vertices and (\alpha) the corresponding angles (e</a></div><div class="source-snippet">of vertices and (\alpha) the corresponding angles (e.g. [22]), we get for the area of the hyperbolic square generated by the matrices (2.7) [\alpha = Y_0 + \tan^{-1} \left( \tan Y_0 - \frac{1 + e^{-L_0}}{\sin 2Y_0} \right)] Also the width and length along the (X)- and (Y)-axis of this square are almost equal.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">Proof</div><div class="source-snippet">This implies ([x_{A},x]\subseteq W). [d_{h}(x_{A},x)\geq d_{h}(x,p)-d_{h}(x_{A},p)] the hyperbolic length of this interval is at least (d_{h}(x,p)-d_{h}(x_{A},p)). Therefore one has by the Crofton-type formula in Lemma 2.4.1 The latter is considered in Section 5.3.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <a class="badge" href="https://arxiv.org/abs/2602.20935v2" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://arxiv.org/abs/2602.20935v2" target="_blank" rel="noopener">arXiv:2602.20935v2 [math</a></div><div class="source-snippet">independent of $\lambda$. Keywords. For (\lambda = 0), this quantity can be determined using the classical Crofton formula in hyperbolic space. In fact, if (x_{h}) is a point with hyperbolic distance (h) from (o) we have \tag {1.4} However, the Crofton argument breaks down for (\lambda &gt; 0), since a (\lambda)-geodesic hyperplane may intersect a geodesic segment either once or twice. University of Waterloo [\cosh (r) = \frac{\cos\beta + \cos\gamma\cos\alpha}{\sin\gamma\sin\alpha} = \frac{\frac{\sqrt{3}}{2} + 0\cdot\frac{\sqrt{2}}{2... (b) Find the hyperbolic perimeter and area of the square in (\mathbb{H}^2) with edges along the lines (K) , (L) ,... (F_M(0) = \left(-\frac{1}{2},0\right)) and (F_N(0) = \left(0, - \frac{1}{2}\right)) . By symmetry, Thus the perimeter (L) and the area (A) of the square are</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2013/02/22</span></div><div class="source-title">Crofton formulae and geodesic distance in hyperbolic spaces Thanks: This research was supported by the Australian Research Council.Thanks: Typeset by AmS-LaTeX - ∎</div><div class="source-snippet">Unlike the case in [S1, Section 3], [GS, Section 4.4], the above proof of the Crofton formula in hyperbolic space is not constructive. However it gives a geometric explanation of why the result is true.n=2n=2 Let SS denote the associated Coxeter complex....This is precisely the Crofton formula for distance, relative to counting measure on the space of walls.c′c^{\prime} Thencc. Instytut Matematyczny oraz limx→∞ _αn = 0. Analogiczne własności dotyczą wyrażenia αm Długość boku w hiperbolicznej szachownicy archimedesowskiej Długość boku w hiperbolicznej szachownicy archimedesowskiej oznaczony przez y. **Twierdzenie 3.3.1.** Długość boku wielokątów foremnych tworzących hiperboliczną szachownicę archimedesowską ( (n,m,s) ) wyraża wzór: ^2</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0</div><div class="source-snippet">Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen’s spectral structure. Property | Source | Role mean-width law | theorem for preflats (Theorem I) | fixes the value of a shared label, and the scale in the bounds for sums</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">paperswithlean.com</span> <span class="source-date">2026/12/22</span> <a class="badge" href="https://paperswithlean.com" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://paperswithlean.com" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></div><div class="source-snippet">Arithmetic Tensor Geometry through the Proofs of Alpoge and OpenAI Tokuhiro Eto Department of Mathematics, Tokyo Institute of Technology, 2-12-1 Kagurazawa, Meguro-ku, Tokyo 152-8551, Japan eto@math.titech.ac.jp math.NT Dec 23, 2026 · v1 Results A Crofton-type functional satisfies all axioms except the sum law and violates the arithmetic estimate.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">alphaXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</div><div class="source-snippet"># The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen&#x27;s spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ETH Zürich</span></div><div class="source-title">We start with the first statement which we prove for (c=pq) a product of two distinct primes</div><div class="source-snippet">We start with the first statement which we prove for (c=pq) a product of two distinct primes. The main idea is to use the twisted multiplicativity relation [\operatorname{Kl}_{2}(1;pq)=\operatorname{Kl}_{2}(\overline{p}^{2};q) \operatorname{Kl}_{2}(\overline{q}^{2};p)] [|\operatorname{Kl}_{2}(1;pq)|\geqslant\kappa^{2}.] q$ primes},\ |</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/15</span> <a class="badge" href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">smithian-rr/atg</a></div><div class="source-snippet"># `atg`: Mechanized Crofton Tensor Geometry &amp; Modulo-2 Rigidity in Lean 4 `#print axioms`-audited Lean 4 / Mathlib formalization across 8 verified modules (`[propext, Classical.choice, Quot.sound]`) covering flat ($\mathbb{R}^2$) and hyperbolic ($\mathbb{H}^2$) Crofton tensor geometry, ## Unconditional vs. Conditional Verification Split ## Module Map &amp; Verification Status</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</div><div class="source-snippet">Authors:Tokuhiro Eto the sum law is equivalent to Strassen&#x27;s spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open....In OpenAI&#x27;s proofs of this hypothesis,...Results on the axioms, the preorders and the square are formalized in Lean, partly relative to Alpöge&#x27;s development; the comparison across the proofs is an analysis of the sources.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://github.com/smithian/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian/atg" target="_blank" rel="noopener">smithian/atg</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4 Single-copy Crofton `softRank` bounds quantify conditionally over compatible Strassen spectral potentials (`CroftonSpectralSystem`). To ensure our core bounds do not depend on unformalized spectral witnesses, we prove **unconditional algebraic counterparts** directly from valuation theory and integer linear algebra:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Lean community</span></div><div class="source-title">Documentation</div><div class="source-snippet">## Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Summable # Summability of E2 # We collect here lemmas about the summability of the Eisenstein seriesE2 that will be used to prove how it transforms under the slash action. ## Main Results # ## Proof Strategy # theorem EisensteinSeries.tendsto_double_sum_S_act (z : UpperHalfPlane) :</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">HAL Thèses</span></div><div class="source-title">By Theorem 3.2.14, (\rho_{(t\lambda ,t\mu)}) converges to the Kerckhoff point (k_{\lambda ,\mu})</div><div class="source-snippet">#### 3.4.2.2 Width of convex core in hyperbolic space. Then the width of (\mathrm{CH}(\Lambda)) is defined in [BDMS21] as: \partial_{+}\mathrm{CH}(\Lambda)).] For a (\mathbb{H}^{3}) - quasi- Fuchsian representation (\rho) , we define the width of (\mathcal{C}_{\mathbb{H}^{3}}(\rho)) as the width of the convex core of the limit set of (\rho) .</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Wikipedia</span> <span class="source-date">2006/04/06</span></div><div class="source-title">Crofton formula - Wikipedia</div><div class="source-snippet"># Crofton formula the Crofton formula,... (also Cauchy-Crofton formula) is a classic result of integral geometry relating the length of a curve to the expected number of times a &quot;random&quot; line intersects it. ## Statement - length(γ)=14∬nγ(φ,p)dφdp. The same formula (with the same multiplicative constants) apply for hyperbolic spaces and spherical spaces, when the kinematic measure is suitably scaled. The proof is essentially the same.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">HOROSPHERES AND CONVEX BODIES IN THE (n) -DIMENSIONAL HYPERBOLIC SPACE</div><div class="source-snippet">E. GALLEGO, ABSTRACT. One of the first results in integral geometry is the Cauchy- Crofton formula. It says that the length of a piecewise differentiable plane curve (C) can be computed measuring, with its multiplicity, the set of lines intersecting (C) : When applied to the boundary of a convex domain (\Omega) , the Cauchy- Crofton formula tells us that the measure of lines intersecting (\Omega) equals the length of the boundary. Theorem.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stony Brook Department of Mathematics</span></div><div class="source-title">Crofton&#x27;s formula says there is a constant (c_{n}&gt;0) so that</div><div class="source-snippet">Crofton&#x27;s formula says there is a constant (c_{n}&gt;0) so that See [30]. The leftmost quantity in (3.3) is called the mean width of (\Gamma); it is the average over (S^{n-1}) of the length of the projection of (\Gamma) onto the line every direction. For (n=2), this is a multiple of the perimeter of the convex hull (K) of (\Gamma),...More generally,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">holds</div><div class="source-snippet">holds. ### 5.3.2 Large Crofton cells Since the deviation Lemma 5.3.4. Let (C_{0}) be the Crofton cell of a hyperplane tessellation (X_{t}) induced by an isometry invariant hyperbolic Poisson hyperplane process (\eta_{t}) with intensity (t &gt; 0). Further, let (a, \varepsilon, r &gt; 0) and (\aleph \in (0, 1)).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">ALEXANDROV–FENCHEL INEQUALITIES FOR CONVEX BODIES IN HYPERBOLIC SPACE - $$</div><div class="source-snippet">$$ $$ By uniqueness of the invariant measure up to scale, the Crofton definition gives $$W_j(K) = c_j W&#x27;_{j-a}(K)$$ for every compact convex set $K \subset P$, with $c_j$ independent of $K$. The Cauchy-Crofton formula [44, Theorem 2.2.2], in the normalization of our quermassintegrals, gives Thus $\square$ $$ $$ $$ $$ $$ REFERENCES</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">The first equality is due to the result above that there is almost surely at most one cell containing (C)</div><div class="source-snippet">**Corollary 4.4.3**.: Proof.: The proof follows easily by Theorem 4.4.2 and the Crofton-type formula (2.4) which shows that [\mu_{d-1}\bigl{(}\mathbb{H}_{d-1}(\overline{x},\overline{y})\bigr{)}=\frac{ \omega_{d+1}\,\omega_{1}}{\omega_{d}\,\omega_{2}}\,d_{h}(x,y).]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Wikipedia</span> <span class="source-date">2006/04/06</span></div><div class="source-title">Crofton formula - Wikipedia</div><div class="source-snippet"># Crofton formula the Crofton formula,... (also Cauchy-Crofton formula) is a classic result of integral geometry relating the length of a curve to the expected number of times a &quot;random&quot; line intersects it. ## Statement edit ## Other forms edit The same formula (with the same multiplicative constants) apply for hyperbolic spaces and spherical spaces, when the kinematic measure is suitably scaled. The proof is essentially the same. ## Applications edit convex, }{|</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4 Single-copy Crofton `softRank` bounds quantify conditionally over compatible Strassen spectral potentials (`CroftonSpectralSystem`). To ensure our core bounds do not depend on unformalized spectral witnesses, we prove **unconditional algebraic counterparts** directly from valuation theory and integer linear algebra:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span> <a class="badge" href="https://arxiv.org/abs/2612.08594v1" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://arxiv.org/abs/2612.08594v1" target="_blank" rel="noopener">arXiv:2612.08594v1 [cs - \tag{120}$$</a></div><div class="source-snippet">and the spherical Crofton formula [22] states that the expected number of intersections of a curve on the unit sphere with a uniformly random great hypersphere equals the length of the curve divided by $\pi$. The curve is piecewise analytic,...The Crofton formula gives the first equality below. We count crossings through the Crofton formula because, given $\mathcal{F}$, $s \mapsto g(\gamma(s))$ is only piecewise smooth. By Lemma D.2(b),</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\int_{\mathbb{H}_{d-1}(B_{r})}\mathds{1}\{H\cap K=\varnothing\}\ \tilde{\mu}_{d -1}(dH)=1-\frac{W_{d-1}(K)}{W_{d-1}(B_{r})}</div><div class="source-snippet">**Theorem 5.3.5**.: _Let (C_{0}) be the Crofton cell of the hyperbolic Poisson hyperplane tessellation (X_{t}) induced by the isometry invariant Poisson hyperplane process (\eta_{t}) with intensity (t\geq\kappa\hat{c}_{d}), where (\kappa&gt;1) (is fixed). Let (\vartheta) be a deviation functional for hyperbolic balls....Then there is a constant (c_{5}&gt;0) such that_ Tankonyvtar.hu [\det\begin{pmatrix}1&amp;0\ -x(t)\sin\theta+y(t)\cos\theta&amp;x^{\prime}(t)\cos\theta+y^{\prime}(t)\sin\theta \end{pmatrix}=x^{\prim... One can generalize the planar Crofton&#x27;s formula for curves in (\mathbb{R}^{n}). In the higher dimensional version, we have to count the number of intersection points of the curve with hyperplanes. ### Crofton Formula in (\mathbb{R}^{n}) **Theorem 2.3.3**.: _Let (\gamma\colon[a,b]\to\mathbb{R}^{n}) be a (\mathcal{C}^{1}) curve,...Then the length of (\gamma) is_ Proof.:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Софийски университет &quot;Св. Климент Охридски&quot;</span></div><div class="source-title">[t_n = \sum_a a^t e_a</div><div class="source-snippet">INTEGRAL FORMULAE OF CROFTON TYPE FOR CURVE AND SETS OF LINES INTERSECTING THE CURVE (36) have been found in the ( n )-dimensional Euclidean space ( E_n ) for a curve ( c ) and the sets ( K_{n-1}^1, K_{n-1}^{n-1} ) and ( K_{n-1}^n ) of lines intersecting it, which lie in certain hyperplanes. European Mathematical Information Service Crofton formulae and geodesic distance in hyperbolic spaces # Crofton formulae and geodesic distance in hyperbolic spaces Abstract. in the real hyperbolic plane,...The formula has the form (\int n(\gamma) d\mu (\gamma) = 2L) , where (n(\gamma)) is the number of times the geodesic (\gamma) meets (C) and the integral is over the space of all geodesics. (M.W. Crofton proved the corresponding formula for the euclidean plane in 1868.)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2015/05/19</span></div><div class="source-title">Integral Geometry and Holography - (43):δθiL,δθiR\delta\theta_{i}^{L},\delta\theta_{i}^{R}</div><div class="source-snippet">This data consists of the Crofton form (16)—an exact 2-form which defines a measure on the space of geodesics—and a partial ordering, which reflects the containment relation among intervals subtended by the bulk geodesics (Sec. 2.4). These structures endow the kinematic space with a preferred Lorentzian metric (29); Geometric considerations—requiring that bulk lengths map to volumes in kinematic space—fix the Crofton density (16)....For example,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Integral Geometry and Holography - Integral Geometry and Holography</div><div class="source-snippet">γ\gamma ### 1.2 A preview of integral geometry on the hyperbolic plane Eq. | (1.9) | (1.11) In these coordinates, the Crofton form becomes: ω(u,v)=12sin2(v−u2)𝑑u∧𝑑v.\omega(u,v)=\frac{1}{2\sin^{2}\left(\frac{v-u}{2}\right)}\,du\wedge dv\,. | (1.12)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Moonlight | AI Colleague for Research Papers</span> <span class="source-date">2026/10/09</span></div><div class="source-title">[Literature Review] Generalised entanglement wedges in three dimensions</div><div class="source-snippet">monotonicity, and strong subadditivity (SSA) in generic spacetimes, ### Core Methodology The study models on a static slice (the hyperbolic disk AdS3AdS_3) and characterizes every GW as a union of geodesically convex regions. The analysis employs the Crofton formula from integral geometry, which relates the perimeter of a convex region to the measure KK of the set of complete geodesics ν\nu that intersect it:ΓK\Gamma_K ### Results</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">Generalized entanglement wedges in three dimensions</div><div class="source-snippet"># Generalized entanglement wedges in three dimensions The strong subadditivity of GWs is therefore a direct consequence of strong subadditivity on the boundary. Our results further suggest that GWs correspond to subsystems of the CFT that are more general than boundary subregions. This measure can be written in terms of the von Neumann entropies of boundary intervals [18]. Its density is the conditional mutual information of adjacent intervals, and its positivity follows from strong subadditivity in the CFT.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">wispaper.ai</span> <span class="source-date">2026/11/08</span> <a class="badge" href="https://wispaper.ai" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://wispaper.ai" target="_blank" rel="noopener">Why Generalized Entanglement Wedges Obey Strong Subadditivity in AdS3</a></div><div class="source-snippet">its generalized entanglement wedge, In AdS3 every bulk geodesic is the Ryu–Takayanagi surface of a boundary interval, so the measure of geodesics meeting a region can be expressed through the von Neumann entropies of CFT intervals. It is a consequence of the positivity of the Crofton measure, which in turn is a consequence of strong subadditivity of boundary intervals. The surplus in the inequality is literally an integral of conditional mutual information over a band of geodesics.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">SpringerLink</span> <span class="source-date">2020/12/09</span></div><div class="source-title">Holographic integral geometry with time dependence - Journal of High Energy Physics</div><div class="source-snippet"># Holographic integral geometry with time dependence ## Abstract We write down Crofton formulas — expressions that compute lengths of space- like curves in asymptotically AdS3 geometries as integrals over kinematic space — which apply when the curve and/or the background spacetime is time-dependent. Relative to their static predecessor, the time-dependent Crofton formulas display several new features, whose origin is the local null rotation symmetry of the bulk geometry. ## References Rev. A.C....Quant. Grav.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">OUCI</span></div><div class="source-title">Holographic integral geometry with time dependence</div><div class="source-snippet">A&lt;jats:sc&gt;bstract&lt;/jats:sc&gt; We write down Crofton formulas — expressions that compute lengths of space- like curves in asymptotically AdS&lt;jats:sub&gt;3&lt;/jats:sub&gt; geometries as integrals over kinematic space — which apply when the curve and/or the background spacetime is time-dependent. Relative to their static predecessor, the time-dependent Crofton formulas display several new features, whose origin is the local null rotation symmetry of the bulk geometry.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">SciRate</span> <span class="source-date">2026/12/23</span></div><div class="source-title">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</div><div class="source-snippet"># The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen&#x27;s spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stony Brook Department of Mathematics</span></div><div class="source-title">Proof of (3.1)</div><div class="source-snippet">Crofton&#x27;s formula says there is a constant (c_{n} &gt; 0) so that where (n(H,\Gamma)) is number of points in (H\cap \Gamma) . The leftmost quantity in (3.3) is called the mean width of (\Gamma) ; it is the average over (S^{n - 1}) of the length of the projection of (\Gamma) onto the line every direction. For (n = 2) ,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ISTA Research Explorer</span></div><div class="source-title">To get a formula for the mean width, we use a well known relation between (\mathbb{E}^3) and its dual ellipsoid, denoted (\ma...</div><div class="source-snippet">whose half- lengths are (\frac{1}{p},\frac{1}{q},\frac{1}{r}) , namely (\mathrm{W}(\mathbb{E}^3) = \frac{pqr}{2\pi}\cdot \mathrm{A}(\mathbb{D}^3)) . We refer to Kabluchko and Zaporozhets [11, Prop. 4.8] for a formulation of this relation and to [17] for an application in (\mathbb{R}^3) .</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arxiv.org</span> <a class="badge" href="https://arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://arxiv.org" target="_blank" rel="noopener">arxiv.org</a></div><div class="source-snippet">===== Page 1 [text layer] ===== THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and</div></div></div></details></main>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>

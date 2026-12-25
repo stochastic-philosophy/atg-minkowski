@@ -38,6 +38,18 @@ Lähde: `decision_tree.json`. Tila: `[VALITTU]`, `[TUTKIMATTA]`, `[UMPIKUJA]`, `
   ├── [TUTKIMATTA] Polku B: Ehdolliset Strassen-rajat CroftonSpectralSystem-oletuksen alla (Rinnakkainen linja; rakentuu Polun A tulosten päälle)
   └── [TUTKIMATTA] Yleinen teoria: Yleinen karakterisaatio kaikille add_dsum-konfiguraatioille (Eto 2026) (Aidosti avoin ongelma; dokumentoitu muttei pysäytä etenemistä)
 
-## 018 (018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md) — Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → seuraavat testit
-  ├── [TUTKIMATTA] Epäsymm. testi: Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi eri s-parametrin neliötä) (Ehdotettu seuraava konkreettinen askel kohdassa 018)
-  └── [TUTKIMATTA] Alkulukurikkomus: Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa (Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla)
+## 018 (018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md) — Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetrinen testi
+  ├── [VALITTU → 019] Epäsymm. testi: Epäsymmetrinen add_dsum-testi (kolmio + neliö, erillään vs. päällekkäin) (Toteutettu kohdissa 019–020: paljasti Crofton-leveyden subadditiivisuuden roolin)
+  └── [TUTKIMATTA] Alkulukurikkomus: Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisessa tasossa (Testaa preflat- ja flat-luokkien aritmeettista rajaa)
+
+## 020 (020_phase_2_add_dsum_geometric_classification.md) — Geometrinen luokittelu → Lean-kartoitus ja säännölliset k-gonit
+  ├── [VALITTU → 021] Lean & k-gonit: Lean-työkalujen kartoitus (hypRegularSquare) ja säännölliset k-gonit (k=3–6) (Eteni kohdissa 021–023; kaava W_C(k,θ) ja k-riippuvuus päällekkäisyydessä)
+  └── [TUTKIMATTA] Ehdollinen raja: Tarkka geometrinen välttämätön ehto Luokan 2 (leikkaavat peitteet) sisällä (Kartoitus antoi riittävän mekanismin muttei yleistä rajapintaa)
+
+## 023 (023_phase_2_regular_kgon_crofton_width_mapping.md) — Säännöllisten k-gonien Crofton-leveys → eksplisiittinen päällekkäisyystesti
+  ├── [VALITTU → 024] Kolmio+neliö: Osittain päällekkäisen kolmion ja neliön eksplisiittinen rikkoutumislaskelma (Toteutettu kohdassa 024: kynnys F > 2 ln 2 rajalla ε → 0)
+  └── [TUTKIMATTA] k-gonin kynnys: Lean 4:n idealCWThreshold (k^k - k + 1) ja äärellisten k-gonien numeerinen kartoitus (smithian/atg -repositorion k-gonien eksaktien rajojen suora vertailu)
+
+## 024 (024_phase_2_overlapping_triangle_square_add_dsum_violation.md) — Päällekkäisyysrikkomus (F > 2 ln 2) → verifiointi ja siirtymä kohti Vaihetta 3
+  ├── [TUTKIMATTA] ⊕ vs ⊗ tarkistus: Suoran summan (⊕) ja tensoritulon (⊗) additiivisuuden sekä tarkan ε-kynnyksen verifiointi (Colab/Lean) (Kohdassa 024 oletettiin F(T₁⊕T₂)=F₁+F₂ (tensoritulon sääntö); tarkistettava aidolle suoralle summalle ja eksaktille rajalle 2(2+ε)/(2-ε)·ln 2)
+  └── [TUTKIMATTA] Vaihe 3 (F_time): Paluu Minkowskin kaksikomponenttiseen funktionaaliin (F_space, F_time) ja Lorentz-kovarianssiin (Yhdistää hyperbolisen Crofton-sektorin tulokset Minkowskin kausaaliseen rakenteeseen)

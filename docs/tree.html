@@ -18,7 +18,7 @@
     <div><a href="./index.html">Etusivu</a> &middot; <a href="./tree.html">Päätöspuu</a> &middot; <a href="./sources.html">Lähteet</a> &middot; <a href="./llms.txt">llms.txt</a></div>
   </nav>
   <main>
-<h1>Tutkimuksen päätöspuu (001–018)</h1>
+<h1>Tutkimuksen päätöspuu (001–024)</h1>
 <p>Klikkaa mitä tahansa solmua avataksesi kyseisen vaiheen kontekstin.
    Koneluettava muoto: <a href="memory/DECISION_TREE.md"><code>DECISION_TREE.md</code></a> &middot;
    <a href="memory/decision_tree.json"><code>decision_tree.json</code></a></p>
@@ -104,16 +104,40 @@ flowchart TD
   N_016 --&gt; B_016_1
   B_016_2[&quot;Yleinen teoria: Yleinen karakterisaatio kaikille add_dsum-konfiguraatio...&quot;]:::unexplored
   N_016 --&gt; B_016_2
-  N_018[&quot;018: Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → seuraavat testit&quot;]:::decision
+  N_018[&quot;018: Hyperbolinen neliö (s=600) läpäisee symmetrisen testin → epäsymmetrinen testi&quot;]:::decision
   click N_018 &quot;entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html&quot; &quot;Avaa 018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md&quot;
-  B_018_0[&quot;Epäsymm. testi: Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi...&quot;]:::unexplored
+  B_018_0[&quot;Epäsymm. testi: Epäsymmetrinen add_dsum-testi (kolmio + neliö, erillään... → 019&quot;]:::chosen
   N_018 --&gt; B_018_0
+  B_018_0 ==&gt; N_020
+  click B_018_0 &quot;entries/019_phase_2_asymmetric_add_dsum_crofton_subadditivity.html&quot; &quot;Avaa 019_phase_2_asymmetric_add_dsum_crofton_subadditivity&quot;
   B_018_1[&quot;Alkulukurikkomus: Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsi...&quot;]:::unexplored
   N_018 --&gt; B_018_1
+  N_020[&quot;020: Geometrinen luokittelu → Lean-kartoitus ja säännölliset k-gonit&quot;]:::decision
+  click N_020 &quot;entries/020_phase_2_add_dsum_geometric_classification.html&quot; &quot;Avaa 020_phase_2_add_dsum_geometric_classification.md&quot;
+  B_020_0[&quot;Lean &amp; k-gonit: Lean-työkalujen kartoitus (hypRegularSquare) ja säännöl... → 021&quot;]:::chosen
+  N_020 --&gt; B_020_0
+  B_020_0 ==&gt; N_023
+  click B_020_0 &quot;entries/021_phase_2_lean_numerical_mapping_add_dsum.html&quot; &quot;Avaa 021_phase_2_lean_numerical_mapping_add_dsum&quot;
+  B_020_1[&quot;Ehdollinen raja: Tarkka geometrinen välttämätön ehto Luokan 2 (leikkaava...&quot;]:::unexplored
+  N_020 --&gt; B_020_1
+  N_023[&quot;023: Säännöllisten k-gonien Crofton-leveys → eksplisiittinen päällekkäisyystesti&quot;]:::decision
+  click N_023 &quot;entries/023_phase_2_regular_kgon_crofton_width_mapping.html&quot; &quot;Avaa 023_phase_2_regular_kgon_crofton_width_mapping.md&quot;
+  B_023_0[&quot;Kolmio+neliö: Osittain päällekkäisen kolmion ja neliön eksplisiittine... → 024&quot;]:::chosen
+  N_023 --&gt; B_023_0
+  B_023_0 ==&gt; N_024
+  click B_023_0 &quot;entries/024_phase_2_overlapping_triangle_square_add_dsum_violation.html&quot; &quot;Avaa 024_phase_2_overlapping_triangle_square_add_dsum_violation&quot;
+  B_023_1[&quot;k-gonin kynnys: Lean 4:n idealCWThreshold (k^k - k + 1) ja äärellisten ...&quot;]:::unexplored
+  N_023 --&gt; B_023_1
+  N_024[&quot;024: Päällekkäisyysrikkomus (F &gt; 2 ln 2) → verifiointi ja siirtymä kohti Vaihetta 3&quot;]:::decision
+  click N_024 &quot;entries/024_phase_2_overlapping_triangle_square_add_dsum_violation.html&quot; &quot;Avaa 024_phase_2_overlapping_triangle_square_add_dsum_violation.md&quot;
+  B_024_0[&quot;⊕ vs ⊗ tarkistus: Suoran summan (⊕) ja tensoritulon (⊗) additiivisuuden s...&quot;]:::unexplored
+  N_024 --&gt; B_024_0
+  B_024_1[&quot;Vaihe 3 (F_time): Paluu Minkowskin kaksikomponenttiseen funktionaaliin (F...&quot;]:::unexplored
+  N_024 --&gt; B_024_1
   </pre>
 </div>
 
-<h2>Avoimet paluupisteet (12 tutkimatonta haaraa)</h2>
+<h2>Avoimet paluupisteet (15 tutkimatonta haaraa)</h2>
 <table>
   <thead><tr><th>Lähtökohta</th><th>Haara</th><th>Kuvaus</th><th>Konteksti</th></tr></thead>
   <tbody><tr><td><a href="entries/006_phase_2_new_geometric_functional.html"><code>006</code></a></td><td><strong>B</strong></td><td>Etumerkillinen intervalli (reaalinen/imaginaarinen)<br><span style="color:var(--muted);font-size:0.84rem;">Lorentz-skalaari, mutta additiivisuus ei siirry itseisarvolle</span></td><td><a href="memory/clean/006_phase_2_new_geometric_functional.md">raw .md</a></td></tr>
@@ -126,8 +150,11 @@ flowchart TD
 <tr><td><a href="entries/013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.html"><code>013</code></a></td><td><strong>Kaus. konveks.</strong></td><td>Kausaalinen konveksisuus ja valuaatio-ominaisuus ilman translaatioinvarianssia<br><span style="color:var(--muted);font-size:0.84rem;">Avoin lisärakenne-ehdokas summalain kytkemiseksi Crofton-mittaan</span></td><td><a href="memory/clean/013_phase_2_crofton_width_tensor_sum_hyperbolic_locations.md">raw .md</a></td></tr>
 <tr><td><a href="entries/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.html"><code>016</code></a></td><td><strong>Polku B</strong></td><td>Ehdolliset Strassen-rajat CroftonSpectralSystem-oletuksen alla<br><span style="color:var(--muted);font-size:0.84rem;">Rinnakkainen linja; rakentuu Polun A tulosten päälle</span></td><td><a href="memory/clean/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md">raw .md</a></td></tr>
 <tr><td><a href="entries/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.html"><code>016</code></a></td><td><strong>Yleinen teoria</strong></td><td>Yleinen karakterisaatio kaikille add_dsum-konfiguraatioille (Eto 2026)<br><span style="color:var(--muted);font-size:0.84rem;">Aidosti avoin ongelma; dokumentoitu muttei pysäytä etenemistä</span></td><td><a href="memory/clean/016_phase_2_advancing_without_general_hyperbolic_add_dsum_theory.md">raw .md</a></td></tr>
-<tr><td><a href="entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html"><code>018</code></a></td><td><strong>Epäsymm. testi</strong></td><td>Epäsymmetrinen add_dsum-testi (neliö + kolmio tai kaksi eri s-parametrin neliötä)<br><span style="color:var(--muted);font-size:0.84rem;">Ehdotettu seuraava konkreettinen askel kohdassa 018</span></td><td><a href="memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md">raw .md</a></td></tr>
-<tr><td><a href="entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html"><code>018</code></a></td><td><strong>Alkulukurikkomus</strong></td><td>Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisissa konfiguraatioissa<br><span style="color:var(--muted);font-size:0.84rem;">Testaa preflat- ja flat-luokkien rajaa hyperbolisella tasolla</span></td><td><a href="memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md">raw .md</a></td></tr></tbody>
+<tr><td><a href="entries/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.html"><code>018</code></a></td><td><strong>Alkulukurikkomus</strong></td><td>Eto (2026) -tyyppisen kahden alkuluvun rikkomuksen etsiminen hyperbolisessa tasossa<br><span style="color:var(--muted);font-size:0.84rem;">Testaa preflat- ja flat-luokkien aritmeettista rajaa</span></td><td><a href="memory/clean/018_phase_2_hyperbolic_regular_square_crofton_add_dsum_test.md">raw .md</a></td></tr>
+<tr><td><a href="entries/020_phase_2_add_dsum_geometric_classification.html"><code>020</code></a></td><td><strong>Ehdollinen raja</strong></td><td>Tarkka geometrinen välttämätön ehto Luokan 2 (leikkaavat peitteet) sisällä<br><span style="color:var(--muted);font-size:0.84rem;">Kartoitus antoi riittävän mekanismin muttei yleistä rajapintaa</span></td><td><a href="memory/clean/020_phase_2_add_dsum_geometric_classification.md">raw .md</a></td></tr>
+<tr><td><a href="entries/023_phase_2_regular_kgon_crofton_width_mapping.html"><code>023</code></a></td><td><strong>k-gonin kynnys</strong></td><td>Lean 4:n idealCWThreshold (k^k - k + 1) ja äärellisten k-gonien numeerinen kartoitus<br><span style="color:var(--muted);font-size:0.84rem;">smithian/atg -repositorion k-gonien eksaktien rajojen suora vertailu</span></td><td><a href="memory/clean/023_phase_2_regular_kgon_crofton_width_mapping.md">raw .md</a></td></tr>
+<tr><td><a href="entries/024_phase_2_overlapping_triangle_square_add_dsum_violation.html"><code>024</code></a></td><td><strong>⊕ vs ⊗ tarkistus</strong></td><td>Suoran summan (⊕) ja tensoritulon (⊗) additiivisuuden sekä tarkan ε-kynnyksen verifiointi (Colab/Lean)<br><span style="color:var(--muted);font-size:0.84rem;">Kohdassa 024 oletettiin F(T₁⊕T₂)=F₁+F₂ (tensoritulon sääntö); tarkistettava aidolle suoralle summalle ja eksaktille rajalle 2(2+ε)/(2-ε)·ln 2</span></td><td><a href="memory/clean/024_phase_2_overlapping_triangle_square_add_dsum_violation.md">raw .md</a></td></tr>
+<tr><td><a href="entries/024_phase_2_overlapping_triangle_square_add_dsum_violation.html"><code>024</code></a></td><td><strong>Vaihe 3 (F_time)</strong></td><td>Paluu Minkowskin kaksikomponenttiseen funktionaaliin (F_space, F_time) ja Lorentz-kovarianssiin<br><span style="color:var(--muted);font-size:0.84rem;">Yhdistää hyperbolisen Crofton-sektorin tulokset Minkowskin kausaaliseen rakenteeseen</span></td><td><a href="memory/clean/024_phase_2_overlapping_triangle_square_add_dsum_violation.md">raw .md</a></td></tr></tbody>
 </table>
 
 <script type="module">
