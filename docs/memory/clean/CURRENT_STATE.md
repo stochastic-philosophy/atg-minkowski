@@ -1,4 +1,4 @@
-# CURRENT_STATE (2) — CURRENT STATE (2)
+# CURRENT_STATE — CURRENT STATE
 
 ## Content
 # CURRENT_STATE — Aritmeettinen tensorigeometria Minkowskin metriikassa
