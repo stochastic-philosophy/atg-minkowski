@@ -46,7 +46,25 @@ Lähde: `decision_tree.json`. Tila: `[VALITTU]`, `[TUTKIMATTA]`, `[UMPIKUJA]`, `
   ├── [VALITTU → 021] Lean & k-gonit: Numeerinen Lean-kartoitus ja säännölliset k-gonit (k=3–6) → päällekkäistesti (Toteutettu kohdissa 021–024; johti eksplisiittiseen rikkoutumiskynnykseen kohdassa 024)
   └── [TUTKIMATTA] Vain erilliset: Rajoitettu hyperbolinen spektri vain erillisille (additiivisille) konfiguraatioille (Turvallinen aliluokka, jossa W_C on additiivinen ja add_dsum toteutuu)
 
-## 024 (024_phase_2_overlapping_triangle_square_add_dsum_violation.md) — Päällekkäinen kolmio + neliö (w=2): eksplisiittinen rikkoutumiskynnys F > ~2 ln 2
-  ├── [TUTKIMATTA] Koneellinen tark.: Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto (Tarkistettava: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2)
+## 024 (024_phase_2_overlapping_triangle_square_add_dsum_violation.md) — Päällekkäinen kolmio + neliö (w=2): rikkoutumiskynnys → strateginen tarkastelu
+  ├── [VALITTU → 025] Uusi suunta: Vaihtoehtoisten kehysten ja tavoitteen uudelleenmuotoilun kartoitus (Käynnistetty kohdassa 025 GitHub Pages -arkiston julkaisun jälkeen)
+  ├── [TUTKIMATTA] Koneellinen tark.: Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto (Avoimeksi jäänyt tarkistus: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2)
   ├── [TUTKIMATTA] Kaus. eristys: Kausaalinen eristysehto tai rajoitettu leikkaus add_dsum-ehdon pelastamiseksi (Tutkii, riittääkö kausaalinen eristys fysikaalisesti mielekkääseen hyperboliseen spektriin)
   └── [TUTKIMATTA] Vaihe 3: 2-komp.: Paluu kaksikomponenttiseen Minkowskin funktionaaliin F = (F_space, F_time) (Kytkee hyperbolisen avaruudellisen sektorin aikamaiseen komponenttiin)
+
+## 025 (025_phase_2_alternative_frameworks_and_analogies.md) — Strateginen haarautuma: Polku 1 (uudet geometriat) vs. Polku 2 (preflat-spektri)
+  ├── [VALITTU → 026] Polku 2: Tavoitteen uudelleenmuotoilu: itsenäinen preflat-spektriteoria ilman Strassenin add_dsum-ehtoa (Valittu kohdassa 026 ensisijaiseksi linjaksi; este tulkitaan hyperbolisen teorian ominaispiirteeksi)
+  ├── [TUTKIMATTA] Polku 1a: Funk: Funk-geometria yhtenäisenä kehyksenä (euklidinen, Minkowski, Hilbert, hyperbolinen) (Sivupolku (paluupiste 1): tammikuu 2026 Cauchy–Crofton-kaava Funk-geometriassa)
+  ├── [TUTKIMATTA] Polku 1b: Jakaut.: Pseudoriemannin Crofton-kaavat jakautumilla (Bernig–Faifman–Solanes 2022) (Sivupolku (paluupiste 2): muodollisesti signatuurista riippumaton Aleskerin Radon-muunnos)
+  ├── [TUTKIMATTA] Polku 1c: Monot.: Monotoniset Hadwiger-lauseet hyperbolisilla konvekseilla joukoilla (syyskuu 2026) (Sivupolku: monotonisten valuaatioiden kytkentä subadditiivisuuteen)
+  └── [TUTKIMATTA] Polku 1d: A–P: Hyperbolinen Ambartzumian–Pleijel-identiteetti vaihtoehtoisena Crofton-rakenteena (Sivupolku: vaihtoehtoinen reitti Crofton-kaavaan ja isoperimetriseen epäyhtälöön)
+
+## 027 (027_phase_2_preflat_definition_and_hyperbolic_spectrum.md) — Polku 2: Preflat-spektri S_H = (y, δ) ja kolme hyperbolista analogiaa
+  ├── [VALITTU → 028] Coxeter-testi: Hyperbolisten Coxeter-ryhmien kasvunopeusanalogia (Δ(2,3,7), τ ≈ 1,17628) (Ensimmäinen testi tehty kohdassa 028: rakenteellinen (ei numeerinen) analogia)
+  ├── [TUTKIMATTA] Gromov-normi: Hyperbolinen tilavuus ja Gromov-normi additiivisena referenssipisteenä (Yhdisteille additiivinen (||M#N|| = ||M||+||N||), isometrisessä liimauksessa subadditiivinen (Kuessner))
+  └── [TUTKIMATTA] Kvanttiresurssi: Kvanttipunoutumisen subadditiivisuus ja additiivisuuden esteet resurssiteoriassa (Suora rakenteellinen yhteys: tensor-additiiviset vs. subadditiiviset resurssimonotonit)
+
+## 028 (028_phase_2_coxeter_growth_rate_analogy_test.md) — Coxeter Δ(2,3,7) testattu → seuraavat analogia- ja formalisointiaskeleet
+  ├── [TUTKIMATTA] Lisä-Coxeterit: Kasvunopeusvertailu ryhmille Δ(2,3,8), Δ(3,3,4) ja Δ(4,4,4) vs. k-gonien W_C (Ehdotettu seuraava askel kohdassa 028 hyperbolisten spektrisuureiden järjestyksen kartoittamiseksi)
+  ├── [TUTKIMATTA] δ(y)-tarkistus: Rikkoutumiskynnyksen δ(y) tarkistus Eton/OpenAI:n tarkan suoransummaehdon suhteen (Varmistaa, että S_H = (y, δ) nojaa tarkkaan suoran summan (⊕) eikä tensoritulon (⊗) sääntöön)
+  └── [TUTKIMATTA] Berger/Cayley: Berger-massat ja Cayley–Menger-determinantit (euklidinen W vs. hyperbolinen puoliympärysmitta) (Uusi kirjallisuusvihje kohdan 027 lähteistä (hexagonmath.org, joulukuu 2026))

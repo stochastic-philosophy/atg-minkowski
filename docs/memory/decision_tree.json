@@ -1,6 +1,6 @@
 {
   "project": "ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC",
-  "range": "001–024",
+  "range": "001–028",
   "nodes": [
     {
       "id": "006",
@@ -235,13 +235,20 @@
     {
       "id": "024",
       "file": "024_phase_2_overlapping_triangle_square_add_dsum_violation.md",
-      "title": "Päällekkäinen kolmio + neliö (w=2): eksplisiittinen rikkoutumiskynnys F > ~2 ln 2",
+      "title": "Päällekkäinen kolmio + neliö (w=2): rikkoutumiskynnys → strateginen tarkastelu",
       "branches": [
+        {
+          "option": "Uusi suunta",
+          "label": "Vaihtoehtoisten kehysten ja tavoitteen uudelleenmuotoilun kartoitus",
+          "status": "chosen",
+          "target": "025",
+          "note": "Käynnistetty kohdassa 025 GitHub Pages -arkiston julkaisun jälkeen"
+        },
         {
           "option": "Koneellinen tark.",
           "label": "Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto",
           "status": "unexplored",
-          "note": "Tarkistettava: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2"
+          "note": "Avoimeksi jäänyt tarkistus: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2"
         },
         {
           "option": "Kaus. eristys",
@@ -254,6 +261,95 @@
           "label": "Paluu kaksikomponenttiseen Minkowskin funktionaaliin F = (F_space, F_time)",
           "status": "unexplored",
           "note": "Kytkee hyperbolisen avaruudellisen sektorin aikamaiseen komponenttiin"
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "file": "025_phase_2_alternative_frameworks_and_analogies.md",
+      "title": "Strateginen haarautuma: Polku 1 (uudet geometriat) vs. Polku 2 (preflat-spektri)",
+      "branches": [
+        {
+          "option": "Polku 2",
+          "label": "Tavoitteen uudelleenmuotoilu: itsenäinen preflat-spektriteoria ilman Strassenin add_dsum-ehtoa",
+          "status": "chosen",
+          "target": "026",
+          "note": "Valittu kohdassa 026 ensisijaiseksi linjaksi; este tulkitaan hyperbolisen teorian ominaispiirteeksi"
+        },
+        {
+          "option": "Polku 1a: Funk",
+          "label": "Funk-geometria yhtenäisenä kehyksenä (euklidinen, Minkowski, Hilbert, hyperbolinen)",
+          "status": "unexplored",
+          "note": "Sivupolku (paluupiste 1): tammikuu 2026 Cauchy–Crofton-kaava Funk-geometriassa"
+        },
+        {
+          "option": "Polku 1b: Jakaut.",
+          "label": "Pseudoriemannin Crofton-kaavat jakautumilla (Bernig–Faifman–Solanes 2022)",
+          "status": "unexplored",
+          "note": "Sivupolku (paluupiste 2): muodollisesti signatuurista riippumaton Aleskerin Radon-muunnos"
+        },
+        {
+          "option": "Polku 1c: Monot.",
+          "label": "Monotoniset Hadwiger-lauseet hyperbolisilla konvekseilla joukoilla (syyskuu 2026)",
+          "status": "unexplored",
+          "note": "Sivupolku: monotonisten valuaatioiden kytkentä subadditiivisuuteen"
+        },
+        {
+          "option": "Polku 1d: A–P",
+          "label": "Hyperbolinen Ambartzumian–Pleijel-identiteetti vaihtoehtoisena Crofton-rakenteena",
+          "status": "unexplored",
+          "note": "Sivupolku: vaihtoehtoinen reitti Crofton-kaavaan ja isoperimetriseen epäyhtälöön"
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "file": "027_phase_2_preflat_definition_and_hyperbolic_spectrum.md",
+      "title": "Polku 2: Preflat-spektri S_H = (y, δ) ja kolme hyperbolista analogiaa",
+      "branches": [
+        {
+          "option": "Coxeter-testi",
+          "label": "Hyperbolisten Coxeter-ryhmien kasvunopeusanalogia (Δ(2,3,7), τ ≈ 1,17628)",
+          "status": "chosen",
+          "target": "028",
+          "note": "Ensimmäinen testi tehty kohdassa 028: rakenteellinen (ei numeerinen) analogia"
+        },
+        {
+          "option": "Gromov-normi",
+          "label": "Hyperbolinen tilavuus ja Gromov-normi additiivisena referenssipisteenä",
+          "status": "unexplored",
+          "note": "Yhdisteille additiivinen (||M#N|| = ||M||+||N||), isometrisessä liimauksessa subadditiivinen (Kuessner)"
+        },
+        {
+          "option": "Kvanttiresurssi",
+          "label": "Kvanttipunoutumisen subadditiivisuus ja additiivisuuden esteet resurssiteoriassa",
+          "status": "unexplored",
+          "note": "Suora rakenteellinen yhteys: tensor-additiiviset vs. subadditiiviset resurssimonotonit"
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "file": "028_phase_2_coxeter_growth_rate_analogy_test.md",
+      "title": "Coxeter Δ(2,3,7) testattu → seuraavat analogia- ja formalisointiaskeleet",
+      "branches": [
+        {
+          "option": "Lisä-Coxeterit",
+          "label": "Kasvunopeusvertailu ryhmille Δ(2,3,8), Δ(3,3,4) ja Δ(4,4,4) vs. k-gonien W_C",
+          "status": "unexplored",
+          "note": "Ehdotettu seuraava askel kohdassa 028 hyperbolisten spektrisuureiden järjestyksen kartoittamiseksi"
+        },
+        {
+          "option": "δ(y)-tarkistus",
+          "label": "Rikkoutumiskynnyksen δ(y) tarkistus Eton/OpenAI:n tarkan suoransummaehdon suhteen",
+          "status": "unexplored",
+          "note": "Varmistaa, että S_H = (y, δ) nojaa tarkkaan suoran summan (⊕) eikä tensoritulon (⊗) sääntöön"
+        },
+        {
+          "option": "Berger/Cayley",
+          "label": "Berger-massat ja Cayley–Menger-determinantit (euklidinen W vs. hyperbolinen puoliympärysmitta)",
+          "status": "unexplored",
+          "note": "Uusi kirjallisuusvihje kohdan 027 lähteistä (hexagonmath.org, joulukuu 2026)"
         }
       ]
     }
