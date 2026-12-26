@@ -265,6 +265,12 @@ details.thinking .thinking-body { margin-top: 0.75rem; font-size: 0.9rem; color:
 table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.92rem; }
 th, td { border: 1px solid var(--border); padding: 0.55rem 0.8rem; text-align: left; }
 th { background: rgba(30, 38, 60, 0.75); }
+table.sources-table { table-layout: fixed; width: 100%; }
+table.sources-table th, table.sources-table td { overflow-wrap: anywhere; word-break: break-word; vertical-align: top; }
+table.sources-table th:nth-child(1), table.sources-table td:nth-child(1) { width: 22%; }
+table.sources-table th:nth-child(2), table.sources-table td:nth-child(2) { width: 58%; }
+table.sources-table th:nth-child(3), table.sources-table td:nth-child(3) { width: 20%; }
+table.sources-table .badge { margin: 0.12rem 0.15rem 0.12rem 0; }
 pre code { border-radius: 10px; font-size: 0.88rem; }
 .entry-list { list-style: none; padding: 0; margin: 0; }
 .entry-list li { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; padding: 0.72rem 0.95rem; border-bottom: 1px solid var(--border); border-radius: 8px; transition: background 0.15s ease; }
