@@ -13,54 +13,45 @@
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
-  <header class="topbar-wrap">
+  <div class="topbar-wrap">
     <nav class="topbar" aria-label="Päänavigaatio">
       <a class="brand" href="../index.html">
-        <span class="brand-avatar">
-          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
-          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
-        </span>
+        <span class="brand-avatar"><img src="../assets/favicon.png" alt="ATG · MINKOWSKI" width="36" height="36"></span>
         <span class="brand-text">
           <span class="brand-title">ATG · MINKOWSKI</span>
           <span class="brand-sub">TUTKIMUSMUISTI</span>
         </span>
       </a>
-
       <div class="nav-links">
+        <a class="nav-link portal-link" href="https://stochastic-philosophy.github.io/research-portal/" title="Takaisin tutkimusportaaliin">&larr; Portaali</a>
         <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link active" href="../index.html#sisallysluettelo">Merkinnät</a>
         <a class="nav-link" href="../tree.html">Päätöspuu</a>
         <a class="nav-link" href="../sources.html">Lähteet</a>
-        <a class="nav-link" href="../llms.txt">llms.txt</a>
+        <a class="nav-link" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
       </div>
-
       <div class="nav-actions">
-        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-          <span class="search-label">Hae...</span>
-          <kbd>Ctrl+K</kbd>
+        <button type="button" class="search-trigger" id="open-search" aria-label="Hae arkistosta">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Hae...</span><kbd>Ctrl+K</kbd>
         </button>
-        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-        </a>
-        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+        <a class="cta-btn" href="../llms.txt">llms.txt</a>
       </div>
     </nav>
-  </header>
+  </div>
 
-  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
-    <div class="search-modal">
-      <div class="search-modal-head">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
-        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+  <div class="search-modal" id="search-modal" hidden role="dialog" aria-modal="true" aria-label="Hae tutkimusarkistosta">
+    <div class="search-dialog">
+      <div class="search-head">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="global-search-input" type="search" placeholder="Hae merkintöjä numerolla tai aiheella (esim. 052, Crofton, kappa, M0)..." autocomplete="off">
+        <button type="button" class="badge" id="close-search" style="cursor:pointer;">Esc</button>
       </div>
-      <ul class="search-results" id="quick-search-results">
-        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
-      </ul>
+      <ul class="search-results" id="global-search-results"></ul>
     </div>
   </div>
 
-  <main><div class="entry-pager"><a href="032_phase_2_vector_add_dsum_and_dimension_specific_laws.html">&larr; 032 · Edellinen</a><a href="034_phase_2_growth_rate_vs_crofton_add_dsum_thresholds.html">Seuraava · 034 &rarr;</a></div>
+  <main><div class="entry-pager"><div><a class="pager-btn" href="032_phase_2_vector_add_dsum_and_dimension_specific_laws.html">&larr; <strong>032</strong> Vaihe 2: Vektorimuotoinen add_dsum ja ulo...</a></div><div><a class="pager-btn" href="034_phase_2_growth_rate_vs_crofton_add_dsum_thresholds.html"><strong>034</strong> Vaihe 2: Kasvunopeuden (log τ) ja Crofton... &rarr;</a></div></div>
 <h1><span class="entry-id">033</span> Vaihe 2: Vektorimuotoisen add_dsum-ehdon konkreettinen testi (Crofton, pinta-ala, kasvunopeus) <span class="badge">theory</span> <span class="badge badge-src">37 lähdettä</span></h1>
 <div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdotuksesi mukaan.</p></div>
 <nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
@@ -138,17 +129,30 @@ Hak tulokset viittaavat siihen, että add_dsum-ehto on subadditiivisuusehto, jok
 <div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">Tota (\lambda)-geodèsica ((0 &lt; \lambda \leq 1))(l^\lambda) determina dues regions en el pla, una és convexa i l’altra no</div><div class="source-snippet">_F_ amb multiplicitat, Observem en particular que la mesura de rectes que tallen un convex és igual a la longitud de la vora. Fent servir la formula de Cauchy-Crofton (4) sabem que si (K) i (K_{0}) son convexos amb (K\subset K_{0}), la probabilitat que una recta que talli (K_{0}) talli tambe (K) es (L/L_{0}).</div></div>
 <div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">holds</div><div class="source-snippet">holds. ### 5.3.2 Large Crofton cells Lemma 5.3.4. Let (C_{0}) be the Crofton cell of a hyperplane tessellation (X_{t}) induced by an isometry invariant hyperbolic Poisson hyperplane process (\eta_{t}) with intensity (t &gt; 0). Further, let (a, \varepsilon, r &gt; 0) and (\aleph \in (0, 1)). vertices satisfies</div></div>
 <div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\tanh(\tilde{r})=\frac{\tanh(r)}{\cos(\alpha)}</div><div class="source-snippet">**Theorem 5.1.5.** Let (\eta_t) be an isometry invariant Poisson hyperplane process in (\mathbb{H}^d) and \</div></div></div></details>
-<div class="entry-pager"><a href="032_phase_2_vector_add_dsum_and_dimension_specific_laws.html">&larr; 032 · Edellinen</a><a href="034_phase_2_growth_rate_vs_crofton_add_dsum_thresholds.html">Seuraava · 034 &rarr;</a></div></main>
+<div class="entry-pager"><div><a class="pager-btn" href="032_phase_2_vector_add_dsum_and_dimension_specific_laws.html">&larr; <strong>032</strong> Vaihe 2: Vektorimuotoinen add_dsum ja ulo...</a></div><div><a class="pager-btn" href="034_phase_2_growth_rate_vs_crofton_add_dsum_thresholds.html"><strong>034</strong> Vaihe 2: Kasvunopeuden (log τ) ja Crofton... &rarr;</a></div></div></main>
 
   <script>
     hljs.highlightAll();
     (function() {
       const relRoot = "..";
-      const backdrop = document.getElementById('search-backdrop');
+      const modal = document.getElementById('search-modal');
       const openBtn = document.getElementById('open-search');
-      const input = document.getElementById('quick-search-input');
-      const list = document.getElementById('quick-search-results');
+      const closeBtn = document.getElementById('close-search');
+      const input = document.getElementById('global-search-input');
+      const list = document.getElementById('global-search-results');
       let entriesCache = null;
+
+      async function loadEntries() {
+        if (entriesCache) return entriesCache;
+        try {
+          const res = await fetch(relRoot + '/memory/index.json');
+          const data = await res.json();
+          entriesCache = data.entries || [];
+        } catch (e) {
+          entriesCache = [];
+        }
+        return entriesCache;
+      }
 
       function esc(s) {
         return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -156,14 +160,12 @@ Hak tulokset viittaavat siihen, että add_dsum-ehto on subadditiivisuusehto, jok
 
       function render(q) {
         if (!entriesCache) return;
-        const term = (q || '').trim().toLowerCase();
-        const matches = entriesCache.filter(e =>
-          !term ||
-          (e.short_id || '').toLowerCase().includes(term) ||
-          (e.id || '').toLowerCase().includes(term) ||
-          (e.title || '').toLowerCase().includes(term) ||
-          (e.type || '').toLowerCase().includes(term)
-        ).slice(0, 25);
+        const terms = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        const matches = entriesCache.filter(e => {
+          if (!terms.length) return true;
+          const hay = (e.short_id + ' ' + e.id + ' ' + e.title + ' ' + e.type).toLowerCase();
+          return terms.every(t => hay.includes(t));
+        }).slice(0, 25);
 
         if (!matches.length) {
           list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
@@ -171,43 +173,32 @@ Hak tulokset viittaavat siihen, että add_dsum-ehto on subadditiivisuusehto, jok
         }
         list.innerHTML = matches.map(e =>
           '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
-          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span><span class="entry-id">' + esc(e.short_id) + '</span>' + esc(e.title) + '</span>' +
           '<span class="badge">' + esc(e.type) + '</span></a></li>'
         ).join('');
       }
 
-      async function openModal() {
-        backdrop.classList.add('open');
+      async function openSearch() {
+        modal.hidden = false;
+        input.value = '';
+        list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
         input.focus();
-        input.select();
-        if (!entriesCache) {
-          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
-          try {
-            const resp = await fetch(relRoot + '/memory/index.json');
-            const data = await resp.json();
-            entriesCache = data.entries || [];
-            render(input.value);
-          } catch (err) {
-            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
-          }
-        } else {
-          render(input.value);
-        }
+        await loadEntries();
+        render('');
       }
 
-      function closeModal() {
-        backdrop.classList.remove('open');
-      }
+      function closeSearch() { modal.hidden = true; }
 
-      if (openBtn) openBtn.addEventListener('click', openModal);
-      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      openBtn.addEventListener('click', openSearch);
+      closeBtn.addEventListener('click', closeSearch);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeSearch(); });
       input.addEventListener('input', () => render(input.value));
-      document.addEventListener('keydown', e => {
+      document.addEventListener('keydown', (e) => {
         if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
-          backdrop.classList.contains('open') ? closeModal() : openModal();
-        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
-          closeModal();
+          modal.hidden ? openSearch() : closeSearch();
+        } else if (e.key === 'Escape' && !modal.hidden) {
+          closeSearch();
         }
       });
     })();

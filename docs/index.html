@@ -13,79 +13,66 @@
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
-  <header class="topbar-wrap">
+  <div class="topbar-wrap">
     <nav class="topbar" aria-label="Päänavigaatio">
       <a class="brand" href="./index.html">
-        <span class="brand-avatar">
-          <img src="./assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
-          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
-        </span>
+        <span class="brand-avatar"><img src="./assets/favicon.png" alt="ATG · MINKOWSKI" width="36" height="36"></span>
         <span class="brand-text">
           <span class="brand-title">ATG · MINKOWSKI</span>
           <span class="brand-sub">TUTKIMUSMUISTI</span>
         </span>
       </a>
-
       <div class="nav-links">
+        <a class="nav-link portal-link" href="https://stochastic-philosophy.github.io/research-portal/" title="Takaisin tutkimusportaaliin">&larr; Portaali</a>
         <a class="nav-link active" href="./index.html">Etusivu</a>
+        <a class="nav-link" href="./index.html#sisallysluettelo">Merkinnät</a>
         <a class="nav-link" href="./tree.html">Päätöspuu</a>
         <a class="nav-link" href="./sources.html">Lähteet</a>
-        <a class="nav-link" href="./llms.txt">llms.txt</a>
+        <a class="nav-link" href="./memory/CURRENT_STATE.md">Tilannekuva</a>
       </div>
-
       <div class="nav-actions">
-        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-          <span class="search-label">Hae...</span>
-          <kbd>Ctrl+K</kbd>
+        <button type="button" class="search-trigger" id="open-search" aria-label="Hae arkistosta">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Hae...</span><kbd>Ctrl+K</kbd>
         </button>
-        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-        </a>
-        <a class="cta-btn" href="./memory/CURRENT_STATE.md">Tilannekuva</a>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+        <a class="cta-btn" href="./llms.txt">llms.txt</a>
       </div>
     </nav>
-  </header>
+  </div>
 
-  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
-    <div class="search-modal">
-      <div class="search-modal-head">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
-        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+  <div class="search-modal" id="search-modal" hidden role="dialog" aria-modal="true" aria-label="Hae tutkimusarkistosta">
+    <div class="search-dialog">
+      <div class="search-head">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="global-search-input" type="search" placeholder="Hae merkintöjä numerolla tai aiheella (esim. 052, Crofton, kappa, M0)..." autocomplete="off">
+        <button type="button" class="badge" id="close-search" style="cursor:pointer;">Esc</button>
       </div>
-      <ul class="search-results" id="quick-search-results">
-        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
-      </ul>
+      <ul class="search-results" id="global-search-results"></ul>
     </div>
   </div>
 
   <main>
-<section class="hero-header">
+<header class="hero">
   <h1>Aritmeettinen tensorigeometria (Minkowski)</h1>
-  <p style="margin:0;color:#cbd5e1;">Tutkimusarkisto ja koneluettava AI-muisti: euklidisesta aritmeettisesta tensorigeometriasta indefiniittiin Minkowskin metriikkaan ja hyperboliseen preflat-spektriteoriaan.</p>
-  <div class="hero-meta">
-    <span class="badge">52 merkintää</span>
-    <span class="badge badge-src">1126 yksilöllistä lähdettä</span>
-    <span>&middot;</span>
-    <a href="memory/CURRENT_STATE.md"><code>CURRENT_STATE.md</code></a>
-    <span>&middot;</span>
-    <a href="llms.txt"><code>llms.txt</code></a>
-    <span>&middot;</span>
-    <a href="memory/index.json"><code>index.json</code></a>
-    <span>&middot;</span>
-    <a href="sources.html">Lähteet</a>
-    <span>&middot;</span>
+  <p class="hero-sub">Avoin tutkimusarkisto, päätöspuu ja koneluettava AI-muisti (52 merkintää &middot; 1126 yksilöllistä lähdettä)</p>
+  <div class="hero-pills">
+    <a href="https://stochastic-philosophy.github.io/research-portal/">&larr; Tutkimusportaali</a>
+    <a href="memory/CURRENT_STATE.md">CURRENT_STATE.md</a>
+    <a href="llms.txt">llms.txt</a>
+    <a href="memory/index.json">index.json</a>
+    <a href="sources.html">Lähteet (1126)</a>
     <a href="tree.html">Päätöspuu</a>
   </div>
-</section>
+</header>
 
 
 
-<h2>Alustusprompti uuteen DeepSeek-keskusteluun</h2>
-<div class="boot-wrap">
-  <button type="button" class="copy-btn" id="copy-boot">Kopioi</button>
-  <div class="boot-box" id="boot-text">Jatketaan aritmeettisen tensorigeometrian Minkowskin metriikan tutkimusta. Lue ensin projektin tilannekuva:
+<section class="boot-card">
+  <div class="boot-card-head">
+    <span>Alustusprompti uuteen DeepSeek-keskusteluun</span>
+    <button type="button" class="copy-btn" id="copy-boot">Kopioi prompti</button>
+  </div>
+  <pre class="boot-box" id="boot-text">Jatketaan aritmeettisen tensorigeometrian Minkowskin metriikan tutkimusta. Lue ensin projektin tilannekuva:
 https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
 Tarvittaessa koko hakemisto, päätöspuu ja lähdeluettelo löytyvät osoitteista:
 https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
@@ -94,25 +81,21 @@ https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
 Huomio työskentelytavasta: Valmista matematiikkaa tähän ongelmaan ei todennäköisesti ole. Jos törmäämme umpikujaan, älä tyydy toteamaan ongelmaa avoimeksi, vaan luonnostele rohkeasti uusia esitystapoja, epäintuitiivisiakin konstruktioita ja analogioita euklidisen ja hyperbolisen geometrian sekä lineaaristen ja epälineaaristen systeemien matemaattisista työkaluista (esim. duaalisuudet, tropikaalinen algebra, geodeettiset virtaukset, subadditiivinen dynamiikka, faasisiirtymät). Merkitse omat konstruktiot selkeästi spekulatiivisiksi ja ehdota jokaiselle heti konkreettinen testi tai falsifiointiehto.
 
-Kerro lyhyesti missä mennään ja jatketaan kohdan 6 avoimista askeleista.</div>
-</div>
+Kerro lyhyesti missä mennään ja jatketaan kohdan 6 avoimista askeleista.</pre>
+</section>
 <script>
   document.getElementById('copy-boot').addEventListener('click', async function() {
-    try {
-      await navigator.clipboard.writeText(document.getElementById('boot-text').textContent);
-      this.textContent = 'Kopioitu ✓';
-      setTimeout(() => { this.textContent = 'Kopioi'; }, 1800);
-    } catch (e) {}
+    const txt = document.getElementById('boot-text').textContent;
+    try { await navigator.clipboard.writeText(txt); this.textContent = 'Kopioitu ✓'; setTimeout(() => { this.textContent = 'Kopioi prompti'; }, 1800); }
+    catch (e) { this.textContent = 'Valitse teksti käsin'; }
   });
 </script>
 
 
 
 
-
-<h2>Sisällysluettelo (52 merkintää)</h2>
+<h2 id="sisallysluettelo">Sisällysluettelo (52 merkintää)</h2>
 <div class="phase-nav"><a href="#osa-1">Osa I (3)</a><a href="#osa-2">Osa II (1)</a><a href="#osa-3">Osa III (14)</a><a href="#osa-4">Osa IV (6)</a><a href="#osa-5">Osa V (15)</a><a href="#osa-6">Osa VI (13)</a></div>
-<div class="content-card" style="padding:1rem 1.25rem;">
 <h3 id="osa-1" class="phase-heading">Osa I: Tausta ja tutkimusohjelman tiekartta (001–003)</h3><ul class="entry-list"><li><span><span class="entry-id">001</span><a href="entries/001_arithmetic_tensor_geometry_in_a_nutshell.html">Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet</a></span><span><span class="badge">theory</span> <span class="badge badge-src">15 lähdettä</span> <a href="memory/clean/001_arithmetic_tensor_geometry_in_a_nutshell.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li>
 <li><span><span class="entry-id">002</span><a href="entries/002_explicitly_euclidean_geometry.html">Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys</a></span><span><span class="badge">theory</span> <span class="badge badge-src">33 lähdettä</span> <a href="memory/clean/002_explicitly_euclidean_geometry.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li>
 <li><span><span class="entry-id">003</span><a href="entries/003_minkowski_arithmetic_tensor_geometry_roadmap.html">Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)</a></span><span><span class="badge">theory</span> <span class="badge badge-src">78 lähdettä</span> <a href="memory/clean/003_minkowski_arithmetic_tensor_geometry_roadmap.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li></ul><h3 id="osa-2" class="phase-heading">Osa II: Vaihe 1 — Euklidinen ydin (004)</h3><ul class="entry-list"><li><span><span class="entry-id">004</span><a href="entries/004_phase_1_euclidean_core_arithmetic_tensor_geometry.html">Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri</a></span><span><span class="badge">theory</span> <span class="badge badge-src">60 lähdettä</span> <a href="memory/clean/004_phase_1_euclidean_core_arithmetic_tensor_geometry.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li></ul><h3 id="osa-3" class="phase-heading">Osa III: Vaihe 2a — Indefiniitti metriikka ja hyperbolinen Crofton-geometria (005–018)</h3><ul class="entry-list"><li><span><span class="entry-id">005</span><a href="entries/005_phase_2_indefinite_metric_breakdown_tensor_geometry.html">Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen</a></span><span><span class="badge">theory</span> <span class="badge badge-src">41 lähdettä</span> <a href="memory/clean/005_phase_2_indefinite_metric_breakdown_tensor_geometry.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li>
@@ -160,18 +143,30 @@ Kerro lyhyesti missä mennään ja jatketaan kohdan 6 avoimista askeleista.</div
 <li><span><span class="entry-id">050</span><a href="entries/050_phase_2_kappa_shape_independence_pentagon_test.html">Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla</a></span><span><span class="badge">theory</span> <span class="badge badge-src">36 lähdettä</span> <a href="memory/clean/050_phase_2_kappa_shape_independence_pentagon_test.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li>
 <li><span><span class="entry-id">051</span><a href="entries/051_phase_2_general_preflat_weakened_sum_law_theorem.html">Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2)</a></span><span><span class="badge">theory</span> <span class="badge badge-src">77 lähdettä</span> <a href="memory/clean/051_phase_2_general_preflat_weakened_sum_law_theorem.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li>
 <li><span><span class="entry-id">052</span><a href="entries/052_phase_2_explicit_hyperbolic_inequality_vs_kappa_sharpness.html">Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus</a></span><span><span class="badge">theory</span> <span class="badge badge-src">33 lähdettä</span> <a href="memory/clean/052_phase_2_explicit_hyperbolic_inequality_vs_kappa_sharpness.md" style="font-size:0.8rem;margin-left:0.5rem;">raw .md</a></span></li></ul>
-</div>
 </main>
 
   <script>
     hljs.highlightAll();
     (function() {
       const relRoot = ".";
-      const backdrop = document.getElementById('search-backdrop');
+      const modal = document.getElementById('search-modal');
       const openBtn = document.getElementById('open-search');
-      const input = document.getElementById('quick-search-input');
-      const list = document.getElementById('quick-search-results');
+      const closeBtn = document.getElementById('close-search');
+      const input = document.getElementById('global-search-input');
+      const list = document.getElementById('global-search-results');
       let entriesCache = null;
+
+      async function loadEntries() {
+        if (entriesCache) return entriesCache;
+        try {
+          const res = await fetch(relRoot + '/memory/index.json');
+          const data = await res.json();
+          entriesCache = data.entries || [];
+        } catch (e) {
+          entriesCache = [];
+        }
+        return entriesCache;
+      }
 
       function esc(s) {
         return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -179,14 +174,12 @@ Kerro lyhyesti missä mennään ja jatketaan kohdan 6 avoimista askeleista.</div
 
       function render(q) {
         if (!entriesCache) return;
-        const term = (q || '').trim().toLowerCase();
-        const matches = entriesCache.filter(e =>
-          !term ||
-          (e.short_id || '').toLowerCase().includes(term) ||
-          (e.id || '').toLowerCase().includes(term) ||
-          (e.title || '').toLowerCase().includes(term) ||
-          (e.type || '').toLowerCase().includes(term)
-        ).slice(0, 25);
+        const terms = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        const matches = entriesCache.filter(e => {
+          if (!terms.length) return true;
+          const hay = (e.short_id + ' ' + e.id + ' ' + e.title + ' ' + e.type).toLowerCase();
+          return terms.every(t => hay.includes(t));
+        }).slice(0, 25);
 
         if (!matches.length) {
           list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
@@ -194,43 +187,32 @@ Kerro lyhyesti missä mennään ja jatketaan kohdan 6 avoimista askeleista.</div
         }
         list.innerHTML = matches.map(e =>
           '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
-          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span><span class="entry-id">' + esc(e.short_id) + '</span>' + esc(e.title) + '</span>' +
           '<span class="badge">' + esc(e.type) + '</span></a></li>'
         ).join('');
       }
 
-      async function openModal() {
-        backdrop.classList.add('open');
+      async function openSearch() {
+        modal.hidden = false;
+        input.value = '';
+        list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
         input.focus();
-        input.select();
-        if (!entriesCache) {
-          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
-          try {
-            const resp = await fetch(relRoot + '/memory/index.json');
-            const data = await resp.json();
-            entriesCache = data.entries || [];
-            render(input.value);
-          } catch (err) {
-            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
-          }
-        } else {
-          render(input.value);
-        }
+        await loadEntries();
+        render('');
       }
 
-      function closeModal() {
-        backdrop.classList.remove('open');
-      }
+      function closeSearch() { modal.hidden = true; }
 
-      if (openBtn) openBtn.addEventListener('click', openModal);
-      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      openBtn.addEventListener('click', openSearch);
+      closeBtn.addEventListener('click', closeSearch);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeSearch(); });
       input.addEventListener('input', () => render(input.value));
-      document.addEventListener('keydown', e => {
+      document.addEventListener('keydown', (e) => {
         if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
-          backdrop.classList.contains('open') ? closeModal() : openModal();
-        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
-          closeModal();
+          modal.hidden ? openSearch() : closeSearch();
+        } else if (e.key === 'Escape' && !modal.hidden) {
+          closeSearch();
         }
       });
     })();

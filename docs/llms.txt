@@ -1,5 +1,6 @@
 # Aritmeettinen tensorigeometria (Minkowski) — Tutkimusarkisto (DeepSeek + Gemini + Colab)
 
+Tutkimusportaali (kaikki projektit): https://stochastic-philosophy.github.io/research-portal/
 Tämä on ulkoinen tutkimusmuisti. Lue ensin CURRENT_STATE.md ja päätöspuu,
 ja hae yksittäisiä vaiheita /memory/clean/-polusta (ilman pitkiä ajatteluketjuja ja raakoja hakukatkelmia).
 
