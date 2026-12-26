@@ -1,6 +1,6 @@
 # 003_minkowski_arithmetic_tensor_geometry_roadmap — Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)
 
-Web sources archived: 78 (see /memory/sources.json)
+Web sources archived: 81 (see /memory/sources.json)
 
 ## Prompt
 Onnistuisiko sinulta formuloida kyseinen geometria? Tai voisimmeko me (sinä ja minä) lähteä kehittämään sellaista? Kenties tutkia aluksi millaisin edellytyksin sellainen olisi rakennettavissa nykyisellä tiedolla ja mitä puuttuu. Itse en ole matemaattisesti erityisen oppinut, joten matemaattinen työstö olisi sinun osaamisaluettasi projektissa.

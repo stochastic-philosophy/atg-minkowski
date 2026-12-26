@@ -1,6 +1,6 @@
 # 002_explicitly_euclidean_geometry — Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys
 
-Web sources archived: 33 (see /memory/sources.json)
+Web sources archived: 36 (see /memory/sources.json)
 
 ## Prompt
 Ottaako se kantaa millaisesta geometriasta olisi kyse? eli onko se eukleideen avaruuden geometriaa ja jos on voisiko sille löytyä Mikowskin avaruusversioita eli yleisen suhteellisuusteorian sovelluksia?

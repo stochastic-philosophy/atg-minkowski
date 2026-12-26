@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T02:06:10.182363+00:00",
+  "updated_at": "2026-12-26T03:52:33.587995+00:00",
   "notebooks": [],
   "attachments": [],
-  "unique_sources": 1126,
+  "unique_sources": 1163,
   "entries": [
     {
       "id": "001_arithmetic_tensor_geometry_in_a_nutshell",
@@ -32,7 +32,7 @@
       "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/002_explicitly_euclidean_geometry.md",
       "has_thinking": true,
       "has_sources": true,
-      "source_count": 33
+      "source_count": 36
     },
     {
       "id": "003_minkowski_arithmetic_tensor_geometry_roadmap",
@@ -47,7 +47,7 @@
       "clean_md_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/003_minkowski_arithmetic_tensor_geometry_roadmap.md",
       "has_thinking": true,
       "has_sources": true,
-      "source_count": 78
+      "source_count": 81
     },
     {
       "id": "004_phase_1_euclidean_core_arithmetic_tensor_geometry",
