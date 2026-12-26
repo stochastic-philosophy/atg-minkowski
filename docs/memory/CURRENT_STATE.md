@@ -1,64 +1,86 @@
 # CURRENT_STATE — Aritmeettinen tensorigeometria Minkowskin metriikassa
 
-**Päivitetty:** 2026-12-25 (merkinnät 001–028)
+**Päivitetty:** 2026-12-26 (merkinnät 001–052)
 **Projekti:** `ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC`
 **Repository:** `stochastic-philosophy/atg-minkowski`
 
-## 1. Tutkimuskysymys ja nykyinen linjaus (Polku 2)
-Alkuperäinen kysymys oli, voidaanko OpenAI:n (2026) euklidisen aritmeettisen tensorigeometrian (ATG) viitekehys — sijoitetut tensorit, geometrinen hintafunktionaali $F(T;x)$, keskileveyslaki ja yhteys Strassenin asymptoottiseen spektriin — yleistää indefiniittiin Minkowskin metriikkaan.
+## 1. Tutkimuskysymys ja nykyinen linjaus (Polku 2 — Puhdas hyperbolinen preflat-teoria)
+Alkuperäinen kysymys on, voidaanko OpenAI:n (2026) euklidisen aritmeettisen tensorigeometrian (ATG) viitekehys — sijoitetut tensorit, geometrinen hintafunktionaali $F(T;x)$, keskileveyslaki ja yhteys Strassenin asymptoottiseen spektriin — yleistää indefiniittiin Minkowskin metriikkaan.
 
-Merkinnöissä `025–026` tutkimus saavutti strategisen haarautumiskohdan ja **valitsi ensisijaiseksi linjaksi Polun 2 (tavoitteen uudelleenmuotoilu)**: sen sijaan, että hyperbolinen Crofton-leveys yritettäisiin pakottaa toteuttamaan Strassenin summalaki (`add_dsum`), hyväksytään sen *preflat*-luonne tutkimustuloksena ja kehitetään hyperboliselle tensorigeometrialle **itsenäinen preflat-spektri- ja resurssiteoria**. Polku 1 (Funk-geometria, pseudoriemannin Crofton-jakautumat, monotoniset Hadwiger-lauseet ja Ambartzumian–Pleijel-identiteetti) säilytetään avoimina paluupisteinä päätöspuussa.
+Merkinnöissä `025–026` valittiin **Polku 2** (itsenäinen *preflat*-spektriteoria hyperboliselle Crofton-leveydelle). Merkinnöissä `029–039` tutkittiin hyperbolisen spektrin moniulotteisuutta Coxeter-ryhmien kasvunopeuden kautta, mutta **L1-auditointi (`039`)** osoitti, että Coxeter-sillassa on skaala- ja summaoperaatioesteitä, joten *vahva väite* (kasvunopeus erillisenä tensoripreflatina) kirjattiin avoimeksi konjektuuriksi ja tutkimus keskitettiin **puhtaaseen hyperboliseen Crofton-preflat-kehykseen (`040–052`)**. Tässä kehyksessä on nyt saatu **muodosta riippumaton yleinen preflat-teoreema (M0)** sekä **eksakti binäärientropiatarkennus $\kappa = 2^{-H_2(a)}$ (M2/M3)**.
 
-## 2. Mitä on varmistettu, kartoitettu ja muotoiltu (001–028)
-* **Vaihe 1 (004):** Euklidinen ydin ja neljä peruslakia (paikallinen monotonisuus, additiivisuus tensoritulossa, uudelleenryhmittelyinvarianssi, EPR-parin arvo) sekä keskileveyslaki ja summalaki (Strassen-yhteys) kirjattu auki.
-* **Suora pseudo-euklidinen korvaus ei toimi (005):** Peruslait 1–3 ovat metriikasta riippumattomia ja säilyvät, mutta EPR-arvo, keskileveyslaki ja Strassen-yhteys rikkoutuvat $d^2 = \Delta x^2 - \Delta t^2$ -metriikassa.
-* **Kandidaatti D kumottu (006–007):** Parien summaan perustuva avaruudellinen kustannusfunktionaali toimii 2 pisteelle, mutta antaa 3 kollineaariselle pisteelle $4\log_2 q$ (pitäisi olla $2\log_2 q$) ja tasasivuiselle kolmiolle $3$ (pitäisi olla $3/2$).
-* **Rakenteellinen este (007–008):** Avaruudellisten yksikkösuuntien hyperboloidi $\mathbb{H}^n$ on ei-kompakti (Cauchyn integraali hajaantuu), kun taas kompaktit nollasuunnat eivät riitä määräämään $\ge 2$D-geometriaa.
-* **Kurssinkorjaus hyperboliseen Crofton-leveyteen (009–012):** Hyperbolisessa Hadwigerin lauseessa (Knoerr 2026) quermassintegraali $W_1$ ei ole keskileveys. Sen sijaan hyperbolinen tensorigeometria (Lean 4: `smithian-rr/atg`, `Sekinal/atg-theory`) käyttää **Crofton-leveyttä** $W_C(S)$ Liouville–Santaló-mitalla (`croftonDist = dist`, $\mathrm{SL}_2(\mathbb{R})$-invariantti; kolmiolle puoliympärysmitta, neliölle $2L$).
-* **Summalaki (`add_dsum`) on itsenäinen aksiooma (013–015):** Eto (2026) osoittaa, että Crofton-tyyppinen funktionaali on *preflat* muttei automaattisesti *flat* (rikkoo kahden alkuluvun estimaatin). Leanissa `CroftonSpectralSystem.add_dsum` vaatii ehdon `0 < croftonWidth`.
-* **Polku A, hyperbolinen neliö ja geometrinen luokittelu (016–023):**
-  * Hyperboliselle säännölliselle neliölle (`hypRegularSquare`, $s=600$, $L \approx 12{,}1007$, $D_{\text{diag}} \approx 12{,}7939$, $d^* = 356$) saadaan $W_C \approx 24{,}2014 > 0$.
-  * Erillisille konvekseille peitteille $W_C$ on additiivinen ($W_{\text{sum}} = W_1 + W_2$); leikkaaville peitteille $W_C$ on subadditiivinen ($W_{\text{sum}} < W_1 + W_2$).
-  * Säännöllisen hyperbolisen $k$-gonin Crofton-leveys on $W_C(k,\theta) = k \cosh^{-1}\!\left(\frac{\cos(\pi/k)}{\sin(\theta/2)}\right)$ ($4 \le k$ Leanissa; $k=3$ kautta `croftonWidth_triple`).
-* **Päällekkäisen kolmion ja neliön rikkoutumislaskelma (024):** Yhtä suuren Crofton-leveyden konfiguraatioille ($w_1 = w_2 = 2$: kolmio $a = 4/3$, neliö $b = 1$) lähes päällekkäisellä sijoituksella ($w_{\text{sum}} = 2 + \varepsilon$) luonnoslaskelma antoi rikkoutumiskynnyksen $F \gtrsim 2\ln 2 \approx 1{,}386$. *(Tarkistushuomio: laskelmassa käytettiin suoran summan $\oplus$ kohdalla tensoritulon additiivisuutta $F(T_1 \oplus T_2) = F_1 + F_2$ ja likiarvoa $(2+\varepsilon)\ln 2$ tarkan kertoimen $\frac{2(2+\varepsilon)}{2-\varepsilon}\ln 2$ sijaan — varmennettava ennen lukitsemista.)*
-* **Strateginen käänne Polulle 2 ja preflat-luokan formaali määrittely (025–027):**
-  * **Preflat (Eto 2026):** Geometrinen funktionaali, joka toteuttaa Alpögen lait ilman summalakia. Jo preflat-lait pakottavat keskileveyslain ja kiinnittävät arvot tietyille neliötensoreille (mm. neljän kubitin klusteritila); summalaki pisteessä $R_y(0)=0$ pätee täsmälleen silloin, kun $y$ on subadditiivinen suorille summille (eli Strassenin spektripiste).
-  * **Ehdotus hyperboliseksi spektriksi (027–028, spekulatiivinen konstruktio):** Pari $\mathcal{S}_H = (y, \delta(y))$, missä $y$ on preflat (esim. hyperbolinen Crofton-leveys) ja $\delta(y) = \inf\{F : \text{summalaki rikkoutuu funktionaalille } y\}$ on rikkoutumiskynnys, joka mittaa preflatin etäisyyttä flat-luokasta ja erottaa kaksi hallintoa (pienen $F$:n lähes-flat-alue vs. suuren $F$:n subadditiivinen alue).
-* **Hyperboliset analogiat ja ensimmäinen Coxeter-testi (026–028):**
-  * **Coxeter-ryhmien kasvunopeus:** Kasvufunktion submultiplikatiivisuus + Feketen lemma tuottavat spektrisäteeseen kytkeytyvän kasvunopeuden $\tau = 1/R$ (algebrallinen kokonaisluku). Testattu hyperbolisella kolmioryhmällä $\Delta(2,3,7)$ ($\tau \approx 1{,}17628$, pienin tunnettu Salem-luku): vertailu säännöllisten $k$-gonien Crofton-leveyksiin vahvisti, että analogia on **rakenteellinen** (submultiplikatiivisuus/subadditiivisuus → hyperbolinen spektriparametri), ei suora numeerinen verrannollisuus.
-  * **Hyperbolinen tilavuus ja Gromov-normi:** Simplicial volume on additiivinen yhdistetyille summille ($\|M \# N\| = \|M\| + \|N\|$, "flat-referenssi") mutta aidosti subadditiivinen isometrisessä liimauksessa geodeettisia pintoja pitkin (Kuessner).
-  * **Kvanttipunoutumisen resurssiteoria:** Punoutumisentropian subadditiivisuus $S(A\cup B) \le S(A)+S(B)$ ja resurssimonotonien additiivisuusesteet ovat rakenteellisesti suoraan rinnakkaisia `add_dsum`-kysymykselle.
+## 2. Keskeiset tulokset, itseoikaisut ja minimimallien kirjanpito (001–052)
 
-## 3. Hylätyt ja kumotut linjat
+### A. Perusta ja kurssinkorjaukset (`001–028`)
+* **Vaihe 1 (`004`):** Euklidinen ydin, neljä peruslakia, keskileveyslaki ja summalaki (Strassen-yhteys) kirjattu auki.
+* **Indefiniitin metriikan esteet (`005–008`):** Suora pseudo-euklidinen korvaus rikkoutuu; parien summan kandidaatti D kumottiin (`007`); avaruudellisten suuntien hyperboloidi $\mathbb{H}^n$ on ei-kompakti, kun taas nollasuunnat eivät määrää $\ge 2$D-geometriaa.
+* **Hyperbolinen Crofton-leveys (`009–024`):** Quermassintegraalin $W_1$ tilalle nostettiin kanoninen hyperbolinen **Crofton-leveys** $W_C(S) = \tfrac{1}{2}\operatorname{perim}(\operatorname{conv}(S))$ (Liouville–Santaló-mitta, $\mathrm{SL}_2(\mathbb{R})$-invariantti; Lean 4: `smithian-rr/atg`). Eto (2026) osoittaa, että Crofton-funktionaali on *preflat*, ei automaattisesti *flat*, ja leikkaavilla peitteillä $W_C$ on aidosti subadditiivinen ($W_{\text{sum}} < W_1 + W_2$).
+
+### B. Moniulotteinen spektri, minimimalli M1 ja L1–L2-auditointi (`029–039`)
+* **Kolmen spektrisuureen vertailu (`029–031`):** Neljällä hyperbolisella kolmioryhmällä ($\Delta(2,3,7)$, $\Delta(2,3,8)$, $\Delta(3,3,4)$, $\Delta(4,4,4)$) geometriset suureet (Crofton-leveys $W_C$ ja pinta-ala $A = \pi(1 - \tfrac{1}{p} - \tfrac{1}{q} - \tfrac{1}{r})$) järjestyvät identtisesti, mutta Coxeter-ryhmän kasvunopeus $\tau$ järjestyy päinvastoin ($\Delta(4,4,4)$:llä pienin $\tau \approx 1{,}0322$ mutta suurin $W_C \approx 2{,}2929$).
+* **Vektorimuotoinen `add_dsum` ja M1-auditointi (`032–038`):** L2-testissä haettiin $\Delta(3,3,4)$:n tarkka kasvunopeus NumberDB:stä ($\tau \approx 1{,}401268$, $\log\tau \approx 0{,}3374$; suhde $\log\tau/(W_C\ln 2) \approx 0{,}398$).
+* **L1-auditointi ja keskeiset korjaukset (`039`):**
+  1. **Korjaus suoraan tuloon:** Vakiomuotoisella sanamitalla $\tau(G_1 \times G_2) = \max(\tau_1, \tau_2)$ (ei $\tau_1\tau_2$, kuten kohdassa `034` oletettiin), jolloin subadditiivisuus ei rikkoudu suorassa tulossa koskaan; sen sijaan vapaa tulo rikkoo ($\tau(\mathbb{Z}*\mathbb{Z}) = 3 > 1+1$).
+  2. **Kokonaislukuarvoisen $q$:n rajoite:** Kohdan `036` esimerkki $F=0{,}3$ ei ole toteutettavissa kokonaisluvulla $q \ge 2$ ($\Delta(2,3,7)$:llä $q=2 \implies F \approx 0{,}502$).
+  3. **Väitteen jako:** *Vahva väite* (Coxeter-kasvunopeus tensoripreflatina) on avoin konjektuuri; *heikko väite* (riippuvuus suhteellisesta koosta ja päällekkäisyydestä puhtaassa Crofton-kehyksessä) on todistettavissa.
+
+### C. Puhdas Crofton-kehys: kolme aluetta, $\kappa = 2^{-H_2(a)}$ ja yleinen teoreema M0 (`040–052`)
+Olkoot kahden konfiguraation Crofton-leveydet $w_1 \le w_2$ ja yhdisteen leveys $w_{\text{sum}} \in [w_2, w_1+w_2]$, ja määritellään $a = w_1/w_{\text{sum}}$, $b = w_2/w_{\text{sum}}$, $s = a+b \ge 1$. Kanta-2-spektripisteelle `add_dsum`-ehto pelkistyy muotoon $g(q_1, q_2) := \frac{q_1^a q_2^b}{q_1 + q_2} \le 1$ (`042`, korjasi myös `040–041`:n $w_{\text{sum}}$-taulukkosekaannuksen):
+
+* **Kolmen alueen luokittelu (`042–044`):**
+  * **Alue A ($s = 1$, erilliset peitteet):** Puhdas subadditiivisuus — `add_dsum` pätee aina (AM–GM).
+  * **Alue B ($s > 1, b < 1$, osittainen päällekkäisyys ilman sisältymistä):** Rikkoutuminen on väistämättä **ikkunoitua** äärellisellä välillä $[q_2^-, q_2^+]$, kun $q_1 > q_1^* = [b^b(1-b)^{1-b}]^{-1/(s-1)}$. Pysyvää rikkoutumista ei esiinny, koska $g(q_2) \to 0$ molemmissa päissä (`044`). Symmetrinen ehto $q_1=q_2=q$ rikkoutuu heti, kun $q > 2^{1/(s-1)}$.
+  * **Alue C ($b = 1$, sisältyminen $w_{\text{sum}} = w_2$):** Ainoa **pysyvän rikkoutumisen** tapaus ($q_2 > q_1/(q_1^a - 1)$).
+* **Uniformin vakion divergenssi (`045`):** Homogeenisuuden $g(\lambda q_1, \lambda q_2) = \lambda^{s-1} g(q_1, q_2)$ vuoksi äärellistä uniformia weak-subadditiivisuusvakiota $C_{\min}(a,b) = \sup_{q_1,q_2\ge 2} g$ **ei ole olemassa** ($C_{\min} = \infty$ aina, kun $s > 1$).
+* **Eksakti skaalauslaki ja binäärientropiavakio $\kappa$ (`046–047`):** Rajoitetulle aakkoskoolle $q_i \le Q$ saadaan **korjattu eksakti tulos (`047`, korjasi kohdan `046` kaavan $h(b)$)**:
+  $$C_{\min}(a,b;Q) = \kappa\, Q^{s-1}, \qquad \kappa = h(a) = a^a(1-a)^{1-a} = 2^{-H_2(a)},$$
+  joka pätee **eksaktisti** kaikilla $Q \ge Q_0 = 2(1-a)/a$ (varmennettu numeerisesti $\Delta(2,3,7) + \Delta(3,3,4)$ -parilla seitsemällä päällekkäisyysasteella).
+* **Ei-Coxeter-monikulmiot ja muodosta riippumattomuus (`048–050`):** Hyperbolisen suorakulmion mahdottomuus korjattiin (`049`, kulmasumma $< 2\pi$); Sommervillen kaavoilla rakennetuilla kahdella eri muotoisella hyperbolisella **suorakulmaisella viisikulmiolla** ($w \approx 2{,}70$, $a = 2/3$) saatiin identtinen $\kappa \approx 0{,}529$, mikä osoittaa $\kappa$:n riippuvan vain suhteellisesta leveydestä $a$.
+* **Yleinen preflat-teoreema M0 ja $\kappa$-vertailu (`051–052`):** Kirjallisuuden preflat-teoria antaa kaikille preflateille (muodosta riippumatta) heikennetyn summalain
+  $$R_y(S+T) \le 2\max\bigl(R_y(S), R_y(T)\bigr) \iff F(S+T; y) \le \max\bigl(F(S;y), F(T;y)\bigr) + w(y)\log 2.$$
+  Konkreettisessa vertailussa (`052`, $\Delta(2,3,7)$ + suorakulmainen viisikulmio, $W_{\text{sum}} = 2{,}8$, $q=4$) yleinen M0-raja antaa löysän ylärajan $8{,}191$ (todellinen $5{,}6$), kun taas $\kappa$-tarkennus antaa $C_{\min}(4) \approx 0{,}77 < 1$ ja eksplisiittisen kynnyksen.
+
+### D. Minimimallien kirjanpito
+| Malli | Määritelmä ja oletukset | Tila & kattavuus (`052`) |
+| :--- | :--- | :--- |
+| **M0 (yleinen preflat)** | $F(S+T;y) \le \max(F(S;y),F(T;y)) + w(y)\log 2$ | **Yleinen, muodosta riippumaton** tulos kaikille preflateille (`051`). |
+| **M1 (Coxeter-riippumattomuus)** | $\Delta(2,3,7)$, $F=0{,}3$, $F_{\text{growth}} \equiv \log\tau$ | **Auditoitu & rajattu (`037–039`):** $F=0{,}3$ ei kokonaisluku-$q$; vahva Coxeter-väite avoin konjektuuri. |
+| **M2 (rajoitettu aakkoskoko)** | Puhdas Crofton, 2 komponenttia, $2 \le q_i \le Q$ | **Eksakti (`045, 047`):** $C_{\min}(Q) = \kappa Q^{s-1}$ kaikilla $Q \ge Q_0 = 2(1-a)/a$. |
+| **M3 (normalisoitu $\kappa$)** | $\kappa = h(a) = 2^{-H_2(a)}$, $a = w_1/w_{\text{sum}}$ | **Eksakti M2:n sisällä (`047–050`);** muodosta riippumaton, riippuu vain $a$:sta. |
+
+## 3. Hylätyt, kumotut ja korjatut linjat
 * **006-A:** Itseisarvollinen intervalli $|d^2|^{1/2}\log d$ (rikkoo kausaalisuuden ja kolmioepäyhtälön).
-* **006-D (kumottu 007:ssä):** Avaruudellisten parien summa (ei redusoidu euklidiseen keskileveyteen $\ge 3$ pisteelle).
+* **006-D (kumottu `007`):** Avaruudellisten parien summa (ei redusoidu euklidiseen keskileveyteen $\ge 3$ pisteelle).
 * **007-a:** Kausaalinen timantti / rajaus (rikkoo Lorentz-invarianssin).
 * **008-A & 008-B:** Avaruudellinen halkaisija (liian karkea) ja nollasuuntien $\sqrt{W_+ W_-}$ (kolmiolla $1{,}366 \neq 1{,}5$).
-* **010-$W_1$ (korvattu 011:ssä):** Hyperbolinen quermassintegraali $W_1$ korvattiin kanonisella Crofton-leveydellä $W_C$.
+* **010-$W_1$ (korvattu `011`):** Hyperbolinen quermassintegraali $W_1$ korvattiin kanonisella Crofton-leveydellä $W_C$.
+* **034/036 (korjattu `039`):** Oletus $\tau(G_1\times G_2)=\tau_1\tau_2$ kumottu (oikea: $\max(\tau_1,\tau_2)$); $F=0{,}3$ ei toteudu kokonaisluku-$q$:lla.
+* **040–041 (korjattu `042`):** L3-taulukon $w_{\text{sum}}=1{,}5$ vs. $1{,}25$ -laskuvirhe korjattu yleisellä kaavalla.
+* **045:** Äärellinen uniformi $C_{\min}$ rajoittamattomille $q$:ille mahdoton ($C_{\min} = \infty$ aina, kun $s>1$).
+* **046 (korjattu `047`):** $\kappa = h(b)$ korjattu muotoon $\kappa = h(a)$ ($a = w_1/w_{\text{sum}}$).
+* **048 (korjattu `049`):** Hyperbolista 4-kulmaista suorakulmiota ei ole olemassa; korvattu suorakulmaisella viisikulmiolla.
 
 ## 4. Keskeiset lähteet ja formalisaatiot
-* **Tokuhiro Eto (2026):** *The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI* (arXiv, Lean — preflat vs. flat -luokittelu).
+* **Tokuhiro Eto (2026):** *The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI* (arXiv, Lean — preflat vs. flat, heikennetty summalaki).
 * **smithian-rr/atg & smithian/atg (2026):** *Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4*.
-* **Sekinal/atg-theory (Chapter V):** *Hyperbolic Tensor Geometry* (yhtäaikainen Crofton-toteutus $\le 4$ pisteelle; koko taso avoin).
-* **Knoerr (2026):** *Hadwiger's Theorem on hyperbolic space* & *Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets* (syyskuu 2026).
-* **Bernig, Faifman & Solanes (2022):** *Crofton formulas in pseudo-Riemannian space forms* (Compositio Mathematica — jakautumat mittojen sijasta, signatuuririippumattomuus).
-* **Funk-geometria (tammikuu 2026):** *Cauchy's Surface Area Formula in the Funk Geometry* (euklidinen, Minkowski, Hilbert ja hyperbolinen yhtenäisenä kehyksenä).
-* **Kellerhals & Liechti (2023) / Howarth & Nagnibeda (2025):** Hyperbolisten Coxeter- ja kolmioryhmien kasvunopeudet, Salem-/Perron-luvut ja spektrisäteet.
-* **Xu Binbin (2014/2026):** *On the Ambartzumian-Pleijel identity in hyperbolic geometry*.
-* **hexagonmath.org (joulukuu 2026):** *Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices* (euklidinen keskileveys vs. hyperbolinen puoliympärysmitta).
+* **Sekinal/atg-theory (Chapter V):** *Hyperbolic Tensor Geometry* ($\le 4$ pistettä; koko taso avoin).
+* **Knoerr (2026):** *Hadwiger's Theorem on hyperbolic space* & *Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets*.
+* **Bernig, Faifman & Solanes (2022):** *Crofton formulas in pseudo-Riemannian space forms* (Compositio Mathematica — jakautumat, signatuuririippumattomuus).
+* **Funk-geometria (tammikuu 2026):** *Cauchy's Surface Area Formula in the Funk Geometry*.
+* **NumberDB / Kellerhals & Liechti (2023) / Howarth & Nagnibeda (2025):** Hyperbolisten Coxeter-kolmioryhmien kasvunopeudet ($\Delta(2,3,7)$ Lehmerin luku, $\Delta(3,3,4) \approx 1{,}401268$).
+* **Sommerville / hyperbolinen trigonometria:** Suorakulmaisten hyperbolisten viisikulmioiden sivukaavat.
+* **hexagonmath.org (joulukuu 2026):** *Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices*.
 
 ## 5. Rinnakkaiset avoimet paluupisteet (katso `DECISION_TREE.md`)
-* **Polku 1 (sivupolut paluupisteinä, jos Polku 2 ei tuota hedelmällistä teoriaa):**
-  * **1a:** Funk-geometrian Crofton-kaava (yhtenäinen kehys euklidiselle ja Minkowskille).
-  * **1b:** Pseudoriemannin Crofton-kaavat jakautumilla (Bernig–Faifman–Solanes 2022).
-  * **1c:** Monotoniset Hadwiger-lauseet (syyskuu 2026).
-  * **1d:** Hyperbolinen Ambartzumian–Pleijel-identiteetti.
-* **Aiemmat avoimet haarat:** Kaksikomponenttinen/kompleksinen funktionaali $F=(F_{\text{space}}, F_{\text{time}})$ (006/007), Polku B (`CroftonSpectralSystem`-ehdolliset Strassen-rajat, 016), koko hyperbolisen tason hintafunktio $>4$ pisteelle (011), Eto (2026) -tyyppinen kahden alkuluvun rikkomus (018) sekä rajoitettu vain erillisten konfiguraatioiden / avaruudellisten hyperpintojen aliluokka (008/020).
+* **Polku 1 (sivupolut):** **1a** Funk-geometrian Crofton-kaava; **1b** pseudoriemannin Crofton-jakautumat (Bernig–Faifman–Solanes 2022); **1c** monotoniset Hadwiger-lauseet; **1d** hyperbolinen Ambartzumian–Pleijel-identiteetti.
+* **Alaprojektit Polun 2 varrella:** L1 reitti (a) (vahva Coxeter-konjektuuri, `039`), pinta-alakynnyksen lasku (`033`), Gromov-normi & kvanttiresurssiteoria (`027`), ei-konveksit joukot / painotetut mitat (`044`), kaksikomponenttinen Minkowski-funktionaali $F=(F_{\text{space}}, F_{\text{time}})$ (`006/007`), Polku B (`016`), koko hyperbolinen taso $>4$ pistettä (`011`).
 
 ## 6. Avoimet askeleet (seuraava istunto)
-1. **Rikkoutumiskynnyksen $\delta(y)$ ja kohdan 024 formaali tarkistus (ensisijainen):** Ennen kuin hyperbolinen spektri $\mathcal{S}_H = (y, \delta(y))$ lukitaan, tarkistetaan tarkasti Eton (2026) ja OpenAI:n `main.tex`:n suoran summan ($\oplus$) sääntö erotettuna tensoritulon ($\otimes$) additiivisuudesta, ja testataan määritelmän hyvinmääriteltyisyys konkreettisella 3–4 pisteen konfiguraatiolla (tarvittaessa Python/Colab-laskelmalla).
-2. **Coxeter-analogian laajennus ja spektrisuureiden järjestys (028:n suora jatko):** Lasketaan kasvunopeudet hyperbolisille ryhmille $\Delta(2,3,8)$, $\Delta(3,3,4)$ ja $\Delta(4,4,4)$ ja tutkitaan, tarjoavatko kasvunopeus, kombinatorinen kaarevuus tai kvanttiresurssiteorian additiivisuusesteet (esim. regularisoitu versio $E^\infty$) täsmällisemmän ehdokkaan hyperboliselle spektrille kuin pelkkä kynnysluku $\delta(y)$.
-3. **Kaksikomponenttinen Minkowski-silta tai paluu Polulle 1 (ehto):** Jos $\mathcal{S}_H = (y, \delta)$ ei johda epätriviaaleihin alarajoihin tai vakaisiin algebrallisiin lakeihin, kokeillaan joko kvanttiresurssiteorian mukaista *regularisointia* ($\lim_{n\to\infty} \frac{1}{n} F(T^{\otimes n})$) tai palataan Polun 1a (Funk-geometria) / 1b (pseudoriemannin Crofton-jakautumat) kautta suoraan Minkowskin signatuuriin.
+1. **Koneellinen ja formaali yhteismitallisuustarkistus (`042–052`, Colab/Python):**
+   * Tarkistetaan M0-teoreeman ($F(S+T) \le \max(F_1,F_2) + W_{\text{sum}}\log 2$) ja M2/M3-mallin ($g = q_1^a q_2^b/(q_1+q_2)$, joka olettaa $F_{\text{sum}} = F_1 + F_2$) välinen tarkka suhde, sekä selkeytetään kohdan `052` merkintä ($Q_0 = 2(1-a)/a$ eksaktiuskynnyksenä vs. $Q_{\text{crit}} = \kappa^{-1/(s-1)}$ rikkoutumiskynnyksenä).
+   * Lasketaan Pythonilla/Colabissa todellinen hyperbolisen yhdisteen $\operatorname{conv}(P_1 \cup P_2)$ ympärysmitta ja $W_{\text{sum}}$ konkreettisille päällekkäisille kärkipisteille (tähän asti $W_{\text{sum}}$ on valittu havainnollisena parametrina kuten $1{,}5$ tai $2{,}8$).
+2. **Yleistys $N \ge 3$ komponenttiin:** Tutkitaan, miten kolmijako (Alueet A, B, C) ja entropiavakio $\kappa = 2^{-H_2(a)}$ yleistyvät $N$ päällekkäiselle hyperboliselle konfiguraatiolle (Shannonin $N$-osainen entropia $2^{-H(a_1,\dots,a_N)}$?).
+3. **Sillan rakentaminen takaisin Minkowskin metriikkaan (Vaihe 3 tai Polku 1a/1b):** Nyt kun hyperbolisen avaruudellisen sektorin heikennetty summalaki (M0) ja eksakti $\kappa$-rakenne (M2/M3) on selvitetty, tutkitaan joko (i) siirtyykö M0-tyyppinen heikennetty preflat-summalaki **Funk-geometriaan (Polku 1a)** tai **pseudoriemannin Crofton-jakautumiin (Polku 1b)**, tai (ii) miten aikamainen komponentti $F_{\text{time}}$ kytketään rinnalle kaksikomponenttisessa Minkowskin teoriassa.
 
 ## 7. Työskentelyperiaate: Umpikujat, uudelleenmuotoilu ja uuden matematiikan luonnostelu
 Tämä on tutkiva kehitysohjelma, ei pelkkä kirjallisuuskatsaus. Valmista, suoraan sovellettavaa matematiikkaa ei todennäköisesti ole vielä olemassa. Jos tutkimus törmää umpikujaan tai rakenteelliseen esteeseen (kuten tunnettujen aksioomien rikkoutumiseen), **älä pysähdy pelkkään "tämä on avoin ongelma" -toteamukseen**, vaan siirry tutkivaan ja konstruktiiviseen moodiin:

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>044 — Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen)</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="043_phase_2_weak_subadditivity_and_three_regimes.html">&larr; 043 · Edellinen</a><a href="045_phase_2_uniform_weak_subadditivity_divergence_and_bounded_q.html">Seuraava · 045 &rarr;</a></div>
+<h1><span class="entry-id">044</span> Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen) <span class="badge">theory</span> <span class="badge badge-src">28 lähdettä</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdottamallasi tavalla.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#miksi-rikkoutuminen-voi-olla-vain-ikkunoitua-kun-xmathblock3x">📐 Miksi rikkoutuminen voi olla vain ikkunoitua, kun $b &lt; 1$</a></li>
+<li><a href="#ainoa-mahdollinen-pysyva-rikkoutuminen-xmathblock17x-sisaltymissuhde">🧩 Ainoa mahdollinen pysyvä rikkoutuminen: $b = 1$ (sisältymissuhde)</a></li>
+<li><a href="#mita-tama-tarkoittaa-projektille">🔭 Mitä tämä tarkoittaa projektille</a></li>
+<li><a href="#kiinaksi">Kiinaksi:</a><ul>
+<li><a href="#xmathblock49x">📐 为什么 \(b &lt; 1\) 时突破只能是窗口化的</a></li>
+<li><a href="#xmathblock63x">🧩 唯一可能的永久性突破：\(b = 1\)（包含关系）</a></li>
+<li><a href="#_1">🔭 这对项目意味着什么</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Croftonin kehyksessä <strong>ei-sisältyvien konfiguraatioiden heikon subadditiivisuuden rikkoutuminen on väistämättä ikkunoitua, eikä pysyvää rikkoutumista esiinny</strong>. Tämä johtopäätös seuraa suoraan funktion $g(q_2)$ asymptoottisesta käyttäytymisestä arvoilla $b &lt; 1$, kun taas pysyvä rikkoutuminen arvolla $b=1$ vastaa täsmälleen <strong>sisältymissuhdetta</strong>, joka on Croftonin leveyden luontainen degeneroitunut tapaus.</p>
+<h3 id="miksi-rikkoutuminen-voi-olla-vain-ikkunoitua-kun-xmathblock3x">📐 Miksi rikkoutuminen voi olla vain ikkunoitua, kun $b &lt; 1$</h3>
+<p>Heikon subadditiivisuuden rikkoutumisen ehto on $g(q_2) := q_1^a q_2^b / (q_1 + q_2) &gt; 1$. Kun $b &lt; 1$ (eli $w_{\text{sum}} &gt; w_2$, sisältymissuhdetta ei ole), tarkastellaan molempien päiden asymptoottista käyttäytymistä:</p>
+<ul>
+<li>Kun $q_2 \to 0^+$, $g(q_2) \approx q_1^{a-1} q_2^b \to 0$ (koska $b&gt;0$).</li>
+<li>Kun $q_2 \to \infty$, $g(q_2) \approx q_1^a q_2^{b-1} \to 0$ (koska $b&lt;1$).</li>
+</ul>
+<p>Jatkuva funktio lähestyy nollaa molemmissa päissä, joten <strong>maksimiarvo saavutetaan väistämättä jossakin äärellisessä pisteessä $q_2^*$</strong>. Rikkoutumisalue on $\{q_2 : g(q_2) &gt; 1\}$, ja se jää yhtälön $g(q_2) = 1$ kahden juuren väliin (jos maksimi ylittää arvon 1), joten <strong>se ei voi olla rajoittamaton</strong>. Tämä on täsmälleen edellä mainitun "alueen B" merkitys: rikkoutuminen tapahtuu vain äärellisellä välillä $[q_2^-, q_2^+]$.</p>
+<h3 id="ainoa-mahdollinen-pysyva-rikkoutuminen-xmathblock17x-sisaltymissuhde">🧩 Ainoa mahdollinen pysyvä rikkoutuminen: $b = 1$ (sisältymissuhde)</h3>
+<p>Kun $b = 1$ (eli $w_{\text{sum}} = w_2$, yksi konfiguraatio sisältyy täysin toisen konfiguraation konveksiin peitteeseen), pätee $g(q_2) = q_1^a q_2 / (q_1 + q_2)$. Tällöin</p>
+<ul>
+<li>Kun $q_2 \to \infty$, $g(q_2) \to q_1^a$.</li>
+</ul>
+<p>Jos $q_1^a &gt; 1$ eli $q_1 &gt; 1$ ja $a &gt; 0$ (mikä pätee lähes aina), niin $g(q_2) &gt; 1$ pätee <strong>kaikilla riittävän suurilla arvoilla $q_2$</strong>. Tämä on edellä mainitun "alueen C" pysyvä rikkoutuminen: <strong>se on mahdollinen siksi, että yksi konfiguraatio sisältyy täysin toiseen, jolloin konveksi peite ei tuota uutta "leveyttä"</strong>, mikä johtaa siihen, että termin $q_2$ eksponentti $b$ on täsmälleen 1 ja kumoaa nimittäjän lineaarisen kasvun.</p>
+<p>Siten Croftonin leveyden kehyksessä <strong>pysyvä rikkoutuminen ja sisältymissuhde ovat saman ilmiön kaksi puolta</strong>: heti kun $b &lt; 1$ (ei sisältymistä), rikkoutuminen on väistämättä rajoittunut äärelliseen ikkunaan.</p>
+<h3 id="mita-tama-tarkoittaa-projektille">🔭 Mitä tämä tarkoittaa projektille</h3>
+<p>Tämä tulos täydentää heikon subadditiivisuuden kokonaiskuvan <strong>kolmijakoiseksi rakenteeksi</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Tapaus</th>
+<th>$b$</th>
+<th>Rikkoutumiskäyttäytyminen</th>
+<th>Geometrinen vastine</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Puhtaasti subadditiivinen</td>
+<td>$b \le a$ ($s=1$)</td>
+<td>Ei rikkoutumista</td>
+<td>Konfiguraatioiden konveksit peitteet ovat erilliset</td>
+</tr>
+<tr>
+<td>Ikkunoitu rikkoutuminen</td>
+<td>$a &lt; b &lt; 1$</td>
+<td>Äärellinen väli $[q_2^-, q_2^+]$</td>
+<td>Konveksit peitteet leikkaavat osittain, ei sisältymistä</td>
+</tr>
+<tr>
+<td>Pysyvä rikkoutuminen</td>
+<td>$b = 1$</td>
+<td>$q_2 &gt; q_1/(q_1^a - 1)$</td>
+<td>Toinen konveksi peite sisältyy toiseen</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ei-sisältyvien konfiguraatioiden rikkoutuminen ei voi olla "pysyvää"</strong> – tämä on Croftonin leveyden rakenteellinen rajoite geometrisena invarianttina. Jos tämän rajoitteen yli halutaan päästä, on siirryttävä pois Croftonin kehyksestä, esimerkiksi ottamalla käyttöön <strong>ei-konveksit joukot</strong>, <strong>painotetut mitat</strong> tai palaamalla yleisempään <strong>heikon subadditiivisuuden vakion $C$</strong> määritelmään ja tutkimalla, voiko $C$ olla tasaisesti suurempi kuin 1 ei-sisältyvässä tapauksessa (sen sijaan, että vaadittaisiin rikkoutumista kaikilla arvoilla $q_2$).</p>
+<p>Seuraava luonnollinen kysymys on: <strong>voidaanko ei-sisältyville konfiguraatioille konstruoida tasainen vakio $C &gt; 1$</strong> siten, että $w(A \cup B) \le C[w(A)+w(B)]$ pätee kaikille $A, B$, ja että vakion $C$ minimiarvo voidaan ilmaista eksplisiittisesti geometristen parametrien $(a,b,s)$ avulla? Tämä antaisi täydellisen karakterisoinnin heikon subadditiivisuuden vakiolle ja toimisi siltana "ikkunoidusta rikkoutumisesta" kohti "tasaista heikkoa subadditiivisuutta".</p>
+<h2 id="kiinaksi">Kiinaksi:</h2>
+<p>在 Crofton 框架内，<strong>非包含构型的弱次可加性突破必然是窗口化的，不存在永久性突破</strong>。这一结论直接来自函数 \(g(q_2)\) 在 \(b &lt; 1\) 时的渐近行为，而 \(b=1\) 的永久性突破恰好对应<strong>包含关系</strong>，是 Crofton 宽度的固有退化情形。</p>
+<h3 id="xmathblock49x">📐 为什么 \(b &lt; 1\) 时突破只能是窗口化的</h3>
+<p>弱次可加性突破的条件是 \(g(q_2) := q_1^a q_2^b / (q_1 + q_2) &gt; 1\)。当 \(b &lt; 1\) 时（即 \(w_{\text{sum}} &gt; w_2\)，不存在包含关系），考察两端渐近行为：</p>
+<ul>
+<li>当 \(q_2 \to 0^+\)，\(g(q_2) \approx q_1^{a-1} q_2^b \to 0\)（因 \(b&gt;0\)）。</li>
+<li>当 \(q_2 \to \infty\)，\(g(q_2) \approx q_1^a q_2^{b-1} \to 0\)（因 \(b&lt;1\)）。</li>
+</ul>
+<p>连续函数在两端都趋于 0，因此<strong>最大值必然在某个有限 \(q_2^*\) 处取得</strong>。突破区域是 \(\{q_2 : g(q_2) &gt; 1\}\)，它被夹在 \(g(q_2) = 1\) 的两个根之间（如果最大值超过 1），<strong>不可能是无界的</strong>。这正是前文“区域 B”的精确含义：突破只发生在有限区间 \([q_2^-, q_2^+]\) 内。</p>
+<h3 id="xmathblock63x">🧩 唯一可能的永久性突破：\(b = 1\)（包含关系）</h3>
+<p>当 \(b = 1\)（即 \(w_{\text{sum}} = w_2\)，一个构型完全包含在另一个构型的凸包中），\(g(q_2) = q_1^a q_2 / (q_1 + q_2)\)。此时</p>
+<ul>
+<li>当 \(q_2 \to \infty\)，\(g(q_2) \to q_1^a\)。</li>
+</ul>
+<p>如果 \(q_1^a &gt; 1\)，即 \(q_1 &gt; 1\) 且 \(a &gt; 0\)（这几乎总是成立），则 \(g(q_2) &gt; 1\) 对<strong>所有充分大的 \(q_2\)</strong> 成立。这就是前文“区域 C”的永久性突破：<strong>它之所以可能，是因为一个构型被另一个完全包含，凸包没有产生新的“宽度”</strong>，导致 \(q_2\) 的指数 \(b\) 恰好等于 1，压过了分母的线性增长。</p>
+<p>因此，在 Crofton 宽度框架内，<strong>永久性突破与包含关系是同一现象的两面</strong>：只要 \(b &lt; 1\)（非包含），突破就必然是有限窗口的。</p>
+<h3 id="_1">🔭 这对项目意味着什么</h3>
+<p>这个结论将弱次可加性的图景补全为一个<strong>三分结构</strong>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">情形</th>
+<th style="text-align: left;">\(b\)</th>
+<th style="text-align: left;">突破行为</th>
+<th style="text-align: left;">几何对应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">纯次可加</td>
+<td style="text-align: left;">\(b \le a\)（\(s=1\)）</td>
+<td style="text-align: left;">无突破</td>
+<td style="text-align: left;">构型凸包不相交</td>
+</tr>
+<tr>
+<td style="text-align: left;">窗口化突破</td>
+<td style="text-align: left;">\(a &lt; b &lt; 1\)</td>
+<td style="text-align: left;">有限区间 \([q_2^-, q_2^+]\)</td>
+<td style="text-align: left;">凸包部分重叠，无包含</td>
+</tr>
+<tr>
+<td style="text-align: left;">永久性突破</td>
+<td style="text-align: left;">\(b = 1\)</td>
+<td style="text-align: left;">\(q_2 &gt; q_1/(q_1^a - 1)\)</td>
+<td style="text-align: left;">一个凸包包含另一个</td>
+</tr>
+</tbody>
+</table>
+<p><strong>非包含构型的突破不可能“永久”</strong>，这是 Crofton 宽度作为几何不变量的一个结构性限制。如果希望超越这一限制，就需要离开 Crofton 框架，例如引入<strong>非凸集</strong>、<strong>带权测度</strong>，或者回到更一般的<strong>弱次可加性常数 \(C\)</strong> 的定义中，考察 \(C\) 是否能在非包含情形下一致地大于 1（而不是要求突破对所有 \(q_2\) 成立）。</p>
+<p>下一步自然的问题是：<strong>能否在非包含构型中构造一个一致的 \(C &gt; 1\)</strong>，使得 \(w(A \cup B) \le C[w(A)+w(B)]\) 对所有 \(A, B\) 成立，而 \(C\) 的最小值由几何参数 \((a,b,s)\) 显式给出？这将是弱次可加性常数的完整刻画，也是从“窗口化突破”走向“一致弱次可加性”的桥梁。</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (4.4 kt)</summary><div class="thinking-body tex2jax_ignore">用户要求继续推进，核心是探索“在非包含的构型中，是否能存在 C
+&gt; 1
+C&gt;1 的永久性弱次可加性突破”，即是否存在一个构型使得 g ( q 2)
+&gt; 1 g(q 2
+
+)&gt;1 对所有 q 2 q 2
+
+  都成立，而不仅仅是某个窗口。我需要从数学上分析
+g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+) 的行为。当 q 2 → 0 q 2
+
+→0 时， g → 0 g→0（因为 b
+&gt; 0 b&gt;0）；当 q 2 →
+∞ q 2
+
+→∞ 时，如果 b
+&lt; 1 b&lt;1，则 g → 0 g→0；如果 b = 1 b=1，则 g → q 1 a g→q 1 a
+
+，可能大于 1。但 b=1 对应的是包含关系（ w s u m = w 2 w sum
+
+=w 2
+
+），这是前面已经讨论过的区域 C。用户想要的是非包含构型中的永久性突破，即 b
+&lt; 1 b&lt;1 且 g ( q 2)
+&gt; 1 g(q 2
+
+)&gt;1 对所有 q 2 q 2
+
+  成立。但
+g ( q 2) g(q 2
+
+) 在 b
+&lt; 1 b&lt;1 时，当 q 2 → 0 q 2
+
+→0 和 q 2 →
+∞ q 2
+
+→∞ 都趋于 0，所以它必然在某个有限 q 2 q 2
+
+  处达到最大值，而且这个最大值是有限的。要使
+g ( q 2)
+&gt; 1 g(q 2
+
+)&gt;1 对所有 q 2 q 2
+
+  成立是不可能的，因为
+g → 0 g→0。因此，在非包含构型中，不存在 C
+&gt; 1
+C&gt;1 的永久性突破。用户可能想要的是一个“永久性突破”的定义，但数学上这是不可能的。我需要明确指出这一点：在 b
+&lt; 1 b&lt;1 时，突破只能发生在有限的窗口内，不可能永久持续。所以答案应该是：不存在这样的非包含构型。不过，用户可能想知道是否存在其他类型的永久性突破，例如 C
+C 值在某些条件下大于 1，但突破不是对所有 q 2 q 2
+
+  成立，而是对某个区间成立。但“永久性”通常意味着对所有
+q 2 q 2
+
+  成立，这不可能。因此，结论是：在 Crofton 框架内，非包含构型的弱次可加性突破必然是窗口化的，不存在永久性突破。这回答了用户的问题。但用户可能还希望我搜索相关文献来确认这一点，或者探索是否有其他框架（如不同的度量）可能导致永久性突破。不过，基于现有的数学分析，结论已经明确。为了全面起见，我可以搜索关于“weak subadditivity”和“permanent violation”的内容，但可能没有直接相关的文献。我也可以搜索“Crofton width weak subadditivity”来确认。但考虑到用户只是要求“继续”，我应该基于数学推导给出答案。为了严谨，我可以快速搜索一下“weak subadditivity Crofton width”来验证是否有已知结果。
+
+Löytyi 29 verkkosivua
+搜索结果没有直接显示关于永久性突破的内容。不过，我可以基于数学分析来回答。用户的问题核心是：是否存在非包含的构型，使得 C
+&gt; 1
+C&gt;1 的弱次可加性突破是永久性的？我的分析表明，对于 b
+&lt; 1 b&lt;1（非包含）， g ( q 2) → 0 g(q 2
+
+)→0 当 q 2 → 0 q 2
+
+→0 或 q 2 →
+∞ q 2
+
+→∞，因此突破只能发生在有限的窗口内。所以答案是：不存在永久性突破。但用户可能还想知道，是否存在其他类型的“永久性”突破，例如突破发生在所有 q 2 q 2
+
+  的某个子集上，而这个子集是无限的（比如所有大于某个阈值的
+q 2 q 2
+
+）？对于 b
+&lt; 1 b&lt;1，当 q 2 q 2
+
+  足够大时，
+g ( q 2) ≈ q 1 a q 2 b − 1 → 0 g(q 2
+
+)≈q 1 a
+
+q 2 b−1
+
+→0，所以突破不可能延伸到无穷。因此，突破必然是窗口化的。我可以给出这个结论，并指出唯一的例外是 b = 1 b=1（包含关系），这对应于区域 C。用户可能还想确认是否有其他几何构型（比如非凸的）可能导致永久性突破，但 Crofton 宽度通常定义在凸集上，所以这个框架内可能没有其他情况。我可以提及，在更一般的框架中（比如允许非凸或非测地凸集），情况可能不同，但那是未来的工作。为了全面起见，我还可以搜索“permanent violation of subadditivity”的相关内容，但可能没有直接相关的。我也可以搜索“weak subadditivity constant Crofton width”来确认。不过，基于现有信息，我已经可以给出答案了。用户要求“继续”，所以我应该提供下一步的分析。我将首先给出数学上的论证，说明在 b
+&lt; 1 b&lt;1 时不存在永久性突破，然后讨论 b=1 的例外，并指出这对应于包含关系。最后，我会提出未来可能的方向，比如探索非凸集或不同的测度。现在开始组织回答</div></details>
+<details class="sources"><summary>DeepSeek-lähteet (28 kpl, 14.1 kt)</summary><div class="sources-body tex2jax_ignore"><div class="source-card"><div class="source-meta"><span class="source-site">library.vu.edu.pk</span> <a class="badge" href="https://library.vu.edu.pk" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://library.vu.edu.pk" target="_blank" rel="noopener">For the non-extremal modified geometries, the weak monotonicity cannot be saturated due to the geometrical reasons the same as t...</a></div><div class="source-snippet">However, in the hyperbolic extremal case, this situation changes. Figure 7: In the hyperbolic extremal case, we illustrate two scenarios where strong subadditivity and weak monotonicity are saturated separately. Left: strong subadditivity is saturated. The length of region (E) equals the critical length (L_{c}), and its RT surface is marked by purple curves (b) and (c). The RT surface for region (ABE) is marked by green curves.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Madars Virza</span></div><div class="source-title">crypto-notes — Annotated Index (222 Research Notes) - All three main theorems are proved in Lean 4, though the unoptimized constant overtakes 2^(1.282√n) only past n = 2^(400,000)</div><div class="source-snippet">This note breaks Khrapchenko&#x27;s 1971 quadratic barrier for n-bit majority across three models: monotone De Morgan formulas require at least n^(5/2)/1500 leaves (overtaking n²/4 near n = 140,000 and refuting cited O(n^(1 + √2)) Benaloh–Leichter majority formulas),...general formulas shrink faster than p² when surviving parities count as single leaves while low-weight polynomial approximation keeps majority quadratic;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Zenodo</span></div><div class="source-title">Incompleteness Without a Singularity: The Engelhardt-Nagar Quantum Singularity Theorem, the Wick-Rotated Interior, and a GSL For...</div><div class="source-snippet">The result is the first to reach the physically realistic evaporating case — global hyperbolicity is dropped (evaporation violates it) and the null energy condition is replaced by the GSL (Hawking flux violates it) — and is conditional on two stated conjectures (a non- globally- hyperbolic GSL and strong subadditivity of S_gen). This note records three structural consequences for the framework, none requiring new derivation. Their assumptions: &quot;yet unproven for the full quantity.&quot;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">library.vu.edu.pk</span> <a class="badge" href="https://library.vu.edu.pk" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://library.vu.edu.pk" target="_blank" rel="noopener">The RT surface of a boundary subregion with a length greater than the critical length will extend through the IR region</a></div><div class="source-snippet">#### 3.2.2 The hyperbolic extremal case As shown in figure 7, when the length of region (E) exceeds or equals the critical length (L_{c}), the conditional mutual information takes the form This implies that the strong subadditivity is saturated, signifying the absence of quantum entanglement between (A) and (B). In summary, the hyperbolic extremal case eliminates all quantum entanglement between boundary subregions with a distance longer than the critical length.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Main results</div><div class="source-snippet">- Theorem I. Every preflat satisfies the mean-width law: a label with values shared by all legs has the value qq....here it follows from the preflat laws. A Crofton-type preflat, the integrated logarithmic rank of [22, §2], violates (add), so the preflats form a strictly larger class than the flats, and the mean-width geometry and Strassen’s spectral structure are separated at the level of axioms.RyR_{y}</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Introduction</span></div><div class="source-title">The RT surface of a boundary subregion with a length greater than the critical length will extend through the IR region</div><div class="source-snippet">Strong subadditivity and weak monotonicity. Left: strong subadditivity is saturated. This implies that the strong subadditivity is saturated, signifying the absence of quantum entanglement between (A) and (B) ....Unlike the spherical extremal case, here we only require the distance between (A) and (B) to be larger than (L_{c}) ; the length of (ABE) no longer needs to be smaller than (\pi l_{S1}) .</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Moonlight | AI Colleague for Research Papers</span> <span class="source-date">2026/10/09</span></div><div class="source-title">[Literature Review] Generalised entanglement wedges in three dimensions</div><div class="source-snippet">monotonicity, and strong subadditivity (SSA) in generic spacetimes, ### Core Methodology The study models on a static slice (the hyperbolic disk AdS3AdS_3) and characterizes every GW as a union of geodesically convex regions. The analysis employs the Crofton formula from integral geometry, which relates the perimeter of a convex region to the measure KK of the set of complete geodesics ν\nu that intersect it:ΓK\Gamma_K ### Results</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">SciSpace</span></div><div class="source-title">Psychophysical maps for subadditive dissimilarity ratings</div><div class="source-snippet">The dissimilarity ratings actually observed for collinear triples were consistently subadditive, both along the sides and along the diagonals of the design configuration. Concretely, and (c) is the dissimilarity assigned to the outer pair [i.e., (a\coloneqq d(A,B)) , (b\coloneqq d(B,C)) , (c\coloneqq d(A,C)) in the above example]. The distributions of this function along height,... area,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stony Brook Department of Mathematics</span></div><div class="source-title">Proof of (3.1)</div><div class="source-snippet">Crofton&#x27;s formula says there is a constant (c_{n} &gt; 0) so that [\ell (\Gamma) = c_{n}\int n(H,\Gamma)d\mu (H),] where (n(H,\Gamma)) is number of points in (H\cap \Gamma) . See [30]. The leftmost quantity in (3.3) is called the mean width of (\Gamma) ;...For (n = 2) ,...More generally,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Zenodo</span></div><div class="source-title">Counterexample: the spherical meridian (\gamma (t) = (R\sin t, 0, R\cos t)) (a great circle, hence a geodesic) projects along ...</div><div class="source-snippet">Hence (|\pi_{u}(\gamma)| \leq 2\pi L_{\max}) . 4. Cauchy-Crofton: the standard formula ([3, §3.1]; original source Crofton [6]) where (\bar{\cdot}) denotes the average over directions (u\in S^{2}) . Substituting, [|\gamma |\leq \frac{4}{\pi}\cdot 2\pi L_{\max} = 8L_{\max}.]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">The p-widths of R P 2 - where by convention, we assume that and p1e,2d=1p_{1}^{e,2d}=1.p2e,2d=x2p_{2}^{e,2d}=x^{2}</div><div class="source-snippet">We now compute an upper bound on using the crofton formula, i.e.𝐌(F)\mathbf{M}(F) 𝐌(Fd([a→]))\displaystyle\mathbf{M}(F_{d}([\vec{a}])) | and Fd([a→])F_{d}([\vec{a}]) denotes the great circle which lies in the plane in ξ⟂\xi^{\perp} normal to ℝ3\mathbb{R}^{3}. Thus, we conclude</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Seminarchive</span></div><div class="source-title">and (\partial A) is ((2n + 1)) - regular</div><div class="source-snippet">Integrating inequality (4.1.6) with respect to (\nu \in \mathbb{S}^{2n - 1}) , we obtain the following Crofton formula- type upper bound for a left- invariant measure (\mu) on the set (\mathcal{L}) of horizontal lines, given by The width of a closed set (E\subset \mathbb{H}^{n}) on a ball (B(p,r)) is defined by This definition did not appear out of nowhere.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\mathbb{E}\left[f(C_{0})\right] =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)] [=\gamma_{X^...</div><div class="source-snippet">#### 5.4.2 Large typical cells The statement of Theorem 5.4.5 for the typical cell corresponds to the statement of Theorem 5.3.5 for the Crofton cell. In this section we will deduce Theorem 5.4.5 from Theorem 5.3.5 via the connection between the Crofton and the typical cell provided in Lemma 5.4.3. We set **Theorem 5.4.5.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stony Brook Department of Mathematics</span></div><div class="source-title">Crofton&#x27;s formula says there is a constant (c_{n}&gt;0) so that</div><div class="source-snippet">Crofton&#x27;s formula says there is a constant (c_{n}&gt;0) so that See [30]. The leftmost quantity in (3.3) is called the mean width of (\Gamma); it is the average over (S^{n-1}) of the length of the projection of (\Gamma) onto the line every direction. For (n=2), this is a multiple of the perimeter of the convex hull (K) of (\Gamma),...More generally,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Seminarchive</span></div><div class="source-title">Lemma 2.3 (Chousionis, F, Orponen (2017))</div><div class="source-snippet">Integrating the above inequality with respect to (\theta) , we obtain the following Crofton formula- type upper bound The notion of width and its properties. As the previous discussion has hopefully demonstrated, the concepts of &#x27;monotonicity&#x27;, &#x27;horizontal lines&#x27;, and &#x27;vertical projections&#x27; are all tied together in the Heisenberg group. Definition 2.4. the intersection (B \cap S \cap \ell) consists of at most finitely many points. If not,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Observatoire de Paris</span> <span class="source-date">2026/09/22</span></div><div class="source-title">Rigidity of projective area widths and a weighted Crofton formula on RP3RP^{3} - Then(S3,gS3)(S^{3},g_{S^{3}})</div><div class="source-snippet">Combining the above result with Proposition 2.1, Rigidity for the-spherical area widthsG±G_{\pm} In this section we prove the following rigidity result, which is equivalent to Theorem 1.1. ###### Theorem 3.1. Then,G=ℤ2G=\mathbb{Z}_{2} if and only if is a surface gS3g_{S^{3}}-Zoll metric on G±G_{\pm}.S3S^{3} |</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Eberly College of Science</span></div><div class="source-title">There is a Crofton formula on the sphere which is the exact analog of that in the plane</div><div class="source-snippet">There is a Crofton formula on the sphere which is the exact analog of that in the plane. Let (G_{x}) denote the oriented great circle on the sphere whose north pole is at the point (x) in the sphere (S). Now to find the curvature of a circle (\Gamma), we need to compute the length of its dual, (\Gamma^{*}). Let (\rho) be the spherical radius of (\Gamma). ## 5 Hyperbolic geometry We have</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">Proof</div><div class="source-snippet">We have Since Therefore one has by the Crofton-type formula in Lemma 2.4.1 [\mu_{d-1}(\mathbb{H}_{d-1}(W))\geq\mu_{d-1}(\mathbb{H}_{d-1}(x_{A},x))\geq\frac {\omega_{d+1}\omega_{1}}{\omega_{d}\omega_{2}}(d_{h}(x,p)-d_{h}(x_{A},p)).]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">American Mathematical Society</span></div><div class="source-title">Next, if (4.14) holds for some hyperplane (P\ni 0) and some (\epsilon_{P} &gt; 0) , it also holds for all hyperplanes (P^{\pri...</div><div class="source-snippet">The main result in this section is the validity of the bilateral weak geometric lemma for vertical hyperplanes, Definition 5.8, for Semmes surfaces in (\mathbb{H}^k) , see Proposition 5.11. The only tool needed in the proof of Theorem 5.2 is the following Crofton- formula type upper bound proven in [12, Lemma 5.3] in (\mathbb{H}^{1}) , whose proof easily extends to all higher dimensional Heisenberg groups.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ETH Zürich</span></div><div class="source-title">value (\mathbb{E}_{S^{n - 1}}\sum_{k = 1}^{n}x_{k}^{2}E_{k}) , which turns out to be the mean value (\frac{1}{n} (E_{1} + E_{...</div><div class="source-snippet">Our main tool from integral geometry is the Crofton formula [30,31]. It expresses the volume of a submanifold of (\mathbb{R}^{n}) in terms of the average volume of intersection of that manifold with random hyperplanes. Lemma 2 (The Crofton formula [30]). Let (M) be a (q) - dimensional submanifold of (\mathbb{R}^{n}) ....If (r + q \geq n) , [31].</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/10/04</span></div><div class="source-title">Generalized entanglement wedges in three dimensions - =∂2S(p,q)∂p∂qdpdq=h(p,q)dpdq,\displaystyle=\frac{\partial^{2}S(p,q)}{\partial p\,\partial q}\,dp\,dq=h(p,q)\,dp\,dq, (20)</div><div class="source-snippet">so each element of the Crofton measure is the conditional mutual information of neighbouring boundary intervals. Strong subadditivity of the boundary entropy is the statement, and it is therefore equivalent to positivity of I(A,C|B)≥0I(A,C|B)\geq 0. Throughout, each of finite measure by the argument following (23), and each equal by (21) to the corresponding entropy difference, and that its positivity follows from the strong subadditivity of these entropies.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Springer</span></div><div class="source-title">The following description of a proper, left- invariant structure of space with walls on (\Gamma) is from [16]</div><div class="source-snippet">## Hyperbolic space as a space with measured walls Crofton&#x27;s formula [60, Proposition 2.1], there exists a constant (\lambda &gt; 0) such that, for every (z, w \in \mathbb{H}^n) , [\mu_{\mathbb{H}^n}(\mathcal{W}_{\mathbb{H}^n}(z,w)) = \lambda d(z,w), \quad (5.3)] where (d(z, w)) denotes the hyperbolic distance.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">In this section we make the special choice (W = B_r) for some (r &gt; 0)</div><div class="source-snippet">We are aiming to give two results on the expected ((d-1))-dimensional Hausdorff measure of the Crofton and the typical cell of the hyperbolic cell splitting tessellation. We will investigate their limit behaviour in (t). Lemma 4.5.4. Proof. Lemma 4.5.5. Let (r &gt; 0) be fixed and let (C_0) be the Crofton cell of a splitting tessellation within (B_r). Then</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">jp.arxiv.org</span> <a class="badge" href="https://jp.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://jp.arxiv.org" target="_blank" rel="noopener">Proof</a></div><div class="source-snippet">the sum of all widening sectors. In the following, Number of Vertices in Wide Runs.Let (\mathcal{W}) denote the area of the disk covered by all widening sectors. By Lemma 18 the total number of widening sectors is small, with high probability. As a consequence, This allows us to apply the Chernoff bound in Corollary 3 to bound the probability that (|V(\mathcal{W})|) exceeds (\hat{g}(n)) by more than a constant factor as</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Scuola Normale Superiore</span></div><div class="source-title">Footnote 6: While of course ({\rm dS}_{2}={\rm AdS}_{2}) up to exchanging time and space, the higher-dimensional equivalent of...</div><div class="source-snippet">Then we can attempt imposing that the Crofton formula holds for all curves (\gamma) The identity (2.32) is the sought inversion of the Crofton formula, allowing to compute the corresponding Crofton 2-form starting from an asymptotically hyperbolic metric. We can omit the (\Lambda) subscript on the length, because it&#x27;s easily verified that the second derivative in (2.32) is finite for (\Lambda\to\infty), even though the length itself diverges. CORE Recall that for (k\in\{0,1,\ldots,d-1\})(\mathbf{A}_{\kappa}(d,k)) denotes the space of (k)-dimensional totally geodesic s... provided that the normalization of the Hausdorff measures is chosen in a natural way. Namely,... for (s\geq 0), **Lemma 2.1** (Crofton formula).: _Let (0\leq i\leq k\leq d-1), and let (W\subset\mathbf{M}^{d}_{\kappa}) with (\kappa\in\{-1,0,1\}) be a Borel set which is Hausdorff ((d+i-k))-rectifiable. Then_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">hcu-hamburg.de</span> <a class="badge" href="https://hcu-hamburg.de" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://hcu-hamburg.de" target="_blank" rel="noopener">Does a central limit theorem hold for the k-skeleton of Poisson hyperplanes in hyperbolic space? - Does a central limit theorem hold for the k-skeleton of Poisson hyperplanes in hyperbolic space?</a></div><div class="source-snippet">### Does a central limit theorem hold for the k-skeleton of Poisson hyperplanes in hyperbolic space? Herold, Felix [verfasserIn] Enthalten in: Probability theory and related fields - Springer Berlin Heidelberg, 1986, 179(2021), 3-4 vom: 10.1007/s00440-021-01032-w 650 | 4 | |a Crofton formula 650 | 4 | |a Hyperbolic stochastic geometry</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">palomar-registry.org</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://palomar-registry.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://palomar-registry.org" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4 Machine-checked Lean 4.37.0 (Mathlib4) library formalizing geometric and algebraic tensor capacity lower bounds over Crofton wall-measure spaces,... we formalize exact Riemannian distance calibration, prove full SL(2, R) Mobius invariance of finite-set croftonWidth,...|</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Newcastle University</span></div><div class="source-title">Distances in Hyperbolic Spaces and Negative Definite Kernels</div><div class="source-snippet"># 1 Crofton Formula [M. W. Crofton, *Trans. Royal Soc. London*, **158** (1868).] (\mathcal{L}) has an essentially unique (G)-invariant measure (\</div></div></div></details>
+<div class="entry-pager"><a href="043_phase_2_weak_subadditivity_and_three_regimes.html">&larr; 043 · Edellinen</a><a href="045_phase_2_uniform_weak_subadditivity_divergence_and_bounded_q.html">Seuraava · 045 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

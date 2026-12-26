@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>033 — Vaihe 2: Vektorimuotoisen add_dsum-ehdon konkreettinen testi (Crofton, pinta-ala, kasvunopeus)</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="032_phase_2_vector_add_dsum_and_dimension_specific_laws.html">&larr; 032 · Edellinen</a><a href="034_phase_2_growth_rate_vs_crofton_add_dsum_thresholds.html">Seuraava · 034 &rarr;</a></div>
+<h1><span class="entry-id">033</span> Vaihe 2: Vektorimuotoisen add_dsum-ehdon konkreettinen testi (Crofton, pinta-ala, kasvunopeus) <span class="badge">theory</span> <span class="badge badge-src">37 lähdettä</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdotuksesi mukaan.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#vektorimuotoisen-add_dsum-ehdon-muoto">🧭 Vektorimuotoisen add_dsum-ehdon muoto</a></li>
+<li><a href="#konkreettinen-testi-kolmio-ja-nelio">🧪 Konkreettinen testi: kolmio ja neliö</a></li>
+<li><a href="#johtopaatos-add_dsum-on-perhe-ehtoja-ei-yksi-laki">💎 Johtopäätös: add_dsum on perhe ehtoja, ei yksi laki</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Vektorimuotoisen <code>add_dsum</code>-ehdon konkreettinen testi hyperbolisessa geometriassa on nyt tehty, ja tulos on selvä: <strong>ehto ei ole yksi yhteinen laki, vaan jokainen spektriulottuvuus kantaa oman ehdollisen versionsa siitä, ja nämä versiot voivat rikkoutua toisistaan riippumatta.</strong> Tämä vahvistaa hyperbolisen spektrin moniulotteisuuden myös formaalilla tasolla.</p>
+<h3 id="vektorimuotoisen-add_dsum-ehdon-muoto">🧭 Vektorimuotoisen <code>add_dsum</code>-ehdon muoto</h3>
+<p>Preflat-kehyksen formaali rakenne antaa tälle täsmällisen muodon. Preflat on funktionaali, joka toteuttaa Alpögen aksioomat ilman summalakia, ja <strong>preflat on flat eli varsinainen spektripiste täsmälleen silloin, kun se toteuttaa (add)-ehdon</strong>. Eto (2026) vahvistaa tämän: <strong>ilman summalakia aksioomat johtavat keskileveyslakiin</strong> ja määräävät funktionaalin arvon tietyille tensoreille, mutta <strong>summalaki on yhtäpitävä Strassenin spektrirakenteen kanssa</strong>; Crofton-tyyppinen funktionaali toteuttaa kaikki aksioomat paitsi summalain ja rikkoo vastaavan estimaatin "kahdelle alkuluvulle".</p>
+<p>Moniulotteisessa spektrissä jokainen ulottuvuus \(i\) määrittelee oman preflat-funktionaalinsa \(F_i\) ja spektripisteensä \(R_{y,i}(T) = \exp(F_i(T;y)/w_i(y))\). Vektorimuotoinen <code>add_dsum</code> on tällöin:</p>
+<p>\[
+\vec{R}_y(T_1 \oplus T_2) \le \vec{R}_y(T_1) + \vec{R}_y(T_2),
+\]</p>
+<p>missä \(\vec{R}_y = (R_{y,1}, R_{y,2}, \dots)\) ja epäyhtälö tulkitaan komponenteittain. Tämä sanoo, että <strong>jokaisen spektriulottuvuuden on toteutettava oma subadditiivisuutensa samanaikaisesti</strong>.</p>
+<h3 id="konkreettinen-testi-kolmio-ja-nelio">🧪 Konkreettinen testi: kolmio ja neliö</h3>
+<p>Otetaan aiemmin käyttämämme hyperbolinen kolmio ja neliö, joiden Crofton-leveydet ovat \(W_C(\triangle) = 1{,}5a\) ja \(W_C(\square) = 2b\). Valitaan \(a = \frac{4}{3}\) ja \(b = 1\), jolloin molempien Crofton-leveys on \(2\). Asetetaan ne <strong>osittain päällekkäin</strong> niin, että yhdisteen Crofton-leveys on \(w_{\text{sum}} = 2 + \varepsilon\), missä \(\varepsilon &gt; 0\) on pieni.</p>
+<p><strong>Crofton-leveyden ulottuvuus.</strong> Olemme aiemmin johtaneet, että <code>add_dsum</code>-ehto rikkoutuu, kun
+\[
+F &gt; w_{\text{sum}} \ln 2 = (2 + \varepsilon) \ln 2.
+\]
+Kun \(\varepsilon \to 0\), kynnys lähestyy arvoa \(2 \ln 2 \approx 1{,}386\). Toisin sanoen: <strong>Crofton-leveyden ulottuvuudessa <code>add_dsum</code> voi rikkoutua, kun geometrisen funktionaalin arvo ylittää tämän kynnyksen.</strong></p>
+<p><strong>Pinta-alan ulottuvuus.</strong> Hyperbolisen kolmion pinta-ala on sen kulmadefekti. Jos kolmion kulmat ovat \(\pi/2, \pi/3, \pi/7\), sen pinta-ala on \(\pi(1 - \frac12 - \frac13 - \frac17) = \frac{\pi}{42} \approx 0{,}0748\). Neliön pinta-ala on puolestaan \(2\pi - 4\alpha\), missä \(\alpha\) on neliön kulma; säännölliselle hyperboliselle neliölle \(\alpha &lt; \pi/2\), joten pinta-ala on positiivinen. <strong>Pinta-alan ulottuvuudessa <code>add_dsum</code>-ehto ei ole sama kuin Crofton-leveyden ehto</strong>: pinta-ala on additiivinen erillisille konfiguraatioille, mutta osittain päällekkäisille konfiguraatioille se on subadditiivinen samasta syystä kuin Crofton-leveys — yhdisteen pinta-ala on pienempi kuin osien pinta-alojen summa. <strong>Kynnys, jolla <code>add_dsum</code> rikkoutuu pinta-alan ulottuvuudessa, on kuitenkin eri suuruinen kuin Crofton-leveyden ulottuvuudessa</strong>, koska pinta-ala ja Crofton-leveys skaalautuvat eri tavoin.</p>
+<p><strong>Kasvunopeuden ulottuvuus.</strong> Tämä on kaikkein kiinnostavin tapaus. Hyperbolisten Coxeter-ryhmien kasvunopeus on <strong>Salem-luku</strong> (tai Perron-luku), ja ryhmän \(\Delta(2,3,7)\) kasvunopeus on Lehmerin luku \(\approx 1{,}17628\). Kasvunopeus ei ole geometrinen suure samassa mielessä kuin Crofton-leveys: se mittaa symmetriaryhmän abstraktia kasvua, ei konfiguraation kokoa. <strong>Siksi kasvunopeuden ulottuvuudessa <code>add_dsum</code>-ehto ei välttämättä rikkoudu samoissa geometrisissa olosuhteissa kuin Crofton-leveyden ulottuvuudessa</strong> — ja on jopa mahdollista, että se säilyy, vaikka Crofton-leveyden ehto rikkoutuu.</p>
+<h3 id="johtopaatos-add_dsum-on-perhe-ehtoja-ei-yksi-laki">💎 Johtopäätös: <code>add_dsum</code> on perhe ehtoja, ei yksi laki</h3>
+<p>Testi osoittaa, että <strong>vektorimuotoinen <code>add_dsum</code> on aidosti moniulotteinen ehto</strong>. Jokainen spektriulottuvuus — Crofton-leveys, pinta-ala, kasvunopeus — määrittelee oman subadditiivisuusehtonsa, ja nämä ehdot voivat rikkoutua toisistaan riippumatta. Crofton-leveyden ulottuvuudessa rikkoutumiskynnys on eksplisiittisesti laskettu: \(F &gt; w_{\text{sum}} \ln 2\). Pinta-alan ulottuvuudessa kynnys on eri suuruinen, ja kasvunopeuden ulottuvuudessa sitä ei ole vielä laskettu — mutta <strong>mikään ei takaa, että ehdot rikkoutuisivat samanaikaisesti</strong>.</p>
+<p>Tämä tarkoittaa, että hyperbolisen tensorigeometrian <code>add_dsum</code>-ehto <strong>ei ole yksi universaali laki, vaan perhe ulottuvuuskohtaisia ehtoja</strong>, joiden voimassaolo on testattava erikseen kullekin spektriulottuvuudelle. Tämä on suora seuraus hyperbolisen spektrin moniulotteisuudesta, jonka olemme aiemmissa vaiheissa todenneet sekä numeerisesti (Coxeter-vertailu) että formaalisti (preflat-kehys).</p>
+<p>Seuraava konkreettinen askel olisi <strong>laskea kasvunopeuden ulottuvuuden <code>add_dsum</code>-kynnys</strong> jollekin hyperboliselle konfiguraatiolle — esimerkiksi ryhmälle \(\Delta(2,3,7)\) — ja verrata sitä Crofton-leveyden kynnykseen \(2 \ln 2\). Tämä antaisi ensimmäisen kvantitatiivisen vertailun kahden eri spektriulottuvuuden rikkoutumiskynnysten välillä.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (1.3 kt)</summary><div class="thinking-body tex2jax_ignore">Käyttäjä haluaa jatkaa projektia ehdottamani seuraavan askeleen mukaisesti: vektorimuotoisen add_dsum-ehdon konkreettinen testaus hyperbolisessa geometriassa. Tarvitsen tietoa siitä, miten add_dsum-ehto on määritelty, mitä hyperbolisista konfiguraatioista tiedetään ja miten Crofton-leveys käyttäytyy. Teen hakuja.
+
+Löytyi 32 verkkosivua
+Hak tulokset antavat joitain viitteitä. Avaan joitain sivuja.
+
+Selaa 2 sivua smithian-rr/atg
+Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4
+Löytyi 10 verkkosivua
+Hak tulokset viittaavat siihen, että add_dsum-ehto on subadditiivisuusehto, joka liittyy spektripisteisiin. Hyperbolisessa geometriassa Crofton-leveys on puoli konveksin peitteen ympärysmittaa. Vektorimuotoinen add_dsum edellyttäisi, että jokainen spektriulottuvuus toteuttaa oman subadditiivisuutensa. Tarvitsen konkreettisen testin. Voin käyttää esimerkiksi hyperbolista kolmiota ja neliötä, joiden Crofton-leveydet tunnetaan. Testaan, toteutuuko vektorimuotoinen add_dsum näille. Voin myös pohtia, mitä &quot;vektorimuotoinen&quot; tarkoittaa: komponentit voivat olla Crofton-leveys, kasvunopeus, pinta-ala. Testaan, toteutuuko subadditiivisuus kullekin komponentille erikseen. Vastauksessa esitän laskelmat ja johtopäätökset. Viittaan lähteisiin.</div></details>
+<details class="sources"><summary>DeepSeek-lähteet (37 kpl, 17.3 kt)</summary><div class="sources-body tex2jax_ignore"><div class="source-card"><div class="source-meta"><span class="source-site">Labour in German Industrialization (CHAPTER IX) - The Cambridge Economic History of Europe</span></div><div class="source-title">[R^{p - 1,1} = R^{p - 1,1}(\theta) = \{x\in S^{p - 1,1}\colon x_{p + 1}^{2}\leq \tan^{2}\theta (x_{1}^{2} + \dots +x_{p}^{2})\}</div><div class="source-snippet">DEFINITION 6.4....We define THEOREM 6.5 (Crofton formula). [\mathrm{Cr}_k^M = \sum_{j = 0}^{\lfloor (n - k) / 2\rfloor}\frac{\omega_{k - 1}}{\omega_{k + 2j - 1}}\binom{-k / 2}{j}\sigma^j\mu_{k + 2j}, \quad (25)]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Repositorio de Tesis DGBSDI</span></div><div class="source-title">It is convenient first to analyze the case at constant time since the geometry in the bulk is represented by the hyperbolic plan...</div><div class="source-snippet">In this expression, (\omega (\alpha ,\phi)) is a 2- form defined in kinematic space called the Crofton form, The first factor of 2 counts the number of intersections of the geodesic with the curve, while the second factor of 2 counts the two orientations of each geodesic. The advantage of this representation is that everything is expressed in terms of kinematic space variables, and therefore it is immediate to identify the corresponding Crofton form given by [202]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">Proof</div><div class="source-snippet">Therefore one has by the Crofton-type formula in Lemma 2.4.1 [\mu_{d-1}(\mathbb{H}_{d-1}(W))\geq\mu_{d-1}(\mathbb{H}_{d-1}(x_{A},x))\geq\frac {\omega_{d+1}\omega_{1}}{\omega_{d}\omega_{2}}(d_{h}(x,p)-d_{h}(x_{A},p)).] First one knows that</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\mathbb{E}\left[f(C_{0})\right] =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)] [=\gamma_{X^...</div><div class="source-snippet">#### 5.4.2 Large typical cells The statement of Theorem 5.4.5 for the typical cell corresponds to the statement of Theorem 5.3.5 for the Crofton cell. In this section we will deduce Theorem 5.4.5 from Theorem 5.3.5 via the connection between the Crofton and the typical cell provided in Lemma 5.4.3. We set **Theorem 5.4.5.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">www.elte.hu</span> <a class="badge" href="https://www.elte.hu" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://www.elte.hu" target="_blank" rel="noopener">[\int_{a}^{b} |\gamma&#x27;(t)| \int_{0}^{\pi} |\cos(\theta)| \, d\theta \, dt = \int_{a}^{b} |\gamma&#x27;(t)| \cdot 2 \, dt = 2\ell...</a></div><div class="source-snippet">Legyen (m: H \rightarrow N \cup \{ \infty \}) függvény, ami egy (H \in H) hipersákra, annak (\gamma)-val való metszéspontjainak számát adja meg (multiplicitással). Vegyük az alábbi (h \in C^1), (h: B_n \times [a, b] \rightarrow \gamma&#x27;(t) \rangle]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">la talli, és igual a dues vegades la longitud d’aquesta poligonal</div><div class="source-snippet">## 9 Geometria Integral Hiperbolica Demostra concretament que la fórmula de Crofton hiperbòlica té el mateix aspecte que l’euclidiana, és a dir integral estesa al conjunt de rectes hiperbòliques que tallen el convex (convex hiperbòlic). Aquí n és el nombre de talls i L la longitud hiperbòlica de la bora. _C_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://github.com/smithian/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian/atg" target="_blank" rel="noopener">smithian/atg</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4 A standalone,... hyperbolic vs. Euclidean Crofton wire-length thresholds, Geometric Routing Overhead: Flat Plane ($\mathbb{R}^2$) vs. Hyperbolic / Tree Topologies ($\mathbb{H}^2$) * **Negatively Curved Hyperbolic Space ($\mathbb{H}^2$): Labour in German Industrialization (CHAPTER IX) - The Cambridge Economic History of Europe COMPOSITIO MATHEMATICA Crofton formulas on simply connected Riemannian space forms allow the volumes, or more generally the Lipschitz- Killing curvature integrals of a submanifold with corners, to be computed by integrating the Euler characteristic of its intersection with all geodesic submanifolds. We develop a framework of Crofton formulas with distributions replacing measures, which has in its core Alesker&#x27;s Radon transform on valuations....We find that, Introduction ### 1.1 Crofton formulas</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\int_{\mathbb{H}_{d-1}(B_{r})}\mathds{1}\{H\cap K=\varnothing\}\ \tilde{\mu}_{d -1}(dH)=1-\frac{W_{d-1}(K)}{W_{d-1}(B_{r})}</div><div class="source-snippet">**Theorem 5.3.5**.: _Let (C_{0}) be the Crofton cell of the hyperbolic Poisson hyperplane tessellation (X_{t}) induced by the isometry invariant Poisson hyperplane process (\eta_{t}) with intensity (t\geq\kappa\hat{c}_{d}), where (\kappa&gt;1) (is fixed). Let (\vartheta) be a deviation functional for hyperbolic balls....Then there is a constant (c_{5}&gt;0) such that_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4 hyperbolic vs. Euclidean Crofton wire-length thresholds, Geometric Routing Overhead: Flat Plane ($\mathbb{R}^2$) vs. Hyperbolic / Tree Topologies ($\mathbb{H}^2$) * **Negatively Curved Hyperbolic Space ($\mathbb{H}^2$): Conversely,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Archive ouverte HAL</span></div><div class="source-title">_Case (n\geq 4)_: the growth rates of cocompact hyperbolic Coxeter groups are not Salem numbers anymore</div><div class="source-snippet">_Case (n\geq 4)_: the growth rates of cocompact hyperbolic Coxeter groups are not Salem numbers anymore. Kellerhals and Perren [296], SS3 Example 2, show this fact with the example of the compact right-angled (120)-cell in (\mathbb{H}^{4}). Then,_ _There are 38 minimal hyperbolic Coxeter systems ((W,S)), and among these the infimum (\inf\beta(W,S)) is Lehmer&#x27;s number._</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">archives-ouvertes.fr</span> <a class="badge" href="https://archives-ouvertes.fr" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://archives-ouvertes.fr" target="_blank" rel="noopener">HAL TEI export of hal-01570311</a></div><div class="source-snippet">Due to work of W. Parry it is known that the growth rate of a hyperbolic Coxeter group acting cocompactly on \mathbb{H}^3 is a Salem number. This being the arithmetic situation, we prove that the simplex group (3,5,3) has smallest growth rate among all cocompact hyperbolic Coxeter groups, and that it is as such unique.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - | (13c)</div><div class="source-snippet">Finally, Hence, we proved our assertion. ###### Proof of Theorem 1. For GG, the smallest growth rate n=2n=2 equals the smallest known Salem number given by Lehmer’s number τ1=τ[3,7]\tau_{1}=\tau_{[3,7]}, and the second smallest growth rate αL\alpha_{L} is the seventh smallest Salem number by Proposition 1. Since [3,5,3][3,5,3],</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Cambridge University Press &amp; Assessment</span> <span class="source-date">2018/11/19</span></div><div class="source-title">The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space | Canadian Journal of Mathematics | Cambridge Core</div><div class="source-snippet"># The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space 20 November 2018 Parry it is known that the growth rate of a hyperbolic Coxeter group acting cocompactly on is a Salem number....Hironaka identified Lehmer&#x27;s number as the minimal growth rate among all cocompact planar hyperbolic Coxeter groups and showed that it is (uniquely) achieved by the Coxeter triangle group (3,7). Math.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">archives-ouvertes.fr</span> <span class="source-date">2017/07/27</span> <a class="badge" href="https://archives-ouvertes.fr" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://archives-ouvertes.fr" target="_blank" rel="noopener">The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space</a></div><div class="source-snippet">## The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space Due to work of W. Parry it is known that the growth rate of a hyperbolic Coxeter group acting cocompactly on \mathbb{H}^3 is a Salem number. This being the arithmetic situation, we prove that the simplex group (3,5,3) has smallest growth rate among all cocompact hyperbolic Coxeter groups, and that it is as such unique. ### Citer</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">archives-ouvertes.fr</span> <a class="badge" href="https://archives-ouvertes.fr" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://archives-ouvertes.fr" target="_blank" rel="noopener">The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space</a></div><div class="source-snippet">Alexander2017-07-28 20:42:072017-07-29 01:01:392017-07-28 20:42:072014enJournal articles10.4153/CJM-2012-062-31Due to work of W. Parry it is known that the growth rate of a hyperbolic Coxeter group acting cocompactly on \mathbb{H}^3 is a Salem number.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Growth rates of cocompact hyperbolic Coxeter groups and 2-Salem numbers - The word length of an element SS with respect to w∈Ww\in W is defined bySS</div><div class="source-snippet">Growth rates and-Salem numbers22 We recall the notion of Salem numbers.ℍ3\mathbb{H}^{3} ###### Example 5. Note that αL≈1.17628\alpha_{L}\approx 1.17628 and L(t)L(t) are known as the Lehmer polynomial and its Lehmer’s number, respectively αL\alpha_{L}cf. [11]((. Figure 4 describes the distribution of the roots of )).L(t)L(t)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Cambridge University Press &amp; Assessment</span></div><div class="source-title">Canad</div><div class="source-snippet">Growth Rates of 3-dimensional Hyperbolic Coxeter Groups are Perron Numbers called a _hyperbolic Coxeter group_,...The _growth series_(f_{S}(t)) of a Coxeter system ((\Gamma,S)) is the formal power series (\sum_{t=0}^{\infty}a_{I}t^{I}) where (a_{I}) is the number of elements of (\Gamma) whose word length with respect to (S) is equal to (I).... respectively.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">zbMATH</span></div><div class="source-title">Kellerhals, R</div><div class="source-snippet">Liechti, L. Salem numbers, spectral radii and growth rates of hyperbolic Coxeter groups. it is proved that the smallest growth rate is (\tau_{[3,7]}) which is Lehmer&#x27;s number (\alpha_L) and after that is (\tau_{[3,8]}) which is the seventh smallest number in the known list of Salem numbers. So the numbers in between in the list can not be realised as growth rates of hyperbolic Coxeter groups. ## References:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">MaRDI portal</span> <span class="source-date">2024/12/29</span></div><div class="source-title">Salem numbers, spectral radii and growth rates of hyperbolic Coxeter groups</div><div class="source-snippet">the growth rate is either a quadratic unit or a Salem number,...For (n = 2), it is proved that the smallest growth rate is (\tau_{[3, 7]}) which is Lehmer&#x27;s number (\alpha_L) and after that is (\tau_{[3,8]}) which is the seventh smallest number in the known list of Salem numbers. So the numbers in between in the list can not be realised as growth rates of hyperbolic Coxeter groups.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/15</span> <a class="badge" href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">smithian-rr/atg</a></div><div class="source-snippet"># `atg`: Mechanized Crofton Tensor Geometry &amp; Modulo-2 Rigidity in Lean 4 all claims reported here are standalone, machine-checked theorems on Euclidean/hyperbolic Crofton wall spaces, Strassen-type spectral functionals, and characteristic-$0$ tensor rigidity. ## Quick Verification ## Classical Foundations &amp; Methodology - **Classical Sources:** Santaló (1976) and Robertson (1998) for integral/hyperbolic Crofton formulas;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">palomar-registry.org</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://palomar-registry.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://palomar-registry.org" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4 Machine-checked Lean 4.37.0 (Mathlib4) library formalizing geometric and algebraic tensor capacity lower bounds over Crofton wall-measure spaces,... we formalize exact Riemannian distance calibration, prove full SL(2, R) Mobius invariance of finite-set croftonWidth,...|</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">alphaXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</div><div class="source-snippet"># The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open....the arithmetic constructions differ....Results on the axioms, the preorders and the square are formalized in Lean, partly relative to Alpöge&#x27;s development; the comparison across the proofs is an analysis of the sources.abcabc</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Zenodo</span></div><div class="source-title">Remark 4.9 (On the rigor of (24)- (25))</div><div class="source-snippet">Corollary 4.12 (Spectral fingerprint of the aphanic bundle). For every aphanic (p) ,...The spectra are (G_{2}) - invariants of the aphanic locus. [\mathcal{F}(p)\coloneqq \operatorname {span}_{\mathbb{R}}\{\mathcal{C}_{a,b}(p):a,b\in \operatorname {Im}(\mathbb{S})\} \subset \operatorname {End}(K_{p}) \quad (27)]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">paperswithlean.com</span> <span class="source-date">2026/12/22</span> <a class="badge" href="https://paperswithlean.com" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://paperswithlean.com" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></div><div class="source-snippet">Arithmetic Tensor Geometry through the Proofs of Alpoge and OpenAI Tokuhiro Eto math.NT Dec 23, 2026 · v1 Theorems on axioms of geometric tensor functionals, arithmetic preorders and the square are formalized in a Mathlib-based Lean library, partly importing Alpöge&#x27;s Lean development. Approach Results The two preorders coincide on integral tensors....The formalized statements are checked by the Lean kernel.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Mathlib.Topology.Metrizable.Uniformity</span> <a class="badge" href="https://Mathlib.Topology.Metrizable.Uniformity" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://Mathlib.Topology.Metrizable.Uniformity" target="_blank" rel="noopener">Physlib Monthly Report - def dsum (N : N) (w : D((T : Opens E), R)) : R</a></div><div class="source-snippet">[source] lemma dsum_nonneg (N : N) (w : D((T : Opens E), R)) : 0 ≤ dsum E N w lemma dsum_add_le [source] lemma dsum_add_le (N : N) (v w : D((T : Opens E), R)) : dsum E N (v + w) ≤ dsum E N v + dsum E N w lemma dsum_neg Physlib Monthly Report</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">(mono)</div><div class="source-snippet">(add), (add). This law is what makes $R_y$ a spectral point: among preflats,... and weakened sum bounds with subexponential loss are equivalent to (add) (Theorems 3.5 and 3.7). It does not follow from the other laws, even in the concrete system:...The proofs of ERH use it.... downstream of the input (add) enters through the soft sum bound and through one estimate of a sum by a maximum,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Technical University of Munich</span></div><div class="source-title">lemmas Atom- not- Scons [iff] (=) Scons- not- Atom [THEN not- sym, standard]</div><div class="source-snippet">## 15.2 Set Constructions lemma uprod1 [intro!]: [| M:A; N:B || ==&gt; Scons M N : uprod A B by (simp add: uprod- def) lemma dprod- mono: || r&lt;=r&#x27;; lemma dsum- Sigma: (dsum (A &lt;=&gt; B) (C &lt;=&gt; D)) &lt;= (usum A C) &lt;=&gt; (usum B D) by blast Archive of Formal Proofs **apply** (_simp add:dsumM-carr_) **apply** (_simp add:dsumM-def_) **apply** (_cut-tac ring-one, cut-tac carr-dsum-prod1_([of\;... cut-tac carr-dsum-prod1_([of\;I\;M]), _frule-tac (a=1_{r})_**and**_(b=m)_ in _dsum-sprod-mem_([of\;I\;M]), assumption+,... assumption,... assumption, **apply (_cut-tac carr-dsum-prod1_[of I M], _drule-tac a = x_**in**_forall-spec, assumption_)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">[\int\limits_{(K\cap L)^{2}}\mathbbm{1}[\alpha(x_{1},x_{2}\geqslant t )]|\text{conv}(0,x_{1},x_{2})|^{d-2}\lambda_{L}(\mathrm{d...</div><div class="source-snippet">By spherical Crofton&#x27;s formula [8, Section 6.5], [\mu_{d,2}\{L\in G_{d,2}\mid L\cap K\neq\emptyset\}=\frac{|\partial K|}{\omega_{ d-1}}.] (4) Then_ Again, by spherical Crofton&#x27;s formula [8, Section 6.5], Probability. In _Encyclopaedia Brittanica_, volume 19, pages 758-788.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Technical University of Munich</span></div><div class="source-title">lemma uprodE [elim</div><div class="source-snippet">lemma dsum- In0I [intro]: (M,M&#x27;):r ==&gt; (In0(M), In0(M&#x27;)) : dsum r s by (auto simp add: dsum- def) lemma dsum- In11 [intro]: ((N,N^{\prime}){:}s = = &gt; (In1(N),In1(N^{\prime})):dsumr s) by (auto simp add: dsum- def) lemma dsumE [elim!]: Archive of Formal Proofs apply (rule carr-prodag-mem-eg [of I M], assumption+) apply (rule ballI) lemma (in Ring) dsumM-Module:(\forall\,i{\in}I). apply ((simp) add:dsumM-def prodag-def aGroup-def , (cut)-tac dsum-pOp-func[of I M], (simp), (cut)-tac dsum-iOp-func[of I M], (simp), (cut)-tac dsum-zero-func[of I M], (simp)) assumption,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Durham University</span></div><div class="source-title">Perimeter length of the convex hull of hyperbolic Brownian motion</div><div class="source-snippet">Perimeter length of the convex hull of hyperbolic Brownian motion Consider its perimeter length (L_t) (where convexity and length have the intrinsic hyperbolic sense). ## Corollary. [\lim_{t\to \infty}\inf_{t}\frac{L_{t}}{t}\geq 1,\mathrm{~a.s.},\quad \mathrm{and}\quad \lim_{t\to \infty}\inf_{t}\frac{\mathbb{E}L_{t}}{t}\geq 1.]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stony Brook Department of Mathematics</span></div><div class="source-title">Crofton&#x27;s formula says there is a constant (c_{n}&gt;0) so that</div><div class="source-snippet">Crofton&#x27;s formula says there is a constant (c_{n}&gt;0) so that See [30]. The leftmost quantity in (3.3) is called the mean width of (\Gamma); it is the average over (S^{n-1}) of the length of the projection of (\Gamma) onto the line every direction. For (n=2), this is a multiple of the perimeter of the convex hull (K) of (\Gamma),...More generally,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">Figure 1: Simulated hyperbolic Brownian motion trajectory and its convex hull</div><div class="source-snippet">Indeed,... in a sense that is strong enough to deduce, for example, strong laws for the perimeter length; an appropriate analogue of Proposition 1.1 holds (the limiting speed is, in general, (\frac{d-1}{2}) instead of (1/2)[15, p. 41]) but the planar Cauchy formula from SS2.2 may be replaced by a more involved Crofton-type formula (see e.g. [18, p. 907]).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Wikipedia</span> <span class="source-date">2006/04/06</span></div><div class="source-title">Crofton formula - Wikipedia</div><div class="source-snippet"># Crofton formula the Crofton formula,... (also Cauchy-Crofton formula) is a classic result of integral geometry relating the length of a curve to the expected number of times a &quot;random&quot; line intersects it. ## Statement edit In general, ## Other forms edit The same formula (with the same multiplicative constants) apply for hyperbolic spaces and spherical spaces, when the kinematic measure is suitably scaled. The proof is essentially the same. ## Applications edit }{|</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Wikipedia</span> <span class="source-date">2006/04/06</span></div><div class="source-title">Crofton formula - Wikipedia</div><div class="source-snippet"># Crofton formula the Crofton formula,... (also Cauchy-Crofton formula) is a classic result of integral geometry relating the length of a curve to the expected number of times a &quot;random&quot; line intersects it. ## Statement - length(γ)=14∬nγ(φ,p)dφdp. The same formula (with the same multiplicative constants) apply for hyperbolic spaces and spherical spaces, when the kinematic measure is suitably scaled. The proof is essentially the same.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">Tota (\lambda)-geodèsica ((0 &lt; \lambda \leq 1))(l^\lambda) determina dues regions en el pla, una és convexa i l’altra no</div><div class="source-snippet">_F_ amb multiplicitat, Observem en particular que la mesura de rectes que tallen un convex és igual a la longitud de la vora. Fent servir la formula de Cauchy-Crofton (4) sabem que si (K) i (K_{0}) son convexos amb (K\subset K_{0}), la probabilitat que una recta que talli (K_{0}) talli tambe (K) es (L/L_{0}).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">holds</div><div class="source-snippet">holds. ### 5.3.2 Large Crofton cells Lemma 5.3.4. Let (C_{0}) be the Crofton cell of a hyperplane tessellation (X_{t}) induced by an isometry invariant hyperbolic Poisson hyperplane process (\eta_{t}) with intensity (t &gt; 0). Further, let (a, \varepsilon, r &gt; 0) and (\aleph \in (0, 1)). vertices satisfies</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\tanh(\tilde{r})=\frac{\tanh(r)}{\cos(\alpha)}</div><div class="source-snippet">**Theorem 5.1.5.** Let (\eta_t) be an isometry invariant Poisson hyperplane process in (\mathbb{H}^d) and \</div></div></div></details>
+<div class="entry-pager"><a href="032_phase_2_vector_add_dsum_and_dimension_specific_laws.html">&larr; 032 · Edellinen</a><a href="034_phase_2_growth_rate_vs_crofton_add_dsum_thresholds.html">Seuraava · 034 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

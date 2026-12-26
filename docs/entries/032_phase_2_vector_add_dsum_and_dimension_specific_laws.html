@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>032 — Vaihe 2: Vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="031_phase_2_hyperbolic_area_crofton_growth_comparison.html">&larr; 031 · Edellinen</a><a href="033_phase_2_vector_add_dsum_concrete_test.html">Seuraava · 033 &rarr;</a></div>
+<h1><span class="entry-id">032</span> Vaihe 2: Vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait <span class="badge">theory</span> <span class="badge badge-src">36 lähdettä</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdottamasi mukaan.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#add_dsum-ulottuvuuskohtaisena-ehtona">🧭 add_dsum ulottuvuuskohtaisena ehtona</a></li>
+<li><a href="#onko-olemassa-yhteista-add_dsum-lakia">🔗 Onko olemassa yhteistä add_dsum-lakia?</a></li>
+<li><a href="#johtopaatos">💎 Johtopäätös</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Kun hyperbolinen spektri on moniulotteinen, <code>add_dsum</code>-ehto ei ole yksi universaali laki, vaan <strong>jokainen spektriulottuvuus kantaa oman ehdollisen versionsa siitä</strong>. Tämä seuraa suoraan preflat-kehyksen formaalista rakenteesta: ehto (add) pätee pisteessä \(y\) täsmälleen silloin, kun \(R_y\) on subadditiivinen suorien summien suhteen, ja täsmälleen silloin, kun \(R_y\) on spektripiste. Moniulotteisessa spektrissä tämä tarkoittaa, että <strong>jokainen ulottuvuus — Crofton-leveys, kasvunopeus, pinta-ala — määrittelee oman funktionaalinsa \(R_y\), ja jokainen näistä voi itsenäisesti joko toteuttaa <code>add_dsum</code>-ehdon tai rikkoa sen</strong>.</p>
+<h3 id="add_dsum-ulottuvuuskohtaisena-ehtona">🧭 <code>add_dsum</code> ulottuvuuskohtaisena ehtona</h3>
+<p>Preflat-luokan määritelmä antaa tälle täsmällisen muodon. Preflat on funktionaali, joka toteuttaa Alpögen aksioomat ilman summalakia, ja <strong>preflat on flat eli varsinainen spektripiste täsmälleen silloin, kun se toteuttaa (add)-ehdon</strong>. Hyperbolinen Crofton-leveys on Crofton-tyyppinen preflat: se toteuttaa kaikki muut aksioomat, mutta rikkoo summalain tietyissä geometrisissa konfiguraatioissa.</p>
+<p>Moniulotteisessa spektrissä tämä rakenne monistuu. Jokainen spektriulottuvuus \(i\) määrittelee oman preflat-funktionaalinsa \(F_i\) ja siihen liittyvän spektripisteen \(R_{y,i}(T) = \exp(F_i(T;y)/w_i(y))\). <code>add_dsum</code>-ehto ulottuvuudelle \(i\) on:</p>
+<p>\[
+R_{y,i}(T_1 \oplus T_2) \le R_{y,i}(T_1) + R_{y,i}(T_2).
+\]</p>
+<p>Tämä ehto voi päteä yhdelle ulottuvuudelle ja rikkoutua toiselle. Esimerkiksi Crofton-leveyden ulottuvuudessa olemme osoittaneet, että ehto rikkoutuu, kun \(F &gt; w_{\text{sum}} \ln 2\). Kasvunopeuden ulottuvuudessa vastaavaa kynnystä ei ole laskettu, mutta se olisi luonteva jatkokysymys: <strong>onko olemassa geometrisia konfiguraatioita, joissa Crofton-leveyden <code>add_dsum</code> rikkoutuu mutta kasvunopeuden <code>add_dsum</code> säilyy — tai päinvastoin?</strong></p>
+<h3 id="onko-olemassa-yhteista-add_dsum-lakia">🔗 Onko olemassa yhteistä <code>add_dsum</code>-lakia?</h3>
+<p>Tämä on keskeinen avoin kysymys. Preflat-kehyksen perusteella näyttää siltä, että <strong>yhteistä skalaarista <code>add_dsum</code>-lakia ei ole</strong>, koska jokainen ulottuvuus määrittelee oman funktionaalinsa ja oman subadditiivisuusehtonsa. Luonteva yleistys olisi kuitenkin <strong>vektorimuotoinen <code>add_dsum</code></strong>:</p>
+<p>\[
+\vec{R}_y(T_1 \oplus T_2) \le \vec{R}_y(T_1) + \vec{R}_y(T_2),
+\]</p>
+<p>missä \(\vec{R}_y = (R_{y,1}, R_{y,2}, \dots)\) on spektriulottuvuuksien vektori ja epäyhtälö tulkitaan komponenteittain. Tämä ehto sanoo, että <strong>jokainen ulottuvuus toteuttaa oman subadditiivisuutensa samanaikaisesti</strong>, ja hyperbolinen spektri olisi tällöin vektoriarvoinen rakenne, jonka komponentit voivat rikkoutua eri tavoin.</p>
+<p>Tämä ei ole vielä vakiintunut käsite kirjallisuudessa — se on meidän ehdotuksemme hyperbolisen spektrin formaaliksi yleistykseksi. Preflat-kehys antaa sille kuitenkin täsmällisen lähtökohdan: <strong>vektorimuotoinen <code>add_dsum</code> on subadditiivisuusehto, joka pätee komponenteittain, ja hyperbolinen spektri on moniulotteinen juuri siksi, että eri komponentit voivat toteuttaa sen eri tavoin</strong>.</p>
+<h3 id="johtopaatos">💎 Johtopäätös</h3>
+<p>Hyperbolisessa moniulotteisessa spektrissä <code>add_dsum</code>-ehto ei ole yksi yhteinen laki vaan <strong>perhe ulottuvuuskohtaisia ehtoja</strong>. Jokainen spektriulottuvuus (Crofton-leveys, kasvunopeus, pinta-ala) määrittelee oman preflat-funktionaalinsa ja oman subadditiivisuusehtonsa, ja nämä ehdot voivat rikkoutua toisistaan riippumatta. Luonteva formaali yleistys on vektorimuotoinen <code>add_dsum</code>, joka vaatii kaikkien ulottuvuuksien subadditiivisuutta samanaikaisesti — mutta tämän ehdon toteutuminen hyperbolisessa geometriassa on avoin kysymys, joka ansaitsee seuraavan konkreettisen testin.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (3.8 kt)</summary><div class="thinking-body tex2jax_ignore">Käyttäjä haluaa jatkaa projektia ehdottamani seuraavan askeleen mukaisesti. Edellisessä vastauksessani ehdotin: &quot;Seuraava askel voisi olla preflat-kehyksen kannalta keskeisen kysymyksen tarkentaminen: kun hyperbolinen spektri on moniulotteinen, mitä add_dsum-ehto tarkoittaa? Onko olemassa useita eri &quot;summalakeja&quot; – yksi kullekin spektriulottuvuudelle – vai yksi yhteinen ehto, joka sitoo eri suureet yhteen? Tämä olisi luonteva siirtymä kohti hyperbolisen spektrin formaalimpaa määrittelyä.&quot;
+
+Minun on siis vastattava tähän kysymykseen. Tutkin aihetta verkkohakujen avulla. Haen tietoa add_dsum-ehdosta, preflat-käsitteestä, hyperbolisesta tensorigeometriasta ja moniulotteisesta spektristä. Teen useita hakuja rinnakkain.
+
+Löytyi 38 verkkosivua
+Hakutulokset antavat tärkeää tietoa. Ensimmäinen tulos (0) sanoo: &quot;For a preflat and a placement y with w(y) &gt; 0, (add) holds at y if and only if R_y is subadditive on direct sums, if and only if R_y is a spectral point.&quot; Tämä on keskeinen ehto. Toinen tulos (3) sanoo: &quot;The sum law and the spectral structure... Theorem 3.5 (Flats among preflats). Let ... Consequently a preflat is a flat if and only if it satisfies (add).&quot; Tämä vahvistaa, että add_dsum on se ehto, joka erottaa preflatit flateista. Kolmas tulos (1) mainitsee hyperbolisen Crofton-leveyden ja sen, että se toteuttaa kaikki aksioomat paitsi summalain. Neljäs tulos (4) määrittelee spektripisteen.
+
+Näiden perusteella voin vastata kysymykseen siitä, mitä add_dsum tarkoittaa moniulotteisen spektrin yhteydessä. Keskeinen havainto on, että add_dsum ei ole yksi universaali laki, vaan se on ehdollinen jokaiselle spektriulottuvuudelle erikseen. Jokainen spektriulottuvuus (esim. Crofton-leveys, kasvunopeus, pinta-ala) määrittelee oman funktionaalinsa R y R y
+
+, ja add_dsum-ehto pätee kyseiselle ulottuvuudelle täsmälleen silloin, kun R y R y
+
+  on subadditiivinen suorien summien suhteen. Toisin sanoen, hyperbolisessa moniulotteisessa spektrissä ei ole yhtä add_dsum-ehtoa, vaan jokainen spektriulottuvuus kantaa oman add_dsum-ehtonsa, ja nämä ehdot voivat olla toisistaan riippumattomia.
+
+Voin myös pohtia, onko olemassa yhteistä ehtoa, joka sitoisi eri ulottuvuudet yhteen. Mahdollisesti add_dsum-ehto voitaisiin yleistää vektorimuotoiseksi: R
+
+y ( T 1
+⊕ T 2) ≤ R
+
+y ( T 1) + R
+
+y ( T 2) R
+
+y
+
+(T 1
+
+⊕T 2
+
+)≤ R
+
+y
+
+(T 1
+
+)+ R
+
+y
+
+(T 2
+
+) komponenteittain. Tämä olisi luonteva yleistys, mutta se ei välttämättä ole olemassa oleva käsite kirjallisuudessa.
+
+Voin siis vastata, että add_dsum hyperbolisessa moniulotteisessa spektrissä tarkoittaa ulottuvuuskohtaista subadditiivisuusehtoa: jokainen spektriulottuvuus (jokainen preflat-funktionaali) toteuttaa add_dsum-ehdon itsenäisesti, ja hyperbolinen spektri on moniulotteinen juuri siksi, että eri ulottuvuudet voivat rikkoa add_dsum-ehtoa eri tavoin. Yhteistä add_dsum-lakia ei ole, vaan on olemassa perhe ulottuvuuskohtaisia lakeja.
+
+Voin myös viitata siihen, että tämä on linjassa sen kanssa, mitä Eto (2026) sanoo: preflat on funktionaali ilman summalakia, ja add_dsum on se ehto, joka nostaa preflatin flatiksi. Moniulotteisessa spektrissä jokainen ulottuvuus on oma preflat, ja jokainen voi itsenäisesti olla flat tai ei.
+
+Vastauksessani voin siis:
+
+Todeta, että add_dsum on ehdollinen jokaiselle spektriulottuvuudelle erikseen.
+
+Selittää, että hyperbolinen spektri on moniulotteinen, koska eri ulottuvuudet (Crofton-leveys, kasvunopeus, pinta-ala) voivat rikkoa add_dsum-ehtoa eri tavoin.
+
+Ehdottaa, että yhteinen ehto voitaisiin muotoilla vektorimuotoisena subadditiivisuutena, mutta että tämä on avoin kysymys.
+
+Viitata lähteisiin: preflat-määritelmä, add_dsum-ehto, hyperbolinen Crofton-leveys.
+
+Muotoilen vastauksen suomeksi, tutkimukselliseen sävyyn, kuten aiemmat vastaukset. Käytän lähteitä , [reference:1], [reference:2].</div></details>
+<details class="sources"><summary>DeepSeek-lähteet (36 kpl, 17.2 kt)</summary><div class="sources-body tex2jax_ignore"><div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/15</span> <a class="badge" href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">smithian-rr/atg</a></div><div class="source-snippet"># `atg`: Mechanized Crofton Tensor Geometry &amp; Modulo-2 Rigidity in Lean 4 `#print axioms`-audited Lean 4 / Mathlib formalization across 8 verified modules (`[propext, Classical.choice, Quot.sound]`) covering flat ($\mathbb{R}^2$) and hyperbolic ($\mathbb{H}^2$) Crofton tensor geometry, | Module | Status | Key Verified Theorems | ## Classical Foundations &amp; Methodology</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - For a flat, is Euclidean and this is the classical quadrilateral inequality</div><div class="source-snippet">The sum law and the spectral structure ###### Theorem 3.5 (Flats among preflats). Let and let F∈𝖯𝗋𝖾𝖥𝗅𝖺𝗍F\in\mathsf{PreFlat} be a placement with y:V→ℝ2y\colon V\to\mathbb{R}^{2}.w(y)&gt;0\mathrm{w}(y)&gt;0 Consequently a preflat is a flat if and only if it satisfies (add), Write.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2021/11/14</span> <a class="badge" href="https://github.com/aimetrics/Curvature-Learning-Framework" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/aimetrics/Curvature-Learning-Framework" target="_blank" rel="noopener">aimetrics/Curvature-Learning-Framework</a></div><div class="source-snippet"># aimetrics/Curvature-Learning-Framework ## What&#x27;s CurvLearn ## CurvLearn Architecture ### Operations To build a non-Euclidean deep neural network, we implemented several basic neural network operations. Complex operations can be decomposed into basic operations explicitly or realized in tangent space implicitly. - ```weight_sum(tensor_list, a, c)``` - Computes the sum of tensor list ```tensor_list``` with weight list ```a```.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">[\left(\frac{4\pi}{2l+1}\right)^{\frac{1}{2}}Y_{0}^{l}((\theta,\psi )=0) = \sum_{-l}^{l}T_{0q}^{*(l)}(g_{1})\delta^{qp}T_{0n}^{...</div><div class="source-snippet">An additional summation that appears is the following: We now show that when (\tilde{A}^{(-)a}) is defined in using ({\bf e}_{\theta}) and ({\bf e}_{\phi}) as basis vectors, the summation (A.22) can be shown to be an example of the addition theorem. The matrices ({\cal P}_{mn}^{(l)}) satisfy the following recurrence relations: Therefore we have the identity: This implies that The addition theorem for matrix elements immediately implies then that:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2022/04/23</span> <a class="badge" href="https://github.com/fork-the-planet/alibaba___Curvature-Learning-Framework" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/fork-the-planet/alibaba___Curvature-Learning-Framework" target="_blank" rel="noopener">fork-the-planet/alibaba___Curvature-Learning-Framework</a></div><div class="source-snippet">## CurvLearn Architecture ### Manifolds We implemented several types of constant curvature manifolds and the mixed-curvature manifold. ### Operations To build a non-Euclidean deep neural network, we implemented several basic neural network operations. Complex operations can be decomposed into basic operations explicitly or realized in tangent space implicitly. - ```weight_sum(tensor_list, a, c)``` - Computes the sum of tensor list ```tensor_list``` with weight list ```a```.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Max-Planck-Gesellschaft zur Förderung der Wissenschaften</span></div><div class="source-title">This way we obtain a tautological bundle (p\colon E\to\mathcal{H}) of flat tori with fibres (p^{-1}(z)=\mathbb{C}/\operatorna...</div><div class="source-snippet">This way we obtain a tautological bundle (p\colon E\to\mathcal{H}) of flat tori with fibres (p^{-1}(z)=\mathbb{C}/\operatorname{im}\Phi^{t}(z)) of area (1), [g_{z}=\Phi^{t}(z)^{*}g_{0}=\frac{1}{y}\begin{pmatrix}x^{2}+y^{2}&amp;x\ x&amp;1\end{pmatrix}\,.] on (W). Therefore,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">EqWorld</span></div><div class="source-title">where (\mathbf{e}_{n + 1}) is the frame axis (\langle x_{n + 1}\rangle) and simultaneously the orthogonal reflector&#x27;s mirror...</div><div class="source-snippet">Passive transformation (R_{c}) (271) of spherical angle (\Phi) gives in (272) pseudohyperbolic angle (\{- i\Phi \}_{c}) in complex pseudo- Euclidean space (\langle \mathcal{P}^{n + q}\rangle_{c}) with its Pseudo- hyperbolic trigonometry and the space reflector tensor (\{I^{\pm}\}) . as in (\langle \mathcal{Q}^{n + q}\rangle) ! The scalar product is always invariant:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Read the Docs</span></div><div class="source-title">Other Parameters manifold (geoopt</div><div class="source-snippet">### 2.5.1 (\kappa)-Stereographic Projection model Stereographic projection models comes to bind constant curvature spaces. Such as spheres, hyperboloids and regular Euclidean manifold. Let&#x27;s look at what does this mean. #### Hyperbolic spaces Hyperbolic space is a constant negative curvature ((\kappa &lt; 0)) Riemannian manifold. (A very simple example of Riemannian manifold with constant, but positive curvature is sphere, we&#x27;ll be back to it later)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">browse-export.arxiv.org</span> <a class="badge" href="https://browse-export.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://browse-export.arxiv.org" target="_blank" rel="noopener">for all (t\geq t_{0})</a></div><div class="source-snippet">We say that a Riemannian solvmanifold is preflat if it admits a flat left- invariant metric. By [Mil76, Theorem 1.5], we know that a preflat solvmanifold is a stable (U\ltimes_{\theta}V) - homogeneous manifold, Then the parabolic blowdown (s^{- 1}g(st)) converges in the (C^{\infty}) pointed topology to the flat metric as (s\to \infty) . Proof.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">**Example 3.2**</div><div class="source-snippet">**Definition 3.5**.:...A morphism (f\colon U\to V) in (\mathcal{C}) is called (\mathcal{T})**-preflat** if for every Cartesian square (in (\mathcal{C})) [\xymatrix{&amp;U_{W}\ar[r]^{-}{f_{W}}\ar[d]_{g_{U}}&amp;W\ar[d]^{g}\ &amp;U\ar[r]^{-}{f}&amp;V\;,}] Moreover,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ScienceDirect.com</span> <a class="badge" href="https://ScienceDirect.com" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://ScienceDirect.com" target="_blank" rel="noopener">is co- Cartesian, where (i_{1}) and (i_{2}) are defined by: (i_{1}(b) = b \otimes 1) , (i_{2}(b) = 1 \otimes b) , and th...</a></div><div class="source-snippet">Let (\phi :A\to B) be a preflat morphism. Then (1) (\phi) is an epimorphism of rings. COROLLARY 3.6. Every flat epimorphism of rings is a preflat morphism. Clearly, there exist preflat morphisms which are not flat, for example the morphism (Z\to Z_{2}) . Now we give a characterization for the flat epimorphism in terms of the preflat morphisms.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">paperswithlean.com</span> <span class="source-date">2026/12/22</span> <a class="badge" href="https://paperswithlean.com" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://paperswithlean.com" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></div><div class="source-snippet">Arithmetic Tensor Geometry through the Proofs of Alpoge and OpenAI The axioms of flats and preflats are analyzed. Without the sum law the axioms imply a mean-width law, and the sum law is shown equivalent to Strassen&#x27;s spectral structure. Every preflat takes the value 4 log|Q| on a family of square tensors that includes the four-qubit cluster state. A Crofton-type functional satisfies all axioms except the sum law and violates the arithmetic estimate.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/06/20</span></div><div class="source-title">Merge branch &#x27;fak/ticket-13301&#x27; · anthony-chaudhary/fak@f85defe</div><div class="source-snippet">2117 | + // Batched query projections across the prefill panel: residentMatMulBatch 2120 | + // weight seq times (#13301). The per-token q_norm and RoPE glue below stays 2123 | + preFlat := make([]float32, seq*H) 2125 | + copy(preFlat[t*H:(t+1)*H], preByPos[t]) 2126 | + }</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">la talli, és igual a dues vegades la longitud d’aquesta poligonal</div><div class="source-snippet">## 9 Geometria Integral Hiperbolica Demostra concretament que la fórmula de Crofton hiperbòlica té el mateix aspecte que l’euclidiana, és a dir integral estesa al conjunt de rectes hiperbòliques que tallen el convex (convex hiperbòlic). Aquí n és el nombre de talls i L la longitud hiperbòlica de la bora. _C_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Università di Firenze</span></div><div class="source-title">[h(B^{o},u) = \int_{S^{n - 1}}|\langle u,v\rangle |\rho (\mathrm{d}v)\qquad \mathrm{for} u\in \mathbb{R}^{n}</div><div class="source-snippet">If there is a positive Crofton measure for (\mathrm{vol}_1) ,... hence there is a positive Crofton measure for (\mathrm{vol}_k) . If the norm (| \cdot |) , which is equal to (h(B^o,\cdot)) , is sufficiently smooth, then (B^o) is a generalized zonoid, hence a Crofton measure exists for (\mathrm{vol}_1) . in the following way. Next,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\int_{\mathbb{H}_{d-1}(B_{r})}\mathds{1}\{H\cap K=\varnothing\}\ \tilde{\mu}_{d -1}(dH)=1-\frac{W_{d-1}(K)}{W_{d-1}(B_{r})}</div><div class="source-snippet">[\mathbb{P}_t(C_0 \in K_{a, \varepsilon}, R_0(C_0) \leq r | \eta_t(\mathbb{H}_{d-1}(B_r)) = N)] _Let (C_{0}) be the Crofton cell of the hyperbolic Poisson hyperplane tessellation (X_{t}) induced by the isometry invariant Poisson hyperplane process (\eta_{t}) with intensity (t\geq\kappa\hat{c}_{d}),</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">Proof</div><div class="source-snippet">We have Since Therefore one has by the Crofton-type formula in Lemma 2.4.1 [\mu_{d-1}(\mathbb{H}_{d-1}(W))\geq\mu_{d-1}(\mathbb{H}_{d-1}(x_{A},x))\geq\frac {\omega_{d+1}\omega_{1}}{\omega_{d}\omega_{2}}(d_{h}(x,p)-d_{h}(x_{A},p)).]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">jp.arxiv.org</span> <a class="badge" href="https://jp.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://jp.arxiv.org" target="_blank" rel="noopener">Proof</a></div><div class="source-snippet">the sum of all widening sectors. By Lemma 16 we obtain a valid upper bound on (\mathbb{E}[W]) by choosing In the following, Number of Vertices in Wide Runs.Let (\mathcal{W}) denote the area of the disk covered by all widening sectors. By Lemma 18 the total number of widening sectors is small, with high probability. As a consequence, Then, with high probability, the number of vertices in wide runs is bounded by As a result we have</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">In this section we make the special choice (W = B_r) for some (r &gt; 0)</div><div class="source-snippet">We will investigate their limit behaviour in (t). The expected d-dimensional Hausdorff measure of the Crofton cell of a splitting tessellation within (B_r) is [\mathbb{E}[\mathcal{H}^d(C_0)] = \omega_d \int_0^r \sinh^{d-1}(s) \exp(-t \frac{\omega_{d+1} \omega_1}{\omega_d \omega_2} s) \, ds.]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">American Mathematical Society</span></div><div class="source-title">Next, if (4.14) holds for some hyperplane (P\ni 0) and some (\epsilon_{P} &gt; 0) , it also holds for all hyperplanes (P^{\pri...</div><div class="source-snippet">Theorem 5.2....Then [\int_{0}^{\infty}\int_{\mathbb{H}^{k}}\mathrm{width}_{B(q,s)}(E)d\mu (q)\frac{ds}{s}\leq C\mathcal{H}^{2k + 1}(E),] The only tool needed in the proof of Theorem 5.2 is the following Crofton- formula type upper bound proven in [12, Lemma 5.3] in (\mathbb{H}^{1}) ,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Wikipedia</span> <span class="source-date">2006/04/06</span></div><div class="source-title">Crofton formula - Wikipedia</div><div class="source-snippet"># Crofton formula the Crofton formula,... (also Cauchy-Crofton formula) is a classic result of integral geometry relating the length of a curve to the expected number of times a &quot;random&quot; line intersects it. ## Statement - length(γ)=14∬nγ(φ,p)dφdp. The same formula (with the same multiplicative constants) apply for hyperbolic spaces and spherical spaces, when the kinematic measure is suitably scaled. The proof is essentially the same. European Mathematical Information Service Addendum to: Crofton formulae and geodesic distance in hyperbolic spaces # Addendum to: Crofton formulae and geodesic distance in hyperbolic spaces Guyan Robertson* Communicated by A. Valette This is indeed possible, by considering the following 24 points....Direct calculation shows that ## References [1] Robertson, G., Crofton formulae and geodesic distance in hyperbolic spaces, Journal of Lie Theory 8 (1998), 163- 172. Received December 19, 1997</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">browse-export.arxiv.org</span> <a class="badge" href="https://browse-export.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://browse-export.arxiv.org" target="_blank" rel="noopener">[L K\alpha = -\frac{1}{2} (\nabla^{*}\nabla)^{2}K\alpha +\frac{(n + 2)}{2}\nabla^{*}\nabla K\alpha +n K\delta K\alpha -n K\alph...</a></div><div class="source-snippet">we recall the standard Weitzenböck identity relating the trace Laplacian and the Hodge Laplacian on 1- forms corresponding to a hyperbolic metric (h) (as usual, we alert our readers to our sign convention): [\nabla^{*}\nabla \alpha = -\Delta_{H}\alpha +(n - 1)\alpha . \quad (4.55)] For a symmetric 2- tensor of the form (v = K\alpha) |...|</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Contents - dλS(x)\displaystyle d_{\lambda}^{\text{S}}(x) | :=∑l∈ℐ(S)(uλlS)∗(x)⋅(uλlS)(x),\displaystyle:=\sum_{l\in\mathscr{I}(\mathrm{S})}\...</div><div class="source-snippet">These relations are the hyperbolic space analogues of the spherical harmonic addition theorems, . This formula may be justified by the following (formal though intuitive) computation, presented for the case of scalar fields for simplicity. The Laplacian is essentially self-adjoint on −□g-\Box_{g}, and hence has a unique self-adjoint extension. It follows from the spectral theorem thatCc∞(ℍd(L))C_{c}^{\infty}({\mathds{H}}^{d}(L)) \!</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Internet Archive</span></div><div class="source-title">The proof is hard but two of its ingredients are of great importance for other purposes</div><div class="source-snippet">On the other hand the Teichmüller space of all Riemann surfaces of a given genus is not compact....For this determinant as a functional of Riemannian metrics, see Sarnak [1096]. This is certainly false in higher dimensions, since there are one- parameter isospectral deformations. The compactness of higher dimensional isospectral sets is open. One reason is that the proof above involves controlling the nature of the heat invariants, which are so much simpler for surfaces.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Zenodo</span></div><div class="source-title">with (e_{i}) an orthonormal basis of (\mathfrak{m})</div><div class="source-snippet">### 4.3 Hyperbolic Space (M = \mathbb{H}^{3}) Take (X = \alpha K_{3} \in \mathfrak{m}) with (\alpha &gt; 0) . We therefore compute (\operatorname {ad}(X)^{2}) on (\mathfrak{m}) . Applying the brackets twice: The eigenvalues of (\operatorname {ad}(X)^{2}) restricted to (\mathfrak{m}) are (\{0,\alpha^{2},\alpha^{2}\}) . Consequently, Then</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Harvard University</span></div><div class="source-title">Essential spectrum of the Lichnerowicz Laplacian on two tensors on asymptotically hyperbolic manifolds</div><div class="source-snippet">## Essential spectrum of the Lichnerowicz Laplacian on two tensors on asymptotically hyperbolic manifolds On an n-dimensional asymptotically hyperbolic manifold with n&gt;2, we show that the essential spectrum of the Lichnerowicz Laplacian acting on trace free symmetric covariant two tensors is the ray [( n-1)( n-9)/4,+∞[. For the particular case of the hyperbolic space, - Publication: - Journal of Geometry and Physics - Bibcode:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Wiley Online Library</span></div><div class="source-title">[\pmb {\nu}_i(\pmb {\nu}\cdot \pmb {p}) = D_{ij}(\pmb {\nu})\pmb {\nu}_j(\pmb {p})</div><div class="source-snippet">## 5 | The Length Spectrum and the Heat Kernel In particular, metrically equivalent to the considered Riemannian non- compact symmetric space (\mathcal{M}^{r,s}) constitute a global chart so that (\mathcal{M}^{r,s}) is actually diffeomorphic to (\mathbb{R}^n) . As we have pointed out in [2], For regular functions defined on the whole (\mathbb{H}^{2 + k}) manifold the Laplacian spectrum can be developed in harmonic series</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Searches for hyperbolic extra dimensions at the LHC - The resulting equations are(mass)2({\rm mass})^{2}</div><div class="source-snippet">where is the Laplace–Beltrami (LB) operator, which is the generalization of the Laplace operator to curved spaces. | (6) the Laplace–Beltrami operator can be written as, Then, ∞0=\lambda_{1}&lt;\lambda_{2}&lt;\ldots\infty in the other cases, and each associated eigenspace is finite-dimensional.0&lt;λ1&lt;λ2&lt;… ℓ| Hence, most of the eigenfunctions are equal to zero at the origin.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">The Katok- Knieper- Weiss formula and the fixed- volume condition give (\frac{d}{d s} |_{0}h(g_{s}) = 0)</div><div class="source-snippet">The spectral theorem gives finite- dimensional eigenspaces and an (L^{2}) - orthonormal basis (\{S_{j}\}_{j\geq 1}) of (\mathcal{T}_{\mathrm{TT}}^{L^{2}}) consisting of smooth TT eigentensors, [\Delta S_{j} = \lambda_{j}S_{j},\qquad n\leq \lambda_{1}\leq \lambda_{2}\leq \dots ,\qquad \lambda_{j}\longrightarrow \infty .] pdmi.ras Local Audibility of a Hyperbolic Metric Vladimir Sharafutdinov Sobolev Institute of Mathematics EIMI August 2012 McKean [1974]:Within the class of hyperbolic surfaces (i.e., curvature equals to -1), every isospectral family is finite if [k(t) = \sum_{k=0}^\infty \cos(\sqrt{\lambda_k} t) \in S&#x27;(\mathbb{R}) \text{ is the wave kernel}]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Science | AAAS</span> <span class="source-date">2021/09/02</span></div><div class="source-title">Hyperbolic band theory - While involving some technical aspects of algebraic geometry, this construction exhibits the Jacobian as a particular complex ma...</div><div class="source-snippet">### The Bolza lattice We define the hyperbolic Bloch factor χ(γ) in Eq. In this case, the underlying topology of the hyperbolic Brillouin zone Jac(Σ2) is a 4D torus T4. Because we require χ to be a representation of Γ, we further define χ(γiγj) = χ(γi)χ(γj) for any i, j = 1, …,4.... j = 1, … One easily finds</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">BME</span></div><div class="source-title">Next we show that (\preccurlyeq_{R}) is a Strassen preorder</div><div class="source-snippet">Next we show that (\preccurlyeq_{R}) is a Strassen preorder. The only property that needs to be verified is that the homomorphism (\mathbb{N} \to S) is an order- embedding with respect to (\preccurlyeq_{R}) . This shows that the preorder is indeed Strassen, therefore (\Delta (S,\preccurlyeq_{R})\neq \emptyset) [Str88, Theorem 2.4]. Proof.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Electronic Colloquium on Computational Complexity (ECCC)</span></div><div class="source-title">Exposition of OpenAI&#x27;s Matrix Multiplication in Exponent (9 / 4) (and an explicit algorithm) - [LO15] Joseph M</div><div class="source-snippet">Spectral points. A spectral point is a map (\lambda) from tensors to (\mathbb{R}_{\geq 0}) such that for all tensors (U,V) [\lambda (U\oplus V) = \lambda (U) + \lambda (V),\qquad \lambda (U\otimes V) = \lambda (U)\lambda (V),\qquad \lambda (I_{1}) = 1,] Fix a spectral point (\lambda) . The entropy inequality.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">dspace.uba.uva.nl</span> <a class="badge" href="https://dspace.uba.uva.nl" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://dspace.uba.uva.nl" target="_blank" rel="noopener">Superlinearity: Let (s\in \mathcal{R}) with (n a\preccurlyeq n b + s) for all (n\in \mathbb{N})</a></div><div class="source-snippet">We define the asymptotic spectrum (\mathcal{X}(\mathcal{R},\preccurlyeq)) as the set of semiring morphisms from (\mathcal{R}) to (\mathbb{R}_{\geq 0}) that are (\preccurlyeq) - monotone. That is, (\mathcal{X}(\mathcal{R},\preccurlyeq)) consists of all (\phi \colon \mathcal{R}\to \mathbb{R}_{\geq 0}) that satisfy 2. Multiplicativity: Then</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">American Mathematical Society</span></div><div class="source-title">PROOF</div><div class="source-snippet">### 7.3. The quantum spectral points I now present the &quot;quantum&quot; spectral points (F^{\theta}) of [CVZ17]. As with Strassen&#x27;s spectral points, there is one for each probability distribution on [3]. Also,...These spectral points will also share the (potential) weakness of Strassen&#x27;s in that they are maximized for the &quot;unit tensor&quot; (M_{(1)}^{\oplus m}) . (This is a weakness only if the answer to</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">BME</span></div><div class="source-title">[\begin{array}{rl} &amp; {\tilde{g}(q(s)) = \underset {p\in S_0[T]}{\inf}(q_g\circ q_g^{-1})p_g^{-1}\bigg(g((p\circ q)(s))\bigg)}\...</div><div class="source-snippet">Theorem 3.4.11. Let ((S,\preccurlyeq)) be a semiring with a Strassen preorder, (h) is (\langle z,x\rangle) - spectral by Proposition 3.3.2, We now give a different proof of the statement by a reduction to Strassen&#x27;s theorem, in particular to the assertion that the asymptotic spectrum of a semiring with a Strassen preorder is nonempty, To this end, consider the relation</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">dspace.uba.uva.nl</span> <a class="badge" href="https://dspace.uba.uva.nl" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://dspace.uba.uva.nl" target="_blank" rel="noopener">Proof</a></div><div class="source-snippet">This shows (\mathrm{R}_{j}(\lim_{n\to \infty}g_{n}\cdot t)\leq \mathrm{R}_{j}(t)) for any (g_{n}\in G) , as desired. With this we can prove tensor degener</div></div></div></details>
+<div class="entry-pager"><a href="031_phase_2_hyperbolic_area_crofton_growth_comparison.html">&larr; 031 · Edellinen</a><a href="033_phase_2_vector_add_dsum_concrete_test.html">Seuraava · 033 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

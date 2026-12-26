@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>037 — Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="036_phase_2_explicit_independence_example_delta_237.html">&larr; 036 · Edellinen</a><a href="038_phase_2_l2_delta_334_exact_growth_threshold_test.html">Seuraava · 038 &rarr;</a></div>
+<h1><span class="entry-id">037</span> Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3 <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Jatketaan ehdottamallasi tavalla. Jos valitsemme minimimallit se on ok mutta ne pitää eksplisitisesti nimetä sellaisiksi, jotta tiedämme myöhemmin, missä kohtaa tarvitaan lisää työtä, jotta lopputulos ei ole kapea erikoistapaus. Aluksi tietysti hyvä etsiä minimiedellytykset, mutta jotta ei jää erikoistapaukseksi, pitää aika-ajoin arvioida kuinka oletettavaa on, että mahdollisesti valitsemamme erikoistapaus on todennäköisin tapaus ja missä kohtaa pitää selvittää isompaa mallia.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#minimimalli-m1-mita-se-sisaltaa">🏷️ Minimimalli M1: mitä se sisältää</a></li>
+<li><a href="#kolme-kriittisyysakselia">⚖️ Kolme kriittisyysakselia</a></li>
+<li><a href="#perheen-sisainen-vertailu-mika-on-tiukin-testi">📊 Perheen sisäinen vertailu: mikä on tiukin testi?</a></li>
+<li><a href="#missa-tarvitaan-isompaa-mallia">🧩 Missä tarvitaan isompaa mallia</a></li>
+<li><a href="#ehdotus-seuraavaksi-askeleeksi">🛠️ Ehdotus seuraavaksi askeleeksi</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Minimimallien nimeäminen ja niiden yleisyyden arviointi on juuri oikea menetelmä, ja se on syytä tehdä nyt eksplisiittisesti. Olemme käyttäneet useita minimivalintoja, joiden varassa viimeisin tulos seisoo. Nimetään ne, arvioidaan kunkin kriittisyyttä ja katsotaan, missä kohtaa tarvitaan isompaa mallia.</p>
+<h3 id="minimimalli-m1-mita-se-sisaltaa">🏷️ Minimimalli M1: mitä se sisältää</h3>
+<p>Viimeisin riippumattomuustulos (kasvunopeus rikkoutuu, Crofton säilyy) nojaa kolmeen erilliseen minimivalintaan:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Komponentti</th>
+<th style="text-align: left;">Minimivalinta</th>
+<th style="text-align: left;">Luonne</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Konfiguraatio</strong></td>
+<td style="text-align: left;">\(\Delta(2,3,7)\)-kolmio, kaksi identtistä kappaletta osittain päällekkäin</td>
+<td style="text-align: left;">Geometrinen minimimalli</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>F:n arvo</strong></td>
+<td style="text-align: left;">\(F = 0{,}3\)</td>
+<td style="text-align: left;">Aritmeettinen minimimalli (mielivaltainen, mutta havainnollinen)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Kasvunopeuden kustannus</strong></td>
+<td style="text-align: left;">\(F_{\text{growth}} \equiv \log \tau\)</td>
+<td style="text-align: left;"><strong>Heuristinen tunnistus — tämä on heikoin lenkki</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Kaksi ensimmäistä ovat vaarattomia: \(\Delta(2,3,7)\) on hyperbolisen tason pienin Schwarzin kolmio (pinta-ala \(\pi/42 \approx 0{,}0748\)), ja \(F = 0{,}3\) on mielivaltainen luku, joka vain sattuu kahden kynnyksen väliin. Kolmas on vakava: <strong>\(\log \tau\) on ryhmäteoreettinen invariantti, ei tensorifunktionaali</strong>. Sen rinnastaminen tensorigeometrian hintaan \(F\) on rakenteellinen analogia, ei todistettu identiteetti.</p>
+<h3 id="kolme-kriittisyysakselia">⚖️ Kolme kriittisyysakselia</h3>
+<p><strong>Akseli 1: Kasvunopeuden tunnistuksen pätevyys.</strong> Tämä on akseli, jolla M1 on hauraimmillaan. Preflat-kehyksessä \(F\) on kuvaus <strong>tensoreista</strong> reaaliluvuille. Kasvunopeus \(\tau\) on kuvaus <strong>ryhmistä</strong> reaaliluvuille. Jotta \(F_{\text{growth}} \equiv \log \tau\) olisi mielekäs, tarvitaan eksplisiittinen konstruktio, joka liittää Coxeter-ryhmään tensorin, jonka hintafunktionaali antaa arvon \(\log \tau\). Tällaista konstruktiota ei ole esitetty. <strong>Ilman sitä riippumattomuusväite on kahden eri teorian vertailu, ei yhden teorian kahden ulottuvuuden vertailu.</strong></p>
+<p><strong>Akseli 2: Konfiguraation edustavuus.</strong> \(\Delta(2,3,7)\) on perheen ääripää: pienin pinta-ala ja epäsymmetrisimmät kulmat. Kynnysten suhde (kasvunopeuden kynnys / Crofton-kynnys) on noin \(0{,}32\). Perheen muissa jäsenissä suhde on erilainen, ja <strong>yksi niistä on tiukempi testi</strong> (ks. alla). Jos suhde olisi aina sama, riippumattomuus seuraisi rakenteesta; jos se vaihtelee, riippumattomuus on perheen ominaisuus eikä yksittäisen jäsenen sattuma.</p>
+<p><strong>Akseli 3: Kahden komponentin ja identtisyyden rajoite.</strong> Testi käytti kahta identtistä kolmiota. Se on symmetrinen erikoistapaus: kahden erikokoisen tai erimuotoisen konfiguraation tapauksessa kynnykset voisivat asettua toisin.</p>
+<h3 id="perheen-sisainen-vertailu-mika-on-tiukin-testi">📊 Perheen sisäinen vertailu: mikä on tiukin testi?</h3>
+<p>Lasketaan kynnysten suhde kaikille aiemmin käsitellyille kolmioille. Crofton-kynnys on \(W_C \ln 2\); kasvunopeuden kynnys on \(\log \tau\).</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Ryhmä</th>
+<th style="text-align: left;">\(W_C\)</th>
+<th style="text-align: left;">Crofton-kynnys \(W_C \ln 2\)</th>
+<th style="text-align: left;">\(\log \tau\)</th>
+<th style="text-align: left;">Suhde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">\(\Delta(2,3,7)\)</td>
+<td style="text-align: left;">\(0{,}7245\)</td>
+<td style="text-align: left;">\(0{,}5022\)</td>
+<td style="text-align: left;">\(0{,}1624\)</td>
+<td style="text-align: left;">\(0{,}323\)</td>
+</tr>
+<tr>
+<td style="text-align: left;">\(\Delta(3,3,4)\)</td>
+<td style="text-align: left;">\(1{,}2242\)</td>
+<td style="text-align: left;">\(0{,}8485\)</td>
+<td style="text-align: left;">\(\approx 0{,}26\text{–}0{,}34\)*</td>
+<td style="text-align: left;">\(\approx 0{,}31\text{–}0{,}40\)</td>
+</tr>
+<tr>
+<td style="text-align: left;">\(\Delta(4,4,4)\)</td>
+<td style="text-align: left;">\(2{,}2929\)</td>
+<td style="text-align: left;">\(1{,}5893\)</td>
+<td style="text-align: left;">\(0{,}0317\)</td>
+<td style="text-align: left;">\(0{,}020\)</td>
+</tr>
+</tbody>
+</table>
+<p>* \(\Delta(3,3,4)\):n tarkka kasvunopeus on vahvistettava NumberDB:stä; arvio perustuu siihen, että \(\tau\) on välillä \(1{,}3\text{–}1{,}4\).</p>
+<p><strong>Kaksi havaintoa:</strong></p>
+<ol>
+<li><strong>Suunta on vakaa koko perheessä</strong>: suhde on aina \(&lt; 1\), eli kasvunopeuden kynnys alittuu aina ennen Crofton-kynnystä. Riippumattomuuden <em>suunta</em> ei siis ole M1:n sattumaa.</li>
+<li><strong>\(\Delta(3,3,4)\) on tiukin testi</strong>: suhde on suurin (\(\approx 0{,}4\)). Jos riippumattomuus kestää siellä, se kestää myös \(\Delta(2,3,7)\):ssä ja \(\Delta(4,4,4)\):ssä. \(\Delta(2,3,7)\) ei siis ollut paras valinta — se oli vain ensimmäinen, jonka luvut olivat käsillä.</li>
+</ol>
+<h3 id="missa-tarvitaan-isompaa-mallia">🧩 Missä tarvitaan isompaa mallia</h3>
+<p>Nimeän eksplisiittisesti kolme kohtaa, joissa M1 ei riitä ja tarvitaan laajennusta:</p>
+<p><strong>Laajennus L1 (kriittisin): \(F_{\text{growth}} \equiv \log \tau\) -tunnistuksen oikeutus.</strong> Tämä on ainoa kohta, joka uhkaa koko riippumattomuustuloksen. Kaksi mahdollista reittiä:
+- <strong>(a) Konstruktiivinen</strong>: rakennetaan eksplisiittinen tensorikokoelma, joka liittyy Coxeter-ryhmään (esim. ryhmän sana- tai kasvusarjan koodaava tensori) ja jonka preflat-arvoksi tulee \(\log \tau\). Tämä olisi oikea todistus.
+- <strong>(b) Tulkitseva</strong>: myönnetään, että kyse on kahden eri teorian vertailusta, ja muotoillaan väite uudelleen muotoon "Coxeter-ryhmän kasvunopeuden ja kolmion Crofton-leveyden kynnykset eroavat toisistaan". Tämä on heikompi mutta rehellinen väite.</p>
+<p><strong>Laajennus L2: \(\Delta(3,3,4)\) tiukimpana testinä.</strong> Lasketaan tarkka kasvunopeus ja toistetaan riippumattomuustesti. Jos suhde \(\approx 0{,}4\) pitää, riippumattomuus vahvistuu perheen sisäisesti.</p>
+<p><strong>Laajennus L3: ei-identtiset ja ei-Coxeter-konfiguraatiot.</strong> Kaksi erikokoista kolmiota, yleinen hyperbolinen monikulmio (ei Coxeter-kulmilla), ja kolmen tai useamman komponentin summa. Näissä Crofton-kynnys ei enää ole \(W_C \ln 2\) suljetussa muodossa, joten laskenta vaatii Lean-työkaluja (<code>croftonWidth_convex_quad</code>, säännöllisten \(k\)-gonien kaavat).</p>
+<h3 id="ehdotus-seuraavaksi-askeleeksi">🛠️ Ehdotus seuraavaksi askeleeksi</h3>
+<p>Ehdotan, että otamme <strong>Laajennus L2:n</strong> seuraavaksi, koska se on halvin ja antaa välittömän vastauksen siihen, oliko M1:n suhde \(\approx 0{,}32\) sattumaa vai perheen ominaisuus. Konkreettisesti:</p>
+<ol>
+<li>Haetaan \(\Delta(3,3,4)\):n tarkka kasvunopeus (NumberDB tai kasvusarjan polynomin spektrisäde).</li>
+<li>Lasketaan suhde \(\log \tau / (W_C \ln 2)\) ja verrataan M1:n vastaavaan.</li>
+<li>Kirjataan tulos eksplisiittisesti: jos suhde on samaa suuruusluokkaa, M1:n edustavuus vahvistuu; jos se poikkeaa merkittävästi, riippumattomuus on herkkä konfiguraatiolle ja L3 nousee kriittiseksi.</li>
+</ol>
+<p><strong>Laajennus L1</strong> jätän tietoisesti myöhemmäksi, mutta merkitsen sen projektin dokumentaatioon <strong>avoimena kriittisenä kohtana</strong>: ilman sitä riippumattomuustulos on ehdollinen sille, että \(\log \tau\):n ja \(F\):n rinnastus hyväksytään. Tämä on juuri se kohta, jossa myöhemmin tarvitaan joko konstruktiivinen todistus tai väitteen uudelleenmuotoilu — ja se on syytä pitää näkyvissä, jotta tulos ei jää kapeaksi erikoistapaukseksi.</p>
+<p>Jatketaanko L2:lla?</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (9.0 kt)</summary><div class="thinking-body tex2jax_ignore">The user is asking me to continue the work but with a specific methodological note: when we choose minimal models (like the Δ(2,3,7) triangle with specific angles, or specific F values), we should explicitly name them as minimal models, so that later we know where more work is needed to avoid the result being a narrow special case. They want periodic assessment of how likely the chosen special case is to represent the general case, and where we need to explore larger models.
+
+This is a methodological point about research rigor. Let me think about what the actual next step should be, and also address the methodological concern seriously.
+
+Current state:
+
+We&#x27;ve established that hyperbolinen spektri is multi-dimensional
+
+We&#x27;ve established add_dsum is dimension-specific
+
+We found explicit example: Δ(2,3,7) triangle with F=0.3 breaks growth-rate dimension but preserves Crofton-width dimension
+
+The user wants me to:
+
+Continue with proposed steps
+
+Explicitly name minimal models as minimal models
+
+Assess how likely the special case is to represent general case
+
+Identify where larger models need to be explored
+
+So I should:
+
+Explicitly label what we&#x27;ve done as &quot;minimal model&quot; (Minimimalli M1: Δ(2,3,7) kolmio, F=0.3)
+
+Assess generality
+
+Propose what larger models would test
+
+Let me think about the mathematical substance. What are the specific concerns about the minimal model?
+
+Choice of Δ(2,3,7): This is the smallest hyperbolic Schwarz triangle (smallest area, π/42). Is it representative? It&#x27;s the most &quot;hyperbolic&quot; case (smallest area), but also has very asymmetric angles (π/2, π/3, π/7). Would a more symmetric triangle (like Δ(3,3,4) or Δ(4,4,4)) behave differently?
+
+Choice of F=0.3: This is arbitrary. The actual F value depends on the tensor. We need to understand what F values are actually achievable/realistic in the tensor geometry framework.
+
+The threshold log τ for growth rate: This is a heuristic—we assumed the &quot;cost&quot; in growth-rate dimension is log τ. But is this the right identification? The growth rate dimension&#x27;s F might not be exactly log τ—the analogy was structural, not proven.
+
+Whether growth-rate dimension&#x27;s add_dsum can even be formulated rigorously: The growth rate is a property of the group, not of a specific tensor/configuration. How does add_dsum apply to a group-theoretic quantity? This is genuinely unclear.
+
+The specific configuration (two identical triangles partially overlapping): Is this general? What about non-identical configurations, more than two components, etc.?
+
+So the honest assessment is:
+
+The explicit example is a minimal model (Minimimalli M1) that demonstrates possibility of independence, not typicality
+
+The most fragile part is the identification of F with log τ in the growth-rate dimension
+
+The choice of Δ(2,3,7) is the most extreme case; need to check symmetric cases
+
+Need to verify that achievable F values in actual tensor geometry span the relevant range
+
+Let me structure the response:
+
+Explicitly name the minimal model (M1)
+
+Assess generality—what&#x27;s robust, what&#x27;s fragile
+
+Identify what larger models to build
+
+Propose concrete next steps
+
+Actually, the user said &quot;Jatketaan ehdottamallasi tavalla&quot; (let&#x27;s continue in the way you proposed) — so I should continue with the next step I proposed, but with the methodological discipline they asked for. The next step I proposed was... well, I just completed the &quot;find explicit configuration&quot; step. So what&#x27;s next?
+
+I should propose the next step AND apply the minimal-model labeling discipline. Let me think about what the natural next step is:
+
+The natural next step is to test whether the independence result holds in a larger/symmetric model (Δ(4,4,4) or Δ(3,3,4)), and to scrutinize the identification F ~ log τ in growth-rate dimension.
+
+Let me actually do some calculations to make this concrete.
+
+For Δ(4,4,4):
+
+Area = π/4 ≈ 0.7854
+
+Side length = arcosh(√2 + 1) ≈ 1.5286 (all sides equal)
+
+Crofton width = 3 × 1.5286 / 2 ≈ 2.2929
+
+Growth rate: ρ ≈ 0.9688, τ = 1/ρ ≈ 1.0322
+
+log τ ≈ 0.0317
+
+For Δ(3,3,4):
+
+Area = π/12 ≈ 0.2618
+
+Sides: 0.8607, 0.8607, 0.7270
+
+Crofton width = (0.8607+0.8607+0.7270)/2 ≈ 1.2242
+
+Growth rate: need to estimate. Known to be ~1.3-1.5? Actually let me think. The growth rate of Δ(3,3,4)...
+
+Actually I don&#x27;t have exact numbers for Δ(3,3,4) growth rate. Let me be careful. In the previous turn I said &quot;~1.3-1.5 (arvio)&quot;. I should be honest about uncertainty.
+
+Key point for minimal model assessment: Δ(2,3,7) has:
+
+log τ ≈ 0.1623
+
+Crofton threshold w ln 2 ≈ 0.502
+
+Ratio: 0.1623/0.502 ≈ 0.32
+
+For Δ(4,4,4):
+
+log τ ≈ 0.0317
+
+Crofton threshold 2.2929 × 0.6931 ≈ 1.589
+
+Ratio: 0.0317/1.589 ≈ 0.02
+
+So Δ(4,4,4) has an even bigger gap between the two thresholds—independence would be even more dramatic there. Good.
+
+For Δ(3,3,4):
+
+log τ (need estimate) ~ log(1.4) ≈ 0.336 (if τ ≈ 1.4)
+
+Crofton threshold 1.2242 × 0.6931 ≈ 0.848
+
+Ratio: 0.336/0.848 ≈ 0.4
+
+So Δ(3,3,4) has the smallest gap (ratio ~0.4), which would be a more stringent test.
+
+This is actually a good observation: the gap between thresholds varies across the family, and Δ(2,3,7) is not the most extreme case in either direction. This supports the idea that the independence phenomenon is robust, not an artifact of picking an extreme.
+
+But I need to be honest: the identification F ↔ log τ is heuristic. The structural analogy is that both are &quot;exponential growth rates&quot; of some kind, but they&#x27;re not the same mathematical object. In Crofton dimension, F is the &quot;hinta&quot; (tensor cost). In growth-rate dimension, what is F? The growth rate is a property of the Coxeter group, not of a tensor. So how does the tensor geometry&#x27;s F map onto the growth-rate dimension?
+
+This is the key fragility. Let me think about this more carefully.
+
+Actually, the deeper issue: in the preflat framework, F is a functional on tensors. The growth rate dimension needs its own tensor functional. We assumed it&#x27;s log τ, but τ is a group invariant—not obviously a functional on tensors.
+
+Possible resolutions:
+
+The growth rate dimension is not really a &quot;tensor geometry dimension&quot;—it&#x27;s a separate mathematical structure that we&#x27;re comparing to tensor geometry. In that case, the &quot;independence&quot; claim is about two different theories, not two dimensions of one theory.
+
+There is a way to define a tensor functional whose value is log τ for a specific class of tensors (e.g., tensors associated with Coxeter groups via some construction). This would need to be made explicit.
+
+I should flag this as the main weakness of the current approach, and propose ways to address it.
+
+Let me also think: the user&#x27;s methodological point is well-taken and I should structure the response around it:
+
+Name M1 explicitly
+
+Assess robustness
+
+Identify what needs larger models
+
+Propose concrete next step
+
+Let me draft the response.
+
+Structure:
+
+Naming the minimal model explicitly (M1)
+
+Three-axis robustness assessment of M1
+
+Where larger models are needed (list)
+
+Concrete proposal: extend to Δ(3,3,4) and Δ(4,4,4), and check the F↔log τ identification
+
+What we would learn from this
+
+I should do actual calculations where possible.
+
+Let me compute the ratios more carefully:
+
+Δ(2,3,7):
+
+τ ≈ 1.17628, log τ ≈ 0.16236
+
+W_C ≈ 0.7245 (from sides 0.6207+0.5453+0.2831 = 1.4491, /2 = 0.72455)
+
+threshold = 0.72455 × 0.6931 = 0.5022
+
+ratio = 0.16236/0.5022 = 0.3233
+
+Δ(3,3,4):
+
+Need τ. Let me think. The growth series of (3,3,4) Coxeter triangle group... I&#x27;m not certain. I&#x27;ll say &quot;arvio ~1.3-1.5&quot; and flag it as needing verification.
+
+W_C ≈ 1.2242
+
+threshold ≈ 1.2242 × 0.6931 = 0.8485
+
+If τ ≈ 1.4, log τ ≈ 0.3365, ratio ≈ 0.397
+
+If τ ≈ 1.3, log τ ≈ 0.2624, ratio ≈ 0.309
+
+Δ(4,4,4):
+
+ρ ≈ 0.9688, τ ≈ 1.0322, log τ ≈ 0.0317
+
+W_C ≈ 2.2929
+
+threshold ≈ 2.2929 × 0.6931 = 1.5893
+
+ratio ≈ 0.0317/1.5893 = 0.0199
+
+So ratios: ~0.32 (2,3,7), ~0.31-0.40 (3,3,4), ~0.02 (4,4,4). All well below 1, meaning growth-rate threshold is always lower than Crofton threshold. Good—robustness of the direction (growth breaks first).
+
+The gap is smallest for Δ(3,3,4), which is the best stress test.
+
+Now, the fragility analysis:
+
+Fragile assumptions:
+
+F ↔ log τ identification (heuristic, not rigorous)
+
+Growth-rate dimension&#x27;s add_dsum might not even be well-defined as a tensor functional
+
+Δ(2,3,7) is the most asymmetric, smallest-area case
+
+Robust elements:
+
+Crofton threshold w ln 2 is derived from a concrete calculation (subadditivity of Crofton width)
+
+The direction of the inequality (growth threshold &lt; Crofton threshold) holds across the family
+
+Multi-dimensionality of the spectrum (numerical, from Coxeter comparison)
+
+Where larger models needed:
+
+Verify log τ identification via a concrete construction
+
+Test Δ(3,3,4) as the tightest gap case
+
+Non-Coxeter configurations (general hyperbolic polygons)
+
+More than two components
+
+Let me write this up in Finnish, matching the style of previous responses (using markdown headers with emojis, tables, etc.).
+
+I should be honest and rigorous about the fragile points. The user explicitly asked for this.
+
+Let me write.</div></details>
+<div class="entry-pager"><a href="036_phase_2_explicit_independence_example_delta_237.html">&larr; 036 · Edellinen</a><a href="038_phase_2_l2_delta_334_exact_growth_threshold_test.html">Seuraava · 038 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "project": "ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC",
-  "range": "001–028",
+  "range": "001–052",
   "nodes": [
     {
       "id": "006",
@@ -245,12 +245,6 @@
           "note": "Käynnistetty kohdassa 025 GitHub Pages -arkiston julkaisun jälkeen"
         },
         {
-          "option": "Koneellinen tark.",
-          "label": "Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto",
-          "status": "unexplored",
-          "note": "Avoimeksi jäänyt tarkistus: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2"
-        },
-        {
           "option": "Kaus. eristys",
           "label": "Kausaalinen eristysehto tai rajoitettu leikkaus add_dsum-ehdon pelastamiseksi",
           "status": "unexplored",
@@ -309,10 +303,10 @@
       "branches": [
         {
           "option": "Coxeter-testi",
-          "label": "Hyperbolisten Coxeter-ryhmien kasvunopeusanalogia (Δ(2,3,7), τ ≈ 1,17628)",
+          "label": "Hyperbolisten Coxeter-ryhmien kasvunopeusanalogia (Δ(2,3,7) → 4 kolmioryhmää)",
           "status": "chosen",
           "target": "028",
-          "note": "Ensimmäinen testi tehty kohdassa 028: rakenteellinen (ei numeerinen) analogia"
+          "note": "Laajennettu kohdissa 028–031: kasvunopeus τ ja geometrinen koko (W_C, A) järjestyvät eri tavoin"
         },
         {
           "option": "Gromov-normi",
@@ -325,31 +319,198 @@
           "label": "Kvanttipunoutumisen subadditiivisuus ja additiivisuuden esteet resurssiteoriassa",
           "status": "unexplored",
           "note": "Suora rakenteellinen yhteys: tensor-additiiviset vs. subadditiiviset resurssimonotonit"
-        }
-      ]
-    },
-    {
-      "id": "028",
-      "file": "028_phase_2_coxeter_growth_rate_analogy_test.md",
-      "title": "Coxeter Δ(2,3,7) testattu → seuraavat analogia- ja formalisointiaskeleet",
-      "branches": [
-        {
-          "option": "Lisä-Coxeterit",
-          "label": "Kasvunopeusvertailu ryhmille Δ(2,3,8), Δ(3,3,4) ja Δ(4,4,4) vs. k-gonien W_C",
-          "status": "unexplored",
-          "note": "Ehdotettu seuraava askel kohdassa 028 hyperbolisten spektrisuureiden järjestyksen kartoittamiseksi"
-        },
-        {
-          "option": "δ(y)-tarkistus",
-          "label": "Rikkoutumiskynnyksen δ(y) tarkistus Eton/OpenAI:n tarkan suoransummaehdon suhteen",
-          "status": "unexplored",
-          "note": "Varmistaa, että S_H = (y, δ) nojaa tarkkaan suoran summan (⊕) eikä tensoritulon (⊗) sääntöön"
         },
         {
           "option": "Berger/Cayley",
           "label": "Berger-massat ja Cayley–Menger-determinantit (euklidinen W vs. hyperbolinen puoliympärysmitta)",
           "status": "unexplored",
-          "note": "Uusi kirjallisuusvihje kohdan 027 lähteistä (hexagonmath.org, joulukuu 2026)"
+          "note": "Kirjallisuusvihje kohdan 027 lähteistä (hexagonmath.org, joulukuu 2026)"
+        }
+      ]
+    },
+    {
+      "id": "032",
+      "file": "032_phase_2_vector_add_dsum_and_dimension_specific_laws.md",
+      "title": "Moniulotteinen spektri → vektorimuotoinen add_dsum ja riippumattomuustesti",
+      "branches": [
+        {
+          "option": "M1: Δ(2,3,7)",
+          "label": "Kasvunopeus vs. Crofton-kynnys: eksplisiittinen minimimalli M1 (033–037)",
+          "status": "chosen",
+          "target": "033",
+          "note": "Johti M1-auditointiin ja laajennusten L1–L3 nimeämiseen kohdassa 037"
+        },
+        {
+          "option": "Pinta-alakynnys",
+          "label": "Pinta-alan ulottuvuuden eksakti rikkoutumiskynnys hyperbolisille konfiguraatioille",
+          "status": "unexplored",
+          "note": "Jäi sivuhaaraksi kohdasta 033 (pinta-ala korreloi W_C:n kanssa mutta skaalautuu eri tavoin)"
+        }
+      ]
+    },
+    {
+      "id": "037",
+      "file": "037_phase_2_minimal_model_m1_audit_and_extensions.md",
+      "title": "Minimimallin M1 auditointi → laajennukset L1, L2 ja L3",
+      "branches": [
+        {
+          "option": "L2: Δ(3,3,4)",
+          "label": "Tiukin perhetesti: Δ(3,3,4):n tarkka kasvunopeus τ ≈ 1,4013 (suhde 0,398)",
+          "status": "chosen",
+          "target": "038",
+          "note": "Toteutettu kohdassa 038: vahvisti riippumattomuussuunnan perheessä, jätti L1:n avoimeksi"
+        },
+        {
+          "option": "M1 (F=0,3)",
+          "label": "Arvo F = 0,3 Δ(2,3,7)-kolmiolle kokonaislukuindekseillä",
+          "status": "superseded",
+          "target": "039",
+          "note": "Kohdassa 039 osoitettiin, ettei F = 0,3 toteudu kokonaislukuarvoisella q ≥ 2 (q=2 → F ≈ 0,502)"
+        }
+      ]
+    },
+    {
+      "id": "038",
+      "file": "038_phase_2_l2_delta_334_exact_growth_threshold_test.md",
+      "title": "L2 valmis → valinta kriittisen L1:n ja L3:n välillä",
+      "branches": [
+        {
+          "option": "L1 (kriittisin)",
+          "label": "F_growth ≡ log τ -tunnistuksen ja Coxeter-sillan auditointi (reitit a ja b)",
+          "status": "chosen",
+          "target": "039",
+          "note": "Valittu kohdassa 039: paljasti skaalaepäsopivuuden ja summaoperaation epämääräisyyden"
+        },
+        {
+          "option": "L3 (suoraan)",
+          "label": "Ei-identtiset ja ei-Coxeter-konfiguraatiot ilman L1-tarkistusta",
+          "status": "superseded",
+          "target": "040",
+          "note": "Siirrettiin L1:n jälkeen puhtaaseen Crofton-muotoon kohdassa 040"
+        }
+      ]
+    },
+    {
+      "id": "039",
+      "file": "039_phase_2_l1_audit_coxeter_obstacles_and_reformulation.md",
+      "title": "L1-auditointi: korjaus τ(G₁×G₂)=max → vahva konjektuuri vs. heikko väite",
+      "branches": [
+        {
+          "option": "Reitti (b) + L3",
+          "label": "Heikko väite puhtaassa Crofton-kehyksessä ilman Coxeter-siltaa (040–044)",
+          "status": "chosen",
+          "target": "040",
+          "note": "Johti yleiseen rikkoutumiskynnykseen (042) ja kolmen alueen luokitteluun (043–044)"
+        },
+        {
+          "option": "Reitti (a): Coxeter",
+          "label": "Vahva väite (avoin konjektuuri): tensorisilta log τ:lle & summaoperaatio (× vs. *)",
+          "status": "unexplored",
+          "note": "Erillinen alaprojekti: suorassa tulossa τ=max (ei rikkoudu), vapaassa tulossa τ(Z*Z)=3>2"
+        },
+        {
+          "option": "log τ additiiv.",
+          "label": "Oletus τ(G₁ × G₂) = τ₁ τ₂ suoran tulon sanamitalla",
+          "status": "dead_end",
+          "note": "Kumottu kohdassa 039: vakiomuotoisella sanamitalla τ(G₁ × G₂) = max(τ₁, τ₂)"
+        }
+      ]
+    },
+    {
+      "id": "044",
+      "file": "044_phase_2_no_permanent_violation_without_containment.md",
+      "title": "Kolmijako (A, B, C): ei pysyvää rikkoutumista ilman sisältymistä (b < 1)",
+      "branches": [
+        {
+          "option": "Uniformi C?",
+          "label": "Voidaanko ei-sisältyville konfiguraatioille konstruoida tasainen vakio C > 1?",
+          "status": "chosen",
+          "target": "045",
+          "note": "Testattu kohdassa 045: homogeenisuus pakottaa C_min = ∞ kaikilla s > 1"
+        },
+        {
+          "option": "Ei-konveksit",
+          "label": "Crofton-rajoitteen ylitys ei-konvekseilla joukoilla tai painotetuilla mitoilla",
+          "status": "unexplored",
+          "note": "Avoin suunta, jos pysyvää rikkoutumista haetaan ilman sisältymistä"
+        }
+      ]
+    },
+    {
+      "id": "045",
+      "file": "045_phase_2_uniform_weak_subadditivity_divergence_and_bounded_q.md",
+      "title": "Uniformi C_min = ∞ aina kun s > 1 → siirtymä malleihin M2 ja M3",
+      "branches": [
+        {
+          "option": "M2 + M3 (κ)",
+          "label": "Rajoitettu aakkoskoko q_i ≤ Q (M2) ja normalisoitu binäärientropiavakio κ (M3)",
+          "status": "chosen",
+          "target": "046",
+          "note": "Johti eksaktiin skaalauslakiin C_min(Q) = κ Q^(s-1) ja korjaukseen κ = h(a) kohdassa 047"
+        },
+        {
+          "option": "Uniformi C",
+          "label": "Äärellinen uniformi weak-subadditiivisuusvakio rajoittamattomille q ≥ 2",
+          "status": "dead_end",
+          "note": "Mahdoton aina kun s > 1 homogeenisuuden g(λq₁, λq₂) = λ^(s-1)g vuoksi"
+        }
+      ]
+    },
+    {
+      "id": "047",
+      "file": "047_phase_2_kappa_correction_and_triangle_numerical_test.md",
+      "title": "Korjaus κ = h(a) = 2^(-H₂(a)) (eksakti Q ≥ Q₀) → ei-Coxeterit ja yleinen teoreema",
+      "branches": [
+        {
+          "option": "Ei-Coxeter → M0",
+          "label": "Suorakulmaiset viisikulmiot (048–050), yleinen preflat-teoreema M0 (051) ja vertailu (052)",
+          "status": "chosen",
+          "target": "048",
+          "note": "Vahvisti κ:n muodosta riippumattomuuden ja yleisen M0-rajan F(S+T) ≤ max(F₁,F₂) + w log 2"
+        },
+        {
+          "option": "κ = h(b)",
+          "label": "Kohdan 046 kaava suuremman osuuden b funktiona",
+          "status": "superseded",
+          "target": "047",
+          "note": "Korjattu kohdassa 047: rajoite q_i ≤ Q pakottaa optimin pienemmän osuuteen a = w₁/w_sum"
+        },
+        {
+          "option": "Hyp. suorakulmio",
+          "label": "Neljän suoran kulman hyperbolinen suorakulmio (ehdotettu 048:ssa)",
+          "status": "dead_end",
+          "note": "Korjattu kohdassa 049: hyperbolisen nelikulmion kulmasumma < 2π → korvattiin viisikulmiolla"
+        }
+      ]
+    },
+    {
+      "id": "052",
+      "file": "052_phase_2_explicit_hyperbolic_inequality_vs_kappa_sharpness.md",
+      "title": "Yleinen preflat-raja M0 (+ w log 2) vs. κ-tarkennus (0,77 < 1) → seuraavat askeleet",
+      "branches": [
+        {
+          "option": "Colab/Lean-audit",
+          "label": "M0 vs. M2/M3 -mallien yhteismitallisuuden ja numeeristen arvojen (042–052) verifiointi",
+          "status": "unexplored",
+          "note": "Tarkistaa suoran summan F_sum-määritelmän (w_sum log q vs. F₁+F₂) sekä eksaktit hyperboliset ympärysmitat Colabissa"
+        },
+        {
+          "option": "Minkowski / V3",
+          "label": "M0-teoreeman ja κ-tarkennuksen laajennus Minkowskin signatuuriin (2-komponenttinen F)",
+          "status": "unexplored",
+          "note": "Kytkee saavutetun hyperbolisen preflat-teorian takaisin projektin alkuperäiseen Minkowski-tavoitteeseen"
+        },
+        {
+          "option": "Polku 1a/1b",
+          "label": "Paluu Funk-geometriaan tai pseudoriemannin Crofton-jakautumiin M0-rajan valossa",
+          "status": "unexplored",
+          "note": "Testaa, siirtyykö heikennetty preflat-summalaki (+ w log 2) suoraan Funk- tai pseudoriemannin kehykseen"
+        },
+        {
+          "option": "N ≥ 3 komponenttia",
+          "label": "Heikon subadditiivisuuden ja κ-vakion yleistys kolmen tai useamman konfiguraation summalle",
+          "status": "unexplored",
+          "note": "Purkaa minimimallien M2/M3 kahden komponentin rajoitteen"
         }
       ]
     }

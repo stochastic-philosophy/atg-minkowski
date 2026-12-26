@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>045 — Vaihe 2: Uniformin vakion divergenssi (C_min = ∞, s &gt; 1) ja rajoitettu malli M2 (q_i ≤ Q)</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="044_phase_2_no_permanent_violation_without_containment.html">&larr; 044 · Edellinen</a><a href="046_phase_2_normalized_kappa_binary_entropy_derivation.html">Seuraava · 046 &rarr;</a></div>
+<h1><span class="entry-id">045</span> Vaihe 2: Uniformin vakion divergenssi (C_min = ∞, s &gt; 1) ja rajoitettu malli M2 (q_i ≤ Q) <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdottamallasi tavalla (voit ajatella millä kielellä tahansa, mutta vastaa suomen kielellä)</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#maaritelma-ja-homogeenisuus">📐 Määritelmä ja homogeenisuus</a></li>
+<li><a href="#skaalausargumentti-xmathblock19x-kun-xmathblock20x">⚠️ Skaalausargumentti: \(C_{\min}=\infty\), kun \(s&gt;1\)</a></li>
+<li><a href="#jos-xmathblock34xt-rajoitetaan-eksplisiittinen-xmathblock35x">📊 Jos \(q\):t rajoitetaan: eksplisiittinen \(C_{\min}(Q)\)</a></li>
+<li><a href="#tulkinta-miksi-uniformi-xmathblock47x-ei-toteudu">🧭 Tulkinta: miksi uniformi \(C\) ei toteudu</a></li>
+<li><a href="#mahdollisia-korjauksia-ja-seuraava-askel">🛠️ Mahdollisia korjauksia ja seuraava askel</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Ehdotettu askel johtaa terävään mutta osin negatiiviseen tulokseen: <strong>ei-sisältymistapauksissa ei ole olemassa äärellistä, kaikille \(q_1,q_2\ge 2\) pätevää uniformia weak-subadditiivisuusvakiota \(C\)</strong>, kun \(s=a+b&gt;1\). Ainoa poikkeus on \(s=1\) eli erilliset konfiguraatiot, jolloin \(C_{\min}=1\). Jos \(q\):t rajoitetaan äärelliseen väliin, saadaan eksplisiittinen \(C_{\min}(Q)\), joka kasvaa kuten \(Q^{s-1}\).</p>
+<h3 id="maaritelma-ja-homogeenisuus">📐 Määritelmä ja homogeenisuus</h3>
+<p>Olkoot \(w_1\le w_2\), \(w_{\text{sum}}\in[w_2,w_1+w_2]\), ja</p>
+<p>\[
+a=\frac{w_1}{w_{\text{sum}}},\qquad b=\frac{w_2}{w_{\text{sum}}},\qquad s=a+b\ge 1.
+\]</p>
+<p>Ei-sisältymistapauksessa \(b&lt;1\), ja jos konveksit peitteet leikkaavat, \(s&gt;1\). <code>add_dsum</code>-ehto on</p>
+<p>\[
+q_1^a q_2^b \le q_1+q_2. \tag{1}
+\]</p>
+<p>Määritellään</p>
+<p>\[
+g(q_1,q_2):=\frac{q_1^a q_2^b}{q_1+q_2}.
+\]</p>
+<p>Uniformi weak-subadditiivisuusvakio olisi</p>
+<p>\[
+C_{\min}(a,b):=\sup_{q_1,q_2\ge 2} g(q_1,q_2), \tag{2}
+\]</p>
+<p>eli pienin \(C\), jolla \(g\le C\) kaikilla sallituilla \(q\):illa.</p>
+<h3 id="skaalausargumentti-xmathblock19x-kun-xmathblock20x">⚠️ Skaalausargumentti: \(C_{\min}=\infty\), kun \(s&gt;1\)</h3>
+<p>Funktio \(g\) on homogeeninen asteen \(s-1\) suhteen:</p>
+<p>\[
+g(\lambda q_1,\lambda q_2)=\lambda^{s-1}g(q_1,q_2). \tag{3}
+\]</p>
+<p>Erityisesti symmetrisellä valinnalla \(q_1=q_2=q\):</p>
+<p>\[
+g(q,q)=\frac{q^{a+b}}{2q}=\frac{q^{s-1}}{2}. \tag{4}
+\]</p>
+<p>Kun \(s&gt;1\) ja \(q\to\infty\), tämä kasvaa rajatta. Näin ollen</p>
+<p>\[
+\boxed{\;C_{\min}(a,b)=+\infty \quad \text{aina, kun } s&gt;1.\;} \tag{5}
+\]</p>
+<p>Tämä koskee <strong>kaikkia ei-sisältymistapauksia, joissa konveksit peitteet leikkaavat</strong> (\(s&gt;1\), \(b&lt;1\)). Ainoa tapaus, jossa äärellinen uniformi vakio on olemassa, on \(s=1\) eli erilliset konfiguraatiot; silloin AM–GM antaa \(g\le 1\), joten \(C_{\min}=1\).</p>
+<h3 id="jos-xmathblock34xt-rajoitetaan-eksplisiittinen-xmathblock35x">📊 Jos \(q\):t rajoitetaan: eksplisiittinen \(C_{\min}(Q)\)</h3>
+<p>Jos \(q_1,q_2\in[2,Q]\), äärellinen vakio saadaan. Kirjoitetaan \(t=q_2/q_1\). Homogeenisuuden avulla</p>
+<p>\[
+C_{\min}(a,b;Q)
+=
+Q^{s-1}
+\max\left\{
+\sup_{2/Q\le t\le 1}\frac{t^b}{1+t},
+\;
+\sup_{1\le t\le Q/2}\frac{t^{1-a}}{1+t}
+\right\}. \tag{6}
+\]</p>
+<p>Tässä toinen eksponentti on \(b-s+1=1-a\). Kaava (6) on eksplisiittinen ja riippuu vain geometrisista parametreista \((a,b,s)\) sekä rajoitteesta \(Q\). Suurilla \(Q\):</p>
+<p>\[
+C_{\min}(a,b;Q)=\Theta\!\left(Q^{s-1}\right). \tag{7}
+\]</p>
+<p>Esim. \(Q=2\):lla ainoa sallittu pari on \((2,2)\), joten</p>
+<p>\[
+C_{\min}(a,b;2)=2^{s-2}. \tag{8}
+\]</p>
+<h3 id="tulkinta-miksi-uniformi-xmathblock47x-ei-toteudu">🧭 Tulkinta: miksi uniformi \(C\) ei toteudu</h3>
+<p>Aiempi havainto "rikkoutuminen on ikkunallista" ja "uniformi \(C&gt;1\)" eivät ole sama asia:</p>
+<ul>
+<li><strong>Ikkunallinen rikkoutuminen</strong> tarkoittaa, että kiinnitetyllä \(q_1\):llä ehto voi päteä sekä pienillä että suurilla \(q_2\):n arvoilla ja rikkoutua välissä. Tämä on yhteensopiva sen kanssa, että \(C_{\min}\) on ääretön, koska ikkunan leveys ja korkeus kasvavat skaalattaessa molempia \(q\):ita.</li>
+<li><strong>Uniformi weak-subadditiivisuus</strong> vaatisi, että \(g\) olisi kaikkialla rajoitettu vakiolla \(C\). Homogeenisuus (3) tekee tämän mahdottomaksi aina, kun \(s&gt;1\): skaalaamalla molempia \(q\):ita kasvatetaan \(g\):tä rajatta.</li>
+</ul>
+<p>Näin ollen <strong>ei-sisältymistapauksissa ei ole olemassa äärellistä uniformia \(C\):tä</strong>, ellei \(q\):ita rajoiteta tai epäyhtälöä muuteta.</p>
+<h3 id="mahdollisia-korjauksia-ja-seuraava-askel">🛠️ Mahdollisia korjauksia ja seuraava askel</h3>
+<p>Jos halutaan äärellinen weak-subadditiivisuusvakio, on kolme luontevaa vaihtoehtoa:</p>
+<ol>
+<li><strong>Rajoitettu aakkoskokoa:</strong> \(q_i\le Q\), jolloin \(C_{\min}(Q)\) saadaan kaavasta (6). Tämä on minimimalli M2: "q rajoitettu".</li>
+<li><strong>Sallitaan \(Q\):sta riippuva vakio:</strong> \(C(Q)=\Theta(Q^{s-1})\). Tämä kuvaa, kuinka paljon weak-subadditiivisuus heikkenee, kun tensoridimensio kasvaa.</li>
+<li><strong>Muutetaan normalisointia:</strong> esim. tarkastellaan \(g(q,q)\):n sijaan skaalattua suuretta \(g/Q^{s-1}\), jolloin saadaan äärellinen "geometrinen vakio" \(\kappa(a,b)\).</li>
+</ol>
+<p>Seuraava konkreettinen askel olisi laskea \(\kappa(a,b)\) eksplisiittisesti kaavasta (6) ja tulkita se hyperbolisen Crofton-leveyden funktiona. Tämä antaisi "asteittaisen weak-subadditiivisuusvakion", joka on äärellinen ja kertoo, kuinka paljon \(s&gt;1\) heikentää subadditiivisuutta suhteessa skaalaan \(Q^{s-1}\).</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (11.9 kt)</summary><div class="thinking-body tex2jax_ignore">We need answer Finnish. Need think step. User asks proceed as proposed: &quot;voidaan ajatella millä kielellä tahansa, mutta vastaa suomen kielellä&quot; (can think any language, answer Finnish). Previous assistant proposed construct uniform C&gt;1 for non-inclusion configurations, minimal C explicitly from geometric parameters (a,b,s), bridge from windowed breakout to uniform weak subadditivity. We need develop mathematically. Need likely derive C minimal. We have definitions: configurations X,Y with Crofton widths w1 ≤ w2, union width w_sum ∈ [w2, w1+w2]. a=w1/w_sum, b=w2/w_sum, s=a+b≥1. For non-inclusion b&lt;1. add_dsum condition for q1,q2 ≥2: q1^a q2^b ≤ q1+q2. Weak subadditivity constant C: want C such that q1^a q2^b ≤ C(q1+q2) for all q≥2? Then minimal C = sup_{q1,q2≥2} g(q2) = sup q1^a q2^b/(q1+q2). Need compute. This may depend on q domain lower bound 2. Need formula. We need derive minimal C(a,b) for b&lt;1 and maybe s? Since a,b fixed. We can optimize over q1,q2≥2. g homogeneous degree s-1? g(λq1,λq2)= λ^{s-1} g(q1,q2) because numerator λ^s denominator λ. Thus if s&gt;1, supremum over unbounded q may be infinite? Wait q1^a q2^b/(q1+q2) homogeneous degree a+b-1=s-1. If s&gt;1, scaling both q by λ multiplies g by λ^{s-1}, diverges as λ→∞. Thus no uniform finite C if s&gt;1 and q unbounded. But perhaps q are not arbitrary independent? They are alphabet sizes, can be arbitrarily large. So uniform C &gt;1 impossible for s&gt;1 in non-inclusion if q unbounded. But maybe weak subadditivity constant defined with C depending on s? It still would need finite C; no finite C if s&gt;1. Unless restrict q1,q2 bounded or restrict ratio? Wait condition is inequality q1^a q2^b ≤ C(q1+q2). If scale both q, LHS grows λ^s, RHS λ, so ratio λ^{s-1}→∞. So no finite C for s&gt;1. This is a major issue. But earlier we considered &quot;breakout only window&quot; for fixed q1 and varying q2, but with both q can grow, ratio unbounded. Need point this out. Maybe in tensor geometry q (dimension) is fixed? If q can vary, uniform constant impossible. But maybe weak subadditivity constant in literature has C and applies to w(x+y) with x,y independent of q? Need interpret.
+
+We need answer Finnish and perhaps correct. We can derive C_min if restrict to a compact domain q1,q2∈[2,Q], or if fix q1/q2 ratio, or if s=1 (true subadditive C=1). For s&gt;1, no uniform C over unbounded q. But maybe the &quot;geometric parameters&quot; include s and q bounded by tensor dimension? Need discuss.
+
+We need produce thoughtful step. Need maybe search for weak subadditivity constant minimal for functions? But no need? Could search? We have no requirement. We can reason. But user says proceed proposed. Need perhaps state result: uniform C&gt;1 does not exist in non-inclusion when s&gt;1 and q unbounded; only windowed. This may be an important negative result. But perhaps we can define &quot;uniform weak subadditivity constant&quot; with C = ∞ for s&gt;1, or with domain restriction. Need answer.
+
+Let&#x27;s formulate:
+
+Let C min
+⁡ ( a, b; Q) C min
+
+(a,b;Q) for q1,q2∈[2,Q] (or q_i≥2 with bounded ratio maybe) be supremum of g. Since homogeneous, if Q finite, maximum at q1=q2=Q? Let&#x27;s check. g(λ q1, λ q2)=λ^{s-1} g. For s&gt;1, maximum over box [2,Q]^2 likely at both Q because increasing in both? g increasing? ∂ log g / ∂ log q1 = a - q1/(q1+q2) = (a s? Wait) = a - (1/(1+t?)). Let t=q2/q1. ∂ log g/∂ log q1 = a - q1/(q1+q2)= a - 1/(1+t). Can be negative if a small and t small. But scaling both increases if s&gt;1. For fixed ratio t, increasing scale increases g. Thus maximum at max scale, likely both Q, but maybe q1=Q q2=Q? Need check if ∂ wrt ratio. But for C over all q≥2 unbounded, infinite. For finite Q, max may be at Q,Q or Q,t Q. Need compute sup over t∈[2/Q, Q/2] of λ? Since q1≤Q, q2≤Q. Homogeneous, scale until one hits Q; then optimize ratio. For t=q2/q1. g = q1^{s-1} t^b/(1+t). Given t, max q1 subject q1≤Q and tq1≤Q is Q/max(1,t). Then maximize. Could derive but maybe not needed. If q1=q2=Q gives g=Q^{s-1}/2. But other t might larger due to t^b/(1+t). Max over t of t^b/(1+t) at t=b/(1-b), value b^b(1-b)^{1-b}. If t feasible and Q constraints, max = Q^{s-1} * b^b(1-b)^{1-b} if q1=Q and q2=tQ ≤Q if t≤1; if t&gt;1 then q2=Q and q1=Q/t*. In general max over box at boundary. But if we allow q unbounded, sup infinite for s&gt;1.
+
+Need address &quot;C_min explicitly from (a,b,s)&quot;. We can present:
+
+If s=1 (non-overlap), C min
+⁡ = 1 C min
+
+=1 (since g≤1 AM-GM).
+
+If s&gt;1 and q_i unbounded, C min
+⁡ = +
+∞ C min
+
+=+∞. Because take q1=q2=q→∞: g = q^{s-1}/2→∞. So no finite uniform weak subadditivity constant.
+
+If tensor dimensions bounded by Q (or if q1,q2 are restricted to a finite set due to application), then
+
+C min
+⁡ ( Q) = sup
+⁡ 2 ≤ q 1, q 2 ≤ Q g ( q 1, q 2) = max
+⁡ t
+∈ [ 2 / Q, Q / 2 ] ( Q max
+⁡ ( 1, t)) s − 1 t b 1 + t C min
+
+(Q)= 2≤q 1
+
+,q 2
+
+≤Q sup
+
+g(q 1
+
+,q 2
+
+)= t∈[2/Q,Q/2] max
+
+( max(1,t) Q
+
+) s−1
+
+1+t t b
+
+with endpoint conventions; for t≤1 (q2≤q1) max at q1=Q, q2=tQ; for t≥1 max at q2=Q, q1=Q/t. If t* = b/(1-b) ≤1 (i.e. b≤1/2), max at q1=Q, q2=tQ gives C = Q s − 1 b b ( 1 − b) 1 − b
+C=Q s−1 b b (1−b) 1−b, provided 2≤tQ≤Q. If b&gt;1/2 and t&gt;1 maybe q2=Q q1=Q/t, giving same expression? Actually if t&gt;1, q1=Q/t then q2=Q; g = (Q/t)^{s-1} t^b/(1+t) = Q^{s-1} t^{b-s+1}/(1+t)? Since t=b/(1-b). But maybe simpler maximize over q1≤q2? Need not overdo.
+
+But maybe &quot;uniform C&quot; could be defined with C independent of q but depending on geometry, and if s&gt;1 impossible. This is strong result. We should highlight &quot;non-inclusion + s&gt;1 yields no finite uniform constant over unbounded alphabet size.&quot; The bridge to uniform weak subadditivity fails unless restrict q or modify inequality (e.g., use q 1 a q 2 b ≤ C ( q 1 + q 2) + D q 1 a
+
+q 2 b
+
+≤C(q 1
+
++q 2
+
+)+D? or normalize). Could propose next: introduce scale-dependent constant C ( Q)
+C(Q) or restrict q 1, q 2 q 1
+
+,q 2
+
+  to fixed alphabet. Or define &quot;asymptotic weak subadditivity constant&quot; with exponent.
+
+Need answer in Finnish. Need include definitions, derivation, result, implications, and mark as &quot;minimimalli&quot; maybe. Also maybe mention that previous &quot;C&gt;1 consistently&quot; is impossible for s&gt;1 if q unbounded. Need be honest.
+
+Let&#x27;s structure:
+
+Tavoite: etsiä C min
+⁡ ( a, b) C min
+
+(a,b) siten, että q 1 a q 2 b ≤ C ( q 1 + q 2) q 1 a
+
+q 2 b
+
+≤C(q 1
+
++q 2
+
+) kaikille q 1, q 2 ≥ 2 q 1
+
+,q 2
+
+≥2, ei-sisältymistapauksessa b
+&lt; 1 b&lt;1, s = a + b
+&gt; 1 s=a+b&gt;1.
+
+Määritellään g = q 1 a q 2 b / ( q 1 + q 2) g=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+). Homogeenisuus: g ( λ q 1, λ q 2) = λ s − 1 g ( q 1, q 2) g(λq 1
+
+,λq 2
+
+)=λ s−1 g(q 1
+
+,q 2
+
+). Tämä on ratkaisevaa.
+
+Jos s=1: AM-GM gives g≤1, C min
+⁡ = 1 C min
+
+=1. Puhdas subadditiivisuus.
+
+Jos s&gt;1: skaalaus q1=q2=q antaa g ( q, q) = q s − 1 / 2 →
+∞ g(q,q)=q s−1 /2→∞. Näin ollen ei ole olemassa äärellistä q:sta riippumatonta vakiota C. Uniform weak subadditivity constant on +
+∞ +∞. Tämä koskee kaikkia ei-sisältymistapauksia, joissa s&gt;1. Ainoa poikkeus s=1 (erilliset) tai rajoitettu q.
+
+Jos halutaan äärellinen C, on rajoitettava q tai sallittava C riippuvan Q:sta. Kirjoita C min
+⁡ ( Q) C min
+
+(Q) ja kaava. Maybe derive:
+
+C min
+⁡ ( Q) = sup
+⁡ 2 ≤ q 1, q 2 ≤ Q q 1 a q 2 b q 1 + q 2 = Q s − 1 sup
+⁡ t
+∈ [ 2 / Q, Q / 2 ] t b ( 1 + t) max
+⁡ ( 1, t) s − 1
+?
+C min
+
+(Q)= 2≤q 1
+
+,q 2
+
+≤Q sup
+
+q 1
+
++q 2
+
+q 1 a
+
+q 2 b
+
+=Q s−1
+
+t∈[2/Q,Q/2] sup
+
+(1+t)max(1,t) s−1
+
+t b
+
+?
+Check: Let t=q2/q1. q1 = min(Q, Q/t)? If t≤1, q1≤Q and q2=t q1≤Q automatically if q1≤Q, so max q1=Q; g=Q^{s-1} t^b/(1+t). If t≥1, q2=tq1≤Q =&gt; q1≤Q/t, max q1=Q/t; g=(Q/t)^{s-1} t^b/(1+t)=Q^{s-1} t^{b-s+1}/(1+t). Thus
+
+C min
+⁡ ( Q) = Q s − 1 max
+⁡ { sup
+⁡ t
+∈ [ 2 / Q, 1 ] t b 1 + t, sup
+⁡ t
+∈ [ 1, Q / 2 ] t b − s + 1 1 + t } C min
+
+(Q)=Q s−1 max{ t∈[2/Q,1] sup
+
+1+t t b
+
+, t∈[1,Q/2] sup
+
+1+t t b−s+1
+
+} with constraints q1,q2≥2. This is explicit. For large Q, grows like Q s − 1 Q s−1. This demonstrates divergence.
+
+Maybe simpler state C min
+⁡ ( Q)
+≍ Q s − 1 C min
+
+(Q)≍Q s−1, and leading constant from max of t terms. If Q large, first sup max over t≤1 at t*=b/(1-b) if b&lt;1/2 else t=1; second sup for b-s+1 maybe negative (since s&gt;1, b-s+1 = 1-a? because b-s+1 = b-a-b+1=1-a). If a&lt;1, exponent positive? 1-a &gt;0, so sup t→∞? But t≤Q/2; denominator ~t, exponent 1-a-1 = -a &lt;0, so decreases; max at t=1 maybe. Need not.
+
+Maybe give leading term Q s − 1 Q s−1
+  with constant
+κ ( a, b) = max
+⁡ {...
+} κ(a,b)=max{...}. Good.
+
+Tulkinta: &quot;ikkunallinen rikkoutuminen&quot; ja &quot;uniformi C&quot; eivät ole sama asia. Ikkunallinen rikkoutuminen sallii C=1 tietyillä q-alueilla ja C&gt;1 toisilla, mutta C_min over all q on ääretön. Uniformi weak subadditivity vaatisi, että s ≤ 1 s≤1, mutta ei-sisältymistapauksessa s
+&gt; 1 s&gt;1 aina, kun konveksit peitteet leikkaavat. Näin ollen ei-sisältymistapauksissa ei ole äärellistä uniformia C:tä; ainoa tapa saada äärellinen C on rajoittaa q tai muuttaa epäyhtälöä (esim. sallia C riippuvan Q:sta tai käyttää eri normalisointia).
+
+Mahdollinen korjaus: Jos q1,q2 ovat sidottuja toisiinsa (esim. q2=q1^r tai q1,q2≤Q), C_min on äärellinen. Tai jos määritellään &quot;geometrinen weak subadditivity constant&quot; κ ( a, b) κ(a,b) suhteessa skaalaan: C min
+⁡ ( Q) = κ ( a, b) Q s − 1 + o (...) C min
+
+(Q)=κ(a,b)Q s−1 +o(...). Maybe explicit.
+
+Seuraava askel: tutkia rajoitettua q-avaruutta (esim. q≤2^k) ja laskea C_min(Q); tai muotoilla &quot;asteittainen weak subadditivity&quot; w ( x + y) ≤ C ( Q) [ w ( x) + w ( y) ] w(x+y)≤C(Q)[w(x)+w(y)] ja karakterisoida sen kasvu. Or propose alternative inequality with exponent 1 / s 1/s: w ( x + y) 1 / s ≤ C [ w ( x) 1 / s + w ( y) 1 / s ] w(x+y) 1/s ≤C[w(x) 1/s +w(y) 1/s ]? Since homogeneity degree s-1 suggests normalized quantity w 1 / s w 1/s
+  might be subadditive. Check: We have condition for q:
+q 1 a q 2 b ≤ q 1 + q 2 q1 a q2 b ≤q1+q2. Let w? Maybe define W = q
+?
+W=q
+?. The exponent s? If define u i = q i
+?
+u i
+
+=q i
+?
+
+, maybe inequality becomes u 1
+?
++...
+u1
+?
++.... Could explore: q 1 a q 2 b q1 a q2 b
+  degree s; want compare to q1+q2 degree1. Homogeneous degree mismatch. If normalize by
+q 1 + q 2 q 1
+
++q 2
+
+, no uniform. If instead use ( q 1 a q 2 b) 1 / s ≤
+?
+( q 1 + q 2) 1 / s (q1 a q2 b) 1/s ≤?(q1+q2) 1/s, maybe? Since degree both 1. But not needed.
+
+Need answer with desired oververbosity 5. We can include equations. Finnish.
+
+Let&#x27;s ensure no citations needed? We can cite perhaps not. No need search.
+
+Potential issue: &quot;C_min from parameters (a,b,s)&quot; maybe user expects formula. We&#x27;ll give formula and divergence result. Need mark &quot;minimimalli&quot;: q unbounded assumption. We should explicitly say this is minimimalli M2: alphabet sizes unbounded. If q bounded, finite C formula. Good.
+
+Let&#x27;s craft final in Finnish.
+
+Need mention &quot;ei-sisältymistapaus&quot; b&lt;1. &quot;Uniformi C&quot; definition:
+
+C min
+⁡ ( a, b) = sup
+⁡ q 1, q 2 ≥ 2 q 1 a q 2 b q 1 + q 2.
+C min
+
+(a,b)= q 1
+
+,q 2
+
+≥2 sup
+
+q 1
+
++q 2
+
+q 1 a
+
+q 2 b
+
+.
+If s=1, C=1. If s&gt;1, C=∞. Proof scaling. This is concise and strong.
+
+Then restricted:
+
+C min
+⁡ ( a, b; Q) = sup
+⁡ 2 ≤ q i ≤ Q g = Q s − 1 max
+⁡ { sup
+⁡ 2 / Q ≤ t ≤ 1 t b 1 + t, sup
+⁡ 1 ≤ t ≤ Q / 2 t 1 − a 1 + t } C min
+
+(a,b;Q)= 2≤q i
+
+≤Q sup
+
+g=Q s−1 max{ 2/Q≤t≤1 sup
+
+1+t t b
+
+, 1≤t≤Q/2 sup
+
+1+t t 1−a
+
+} because b-s+1 = 1-a. Need ensure second exponent: b-s+1 = b-(a+b)+1 = 1-a. Yes. First term for t≤1. Good. If a maybe &gt;? a=w1/w_sum &lt;1? w1≤w2&lt;w_sum for non-inclusion, so a&lt;1. 1-a&gt;0. Second sup as t large ~ t^{-a}, finite. Fine.
+
+Leading C min
+⁡ ( Q) = Θ ( Q s − 1) C min
+
+(Q)=Θ(Q s−1) when s&gt;1. If s=1, bounded? For s=1, g≤1 so C=1 independent Q.
+
+Could mention if Q=2, C_min=2^{s-1}/2? At q1=q2=2, g=2^{s-1}/2 = 2^{s-2}. Since q lower bound 2. Is that max? Possibly. For Q=2 only q=2. So C=2^{s-2}. Could mention.
+
+Need interpret &quot;ei ole äärellistä C:tä&quot; means no uniform C&gt;1. If user expected C&gt;1, answer: impossible unless restrict. This is a &quot;negatiivinen tulos&quot; but valuable.
+
+Let&#x27;s answer.</div></details>
+<div class="entry-pager"><a href="044_phase_2_no_permanent_violation_without_containment.html">&larr; 044 · Edellinen</a><a href="046_phase_2_normalized_kappa_binary_entropy_derivation.html">Seuraava · 046 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

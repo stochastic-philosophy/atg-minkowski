@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>046 — Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä)</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="045_phase_2_uniform_weak_subadditivity_divergence_and_bounded_q.html">&larr; 045 · Edellinen</a><a href="047_phase_2_kappa_correction_and_triangle_numerical_test.html">Seuraava · 047 &rarr;</a></div>
+<h1><span class="entry-id">046</span> Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä) <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdottamallasi tavalla.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#maaritelma-ja-raja-arvo">📐 Määritelmä ja raja-arvo</a></li>
+<li><a href="#supremumin-lasku">🧮 Supremumin lasku</a></li>
+<li><a href="#tulos-xmathblock19x">📊 Tulos: \(\kappa(a,b) = h(b)\)</a></li>
+<li><a href="#tulkinta-hyperbolisen-crofton-leveyden-funktiona">🧭 Tulkinta hyperbolisen Crofton-leveyden funktiona</a></li>
+<li><a href="#minimimallien-kirjanpito">🏷️ Minimimallien kirjanpito</a></li>
+<li><a href="#yhteenveto-ja-seuraava-askel">💎 Yhteenveto ja seuraava askel</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Laskelma onnistuu ja antaa yllättävän siistin tuloksen: <strong>normalisoitu weak-subadditiivisuusvakio \(\kappa(a,b)\) on eksplisiittisesti binäärientropian funktio</strong>, ja se riippuu vain suuremman konfiguraation suhteellisesta leveydestä \(b = w_2/w_{\text{sum}}\), kun \(a \le b\) ja \(s &gt; 1\).</p>
+<h3 id="maaritelma-ja-raja-arvo">📐 Määritelmä ja raja-arvo</h3>
+<p>Aiemmasta kaavasta (6) saadaan rajoitetulle aakkoselle \(q_i \le Q\)</p>
+<p>\[
+C_{\min}(a,b;Q)
+=
+Q^{s-1}
+\max\left\{
+\sup_{2/Q\le t\le 1}\frac{t^b}{1+t},
+\;
+\sup_{1\le t\le Q/2}\frac{t^{1-a}}{1+t}
+\right\}.
+\]</p>
+<p>Kun \(Q \to \infty\), rajat laajenevat koko positiiviselle reaaliakselille, joten normalisoitu vakio on</p>
+<p>\[
+\kappa(a,b)
+:=
+\lim_{Q\to\infty}\frac{C_{\min}(a,b;Q)}{Q^{s-1}}
+=
+\max\left\{
+\sup_{t&gt;0}\frac{t^b}{1+t},
+\;
+\sup_{t&gt;0}\frac{t^{1-a}}{1+t}
+\right\}. \tag{9}
+\]</p>
+<h3 id="supremumin-lasku">🧮 Supremumin lasku</h3>
+<p>Olkoon \(0&lt;p&lt;1\) ja \(f_p(t) = t^p/(1+t)\). Derivaatta</p>
+<p>\[
+f_p&#x27;(t) = \frac{t^{p-1}\,[\,p-(1-p)t\,]}{(1+t)^2}
+\]</p>
+<p>häviää pisteessä \(t^* = p/(1-p)\), ja tämä on maksimi. Sijoittamalla saadaan</p>
+<p>\[
+\sup_{t&gt;0}\frac{t^p}{1+t}
+=
+\left(\frac{p}{1-p}\right)^p \frac{1}{1+\frac{p}{1-p}}
+=
+p^p (1-p)^{1-p}
+=: h(p). \tag{10}
+\]</p>
+<p>Funktio \(h(p) = \exp(-H(p))\), missä \(H(p) = -p\ln p - (1-p)\ln(1-p)\) on binäärientropia natteina. Se on symmetrinen \(h(p)=h(1-p)\), minimissään \(h(1/2)=1/2\), ja kasvaa kohti arvoa 1, kun \(p \to 0\) tai \(p \to 1\).</p>
+<h3 id="tulos-xmathblock19x">📊 Tulos: \(\kappa(a,b) = h(b)\)</h3>
+<p>Kaavassa (9) termit ovat \(h(b)\) ja \(h(1-a) = h(a)\). Oletetaan \(w_1 \le w_2\), jolloin \(a \le b\). Kun \(s = a+b &gt; 1\):</p>
+<ul>
+<li>Jos \(a \ge 1/2\), niin \(b \ge a \ge 1/2\), ja \(h\) kasvaa etäisyyden \(|p-1/2|\) mukana, joten \(h(b) \ge h(a)\).</li>
+<li>Jos \(a &lt; 1/2\), niin \(b &gt; 1-a &gt; 1/2\), ja \(b - 1/2 &gt; 1/2 - a\) koska \(a+b&gt;1\). Siksi jälleen \(h(b) &gt; h(a)\).</li>
+</ul>
+<p>Näin ollen</p>
+<p>\[
+\boxed{\;\kappa(a,b) = h(b) = b^b (1-b)^{1-b} = 2^{-H_2(b)},\;} \tag{11}
+\]</p>
+<p>missä \(H_2(b) = -b\log_2 b - (1-b)\log_2(1-b)\) on binäärientropia biteissä. \(\kappa\) riippuu <strong>vain</strong> \(b\):stä eli suuremman konfiguraation suhteellisesta osuudesta yhdisteen Crofton-leveydestä. Arvojoukko on \(\kappa \in (1/2, 1)\): lähellä symmetristä rajaa \(b \to 1/2^+\) saadaan \(\kappa \to 1/2\), ja lähellä sisältymisrajaa \(b \to 1^-\) saadaan \(\kappa \to 1\).</p>
+<h3 id="tulkinta-hyperbolisen-crofton-leveyden-funktiona">🧭 Tulkinta hyperbolisen Crofton-leveyden funktiona</h3>
+<ul>
+<li><strong>Geometrinen merkitys.</strong> \(b = w_2/w_{\text{sum}}\) on suuremman konfiguraation osuus yhdisteen leveydestä. Kun konfiguraatiot ovat lähes yhtä leveitä ja peitteet leikkaavat voimakkaasti, \(b \approx 1/2\) ja \(\kappa \approx 1/2\): weak-subadditiivisuus heikkenee eniten. Kun toinen konfiguraatio on lähes koko yhdisteen kokoinen (\(b \to 1\)), \(\kappa \to 1\): heikkeneminen katoaa ja lähestytään puhdasta subadditiivisuutta.</li>
+<li><strong>Skaalauslaki.</strong> \(C_{\min}(a,b;Q) \approx \kappa(a,b)\, Q^{s-1}\). Eksponentti \(s-1 = (w_1+w_2)/w_{\text{sum}} - 1\) mittaa päällekkäisyyden voimakkuutta: mitä enemmän peitteet leikkaavat, sitä suurempi \(s-1\) ja sitä nopeammin weak-subadditiivisuus heikkenee aakkoskoon \(Q\) kasvaessa. \(\kappa\) on tämän skaalalain <strong>etukerroin</strong>, joka on puhtaasti entropinen.</li>
+<li><strong>Yhteys aiempaan ikkunatulokseen.</strong> Ikkunallinen rikkoutuminen ja \(\kappa &lt; 1\) ovat yhteensopivia: \(\kappa\) kuvaa rikkoutumisen <em>kokoa</em> suhteessa skaalaan \(Q^{s-1}\), ei sen sijaintia. Ikkunan päätepisteet tulevat edelleen transsendentaaliyhtälöstä (3).</li>
+</ul>
+<h3 id="minimimallien-kirjanpito">🏷️ Minimimallien kirjanpito</h3>
+<p>Tässä vaiheessa on syytä nimetä kaksi minimimallia eksplisiittisesti:</p>
+<ul>
+<li><strong>M2 (q rajoitettu):</strong> \(q_i \le Q\). Tässä mallissa \(C_{\min}(a,b;Q)\) on äärellinen ja kaava (6) antaa sen eksplisiittisesti. M2 on välttämätön, koska rajoittamattomassa mallissa \(C_{\min} = \infty\) aina kun \(s&gt;1\).</li>
+<li><strong>M3 (normalisoitu \(\kappa\)):</strong> \(\kappa(a,b) = \lim_{Q\to\infty} C_{\min}(Q)/Q^{s-1}\). Tämä on asymptoottinen approksimaatio, joka on voimassa suurilla \(Q\); äärellisellä \(Q\):lla on lisätermi, joka häviää raja-arvossa. M3 ei ole itsenäinen fysikaalinen malli vaan M2:n suurten \(Q\):iden raja.</li>
+</ul>
+<p><strong>Kriittinen huomio:</strong> M3:n tulos \(\kappa = h(b)\) on <strong>Crofton-kehyksen sisäinen</strong> tulos. Se ei kerro mitään kasvunopeuden ulottuvuudesta, ja vahva väite (kasvunopeuden riippumattomuus) on edelleen konjektuuri. Lisäksi M3 olettaa, että \(q_1, q_2\) skaalautuvat samassa suhteessa \(Q\):n mukana; jos vain toinen kasvaa, raja-arvo voi poiketa kaavasta (11).</p>
+<h3 id="yhteenveto-ja-seuraava-askel">💎 Yhteenveto ja seuraava askel</h3>
+<p>Normalisoitu weak-subadditiivisuusvakio on eksplisiittisesti</p>
+<p>\[
+\kappa(a,b) = b^b(1-b)^{1-b} = 2^{-H_2(b)},
+\]</p>
+<p>kun \(a \le b\) ja \(s&gt;1\). Se on hyperbolisen Crofton-leveyden funktio: \(b = w_2/w_{\text{sum}}\) on suuremman konfiguraation suhteellinen leveys, ja \(\kappa\) mittaa weak-subadditiivisuuden heikkenemistä skaalassa \(Q^{s-1}\). Tulos on kaunis sikäli, että geometrinen vakio paljastuu suoraan informaatioteoreettiseksi suureeksi — binäärientropiaksi — mikä viittaa siihen, että Crofton-leveyden subadditiivisuuden rikkoutumisella on <strong>informaatioteoreettinen tulkinta</strong>: jaettu leveys vastaa jaettua informaatiota, ja \(\kappa\) on sen entropinen hinta.</p>
+<p>Seuraava konkreettinen askel olisi <strong>testata kaavaa (11) konkreettisilla konfiguraatioilla</strong>: laskea \(\kappa\) arvoille, jotka saadaan \(\Delta(2,3,7)\):n ja \(\Delta(3,3,4)\):n eri päällekkäisyysasteilla (\(w_{\text{sum}} \in [w_2, w_1+w_2]\)), ja verrata numeerisesti kaavan (6) antamiin \(C_{\min}(Q)\):n arvoihin. Tämä vahvistaisi, että asymptoottinen kaava (11) todella kuvaa äärellisen \(Q\):n käyttäytymistä, ja antaisi ensimmäisen numeerisen taulukon \(\kappa\):n arvoista hyperbolisille konfiguraatioille.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (5.9 kt)</summary><div class="thinking-body tex2jax_ignore">Käyttäjä haluaa jatkaa ehdotetulla tavalla: laskea κ(a,b) eksplisiittisesti kaavasta (6) ja tulkita se hyperbolisen Crofton-leveyden funktiona. Vastataan suomeksi.
+
+Meidän pitää siis laskea κ(a,b) = C_min(a,b;Q)/Q^{s-1} eli raja-arvo kun Q→∞, tai tarkemmin supremum yli t∈(0,∞) kaavasta (6) normalisoituna.
+
+Kaava (6): C_min(a,b;Q) = Q^{s-1} max{ sup_{2/Q≤t≤1} t^b/(1+t), sup_{1≤t≤Q/2} t^{1-a}/(1+t) }.
+
+Kun Q→∞, rajat laajenevat koko positiiviselle reaaliakselille. Joten κ(a,b) = max{ sup_{t&gt;0} t^b/(1+t), sup_{t&gt;0} t^{1-a}/(1+t) }.
+
+Lasketaan nämä supremumit. Funktio f_p(t) = t^p/(1+t), t&gt;0, 0&lt;p&lt;1 (tai p=1?).
+
+Derivaatta: f_p&#x27;(t) = [p t^{p-1}(1+t) - t^p]/(1+t)^2 = t^{p-1}[p(1+t)-t]/(1+t)^2 = t^{p-1}[p + pt - t]/(1+t)^2 = t^{p-1}[p - (1-p)t]/(1+t)^2.
+
+Nollakohta t* = p/(1-p). Maksimi f_p(t*) = (p/(1-p))^p / (1 + p/(1-p)) = (p/(1-p))^p / (1/(1-p)) = p^p (1-p)^{1-p}. (Koska (1-p)^{-p} * (1-p) = (1-p)^{1-p}.)
+
+Eli sup_{t&gt;0} t^p/(1+t) = p^p (1-p)^{1-p}, kun 0&lt;p&lt;1.
+
+Nyt ensimmäisessä termissä p = b, mutta b&lt;1 (ei-sisältymistapaus), ja b&gt;0. Eli sup = b^b (1-b)^{1-b}.
+
+Toisessa termissä p = 1-a. Onko 0&lt;1-a&lt;1? a = w1/w_sum. Koska w1 ≤ w2 ja w_sum ≥ w2 ≥ w1, a ≤ 1/2? Ei välttämättä: w_sum ∈ [w2, w1+w2]. Jos w2 = w1, w_sum ∈ [w1, 2w1], joten a = w1/w_sum ∈ [1/2, 1]. Jos w2 &gt; w1, a = w1/w_sum ≤ w1/w2 &lt; 1. Joten a ∈ (0,1). Silloin 1-a ∈ (0,1). Hyvä.
+
+Joten κ(a,b) = max{ b^b(1-b)^{1-b}, (1-a)^{1-a} a^{a} }.
+
+Huomaa symmetria: toinen termi on p=1-a, joten arvo on (1-a)^{1-a} a^a.
+
+Joten κ(a,b) = max{ b^b (1-b)^{1-b}, a^a (1-a)^{1-a} }.
+
+Mutta onko tämä oikea? Tarkistetaan: sup t^{1-a}/(1+t) = (1-a)^{1-a} a^a. Kyllä.
+
+Nyt voidaan tulkita. Funktio h(p) = p^p (1-p)^{1-p} on symmetrinen p↔1-p, ja se on konkaavi? h(1/2)=1/2. h(0+)=1, h(1-)=1. Eli h(p) on minimissään 1/2 pisteessä p=1/2 ja kasvaa kohti 1 kun p→0 tai 1.
+
+Siis κ(a,b) = max{h(b), h(a)} (koska h(1-a)=h(a)).
+
+Koska a+b=s&gt;1, ja a,b∈(0,1). Lisäksi b≥a? Ei välttämättä, mutta oletimme w1≤w2, joten w1/w_sum ≤ w2/w_sum eli a≤b. Kyllä, a≤b.
+
+Koska a≤b ja a+b=s&gt;1, on a&gt;1-b. Mutta h on symmetrinen ja minimi 1/2 kohdalla. Koska a≤b, ja a+b&gt;1, niin b&gt;1/2? Ei välttämättä: a=0.4, b=0.7, s=1.1, b&gt;1/2 kyllä. Jos a≤b ja a+b&gt;1, niin b&gt;1/2. Ja a&lt;1/2? Ei: a=0.6, b=0.6, s=1.2, a=b=0.6&gt;1/2. Joten a voi olla &gt;1/2.
+
+h(p) on symmetrinen ja konkaavi? Itse asiassa h(p)=p^p(1-p)^{1-p}. Log h = p log p + (1-p) log(1-p) = -H(p) (binäärientropia negatiivisena). Joten h(p)=exp(-H(p)). H(p) on konkaavi, maksimi log 2 pisteessä 1/2. Siksi h on minimissään 1/2 pisteessä 1/2, ja kasvaa kun p siirtyy poispäin 1/2. h on symmetrinen.
+
+Koska a≤b ja a+b&gt;1, etäisyys 1/2:stä: |b-1/2| vs |a-1/2|. b≥a. Jos a≥1/2, niin b≥a≥1/2, ja b-1/2 ≥ a-1/2, joten h(b)≥h(a), max = h(b). Jos a&lt;1/2, niin b&gt;1-a&gt;1/2. Vertaillaan b-1/2 ja 1/2-a. b-1/2 vs 1/2-a ↔ b+a vs 1 ↔ s vs 1. Koska s&gt;1, b-1/2 &gt; 1/2-a. Joten b on kauempana 1/2:sta kuin a. Siksi h(b)&gt;h(a). Siis aina κ(a,b)=h(b)=b^b(1-b)^{1-b}, kun a≤b ja s&gt;1.
+
+Tarkistetaan: jos a=b (symmetrinen), s=2a&gt;1 =&gt; a&gt;1/2, ja κ=h(a)=h(b). OK.
+
+Joten κ(a,b) = b^b (1-b)^{1-b}, kun a≤b ja s&gt;1. Tämä on kaunis tulos: κ riippuu vain suuremmasta suhteellisesta leveydestä b = w2/w_sum, ja on ≥1/2, &lt;1 (koska b&lt;1). Kun b→1 (sisältymisraja), κ→1. Kun b→1/2 (symmetrinen, s→1+), κ→1/2? Mutta s&gt;1 ja a≤b, b&gt;1/2, joten κ∈(1/2,1).
+
+Tulkinta: κ on &quot;geometrinen vakio&quot;, joka kertoo kuinka paljon weak-subadditiivisuus heikkenee skaalassa Q^{s-1}. C_min(Q) ≈ κ Q^{s-1}. κ∈(1/2,1), joten se on melko lähellä 1:tä, paitsi lähellä symmetristä rajaa b→1/2 jolloin κ→1/2.
+
+Hyperbolisen Crofton-leveyden funktiona: b = w2/w_sum. Crofton-leveys w on puoli ympärysmittaa. w_sum on yhdisteen leveys. b on suuremman konfiguraation suhteellinen osuus yhdisteen leveydestä. κ = b^b (1-b)^{1-b} = exp(-H(b)). Tämä on &quot;entropinen&quot; tekijä: se on käänteinen binäärientropian eksponentti.
+
+Voidaan tulkita: κ = 2^{-H_2(b)}? Ei, H on luonnollinen logaritmi. h(b)=exp(-H(b)) missä H(b)=-b ln b -(1-b)ln(1-b) on binäärientropia natteina. Joten κ = e^{-H(b)}. Jos käytetään log2, H_2(b) = H(b)/ln2, niin κ = 2^{-H_2(b)}.
+
+Tämä on kaunis: geometrinen vakio on suoraan yhteydessä binäärientropiaan. Kun b=1/2, H=ln2, κ=1/2. Kun b→1, H→0, κ→1.
+
+Nyt vastauksessa pitää esittää lasku, tulos, tulkinta ja seuraava askel. Käytetään suomea. Merkitään selkeästi minimimallit: M2 (q rajoitettu), M3 (normalisoitu κ). Kerrotaan, että κ on eksplisiittinen ja riippuu vain b:stä (suuremman konfiguraation suhteellinen leveys), kun a≤b.
+
+Tarkistetaan vielä, että sup t&gt;0 t^p/(1+t) = p^p (1-p)^{1-p} pätee myös p=1/2: 1/2. Kyllä.
+
+Ja että toinen termi on h(a), ja max on h(b) kun a≤b ja a+b&gt;1. Todistus: h symmetrinen ja kasvava |p-1/2|:n suhteen. Koska a≤b ja a+b&gt;1, b-1/2 &gt; |a-1/2|? Jos a&lt;1/2: b&gt;1-a&gt;1/2, ja b-1/2 &gt; 1/2-a = |a-1/2| koska b+a&gt;1. Jos a≥1/2: b≥a, joten b-1/2≥a-1/2=|a-1/2|. Eli kyllä.
+
+Siis κ(a,b)=h(b). Hyvä.
+
+Kirjoitetaan vastaus.
+
+Rakenne:
+
+Määritelmä κ ja raja Q→∞.
+
+Lasku: sup f_p = p^p(1-p)^{1-p}.
+
+Tulos κ = max{h(b), h(a)} = h(b) kun a≤b, s&gt;1.
+
+Tulkinta: κ = e^{-H(b)} = 2^{-H_2(b)}, entropinen tekijä, arvot (1/2,1).
+
+Yhteys Crofton-leveyteen: b=w2/w_sum, suuremman konfiguraation suhteellinen osuus. κ mittaa weak-subadditiivisuuden heikkenemistä skaalassa Q^{s-1}.
+
+Minimimallit: M2 (q≤Q), M3 (normalisoitu κ). Merkitään, että κ on approksimaatio suuressa Q:ssa; äärellisellä Q:lla on lisätermi.
+
+Seuraava askel: testaa κ:ta konkreettisilla konfiguraatioilla (Δ(2,3,7)+Δ(3,3,4) eri w_sum arvoilla) ja katso, kuinka κ vaihtelee; tai tutki, onko κ:lla rooli spektriulottuvuuksien riippumattomuudessa.
+
+Mainitse myös, että tämä on Crofton-kehyksen sisäinen tulos, ei koske kasvunopeuden ulottuvuutta (vahva väite edelleen konjektuuri).
+
+Kirjoitetaan tiiviisti mutta kattavasti.</div></details>
+<div class="entry-pager"><a href="045_phase_2_uniform_weak_subadditivity_divergence_and_bounded_q.html">&larr; 045 · Edellinen</a><a href="047_phase_2_kappa_correction_and_triangle_numerical_test.html">Seuraava · 047 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

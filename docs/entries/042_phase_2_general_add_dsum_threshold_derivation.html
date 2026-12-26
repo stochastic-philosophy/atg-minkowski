@@ -1,0 +1,2623 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>042 — Vaihe 2: Yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja L3-taulukon korjaus</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="041_phase_2_l3_weak_claim_recap_and_general_threshold_plan.html">&larr; 041 · Edellinen</a><a href="043_phase_2_weak_subadditivity_and_three_regimes.html">Seuraava · 043 &rarr;</a></div>
+<h1><span class="entry-id">042</span> Vaihe 2: Yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja L3-taulukon korjaus <span class="badge">theory</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Tehdään eksplisiittisen rikkoutumiskynnyksen johtaminen yleiselle konfiguraatiolle.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#korjaus-aiempaan-l3-laskelmaan">⚠️ Korjaus aiempaan L3-laskelmaan</a></li>
+<li><a href="#yleinen-muotoilu">📐 Yleinen muotoilu</a></li>
+<li><a href="#tapaus-1-erilliset-konfiguraatiot-xmathblock26x">📊 Tapaus 1: Erilliset konfiguraatiot (\(s = 1\))</a></li>
+<li><a href="#tapaus-2-tiukka-subadditiivisuus-xmathblock33x-xmathblock34x">📊 Tapaus 2: Tiukka subadditiivisuus (\(s &gt; 1\), \(b &lt; 1\))</a></li>
+<li><a href="#tapaus-3-sisaltyminen-xmathblock48x-xmathblock49x">📊 Tapaus 3: Sisältyminen (\(b = 1\), \(w_{\text{sum}} = w_2\))</a></li>
+<li><a href="#symmetrinen-erikoistapaus-xmathblock56x">📊 Symmetrinen erikoistapaus (\(q_1 = q_2 = q\))</a></li>
+<li><a href="#korjattu-konkreettinen-esimerkki">🧮 Korjattu konkreettinen esimerkki</a></li>
+<li><a href="#mita-tama-antaa-ja-mita-ei">🧭 Mitä tämä antaa – ja mitä ei</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Rikkoutumiskynnyksen johtaminen yleiselle konfiguraatiolle onnistuu, mutta se paljastaa myös <strong>virheen aiemmassa L3-taulukossani</strong>, joka on syytä korjata ensin. Korjauksen jälkeen saamme täydellisen geometrisen karakterisaation heikolle väitteelle.</p>
+<h3 id="korjaus-aiempaan-l3-laskelmaan">⚠️ Korjaus aiempaan L3-laskelmaan</h3>
+<p>Aiemmassa L3-vastauksessani tekstissä sanottiin \(w_{\text{sum}} = 1{,}5\), mutta taulukon luvut (mm. \(q_1=2, q_2=1000 \to 1450\)) eivät vastaa tätä arvoa. Oikea laskelma:</p>
+<ul>
+<li><strong>\(w_{\text{sum}} = 1{,}5\):</strong> \(a = 0{,}483\), \(b = 0{,}816\), ja \(q_1=2, q_2=1000\) antaa \(g = 2^{0{,}483}\cdot 1000^{0{,}816}/1002 \approx 0{,}36\) → <strong>ehto pätee</strong>, ei rikkoudu.</li>
+<li><strong>\(w_{\text{sum}} = 1{,}25\):</strong> \(a = 0{,}580\), \(b = 0{,}979\), ja \(g \approx 1{,}30\) → <strong>ehto rikkoutuu</strong>.</li>
+</ul>
+<p>Taulukon luvut olivat sekoitus eri \(w_{\text{sum}}\)-arvoilla laskettuja tuloksia. <strong>Kvalitatiivinen johtopäätös (rikkoutuminen on mahdollista riittävällä päällekkäisyydellä) säilyy</strong>, mutta tarkat luvut on laskettava uudelleen. Tämä on juuri sellainen minimimallin kirjanpitoasia, jota pyysit merkitsemään näkyviin.</p>
+<h3 id="yleinen-muotoilu">📐 Yleinen muotoilu</h3>
+<p>Olkoot konfiguraatioiden Crofton-leveydet \(w_1 \le w_2\) ja yhdisteen leveys \(w_{\text{sum}} \in [w_2,\, w_1+w_2]\). Määritellään</p>
+<p>\[
+a := \frac{w_1}{w_{\text{sum}}}, \qquad b := \frac{w_2}{w_{\text{sum}}}, \qquad s := a+b = \frac{w_1+w_2}{w_{\text{sum}}} \ge 1.
+\]</p>
+<p>Huomaa: \(s = 1\) täsmälleen erillisille konfiguraatioille; \(s &gt; 1\) päällekkäisille. Lisäksi \(b \le 1\), ja \(b = 1\) täsmälleen sisältymistapauksessa \(w_{\text{sum}} = w_2\).</p>
+<p>Keskileveyslaki antaa \(F = w_1 \log_2 q_1 + w_2 \log_2 q_2\). Spektripiste on \(2^{F/w_{\text{sum}}}\) (kanta 2, ei \(e\) — tämäkin oli epäselvästi kirjattu aiemmin), joten <code>add_dsum</code>-ehto on</p>
+<p>\[
+q_1^{a}\, q_2^{b} \;\le\; q_1 + q_2. \tag{1}
+\]</p>
+<p>Määritellään \(g(q_2) := q_1^a q_2^b/(q_1+q_2)\). Ehto (1) on \(g(q_2) \le 1\).</p>
+<h3 id="tapaus-1-erilliset-konfiguraatiot-xmathblock26x">📊 Tapaus 1: Erilliset konfiguraatiot (\(s = 1\))</h3>
+<p>Kun \(a+b=1\), \(g(q_2) = q_1^{1-b} q_2^b/(q_1+q_2)\) on painotettu geometrinen keskiarvo jaettuna aritmeettisella keskiarvolla. AM–GM-epäyhtälön nojalla \(g \le 1\), ja yhtäsuuruus vaatisi \(q_1 = q_2 = 1\), mikä on suljettu pois (\(q \ge 2\)). <strong>Ehto pätee aina, kaikilla \(q_1, q_2 \ge 2\).</strong></p>
+<h3 id="tapaus-2-tiukka-subadditiivisuus-xmathblock33x-xmathblock34x">📊 Tapaus 2: Tiukka subadditiivisuus (\(s &gt; 1\), \(b &lt; 1\))</h3>
+<p>Parametrisoidaan \(q_2 = t q_1\). Silloin</p>
+<p>\[
+g(t q_1) = \frac{t^b\, q_1^{s-1}}{1+t}.
+\]</p>
+<p>Derivaatan nollakohta on \(t^* = b/(1-b)\), ja maksimiarvo on</p>
+<p>\[
+g^* = q_1^{s-1}\, b^b (1-b)^{1-b}.
+\]</p>
+<p>Ehto rikkoutuu jollakin \(q_2\):lla täsmälleen silloin, kun \(g^* &gt; 1\), eli</p>
+<p>\[
+\boxed{\; q_1 &gt; q_1^* := \bigl[b^b(1-b)^{1-b}\bigr]^{-1/(s-1)} \;} \tag{2}
+\]</p>
+<p>Kun (2) pätee, rikkoutuvat \(q_2\):n arvot muodostavat <strong>rajoitetun välin</strong> \([q_2^-, q_2^+]\), jonka päätepisteet ratkeavat transsendentaaliyhtälöstä</p>
+<p>\[
+q_1^a\, q_2^b = q_1 + q_2. \tag{3}
+\]</p>
+<p>Väli on keskittynyt pisteen \(q_2^* \approx \frac{b}{1-b}\, q_1\) ympärille. <strong>Rikkoutuminen ei siis tapahdu "suurilla \(q_2\)":lla asymptoottisesti</strong>, vaan rajallisessa ikkunassa — ja ikkunan leveys kasvaa eksponentiaalisesti, kun \(b \to 1\).</p>
+<h3 id="tapaus-3-sisaltyminen-xmathblock48x-xmathblock49x">📊 Tapaus 3: Sisältyminen (\(b = 1\), \(w_{\text{sum}} = w_2\))</h3>
+<p>Kun \(b=1\), \(g(q_2) = q_1^a q_2/(q_1+q_2)\). Ehto \(g \le 1\) on \(q_2(q_1^a - 1) \le q_1\), eli rikkoutuu, kun</p>
+<p>\[
+q_2 &gt; \frac{q_1}{q_1^a - 1}. \tag{4}
+\]</p>
+<p>Tässä tapauksessa rikkoutuminen on pysyvää kaikille suurille \(q_2\):lle. Raja (4) on eksplisiittinen ja suljetussa muodossa.</p>
+<h3 id="symmetrinen-erikoistapaus-xmathblock56x">📊 Symmetrinen erikoistapaus (\(q_1 = q_2 = q\))</h3>
+<p>Ehto (1) on \(q^{s-1} &gt; 2\), eli rikkoutuu, kun</p>
+<p>\[
+q &gt; 2^{1/(s-1)}. \tag{5}
+\]</p>
+<p>Huomaa: symmetrinen rikkoutuminen on mahdollista aina, kun \(s &gt; 1\), eikä vaadi epäsymmetriaa. Aiempi väite "rikkoutuminen vaatii \(q_2 \gg q_1\)" oli liian kapea: se pätee vain, kun \(b\) on lähellä 1:stä. Kun \(b \approx 1/2\) (yhtä leveät konfiguraatiot), symmetrinen rikkoutuminen on luontevin tapaus.</p>
+<h3 id="korjattu-konkreettinen-esimerkki">🧮 Korjattu konkreettinen esimerkki</h3>
+<p>Otetaan \(w_1 = 0{,}7245\) (\(\Delta(2,3,7)\)), \(w_2 = 1{,}2242\) (\(\Delta(3,3,4)\)) ja \(w_{\text{sum}} = 1{,}3\) (kohtalainen päällekkäisyys). Silloin \(a = 0{,}557\), \(b = 0{,}941\), \(s = 1{,}499\).</p>
+<ul>
+<li>Kynnys: \(b^b(1-b)^{1-b} = 0{,}941^{0{,}941} \cdot 0{,}059^{0{,}059} \approx 0{,}798\), joten \(q_1^* = 0{,}798^{-2{,}004} \approx 1{,}26\). <strong>Kaikki \(q_1 \ge 2\) ylittävät kynnyksen</strong>, joten rikkoutuminen on mahdollista kaikilla sallituilla \(q_1\):n arvoilla.</li>
+<li>Optimaalinen \(q_2\): \(q_2^* \approx \frac{b}{1-b} q_1 = 15{,}9\, q_1\). Kun \(q_1 = 2\), \(q_2^* \approx 32\).</li>
+<li><strong>Tarkistus:</strong> \(q_1 = 2, q_2 = 32\): \(g = 2^{0{,}557}\cdot 32^{0{,}941}/34 \approx 1{,}469 \cdot 26{,}1 / 34 \approx 1{,}13\) → <strong>rikkoutuu</strong> ✅</li>
+<li>Rikkoutumisväli \(q_1 = 2\):lle: yhtälön (3) ratkaisut ovat \(q_2^- \approx 7\) ja \(q_2^+ \approx 625\). Väli on siis \([7, 625]\) — huomattavan leveä.</li>
+</ul>
+<p>Vertailun vuoksi: samalla \(q_1 = 2\):lla \(q_2 = 1000\) <strong>ei</strong> enää riko ehtoa (\(g \approx 0{,}98\)) — toisin kuin aiemmassa virheellisessä taulukossani väitettiin.</p>
+<h3 id="mita-tama-antaa-ja-mita-ei">🧭 Mitä tämä antaa – ja mitä ei</h3>
+<p><strong>Antaa:</strong> Täydellisen geometrisen karakterisaation heikolle väitteelle. Ehto rikkoutuu täsmälleen, kun (i) \(s &gt; 1\) (konveksit peitteet leikkaavat), (ii) \(q_1 &gt; q_1^*\) kaavasta (2), ja (iii) \(q_2\) on välillä \([q_2^-, q_2^+]\) yhtälöstä (3) — tai \(b=1\):n sisältymistapauksessa \(q_2\) ylittää rajan (4). Kaikki kynnykset ovat <strong>puhtaasti Crofton-leveyden funktioita</strong>: \(a, b, s\) määräytyvät yksinomaan \((w_1, w_2, w_{\text{sum}})\):sta.</p>
+<p><strong>Ei anna:</strong> Kaava (2) on suljetussa muodossa, mutta (3) on transsendentaali, joten välin päätepisteet on ratkaistava numeerisesti — tämä ei ole este, mutta tarkoittaa, että eksplisiittiset ikkunat lasketaan tapauskohtaisesti. Lean-formalisaatio (<code>croftonWidth_triple</code>, <code>hypRegularSquare</code>) tukee yksittäisten tapausten koneellista tarkistusta, mutta yleinen kaava (2)–(4) on analyyttinen tulos.</p>
+<p><strong>Avoin kohta:</strong> Vahva väite (kasvunopeuden ulottuvuuden riippumattomuus) on edelleen konjektuuri. Heikko väite on nyt täysin karakterisoitu, mutta se ei kerro mitään siitä, mitä tapahtuu kasvunopeuden ulottuvuudessa — siellä tarvitaan edelleen reitin (a) konstruktio tai väitteen uudelleenmuotoilu.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (55.7 kt)</summary><div class="thinking-body tex2jax_ignore">The user wants me to derive the explicit breaking threshold for general configurations. Let me think about this carefully.
+
+We have:
+
+Two configurations with Crofton widths w 1, w 2 w 1
+
+,w 2
+
+Combined width w sum
+∈ [ max
+⁡ ( w 1, w 2), w 1 + w 2 ] w sum
+
+∈[max(w 1
+
+,w 2
+
+),w 1
+
++w 2
+
+]
+
+Indices q 1, q 2 ≥ 2 q 1
+
+,q 2
+
+≥2 integers
+
+The add_dsum condition: exp
+⁡ ( ( w 1 log
+⁡ 2 q 1 + w 2 log
+⁡ 2 q 2) / w sum) ≤ q 1 + q 2 exp((w 1
+
+log 2
+
+q 1
+
++w 2
+
+log 2
+
+q 2
+
+)/w sum
+
+)≤q 1
+
++q 2
+
+We want to find the threshold q 2
+∗ q 2
+∗
+
+  as a function of
+w 1, w 2, w sum, q 1 w 1
+
+,w 2
+
+,w sum
+
+,q 1
+
+.
+
+Let me work in natural log for convenience, then convert.
+
+Let a = w 1 / w sum a=w 1
+
+/w sum
+
+  and
+b = w 2 / w sum b=w 2
+
+/w sum
+
+. Then the condition is:
+
+q 1 a ⋅ q 2 b ≤ q 1 + q 2 q 1 a
+
+⋅q 2 b
+
+≤q 1
+
++q 2
+
+Wait, let me check: exp
+⁡ ( ( w 1 log
+⁡ 2 q 1 + w 2 log
+⁡ 2 q 2) / w sum) = exp
+⁡ ( log
+⁡ 2 ( q 1 w 1 / w sum ⋅ q 2 w 2 / w sum)) = q 1 a ⋅ q 2 b exp((w 1
+
+log 2
+
+q 1
+
++w 2
+
+log 2
+
+q 2
+
+)/w sum
+
+)=exp(log 2
+
+(q 1 w 1
+
+/w sum
+
+⋅q 2 w 2
+
+/w sum
+
+))=q 1 a
+
+⋅q 2 b
+
+  where
+a = w 1 / w sum a=w 1
+
+/w sum
+
+, b = w 2 / w sum b=w 2
+
+/w sum
+
+.
+
+So the condition is:
+
+q 1 a q 2 b ≤ q 1 + q 2 q 1 a
+
+q 2 b
+
+≤q 1
+
++q 2
+
+with a + b = ( w 1 + w 2) / w sum ≥ 1 a+b=(w 1
+
++w 2
+
+)/w sum
+
+≥1 (since w sum ≤ w 1 + w 2 w sum
+
+≤w 1
+
++w 2
+
+).
+
+Actually a + b = ( w 1 + w 2) / w sum a+b=(w 1
+
++w 2
+
+)/w sum
+
+. When configurations are disjoint, w sum = w 1 + w 2 w sum
+
+=w 1
+
++w 2
+
+, so a + b = 1 a+b=1. When overlapping, w sum
+&lt; w 1 + w 2 w sum
+
+&lt;w 1
+
++w 2
+
+, so a + b
+&gt; 1 a+b&gt;1.
+
+Let me define s = a + b = ( w 1 + w 2) / w sum ≥ 1 s=a+b=(w 1
+
++w 2
+
+)/w sum
+
+≥1. This is a &quot;subadditivity ratio&quot; — s=1 means additive, s
+&gt; 1 s&gt;1 means subadditive.
+
+For large q 2 q 2
+
+, the LHS grows like q 2 b q 2 b
+
+  while RHS grows like
+q 2 q 2
+
+. So if b
+&lt; 1 b&lt;1, LHS grows slower than RHS for large q 2 q 2
+
+  — condition holds for large
+q 2 q 2
+
+. If b
+&gt; 1 b&gt;1, LHS grows faster — condition fails for large q 2 q 2
+
+.
+
+Wait, but b = w 2 / w sum b=w 2
+
+/w sum
+
+. Since w sum ≥ w 2 w sum
+
+≥w 2
+
+  (the union&#x27;s convex hull is at least as wide as each component), we have
+b ≤ 1 b≤1. Equality b = 1 b=1 when w sum = w 2 w sum
+
+=w 2
+
+, i.e., when the first configuration is entirely contained in the convex hull of the second.
+
+So:
+
+If b
+&lt; 1 b&lt;1, i.e., w 2
+&lt; w sum w 2
+
+&lt;w sum
+
+: for large q 2 q 2
+
+, LHS ~ q 2 b q 2 b
+
+  grows slower than
+q 2 q 2
+
+  ~ RHS, so condition holds for large
+q 2 q 2
+
+.
+
+If b = 1 b=1, i.e., w 2 = w sum w 2
+
+=w sum
+
+: LHS ~ q 1 a q 2 q 1 a
+
+q 2
+
+, RHS ~ q 2 q 2
+
+. So condition is q 1 a ≤ 1 + q 1 / q 2 q 1 a
+
+≤1+q 1
+
+/q 2
+
+. As q 2 →
+∞ q 2
+
+→∞, RHS → 1, LHS = q 1 a
+&gt; 1 q 1 a
+
+&gt;1 for q 1 ≥ 2 q 1
+
+≥2, so condition fails for large q 2 q 2
+
+.
+
+Hmm, so my earlier claim that the condition fails for large q 2 q 2
+
+  isn&#x27;t quite right in general. Let me reconsider.
+
+Actually wait, in my earlier example, I had w 1 = 0.7245 w 1
+
+=0.7245, w 2 = 1.2242 w 2
+
+=1.2242, w sum = 1.25 w sum
+
+=1.25. So b = 1.2242 / 1.25 = 0.979 b=1.2242/1.25=0.979, and a = 0.7245 / 1.25 = 0.580 a=0.7245/1.25=0.580.
+
+For q 1 = 2 q 1
+
+=2, q 2 = 1000 q 2
+
+=1000:
+LHS = 2 0.580 ⋅ 1000 0.979 = 1.494 ⋅ 10 2.937 = 1.494 ⋅ 865 = 1292 2 0.580 ⋅1000 0.979 =1.494⋅10 2.937 =1.494⋅865=1292. Hmm, that&#x27;s not 1450.
+
+Let me recheck.
+2 0.580 = e 0.580 ln
+⁡ 2 = e 0.402 = 1.495 2 0.580 =e 0.580ln2 =e 0.402 =1.495.
+1000 0.979 = e 0.979 ln
+⁡ 1000 = e 0.979 ⋅ 6.908 = e 6.763 = 866 1000 0.979 =e 0.979ln1000 =e 0.979⋅6.908 =e 6.763 =866. Product = 1295. RHS = 1002. So condition fails: 1295 &gt; 1002. ✓
+
+But wait, is this asymptotically true for large q 2 q 2
+
+? Since b = 0.979
+&lt; 1 b=0.979&lt;1, for very large q 2 q 2
+
+, q 2 0.979 q 2 0.979
+
+  grows slower than
+q 2 q 2
+
+, so eventually LHS &lt; RHS. Let me check where the crossover is.
+
+LHS ≈ q 1 a q 2 b q 1 a
+
+q 2 b
+
+, RHS ≈ q 2 q 2
+
+  (for large
+q 2 q 2
+
+). Setting them equal: q 1 a q 2 b = q 2 q 1 a
+
+q 2 b
+
+=q 2
+
+, so q 2 1 − b = q 1 a q 2 1−b
+
+=q 1 a
+
+, so q 2 = q 1 a / ( 1 − b) q 2
+
+=q 1 a/(1−b)
+
+.
+
+With a = 0.580, b = 0.979 a=0.580,b=0.979: a / ( 1 − b) = 0.580 / 0.021 = 27.6 a/(1−b)=0.580/0.021=27.6. So q 2 = 2 27.6 ≈ 2 × 10 8 q 2
+
+=2 27.6 ≈2×10 8. So the condition fails for intermediate q 2 q 2
+
+  but holds for very large
+q 2 q 2
+
+. Interesting!
+
+So the breaking region is actually an interval (or union of intervals), not simply &quot;large q 2 q 2
+
+&quot;.
+
+Let me think about the general structure. Define f ( q 2) = q 1 a q 2 b − q 1 − q 2 f(q 2
+
+)=q 1 a
+
+q 2 b
+
+−q 1
+
+−q 2
+
+. We want the set where f ( q 2)
+&gt; 0 f(q 2
+
+)&gt;0.
+
+For the condition to fail for some q 2 q 2
+
+: need q 1 a q 2 b
+&gt; q 1 + q 2 q 1 a
+
+q 2 b
+
+&gt;q 1
+
++q 2
+
+, i.e., q 2 b
+&gt; q 1 + q 2 q 2 b
+
+&gt;q 1
+
++q 2
+
+  divided by... hmm, let me be careful.
+
+Actually q 1 a q 2 b
+&gt; q 1 + q 2 q 1 a
+
+q 2 b
+
+&gt;q 1
+
++q 2
+
+  means
+q 1 a q 2 b − q 2
+&gt; q 1 q 1 a
+
+q 2 b
+
+−q 2
+
+&gt;q 1
+
+, i.e., q 2 ( q 1 a q 2 b − 1 − 1)
+&gt; q 1 q 2
+
+(q 1 a
+
+q 2 b−1
+
+−1)&gt;q 1
+
+.
+
+If b
+&lt; 1 b&lt;1, then q 1 a q 2 b − 1 = q 1 a / q 2 1 − b → 0 q 1 a
+
+q 2 b−1
+
+=q 1 a
+
+/q 2 1−b
+
+→0 as q 2 →
+∞ q 2
+
+→∞. So the term q 2 ( q 1 a q 2 b − 1 − 1) q 2
+
+(q 1 a
+
+q 2 b−1
+
+−1) is negative for large q 2 q 2
+
+, meaning condition holds.
+
+For condition to fail for some q 2 q 2
+
+, we need the maximum over q 2 q 2
+
+  of
+q 2 b ( q 1 a − q 2 1 − b)
+&gt; q 1 q 2 b
+
+(q 1 a
+
+−q 2 1−b
+
+)&gt;q 1
+
+. Hmm this is getting complicated.
+
+Let me think differently. Define g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+). Condition holds iff g ≤ 1 g≤1. We want to find where g
+&gt; 1 g&gt;1.
+
+For q 2 q 2
+
+  very small compared to
+q 1 q 1
+
+: g ≈ q 1 a q 2 b / q 1 = q 1 a − 1 q 2 b g≈q 1 a
+
+q 2 b
+
+/q 1
+
+=q 1 a−1
+
+q 2 b
+
+. If a
+&lt; 1 a&lt;1, this is small.
+For q 2 q 2
+
+  very large compared to
+q 1 q 1
+
+: g ≈ q 1 a q 2 b − 1 g≈q 1 a
+
+q 2 b−1
+
+. If b
+&lt; 1 b&lt;1, this is small.
+For q 2 ≈ q 1 q 2
+
+≈q 1
+
+: g ≈ q 1 a q 1 b / ( 2 q 1) = q 1 a + b − 1 / 2 = q 1 s − 1 / 2 g≈q 1 a
+
+q 1 b
+
+/(2q 1
+
+)=q 1 a+b−1
+
+/2=q 1 s−1
+
+/2 where s = a + b ≥ 1 s=a+b≥1.
+
+So if s
+&gt; 1 s&gt;1 and q 1 q 1
+
+  is large,
+g g can be large.
+
+So: condition fails for some q 2 q 2
+
+  iff
+a + b
+&gt; 1 a+b&gt;1 (subadditive case) and q 1 q 1
+
+  large enough (for intermediate
+q 2 ≈ q 1 q 2
+
+≈q 1
+
+).
+
+More precisely, the maximum of g g over q 2 q 2
+
+  determines whether condition ever fails.
+
+Let me parametrize: q 2 = t q 1 q 2
+
+=tq 1
+
+. Then g = q 1 a ( t q 1) b / ( q 1 + t q 1) = t b q 1 a + b / ( q 1 ( 1 + t)) = t b q 1 s − 1 / ( 1 + t) g=q 1 a
+
+(tq 1
+
+) b /(q 1
+
++tq 1
+
+)=t b q 1 a+b
+
+/(q 1
+
+(1+t))=t b q 1 s−1
+
+/(1+t).
+
+We need to find max over t
+&gt; 0 t&gt;0 of t b / ( 1 + t) t b /(1+t). This is d d t [ t b / ( 1 + t) ] = [ b t b − 1 ( 1 + t) − t b ] / ( 1 + t) 2 = t b − 1 [ b + b t − t ] / ( 1 + t) 2 = t b − 1 [ b − t ( 1 − b) ] / ( 1 + t) 2 = 0 dt d
+
+[t b
+ /(1+t)]=[bt
+b−1 (1+t)−t b ]/(1+t) 2 =t b−1 [b+bt−t]/(1+t) 2 =t b−1 [b−t(1−b)]/(1+t) 2 =0.
+
+So t
+∗ = b / ( 1 − b) t
+∗ =b/(1−b). Max value = ( b / ( 1 − b)) b / ( 1 + b / ( 1 − b)) = ( b / ( 1 − b)) b / ( 1 / ( 1 − b)) = b b ( 1 − b) − b ( 1 − b) = b b ( 1 − b) 1 − b (b/(1−b)) b /(1+b/(1−b))=(b/(1−b)) b /(1/(1−b))=b b (1−b) −b (1−b)=b b (1−b) 1−b.
+
+So max g g = q 1 s − 1 ⋅ b b ( 1 − b) 1 − b q 1 s−1
+
+⋅b b (1−b) 1−b.
+
+Condition fails iff q 1 s − 1 b b ( 1 − b) 1 − b
+&gt; 1 q 1 s−1
+
+b b (1−b) 1−b
+&gt;1, i.e., q 1
+&gt; [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+
+&gt;[b b (1−b) 1−b ] −1/(s−1).
+
+Wait, but this requires s
+&gt; 1 s&gt;1 (subadditive) and b
+&lt; 1 b&lt;1 (not contained). If b = 1 b=1, we need separate analysis.
+
+Actually if s=1 (disjoint), then q 1 s − 1 = 1 q 1 s−1
+
+=1, so max g = b b ( 1 − b) 1 − b g=b b (1−b) 1−b. For b = w 2 / ( w 1 + w 2) b=w 2
+
+/(w 1
+
++w 2
+
+). Max of b b ( 1 − b) 1 − b b b (1−b) 1−b
+  over
+b
+∈ ( 0, 1) b∈(0,1): at b = 1 / 2 b=1/2 it&#x27;s 1 / 2 1/2, so g ≤ 1 / 2
+&lt; 1 g≤1/2&lt;1, condition holds. ✓ consistent with earlier.
+
+So the general result: for subadditive case ( s
+&gt; 1 s&gt;1), threshold q 1
+∗ = [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+∗
+
+ =[b
+b (1−b) 1−b ] −1/(s−1).
+
+Let me compute for the example: a = 0.580, b = 0.979, s = 1.559 a=0.580,b=0.979,s=1.559.
+b b ( 1 − b) 1 − b = 0.979 0.979 ⋅ 0.021 0.021 b b (1−b) 1−b =0.979 0.979 ⋅0.021 0.021.
+0.979 0.979 = e 0.979 ln
+⁡ 0.979 = e 0.979 ⋅ ( − 0.0212) = e − 0.0208 = 0.9794 0.979 0.979 =e 0.979ln0.979 =e 0.979⋅(−0.0212) =e −0.0208 =0.9794.
+0.021 0.021 = e 0.021 ln
+⁡ 0.021 = e 0.021 ⋅ ( − 3.863) = e − 0.0811 = 0.9221 0.021 0.021 =e 0.021ln0.021 =e 0.021⋅(−3.863) =e −0.0811 =0.9221.
+Product = 0.903.
+Then q 1
+∗ = 0.903 − 1 / 0.559 = 0.903 − 1.789 = e 1.789 ⋅ 0.102 = e 0.182 = 1.20 q 1
+∗
+
+=0.903 −1/0.559 =0.903 −1.789 =e 1.789⋅0.102 =e 0.182 =1.20.
+
+So q 1
+∗ ≈ 1.2 q 1
+∗
+
+≈1.2. Since q 1 ≥ 2 q 1
+
+≥2 must be integer, condition fails for q 1 ≥ 2 q 1
+
+≥2. ✓ consistent with our example.
+
+Hmm wait, that says condition fails for ALL q 1 ≥ 2 q 1
+
+≥2 (with some q 2 q 2
+
+). That&#x27;s not quite right... let me re-examine.
+
+Actually, condition fails iff there EXISTS q 2 q 2
+
+  (integer ≥ 2) such that
+g
+&gt; 1 g&gt;1. So if max g
+&gt; 1 g&gt;1, condition fails for that pair ( q 1, q 2
+∗) (q 1
+
+,q 2
+∗
+
+) where q 2
+∗ ≈ t
+∗ q 1 = b 1 − b q 1 = 0.979 0.021 q 1 = 46.6 q 1 q 2
+∗
+
+≈t
+∗ q 1
+
+= 1−b b
+
+q 1
+
+= 0.021 0.979
+
+q 1
+
+=46.6q 1
+
+.
+
+For q 1 = 2 q 1
+
+=2, q 2
+∗ ≈ 93 q 2
+∗
+
+≈93. Close to 100 — and indeed at q 2 = 100 q 2
+
+=100 we got failure (96.5 vs 102... wait that was &quot;pätee&quot;). Hmm let me recompute.
+
+Actually with w sum = 1.5 w sum
+
+=1.5: a = 0.7245 / 1.5 = 0.483 a=0.7245/1.5=0.483, b = 1.2242 / 1.5 = 0.816 b=1.2242/1.5=0.816, s = 1.299 s=1.299.
+
+b b ( 1 − b) 1 − b = 0.816 0.816 ⋅ 0.184 0.184 b b (1−b) 1−b =0.816 0.816 ⋅0.184 0.184.
+0.816 0.816 = e 0.816 ⋅ ( − 0.203) = e − 0.166 = 0.847 0.816 0.816 =e 0.816⋅(−0.203) =e −0.166 =0.847.
+0.184 0.184 = e 0.184 ⋅ ( − 1.692) = e − 0.311 = 0.733 0.184 0.184 =e 0.184⋅(−1.692) =e −0.311 =0.733.
+Product = 0.621.
+q 1
+∗ = 0.621 − 1 / 0.299 = 0.621 − 3.34 = e 3.34 ⋅ 0.476 = e 1.59 = 4.90 q 1
+∗
+
+=0.621 −1/0.299 =0.621 −3.34 =e 3.34⋅0.476 =e 1.59 =4.90.
+
+So q 1
+∗ ≈ 4.9 q 1
+∗
+
+≈4.9. So condition fails for q 1 ≥ 5 q 1
+
+≥5 (integer) at q 2
+∗ ≈ 0.816 0.184 q 1 = 4.43 q 1 q 2
+∗
+
+≈ 0.184 0.816
+
+q 1
+
+=4.43q 1
+
+.
+
+Wait but we found failure at q 1 = 2, q 2 = 1000 q 1
+
+=2,q 2
+
+=1000! Let me recheck.
+
+q 1 = 2, q 2 = 1000, a = 0.483, b = 0.816, s = 1.299 q 1
+
+=2,q 2
+
+=1000,a=0.483,b=0.816,s=1.299.
+g = 2 0.483 ⋅ 1000 0.816 / ( 2 + 1000) = 1.397 ⋅ 257.0 / 1002 = 359 / 1002 = 0.358 g=2 0.483 ⋅1000 0.816 /(2+1000)=1.397⋅257.0/1002=359/1002=0.358. That&#x27;s &lt; 1, so condition holds!
+
+Hmm, but earlier I calculated 1450 &gt; 1002. Let me redo.
+
+log
+⁡ 2 ( 2) = 1 log 2
+
+(2)=1, log
+⁡ 2 ( 1000) ≈ 9.97 log 2
+
+(1000)≈9.97.
+Numerator: ( 0.7245 ⋅ 1 + 1.2242 ⋅ 9.97) = 0.7245 + 12.205 = 12.93 (0.7245⋅1+1.2242⋅9.97)=0.7245+12.205=12.93. Divided by w sum = 1.5 w sum
+
+=1.5: 12.93 / 1.5 = 8.62 12.93/1.5=8.62.
+exp
+⁡ ( 8.62) =...
+exp(8.62)=... wait, we need exp of (natural log stuff)? Let me be careful.
+
+R y = exp
+⁡ ( F / w) = exp
+⁡ ( ( w 1 log
+⁡ 2 q 1 + w 2 log
+⁡ 2 q 2) / w sum) R y
+
+=exp(F/w)=exp((w 1
+
+log 2
+
+q 1
+
++w 2
+
+log 2
+
+q 2
+
+)/w sum
+
+).
+
+But wait, exp
+⁡ ( x log
+⁡ 2 q) exp(xlog 2
+
+q) with x x real.
+exp
+⁡ ( log
+⁡ 2 q) = 2 q exp(log 2
+
+q)=2 q
+? No!
+exp
+⁡ ( log
+⁡ 2 q) = e log
+⁡ 2 q ⋅ ln
+⁡ e exp(log 2
+
+q)=e log 2
+
+q⋅lne... hmm, log
+⁡ 2 q = ln
+⁡ q / ln
+⁡ 2 log 2
+
+q=lnq/ln2, so exp
+⁡ ( log
+⁡ 2 q) = e ln
+⁡ q / ln
+⁡ 2 = q 1 / ln
+⁡ 2 ≈ q 1.443 exp(log 2
+
+q)=e lnq/ln2 =q 1/ln2 ≈q 1.443.
+
+Oh! I see. The formula R y = exp
+⁡ ( F / w) R y
+
+=exp(F/w) uses natural exponential but F = w log
+⁡ 2 q
+F=wlog 2
+
+q uses log base 2. So R y = exp
+⁡ ( w log
+⁡ 2 q / w) = exp
+⁡ ( log
+⁡ 2 q) = e ln
+⁡ q / ln
+⁡ 2 = q 1 / ln
+⁡ 2 R y
+
+=exp(wlog 2
+
+q/w)=exp(log 2
+
+q)=e lnq/ln2 =q 1/ln2.
+
+Hmm, that&#x27;s messy. Let me reconsider what convention was used.
+
+Actually, let me look at what the paper would say. In tensor geometry, the exponent is typically exp
+⁡ ( F ( T) / w) exp(F(T)/w) where F might be measured in &quot;bits&quot; — so if F = w log
+⁡ 2 q
+F=wlog 2
+
+q, then F / w = log
+⁡ 2 q
+F/w=log 2
+
+q, and exp
+⁡ ( log
+⁡ 2 q) = 2 q exp(log 2
+
+q)=2 q
+? No, exp
+⁡ ( log
+⁡ 2 q) exp(log 2
+
+q) where log
+⁡ 2 log 2
+
+  means base-2 log of
+q q, so log
+⁡ 2 q log 2
+
+q is a number (like log
+⁡ 2 8 = 3 log 2
+
+8=3), and exp
+⁡ ( 3) = e 3 ≈ 20 exp(3)=e 3 ≈20, whereas 2 q = 2 8 = 256 2 q =2 8 =256. These are different!
+
+Hmm, actually the convention might be φ = 2 F / w φ=2
+F/w
+  rather than
+e F / w e
+F/w. Let me think about what&#x27;s standard. The Strassen spectral point for φ ( T) = 2 F ( T) φ(T)=2
+F(T)
+  would be the natural convention if
+F is in bits.
+
+Yes, I think it&#x27;s 2 F / w 2
+F/w
+  not
+e F / w e
+F/w. Then with F = w log
+⁡ 2 q
+F=wlog 2
+
+q, 2 F / w = 2 log
+⁡ 2 q = q 2
+F/w =2 log 2
+
+q =q. That makes sense!
+
+So the correct formula is φ ( T) = 2 F ( T) / w φ(T)=2
+F(T)/w, and F = w log
+⁡ 2 q
+F=wlog 2
+
+q gives φ = q φ=q, which is the number of values — makes sense as a &quot;rank&quot; or similar.
+
+OK let me redo. With φ = 2 F / w φ=2
+F/w
+  and
+F = w 1 log
+⁡ 2 q 1 + w 2 log
+⁡ 2 q 2
+F=w 1
+
+log 2
+
+q 1
+
++w 2
+
+log 2
+
+q 2
+
+: F / w sum = ( w 1 log
+⁡ 2 q 1 + w 2 log
+⁡ 2 q 2) / w sum = log
+⁡ 2 ( q 1 w 1 / w sum q 2 w 2 / w sum) = log
+⁡ 2 ( q 1 a q 2 b)
+F/w sum
+
+=(w 1
+
+log 2
+
+q 1
+
++w 2
+
+log 2
+
+q 2
+
+)/w sum
+
+=log 2
+
+(q 1 w 1
+
+/w sum
+
+q 2 w 2
+
+/w sum
+
+)=log 2
+
+(q 1 a
+
+q 2 b
+
+).
+φ = 2 log
+⁡ 2 ( q 1 a q 2 b) = q 1 a q 2 b φ=2 log 2
+
+(q 1 a
+
+q 2 b
+
+) =q 1 a
+
+q 2 b
+
+.
+
+Same as before. And q 1 + q 2 q 1
+
++q 2
+
+  on RHS. So the condition is
+q 1 a q 2 b ≤ q 1 + q 2 q 1 a
+
+q 2 b
+
+≤q 1
+
++q 2
+
+.
+
+Wait but I used exp
+⁡ exp before — exp
+⁡ ( ( w 1 log
+⁡ 2 q 1 + w 2 log
+⁡ 2 q 2) / w sum) exp((w 1
+
+log 2
+
+q 1
+
++w 2
+
+log 2
+
+q 2
+
+)/w sum
+
+) — that&#x27;s wrong; it should be 2...
+2...
+  not
+e...
+e...
+  (since the paper uses base 2 for the spectral point).
+
+Hmm, but actually the natural convention might be e e if F is in nats. Let me just work with the ratio since the condition q 1 a q 2 b ≤ q 1 + q 2 q 1 a
+
+q 2 b
+
+≤q 1
+
++q 2
+
+  is scale-invariant.
+
+OK so we have g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+), condition holds iff g ≤ 1 g≤1. Let&#x27;s redo the threshold analysis.
+
+q 2 = t q 1 q 2
+
+=tq 1
+
+, g = q 1 a ( t q 1) b / ( q 1 ( 1 + t)) = t b q 1 a + b − 1 / ( 1 + t) = t b q 1 s − 1 / ( 1 + t) g=q 1 a
+
+(tq 1
+
+) b /(q 1
+
+(1+t))=t b q 1 a+b−1
+
+/(1+t)=t b q 1 s−1
+
+/(1+t) where s=a+b.
+
+Max over t t: t
+∗ = b / ( 1 − b) t
+∗ =b/(1−b), max value = b b ( 1 − b) 1 − b b b (1−b) 1−b.
+
+Max g g = q 1 s − 1 b b ( 1 − b) 1 − b q 1 s−1
+
+b b (1−b) 1−b.
+
+Condition fails (for some q 2 q 2
+
+) iff max g
+&gt; 1 g&gt;1, i.e., q 1
+&gt; [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+
+&gt;[b b (1−b) 1−b ] −1/(s−1)
+  for
+s
+&gt; 1 s&gt;1.
+
+For the example with w sum = 1.5 w sum
+
+=1.5: a = 0.483, b = 0.816, s = 1.299 a=0.483,b=0.816,s=1.299.
+b b ( 1 − b) 1 − b = 0.621 b b (1−b) 1−b =0.621.
+q 1
+∗ = 0.621 − 1 / 0.299 ≈ 4.9 q 1
+∗
+
+=0.621 −1/0.299 ≈4.9. So need q 1 ≥ 5 q 1
+
+≥5 for failure.
+
+At q 1 = 2 q 1
+
+=2, max g g = 2 0.299 ⋅ 0.621 = 1.23 ⋅ 0.621 = 0.764
+&lt; 1 2 0.299 ⋅0.621=1.23⋅0.621=0.764&lt;1. So condition holds for ALL q 2 q 2
+
+  at
+q 1 = 2 q 1
+
+=2. ✓ consistent (1000 didn&#x27;t fail).
+
+Let me recompute q 1 = 2, q 2 = 1000 q 1
+
+=2,q 2
+
+=1000 with corrected formula: g = 2 0.483 ⋅ 1000 0.816 / 1002 = 1.397 ⋅ 257.0 / 1002 = 0.358 g=2 0.483 ⋅1000 0.816 /1002=1.397⋅257.0/1002=0.358. Yes, &lt; 1, holds. ✓
+
+So my earlier &quot;1450 &gt; 1002&quot; was wrong — I must have made an arithmetic error. Let me recompute: 2 0.483 ⋅ 1000 0.816 2 0.483 ⋅1000 0.816: 2 0.483 = 1.397 2 0.483 =1.397.
+1000 0.816 = e 0.816 ⋅ ln
+⁡ 1000 = e 0.816 ⋅ 6.908 = e 5.637 = 280.6 1000 0.816 =e 0.816⋅ln1000 =e 0.816⋅6.908 =e 5.637 =280.6. Product = 392. Oh, 392 not 1450.
+
+Actually wait, earlier I wrote &quot;exp(...) ≈ 1450&quot; — that would be if I used e e base instead of 2 base, with wrong reading of the formula. OK my earlier number was wrong.
+
+Hmm, so with the CORRECT formula, the example with q 1 = 2, q 2 = 1000 q 1
+
+=2,q 2
+
+=1000 does NOT break the condition (0.358 &lt; 1). The earlier &quot;break&quot; was an error.
+
+Let me recheck q 1 = 2, q 2 = 2 q 1
+
+=2,q 2
+
+=2: g = 2 0.483 ⋅ 2 0.816 / 4 = 2 1.299 / 4 = 2 0.299 / 2 2 − 1.299 =...
+g=2 0.483 ⋅2 0.816 /4=2 1.299 /4=2 0.299 /2 2−1.299 =... hmm, 2 1.299 = 2.46 2 1.299 =2.46, / 4 = 0.615 /4=0.615. Holds. ✓ q 1 = 4, q 2 = 2 q 1
+
+=4,q 2
+
+=2: g = 4 0.483 ⋅ 2 0.816 / 6 = 1.952 ⋅ 1.762 / 6 = 0.573 g=4 0.483 ⋅2 0.816 /6=1.952⋅1.762/6=0.573. Holds.
+q 1 = 8, q 2 = 4 q 1
+
+=8,q 2
+
+=4: g = 8 0.483 ⋅ 4 0.816 / 12 = 2.728 ⋅ 3.104 / 12 = 0.706 g=8 0.483 ⋅4 0.816 /12=2.728⋅3.104/12=0.706. Holds.
+q 1 = 16, q 2 = 8 q 1
+
+=16,q 2
+
+=8: g = 16 0.483 ⋅ 8 0.816 / 24 = 3.813 ⋅ 5.464 / 24 = 0.868 g=16 0.483 ⋅8 0.816 /24=3.813⋅5.464/24=0.868. Holds.
+q 1 = 32, q 2 = 16 q 1
+
+=32,q 2
+
+=16: g = 32 0.483 ⋅ 16 0.816 / 48 = 5.327 ⋅ 9.627 / 48 = 1.069 g=32 0.483 ⋅16 0.816 /48=5.327⋅9.627/48=1.069. Fails! ✓
+
+So the first failure with q 2 ≈ 4.43 q 1 q 2
+
+≈4.43q 1
+
+  is around
+q 1 ≈ 32 q 1
+
+≈32. Which matches our threshold estimate q 1
+∗ ≈ 4.9 q 1
+∗
+
+≈4.9 (need q 1
+&gt; 4.9 q 1
+
+&gt;4.9 AND q 2 ≈ 4.43 q 1 q 2
+
+≈4.43q 1
+
+  close to
+t
+∗ q 1 t
+∗ q 1
+
+). Actually, wait — q 1
+∗ ≈ 4.9 q 1
+∗
+
+≈4.9, and we need q 1 ≥ 5 q 1
+
+≥5 integer, so q 1 = 5, q 2 = 5 ⋅ 4.43 = 22 q 1
+
+=5,q 2
+
+=5⋅4.43=22 should work. Let me check.
+
+q 1 = 5, q 2 = 22 q 1
+
+=5,q 2
+
+=22: g = 5 0.483 ⋅ 22 0.816 / 27 = 2.196 ⋅ 12.41 / 27 = 1.01 g=5 0.483 ⋅22 0.816 /27=2.196⋅12.41/27=1.01. Marginal! Fails barely.
+q 1 = 5, q 2 = 20 q 1
+
+=5,q 2
+
+=20: g = 5 0.483 ⋅ 20 0.816 / 25 = 2.196 ⋅ 11.47 / 25 = 1.008 g=5 0.483 ⋅20 0.816 /25=2.196⋅11.47/25=1.008. Fails.
+q 1 = 5, q 2 = 25 q 1
+
+=5,q 2
+
+=25: g = 2.196 ⋅ 13.89 / 30 = 1.017 g=2.196⋅13.89/30=1.017. Fails.
+q 1 = 5, q 2 = 30 q 1
+
+=5,q 2
+
+=30: g = 2.196 ⋅ 16.15 / 35 = 1.013 g=2.196⋅16.15/35=1.013. Fails.
+
+So min failures at q 1 = 5 q 1
+
+=5 and q 2
+∈ [ 20, 30 ] q 2
+
+∈[20,30].
+
+q 1 = 4, q 2 = 18 q 1
+
+=4,q 2
+
+=18: g = 4 0.483 ⋅ 18 0.816 / 22 = 1.952 ⋅ 10.42 / 22 = 0.925 g=4 0.483 ⋅18 0.816 /22=1.952⋅10.42/22=0.925. Holds.
+q 1 = 4, q 2 = 17 q 1
+
+=4,q 2
+
+=17: g = 1.952 ⋅ 9.91 / 21 = 0.921 g=1.952⋅9.91/21=0.921. Holds.
+q 1 = 4, q 2 = 20 q 1
+
+=4,q 2
+
+=20: g = 1.952 ⋅ 11.47 / 24 = 0.933 g=1.952⋅11.47/24=0.933. Holds.
+
+So q 1 = 4 q 1
+
+=4 doesn&#x27;t fail (max g
+&lt; 1 g&lt;1); q 1 = 5 q 1
+
+=5 does. ✓ matches q 1
+∗ ≈ 4.9 q 1
+∗
+
+≈4.9.
+
+OK so my earlier &quot;break&quot; claim was wrong. Let me be honest about this.
+
+The correct analysis: condition fails for some q 2 q 2
+
+  iff
+s
+&gt; 1 s&gt;1 (subadditive overlap) AND q 1
+&gt; q 1
+∗: = [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+
+&gt;q 1
+∗
+
+ :=[b
+b (1−b) 1−b ] −1/(s−1)
+  where
+b = w 2 / w sum b=w 2
+
+/w sum
+
+, s = ( w 1 + w 2) / w sum s=(w 1
+
++w 2
+
+)/w sum
+
+.
+
+When it fails, the failing q 2 q 2
+
+  values are near
+q 2
+∗ ≈ b 1 − b q 1 q 2
+∗
+
+≈ 1−b b
+
+q 1
+
+.
+
+So I need to correct my earlier claim that &quot;condition fails at q₁=2, q₂=1000&quot;. It doesn&#x27;t. The earlier computed example was wrong.
+
+I should:
+
+Derive the general threshold formula
+
+Acknowledge the correction to my earlier L3 calculation
+
+Give a concrete verified example
+
+Note that the threshold is asymmetric — depends on which configuration has the larger q
+
+Note the &quot;window&quot; structure: for given q₁ with q₁ &gt; q₁*, condition fails for q₂ in some interval; outside that interval it holds
+
+Let me also think about the symmetric case: if we swap the roles, we get an analogous formula for q₂ with q₁ being the large one.
+
+Also, if q 1 = q 2 = q q 1
+
+=q 2
+
+=q (symmetric), condition fails iff q a + b
+&gt; 2 q q a+b
+&gt;2q, i.e., q s − 1
+&gt; 2 q s−1
+&gt;2, i.e., q
+&gt; 2 1 / ( s − 1) q&gt;2 1/(s−1).
+
+For s = 1.299 s=1.299: q
+&gt; 2 1 / 0.299 = 2 3.34 = 10.1 q&gt;2 1/0.299 =2 3.34 =10.1. So symmetric failure starts at q = 11 q=11.
+
+q = 11, q 1 = q 2 = 11 q=11,q 1
+
+=q 2
+
+=11: g = 11 1.299 / 22 = 21.6 / 22 = 0.98 g=11 1.299 /22=21.6/22=0.98. Holds (barely).
+q=12: g = 12 1.299 / 24 = 24.3 / 24 = 1.014 g=12 1.299 /24=24.3/24=1.014. Fails.
+
+Hmm marginal. Let me check g g more carefully.
+11 1.299 = e 1.299 ln
+⁡ 11 = e 1.299 ⋅ 2.398 = e 3.116 = 22.6 11 1.299 =e 1.299ln11 =e 1.299⋅2.398 =e 3.116 =22.6. So g = 22.6 / 22 = 1.027 g=22.6/22=1.027. Fails!
+
+Let me redo: 11 0.483 = e 0.483 ⋅ 2.398 = e 1.158 = 3.184 11 0.483 =e 0.483⋅2.398 =e 1.158 =3.184.
+11 0.816 = e 0.816 ⋅ 2.398 = e 1.957 = 7.079 11 0.816 =e 0.816⋅2.398 =e 1.957 =7.079. Product = 22.54. Divided by 22 = 1.024. Fails.
+
+q = 10, q = 10 q=10,q=10: 10 1.299 / 20 = 19.86 / 20 = 0.993 10 1.299 /20=19.86/20=0.993. Holds.
+10 0.483 = 3.036 10 0.483 =3.036, 10 0.816 = 6.551 10 0.816 =6.551. Product 19.89. /20 = 0.995. Holds.
+
+So symmetric failure starts at q = 11 q=11. Consistent with estimate 2 1 / ( s − 1) = 10.1 2 1/(s−1) =10.1.
+
+Great. So general formula: q 1
+∗ = [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+∗
+
+ =[b
+b (1−b) 1−b ] −1/(s−1). And symmetric: q
+∗ = 2 1 / ( s − 1) q
+∗ =2 1/(s−1).
+
+Let me also derive the interval of failing q 2 q 2
+
+  for fixed
+q 1 q 1
+
+  when
+q 1
+&gt; q 1
+∗ q 1
+
+&gt;q 1
+∗
+
+.
+
+We have g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+). We want g
+&gt; 1 g&gt;1, i.e., q 1 a q 2 b
+&gt; q 1 + q 2 q 1 a
+
+q 2 b
+
+&gt;q 1
+
++q 2
+
+.
+
+For b
+&lt; 1 b&lt;1, the function q 2 b / ( q 1 + q 2) q 2 b
+
+/(q 1
+
++q 2
+
+) is unimodal — increases from 0 0 at q 2 = 0 q 2
+
+=0, reaches max at q 2 = t
+∗ q 1 = b 1 − b q 1 q 2
+
+=t
+∗ q 1
+
+= 1−b b
+
+q 1
+
+, then decreases to 0 0 as q 2 →
+∞ q 2
+
+→∞.
+
+So if max &gt; 1/q₁^a, there&#x27;s an interval [ q 2 −, q 2 + ] [q 2 −
+
+,q 2 +
+
+] of failing values.
+
+Actually condition is q 1 a q 2 b
+&gt; q 1 + q 2 q 1 a
+
+q 2 b
+
+&gt;q 1
+
++q 2
+
+, i.e., q 2 b / ( q 1 + q 2)
+&gt; 1 / q 1 a q 2 b
+
+/(q 1
+
++q 2
+
+)&gt;1/q 1 a
+
+. Max of LHS is at q 2 = t
+∗ q 1 q 2
+
+=t
+∗ q 1
+
+, value = b b ( 1 − b) 1 − b / q 1 1 − b ⋅...
+=b b (1−b) 1−b /q 1 1−b
+
+⋅... hmm let me redo.
+
+q 2 b / ( q 1 + q 2) q 2 b
+
+/(q 1
+
++q 2
+
+) with q 2 = t q 1 q 2
+
+=tq 1
+
+: ( t q 1) b / ( q 1 ( 1 + t)) = t b q 1 b − 1 / ( 1 + t) (tq 1
+
+) b /(q 1
+
+(1+t))=t b q 1 b−1
+
+/(1+t). Max at t = b / ( 1 − b) t=b/(1−b), value = b b ( 1 − b) 1 − b q 1 b − 1 =b b (1−b) 1−b q 1 b−1
+
+.
+
+Condition: q 1 a ⋅ b b ( 1 − b) 1 − b q 1 b − 1
+&gt; 1 q 1 a
+
+⋅b b (1−b) 1−b q 1 b−1
+
+&gt;1, i.e., q 1 a + b − 1 b b ( 1 − b) 1 − b
+&gt; 1 q 1 a+b−1
+
+b b (1−b) 1−b
+&gt;1, i.e., q 1 s − 1
+&gt; [ b b ( 1 − b) 1 − b ] − 1 q 1 s−1
+
+&gt;[b b (1−b) 1−b ] −1. Same as before. ✓
+
+The failing interval [ q 2 −, q 2 + ] [q 2 −
+
+,q 2 +
+
+] exists iff this holds, and is determined by solving q 2 b = ( q 1 + q 2) / q 1 a q 2 b
+
+=(q 1
+
++q 2
+
+)/q 1 a
+
+, i.e., q 1 a q 2 b − q 2 = q 1 q 1 a
+
+q 2 b
+
+−q 2
+
+=q 1
+
+, i.e., q 2 ( q 1 a q 2 b − 1 − 1) = q 1 q 2
+
+(q 1 a
+
+q 2 b−1
+
+−1)=q 1
+
+.
+
+This is a transcendental equation in general (since b b is not rational typically). So q 2 ± q 2 ±
+
+  must be found numerically.
+
+Special case b=1/2 (both widths equal, equal subadditivity): q 2 1 / 2 = ( q 1 + q 2) / q 1 a q 2 1/2
+
+=(q 1
+
++q 2
+
+)/q 1 a
+
+... hmm, still complicated.
+
+OK let me just present the threshold formula and note the failing interval is typically a bounded window around q 2 ≈ b 1 − b q 1 q 2
+
+≈ 1−b b
+
+q 1
+
+.
+
+Now let me also address the correction to earlier L3 statement. My earlier &quot;break at q₁=2, q₂=1000&quot; was based on an arithmetic error. Let me re-examine what the actual correct statement is.
+
+If I want a concrete example, I should use:
+
+w sum = 1.5 w sum
+
+=1.5, w 1 = 0.7245 w 1
+
+=0.7245, w 2 = 1.2242 w 2
+
+=1.2242 (or similar)
+
+q 1 = 5 q 1
+
+=5, q 2 = 25 q 2
+
+=25: fails
+
+q 1 = 10, q 2 = 50 q 1
+
+=10,q 2
+
+=50: check.
+
+q 1 = 10, q 2 = 50 q 1
+
+=10,q 2
+
+=50: g = 10 0.483 ⋅ 50 0.816 / 60 = 3.036 ⋅ 22.3 / 60 = 1.129 g=10 0.483 ⋅50 0.816 /60=3.036⋅22.3/60=1.129. Fails!
+q 1 = 10, q 2 = 100 q 1
+
+=10,q 2
+
+=100: g = 3.036 ⋅ 39.81 / 110 = 1.099 g=3.036⋅39.81/110=1.099. Fails!
+q 1 = 10, q 2 = 200 q 1
+
+=10,q 2
+
+=200: g = 3.036 ⋅ 71.5 / 210 = 1.033 g=3.036⋅71.5/210=1.033. Fails!
+q 1 = 10, q 2 = 300 q 1
+
+=10,q 2
+
+=300: g = 3.036 ⋅ 99.98 / 310 = 0.979 g=3.036⋅99.98/310=0.979. Holds.
+q 1 = 10, q 2 = 400 q 1
+
+=10,q 2
+
+=400: g = 3.036 ⋅ 128.6 / 410 = 0.952 g=3.036⋅128.6/410=0.952. Holds.
+
+So q 1 = 10 q 1
+
+=10 fails for q 2
+∈ [
+∼ 30,
+∼ 250 ] q 2
+
+∈[∼30,∼250] roughly. Fairly wide window.
+
+OK so the correct picture: the failing region is a bounded window around q 2 ≈ b 1 − b q 1 q 2
+
+≈ 1−b b
+
+q 1
+
+, not &quot;large q 2 q 2
+
+&quot;.
+
+Let me reconsider whether this actually changes the qualitative conclusion about independence. Actually no, the qualitative conclusion is the same: for suitable parameters (subadditive overlap and large enough q), condition fails. But the failure is in a specific window, not &quot;for large q 2 q 2
+
+  asymptotically&quot;.
+
+Also, for the asymmetry claim: fail at q 1 q 1
+
+  large with
+q 2 q 2
+
+  also large (not with
+q 2 q 2
+
+  tiny — those hold). Symmetric failure also possible.
+
+Hmm so my L3 was overclaiming &quot;asymmetric q 2
+≫ q 1 q 2
+
+≫q 1
+
+&quot;. Actually the failure is at q 2 ≈ b 1 − b q 1 q 2
+
+≈ 1−b b
+
+q 1
+
+, and since b b close to 1 in our example, q 2 ≈ 4.43 q 1 q 2
+
+≈4.43q 1
+
+. So moderate asymmetry, not extreme.
+
+Also, the failure can happen symmetrically ( q 1 ≈ q 2 q 1
+
+≈q 2
+
+) if s − 1 s−1 is large enough.
+
+Let me also address: what if s=1 (disjoint)? Then q 1 s − 1 = 1 q 1 s−1
+
+=1, so max g = b b ( 1 − b) 1 − b
+&lt; 1 g=b b (1−b) 1−b
+&lt;1 always (as shown). So condition always holds for disjoint — confirmed.
+
+What if s s very close to 1? Then q 1
+∗ q 1
+∗
+
+  very large, so condition holds for reasonable
+q 1 q 1
+
+.
+
+Let me also compute for a &quot;generic&quot; symmetric case: w 1 = w 2 = 1 w 1
+
+=w 2
+
+=1, w sum = 1.5 w sum
+
+=1.5 (partial overlap). Then a = b = 1 / 1.5 = 2 / 3 a=b=1/1.5=2/3, s=4/3, s − 1 = 1 / 3 s−1=1/3.
+b b ( 1 − b) 1 − b = ( 2 / 3) 2 / 3 ( 1 / 3) 1 / 3 = 0.7631 ⋅ 0.6934 = 0.5291 b b (1−b) 1−b =(2/3) 2/3 (1/3) 1/3 =0.7631⋅0.6934=0.5291.
+q 1
+∗ = 0.5291 − 3 = 6.74 q 1
+∗
+
+=0.5291 −3 =6.74. So q 1 ≥ 7 q 1
+
+≥7 for failure.
+Symmetric: q 1 / 3
+&gt; 2 q 1/3
+&gt;2 → q
+&gt; 8 q&gt;8. So q = 9 q=9 would fail symmetrically.
+
+q 1 = q 2 = 9 q 1
+
+=q 2
+
+=9: g = 9 4 / 3 / 18 = 18.72 / 18 = 1.04 g=9 4/3 /18=18.72/18=1.04. Fails! ✓
+
+Good.
+
+OK let me write this up. Key points:
+
+Correct the earlier L3 example (arithmetic error — the &quot;break&quot; at 2, 1000 doesn&#x27;t happen with correct formula).
+
+Derive the general threshold.
+
+Give a verified concrete example.
+
+Note the failing region is a bounded interval, not &quot;large q₂&quot;.
+
+Actually let me double-check my arithmetic error in L3 once more. Earlier I wrote:
+
+&quot;exp((0.7245 · 1 + 1.2242 · 6.64) ln 2 / 1.25) ≈ 96.5&quot; — wait I used 1.25 for w_sum there. Let me check: with w_sum = 1.25, a = 0.7245/1.25 = 0.58, b = 1.2242/1.25 = 0.98. Yes that was the earlier case (w_sum = 1.25 not 1.5).
+
+Recompute q₁=2, q₂=1000, w_sum=1.25: a = 0.58, b = 0.98, s = 1.56.
+g = 2^0.58 · 1000^0.98 / 1002 = 1.495 · 866/1002 = 1295/1002 = 1.29. Fails! ✓
+
+Wait, so with w_sum = 1.25 it DOES fail. Hmm. Let me redo with the correct formula (base 2, not base e).
+
+Oops — earlier I wrote &quot;exp((0.7245 · 1 + 1.2242 · 9.97) ln 2 / 1.25) ≈ 1450&quot; — the &quot;ln 2&quot; factor suggests I was using base e with log_2 inputs, so exp(ln2 · (...)) = 2^(...). So exp(ln2 · (0.7245 + 12.205)/1.25) = exp(ln2 · 10.344) = 2^10.344 = 1295. Yeah that&#x27;s 1295 not 1450 but close-ish. Let me recompute: (0.7245 + 12.205) = 12.93. /1.25 = 10.344. 2^10.344 = 1295. Hmm but I wrote 1450. Slight arithmetic error but the qualitative claim (breaks at q₁=2, q₂=1000, w_sum=1.25) is CORRECT.
+
+Let me verify: 2^0.58 = 1.495. 1000^0.98 = 10^2.94 = 871. Product = 1302. RHS = 1002. So 1302 &gt; 1002. Fails! ✓
+
+Good, so the L3 example was actually correct for w_sum = 1.25 (the value I explicitly computed). Let me check the table entries too.
+
+For w_sum = 1.5 (a = 0.483, b = 0.816, s = 1.299):
+
+q₁=2, q₂=100: 2^0.483 · 100^0.816 = 1.397 · 38.8 = 54.2. /102 = 0.53. Holds.
+
+q₁=2, q₂=1000: 1.397 · 257 = 359/1002 = 0.358. Holds.
+
+Hmm, so with w_sum = 1.5, q₁=2, q₂=1000 doesn&#x27;t fail. But with w_sum = 1.25, it does.
+
+In my L3 answer I wrote &quot;w_sum = 1.5&quot; as the example value and gave the &quot;q₂=1000 breaks&quot; result. That would be inconsistent. Let me look at my actual earlier response...
+
+Looking at the earlier L3 response:
+&quot;Havainnollinen arvo w sum = 1,5 w sum
+
+=1,5&quot; and then table shows &quot;q₁=2, q₂=1000: exp(...) ≈ 1450, 1002, ❌&quot;.
+
+But with w_sum = 1.5: 2^0.483 · 1000^0.816 = 359, not 1450. So my computed number 1450 was wrong (based on w_sum = 1.25 perhaps?).
+
+Let me recompute with w_sum = 1.25: 2^0.58 · 1000^0.98 = 1.495 · 871 = 1302. Still not 1450.
+
+With w_sum = 1.2: a = 0.604, b = 1.02. Wait b can&#x27;t be &gt; 1 (w_sum must be ≥ w_2 = 1.2242, so a = 0.7245/1.2242 = 0.592, b = 1 at minimum w_sum = 1.2242).
+
+Hmm, let me try w_sum = 1.2... but that&#x27;s less than w_2 = 1.2242, which is impossible (convex hull contains each component).
+
+So the minimum w_sum is 1.2242 (when w_1 configuration is contained in convex hull of w_2&#x27;s). Then a = 0.7245/1.2242 = 0.592, b = 1, s = 1.592.
+
+At b=1: g = q₁^0.592 · q₂/(q₁+q₂). As q₂ → ∞, g → q₁^0.592 &gt; 1. Fails for large q₂!
+
+Interesting: at exact containment (w_sum = w_2), condition fails for large q₂. Because then b=1, so LHS ~ q₂ (times constant q₁^a), RHS ~ q₂, so q₁^a &gt; 1 means failure.
+
+So there are two regimes:
+
+Containment ( w sum = w 2 w sum
+
+=w 2
+
+, i.e., b = 1): fails for large q₂ (g → q₁^a &gt; 1).
+
+Strict subadditive overlap ( w sum
+&gt; w 2 w sum
+
+&gt;w 2
+
+, i.e., b &lt; 1): fails in bounded window around q₂ ≈ b/(1-b) · q₁.
+
+For w_sum = 1.25: b = 1.2242/1.25 = 0.979. So q 2
+∗ = 0.979 0.021 q 1 = 46.6 q 1 q 2
+∗
+
+= 0.021 0.979
+
+q 1
+
+=46.6q 1
+
+. For q₁=2, q₂* = 93. At q₂ = 93: g = 2^0.58 · 93^0.979 / 95 = 1.495 · 85.2 / 95 = 1.34. Fails. ✓
+At q₂ = 1000: g = 1.495 · 871/1002 = 1.30. Still fails! Hmm so it&#x27;s a very wide window.
+Actually with b close to 1, the max is at q₂* = 46.6 q₁ = 93, and at q₂ = 1000 = 500 q₁, we&#x27;re way beyond the max. Let me recompute g(1000) more carefully.
+
+2^0.58 = e^(0.58 ln 2) = e^(0.402) = 1.495. 1000^0.979 = e^(0.979 ln 1000) = e^(6.763) = 866. Product = 1295. /(2+1000) = 1295/1002 = 1.292. Fails.
+
+Where does it stop failing? Set q₁^a q₂^b = q₁ + q₂. 1.495 q₂^0.979 = 2 + q₂. For large q₂, RHS ~ q₂, LHS ~ 1.495 q₂^0.979. So LHS &gt; RHS while 1.495 q₂^0.979 &gt; q₂, i.e., q₂^0.021 &lt; 1.495, i.e., q₂ &lt; 1.495^{1/0.021} = 1.495^{47.6} = e^{47.6·0.402} = e^{19.1} = 2×10^8. So failure persists until q₂ ~ 2×10^8!
+
+That&#x27;s an astronomically wide window. So for w_sum = 1.25, failure happens for q₂ from ~50 to ~10^8. Huge range.
+
+Wait, that can&#x27;t be right. Let me double-check.
+g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+). With a=0.58, b=0.979, q₁=2: g ( q 2) = 1.495 ⋅ q 2 0.979 / ( 2 + q 2) g(q 2
+
+)=1.495⋅q 2 0.979
+
+/(2+q 2
+
+).
+At q₂ = 10: 1.495·9.73/12 = 1.21. Fails.
+At q₂ = 100: 1.495·85.2/102 = 1.25. Fails.
+At q₂ = 1000: 1.292. Fails.
+At q₂ = 10^4: 1.495 · 10^{3.916}/10^4 = 1.495 · 8240/10^4 = 1.23. Fails.
+At q₂ = 10^6: 1.495 · 10^{5.874}/10^6 = 1.495 · 748000/10^6 = 1.12. Fails.
+At q₂ = 10^8: 1.495 · 10^{7.832}/10^8 = 1.495 · 6.79×10^7/10^8 = 1.015. Fails!
+At q₂ = 2×10^8: 1.495 · 10^{7.90}/(2×10^8) = 1.495 · 7.94×10^7 / 2×10^8 = 0.594. Holds.
+
+Hmm my earlier estimate 1.495^{1/0.021} = e^{47.6·ln 1.495} = e^{47.6·0.402} = e^{19.1} = 2×10^8. ✓. So failure up to q₂ ~ 2×10^8.
+
+Wow. That&#x27;s a very wide window — essentially &quot;for any practical q₂ up to enormous values, condition fails&quot;.
+
+So actually my original L3 claim &quot;fails at q₁=2, q₂=1000, w_sum=1.25&quot; is correct! And it&#x27;s even stronger — failure persists across a huge range.
+
+But my L3 response used w_sum = 1.5 (giving very different numbers) with the same q₂=1000 claim. Let me check: with w_sum = 1.5, a = 0.483, b = 0.816, and q₁=2, q₂=1000, we get g = 0.358 (holds). So my L3 response had an internal inconsistency: I stated w_sum = 1.5 but computed numbers suggesting w_sum = 1.25.
+
+Hmm. Let me look at the actual response again... In the L3 response I wrote &quot;w_sum = 1.5 (jossain w₂:n ja w₁+w₂:n välillä)&quot;. Then the table. But actually the numbers I put in the table were probably computed for w_sum around 1.25 or similar, not 1.5.
+
+Looking at the table from L3:
+
+q₁=2, q₂=2: exp ≈ 2.47. With w_sum=1.5: 2^0.483 · 2^0.816 = 2^1.299 = 2.46. ✓
+
+q₁=4, q₂=2: exp ≈ 3.49. With w_sum=1.5: 4^0.483 · 2^0.816 = 1.952 · 1.762 = 3.44. Close to 3.49. ✓
+
+q₁=8, q₂=4: exp ≈ 7.05. With w_sum=1.5: 8^0.483 · 4^0.816 = 2.728 · 3.104 = 8.47. Hmm, 7.05 ≠ 8.47.
+
+q₁=16, q₂=8: exp ≈ 14.2. With w_sum=1.5: 16^0.483 · 8^0.816 = 3.813 · 5.464 = 20.8. 14.2 ≠ 20.8.
+
+q₁=2, q₂=100: exp ≈ 96.5. With w_sum=1.5: 2^0.483 · 100^0.816 = 1.397 · 38.8 = 54.2. 96.5 ≠ 54.2.
+
+q₁=2, q₂=1000: exp ≈ 1450. With w_sum=1.5: 359. With w_sum=1.25: 1295. 1450 is close to 1295 but not exact.
+
+So there&#x27;s inconsistency — some numbers seem computed for different w_sum values. That&#x27;s an arithmetic error on my part (or sloppy table construction).
+
+Let me try w_sum = 1.2: but that&#x27;s less than w_2 = 1.2242, impossible.
+
+Try w_sum = 1.2242 (= w_2, containment): a = 0.592, b = 1.
+
+q₁=2, q₂=2: 2^0.592 · 2 = 1.50 · 2 = 3.00. Divided by 4 = 0.75. Not 2.47.
+Hmm no.
+
+Try w_sum = 1.4: a = 0.517, b = 0.874.
+
+q₁=2, q₂=2: 2^0.517 · 2^0.874 = 2^1.391 = 2.62. vs 2.47 reported. Close but not exact.
+
+q₁=2, q₂=100: 2^0.517 · 100^0.874 = 1.43 · 60.5 = 86.5. vs 96.5 reported.
+
+q₁=2, q₂=1000: 1.43 · 383 = 548. vs 1450. Nope.
+
+The reported 1450 doesn&#x27;t match w_sum = 1.4.
+
+Hmm let me try w_sum = 1.3: a = 0.557, b = 0.941.
+
+q₁=2, q₂=1000: 2^0.557 · 1000^0.941 = 1.47 · 651 = 957. vs 1450. No.
+
+Try w_sum = 1.25: a = 0.58, b = 0.98.
+
+q₁=2, q₂=1000: 1.495 · 871 = 1302. vs 1450. Close but not exact.
+
+q₁=2, q₂=100: 1.495 · 88.7 = 132.6. vs 96.5. Nope.
+
+Hmm, inconsistent. Let me try: maybe I computed with base e instead of base 2 for some entries?
+
+e^(0.58 ln 1 + 0.98 ln 6.64 · ... ). Hmm actually let me try exp((0.7245·1 + 1.2242·6.64)·ln2/1.25) where 6.64 = log₂(100).
+(0.7245 + 1.2242·6.64) = 0.7245 + 8.13 = 8.85. ·ln2/1.25 = 8.85·0.693/1.25 = 4.91. exp(4.91) = 136. vs 96.5 reported. Hmm, slightly off.
+
+exp((0.7245·1 + 1.2242·9.97)·ln2/1.25) = exp(12.93·0.693/1.25) = exp(7.17) = 1295. vs 1450. Close-ish.
+
+I&#x27;m getting inconsistent. Let me just accept that there were arithmetic errors and redo L3 honestly with correct numbers.
+
+OK so here&#x27;s what I&#x27;ll do in my response:
+
+Acknowledge that the earlier L3 table had an arithmetic error: the value w sum = 1.5 w sum
+
+=1.5 stated in the text does not match the numbers in the table (which were computed with different, unspecified w sum w sum
+
+). The qualitative conclusion (failure is possible when overlap is sufficient) survives, but the exact example needs to be redone.
+
+Derive the general threshold formula.
+
+Give a correctly computed concrete example.
+
+Let me finalize the derivation:
+
+Condition: q 1 a q 2 b ≤ q 1 + q 2 q 1 a
+
+q 2 b
+
+≤q 1
+
++q 2
+
+, where a = w 1 / w sum a=w 1
+
+/w sum
+
+, b = w 2 / w sum b=w 2
+
+/w sum
+
+, s = a + b = ( w 1 + w 2) / w sum ≥ 1 s=a+b=(w 1
+
++w 2
+
+)/w sum
+
+≥1.
+
+Define g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+). Condition holds iff g ( q 2) ≤ 1 g(q 2
+
+)≤1.
+
+Case 1: disjoint ( s = 1 s=1): max g = b b ( 1 − b) 1 − b
+&lt; 1 g=b b (1−b) 1−b
+&lt;1 for all b
+∈ ( 0, 1) b∈(0,1). Holds for all q₁, q₂ ≥ 2.
+Wait but I need to be careful: at s = 1 s=1, a+b=1, so b ≤ 1 b≤1 and a = 1 − b a=1−b. Max g g over q₂ is b b ( 1 − b) 1 − b b b (1−b) 1−b. Since this is &lt; 1 for b
+∈ ( 0, 1) b∈(0,1), max g
+&lt; 1 g&lt;1? Hmm need to check the pre-factor.
+
+Actually g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+). With a + b = 1 a+b=1, this becomes q 1 1 − b q 2 b / ( q 1 + q 2) q 1 1−b
+
+q 2 b
+
+/(q 1
+
++q 2
+
+), which is the weighted geometric mean of q 1 q 1
+
+  and
+q 2 q 2
+
+  divided by arithmetic mean. By AM-GM, geometric ≤ arithmetic, so
+g ≤ 1 g≤1. ✓ Holds (with equality iff q 1 = q 2 = 1 q 1
+
+=q 2
+
+=1, which isn&#x27;t allowed since q ≥ 2). ✓
+
+Case 2: strict subadditive ( s
+&gt; 1 s&gt;1, i.e., w sum
+&lt; w 1 + w 2 w sum
+
+&lt;w 1
+
++w 2
+
+):
+Max over q 2 q 2
+
+  at
+q 2 = b 1 − b q 1 q 2
+
+= 1−b b
+
+q 1
+
+  (for
+b
+&lt; 1 b&lt;1), value q 1 s − 1 b b ( 1 − b) 1 − b q 1 s−1
+
+b b (1−b) 1−b.
+Condition fails for some q 2 q 2
+
+  iff
+q 1 s − 1 b b ( 1 − b) 1 − b
+&gt; 1 q 1 s−1
+
+b b (1−b) 1−b
+&gt;1, i.e., q 1
+&gt; q 1
+∗: = [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+
+&gt;q 1
+∗
+
+ :=[b
+b (1−b) 1−b ] −1/(s−1).
+
+Edge case: b=1 (containment, w sum = w 2 w sum
+
+=w 2
+
+): then g ( q 2) → q 1 a
+&gt; 1 g(q 2
+
+)→q 1 a
+
+&gt;1 as q 2 →
+∞ q 2
+
+→∞, so fails for all sufficiently large q 2 q 2
+
+. And q 2
+∗ q 2
+∗
+
+  doesn&#x27;t exist (no finite threshold). Instead, need
+q 2
+&gt; q 1 a / ( 1 − q 1 − a / 1) q 2
+
+&gt;q 1 a
+
+/(1−q 1 −a/1
+
+)... let me just say: fails for large q 2 q 2
+
+.
+
+Actually at b=1: g = q 1 a q 2 / ( q 1 + q 2) g=q 1 a
+
+q 2
+
+/(q 1
+
++q 2
+
+). Condition: q 1 a q 2 ≤ q 1 + q 2 q 1 a
+
+q 2
+
+≤q 1
+
++q 2
+
+, i.e., q 2 ( q 1 a − 1) ≤ q 1 q 2
+
+(q 1 a
+
+−1)≤q 1
+
+, i.e., q 2 ≤ q 1 / ( q 1 a − 1) q 2
+
+≤q 1
+
+/(q 1 a
+
+−1). If q 1 a
+&gt; 1 q 1 a
+
+&gt;1 (i.e., a &gt; 0, always true), then failing for q 2
+&gt; q 1 / ( q 1 a − 1) q 2
+
+&gt;q 1
+
+/(q 1 a
+
+−1).
+
+E.g. q₁=2, a=0.592: q₂ &gt; 2/(2^0.592 - 1) = 2/0.506 = 3.95. So q₂ ≥ 4 fails. Checks out with my earlier calc at w_sum = 1.2242.
+
+OK. So the general structure is clear.
+
+Let me also note the symmetric case: if we choose q₁ = q₂ = q, condition becomes q s
+&gt; 2 q q s
+&gt;2q, i.e., q s − 1
+&gt; 2 q s−1
+&gt;2, i.e., q
+&gt; 2 1 / ( s − 1) q&gt;2 1/(s−1).
+
+At s=1 (disjoint): q &gt; 2, never fails (since 2^{1/0} = ∞).
+At s → 1+: threshold → ∞.
+At s = 1.299: q &gt; 2^{3.34} = 10.1.
+At s = 2 (fully overlapping, but also same widths): q &gt; 2. So q ≥ 2 fails.
+
+Let me also verify the failing window for our example: w_sum = 1.3, w₁ = 0.7245, w₂ = 1.2242, a = 0.557, b = 0.941, s = 1.499, s-1 = 0.499.
+b^b(1-b)^{1-b} = 0.941^{0.941} · 0.059^{0.059} = 0.945 · 0.849 = 0.802.
+q₁* = 0.802^{-2.004} = 1.26.
+So q₁ ≥ 2 should fail (with q₂ in some window). q₂* = b/(1-b) · q₁ = 15.9 · q₁.
+For q₁ = 2: q₂* = 32.
+
+Let me check: q₁ = 2, q₂ = 32: g = 2^0.557 · 32^0.941/34 = 1.47 · 25.3 / 34 = 1.09. Fails! ✓ q₁ = 2, q₂ = 100: 1.47 · 76.4 / 102 = 1.10. Fails.
+q₁ = 2, q₂ = 1000: 1.47 · 672 / 1002 = 0.986. Holds!
+
+So failure at q₁=2 for q₂ from ~15 to ~800 roughly. Then holds again for large q₂.
+
+Let me find the exact bounds... The equation is q 1 a q 2 b = q 1 + q 2 q 1 a
+
+q 2 b
+
+=q 1
+
++q 2
+
+  with a=0.557, b=0.941, q₁=2.
+1.47 · q₂^0.941 = 2 + q₂.
+For q₂ around 1000: 1.47 · 672 = 988 vs 1002. Close.
+Try q₂ = 800: 1.47 · 800^0.941 = 1.47 · e^(0.941·6.685) = 1.47 · e^6.29 = 1.47 · 540 = 794. vs 802. Close but LHS &lt; RHS.
+Try q₂ = 900: 1.47 · e^(0.941·6.802) = 1.47 · e^6.40 = 1.47 · 601 = 883. vs 902. Holds.
+Try q₂ = 1000: 1.47 · 672 = 988 vs 1002. Holds.
+Try q₂ = 700: 1.47 · e^(0.941·6.551) = 1.47 · e^6.16 = 1.47 · 474 = 697 vs 702. Holds marginally.
+Try q₂ = 600: 1.47 · e^(0.941·6.397) = 1.47 · e^6.02 = 1.47 · 411 = 604 vs 602. Fails!
+Try q₂ = 500: 1.47 · e^(0.941·6.215) = 1.47 · e^5.85 = 1.47 · 347 = 510 vs 502. Fails.
+Try q₂ = 400: 1.47 · e^(0.941·5.991) = 1.47 · e^5.64 = 1.47 · 282 = 414 vs 402. Fails.
+Try q₂ = 300: 1.47 · e^(0.941·5.704) = 1.47 · e^5.37 = 1.47 · 214 = 315 vs 302. Fails.
+Try q₂ = 200: 1.47 · e^(0.941·5.298) = 1.47 · e^4.99 = 1.47 · 147 = 216 vs 202. Fails.
+Try q₂ = 100: 1.47 · 76.4 = 112 vs 102. Fails.
+Try q₂ = 50: 1.47 · e^(0.941·3.912) = 1.47 · e^3.68 = 1.47 · 39.6 = 58 vs 52. Fails.
+Try q₂ = 30: 1.47 · e^(0.941·3.401) = 1.47 · e^3.20 = 1.47 · 24.5 = 36 vs 32. Fails.
+Try q₂ = 20: 1.47 · e^(0.941·2.996) = 1.47 · e^2.82 = 1.47 · 16.8 = 24.7 vs 22. Fails.
+Try q₂ = 15: 1.47 · e^(0.941·2.708) = 1.47 · e^2.55 = 1.47 · 12.8 = 18.8 vs 17. Fails.
+Try q₂ = 10: 1.47 · e^(0.941·2.303) = 1.47 · e^2.17 = 1.47 · 8.76 = 12.9 vs 12. Fails.
+Try q₂ = 8: 1.47 · e^(0.941·2.079) = 1.47 · e^1.96 = 1.47 · 7.10 = 10.4 vs 10. Fails!
+Try q₂ = 6: 1.47 · e^(0.941·1.792) = 1.47 · e^1.69 = 1.47 · 5.42 = 7.97 vs 8. Holds marginally.
+Try q₂ = 7: 1.47 · e^(0.941·1.946) = 1.47 · e^1.83 = 1.47 · 6.23 = 9.16 vs 9. Fails!
+Try q₂ = 2: 1.47 · 2^0.941 = 1.47 · 1.92 = 2.82 vs 4. Holds.
+
+So for q₁=2, failure at q₂ ∈ [~7, ~700]. Wide window. Also q₂=8 fails but q₂=6 holds — there&#x27;s a lower bound around 6-7.
+
+And upper bound around 700-800.
+
+So the failing window is roughly q₂ ∈ [7, 700] for q₁=2 with w_sum=1.3.
+
+The window is bounded on both sides because for small q₂, q₁ dominates RHS and the LHS is too small; for large q₂, RHS ~ q₂ dominates and LHS grows like q₂^b with b&lt;1.
+
+OK so my threshold analysis: the failure set is an interval q 2 −
+&lt; q 2
+&lt; q 2 + q 2 −
+
+&lt;q 2
+
+&lt;q 2 +
+
+  where
+q 2 ± q 2 ±
+
+  solve
+q 1 a q 2 b = q 1 + q 2 q 1 a
+
+q 2 b
+
+=q 1
+
++q 2
+
+.
+
+Let me now also think about whether this threshold derivation is &quot;general&quot; enough. The user wants explicit derivation for general configurations. So we should:
+
+State the general problem and parameters.
+
+Derive threshold for disjoint case (holds always).
+
+Derive threshold for subadditive case (bounded window).
+
+Special case: containment (b=1, fails for large q₂).
+
+Symmetric case.
+
+Concrete verified example.
+
+Correct the earlier arithmetic error.
+
+Let me structure the response.
+
+Actually, one more consideration: the case where q₁ is the larger one. By symmetry, there&#x27;s an analogous formula. Let me include that.
+
+Also: I should note that q₁, q₂ must be integers ≥ 2 (numbers of values of the index). So the threshold isn&#x27;t just a real number — it&#x27;s about whether there exists an integer pair (q₁, q₂) with q₁, q₂ ≥ 2 in the failing region.
+
+OK let me write the response. I&#x27;ll be honest about the correction and derive the threshold cleanly.
+
+The response should be in Finnish, math-heavy, matching the style of earlier responses.
+
+Let me organize:
+
+Lähtökohta ja aiemman laskelman korjaus
+The earlier L3 table had an inconsistency: text said w_sum = 1.5, but some numbers were computed with different values.
+
+The qualitative conclusion survives; exact numbers need redoing.
+
+Here&#x27;s the corrected general analysis.
+
+Yleinen muotoilu
+Parameters w₁, w₂, w_sum, q₁, q₂
+
+a = w₁/w_sum, b = w₂/w_sum, s = a+b
+
+Condition: q₁^a q₂^b ≤ q₁ + q₂
+
+Note: convention φ = 2^{F/w}, so the condition is this (not exp).
+
+Tapaus 1: Erilliset (s = 1)
+Geometric-arithmetic mean inequality → always holds.
+
+Tapaus 2: Tiukka subadditiivisuus (s &gt; 1, b &lt; 1) g(q₂) = q₁^a q₂^b/(q₁+q₂), unimodal with max at q₂ = b/(1-b) · q₁
+
+max g = q₁^{s-1} b^b (1-b)^{1-b}
+
+Fails for some q₂ iff q₁ &gt; q₁* := [b^b(1-b)^{1-b}]^{-1/(s-1)}
+
+Failing q₂ interval solves q₁^a q₂^b = q₁ + q₂ (transcendental; numerical)
+
+Window bounded on both sides.
+
+Tapaus 3: Sisältyminen (b = 1)
+Fails for q₂ &gt; q₁/(q₁^a - 1)
+
+Symmetrinen erikoistapaus q₁ = q₂ = q: fails iff q^{s-1} &gt; 2, i.e., q &gt; 2^{1/(s-1)}
+
+Korjattu konkreettinen esimerkki w₁ = 0.7245, w₂ = 1.2242, w_sum = 1.3
+
+a = 0.557, b = 0.941, s = 1.499
+
+b^b(1-b)^{1-b} = 0.802, q₁* = 1.26 → all q₁ ≥ 2 fail for some q₂
+
+Failing window for q₁ = 2: q₂ ∈ [7, 700]
+
+Concrete: q₁ = 2, q₂ = 32 → g = 1.09, fails
+
+Mitä tämä antaa
+Complete geometric characterization of weak claim
+
+Symmetry: threshold not symmetric (q₁ is the &quot;small&quot; one, q₂ the &quot;large&quot; one), but formula works both ways
+
+Note: since a,b are determined by (w₁, w₂, w_sum), the threshold is a function of Crofton widths only.
+
+Connection to Lean: Lean can verify (e.g., w_sum in the containment case, or specific numeric windows).
+
+Let me also double-check the derivation of max g.
+
+g ( q 2) = q 1 a q 2 b / ( q 1 + q 2) g(q 2
+
+)=q 1 a
+
+q 2 b
+
+/(q 1
+
++q 2
+
+).
+
+Set q 2 = t q 1 q 2
+
+=tq 1
+
+: g = q 1 a ( t q 1) b / ( q 1 ( 1 + t)) = t b q 1 a + b − 1 / ( 1 + t) = t b q 1 s − 1 / ( 1 + t) g=q 1 a
+
+(tq 1
+
+) b /(q 1
+
+(1+t))=t b q 1 a+b−1
+
+/(1+t)=t b q 1 s−1
+
+/(1+t).
+
+d d t [ t b / ( 1 + t) ] = [ b t b − 1 ( 1 + t) − t b ] / ( 1 + t) 2 = t b − 1 [ b ( 1 + t) − t ] / ( 1 + t) 2 = t b − 1 [ b − t ( 1 − b) ] / ( 1 + t) 2 dt d
+
+[t b
+ /(1+t)]=[bt
+b−1 (1+t)−t b ]/(1+t) 2 =t b−1 [b(1+t)−t]/(1+t) 2 =t b−1 [b−t(1−b)]/(1+t) 2.
+
+Setting to zero: t
+∗ = b / ( 1 − b) t
+∗ =b/(1−b).
+
+Max value: g
+∗ = q 1 s − 1 ⋅ ( t
+∗) b / ( 1 + t
+∗) g
+∗ =q 1 s−1
+
+⋅(t
+∗) b /(1+t
+∗).
+
+( t
+∗) b = ( b / ( 1 − b)) b (t
+∗) b =(b/(1−b)) b.
+1 + t
+∗ = 1 + b / ( 1 − b) = 1 / ( 1 − b) 1+t
+∗ =1+b/(1−b)=1/(1−b).
+
+So g
+∗ = q 1 s − 1 ⋅ ( b / ( 1 − b)) b ⋅ ( 1 − b) = q 1 s − 1 ⋅ b b ( 1 − b) − b ⋅ ( 1 − b) = q 1 s − 1 ⋅ b b ( 1 − b) 1 − b g
+∗ =q 1 s−1
+
+⋅(b/(1−b)) b ⋅(1−b)=q 1 s−1
+
+⋅b b (1−b) −b ⋅(1−b)=q 1 s−1
+
+⋅b b (1−b) 1−b. ✓
+
+Good.
+
+Setting g
+∗
+&gt; 1 g
+∗
+&gt;1: q 1 s − 1
+&gt; [ b b ( 1 − b) 1 − b ] − 1 q 1 s−1
+
+&gt;[b b (1−b) 1−b ] −1, q 1
+&gt; [ b b ( 1 − b) 1 − b ] − 1 / ( s − 1) q 1
+
+&gt;[b b (1−b) 1−b ] −1/(s−1). ✓
+
+Let me also compute for the symmetric case s = 1.499, q* = 2^{1/0.499} = 2^{2.004} = 4.01. So symmetric failure starts at q = 5?
+
+q = q₁ = q₂ = 5, w_sum = 1.3 (but need w₁ = w₂ for symmetry): let&#x27;s use w₁ = w₂ = 1, w_sum = 1.3. Then a = b = 1/1.3 = 0.769, s = 1.538, s-1 = 0.538.
+q^{0.538} &gt; 2: q &gt; 2^{1/0.538} = 2^{1.858} = 3.62. So q ≥ 4 fails.
+
+Check q = 4: g = 4^{0.769} · 4^{0.769}/8 = 4^{1.538}/8 = 4^{1.538} / 8 = e^{1.538·1.386}/8 = e^{2.13}/8 = 8.42/8 = 1.05. Fails! ✓
+Check q = 3: 3^{1.538}/6 = e^{1.538·1.099}/6 = e^{1.69}/6 = 5.42/6 = 0.90. Holds. ✓
+
+Good.
+
+Now let me write this all up in Finnish, matching the style of earlier responses.
+
+One more thought: should I note that the earlier table had the wrong number for the w_sum = 1.5 case? Yes, being honest about this matters given the user explicitly values knowing where the error-prone minimodels are.
+
+Let me also check the earlier L3 table entries once more to see if they were completely wrong or partially:
+
+Earlier L3 table (with stated w_sum = 1.5):
+
+q₁=2, q₂=2: exp ≈ 2.47, 4, holds. Actual with w_sum=1.5: 2^0.483 · 2^0.816 = 2^1.299 = 2.46. ✓ matches!
+
+q₁=4, q₂=2: exp ≈ 3.49, 6, holds. Actual: 4^0.483 · 2^0.816 = 1.952 · 1.762 = 3.44. Close (3.44 vs 3.49) ✓ approximately
+
+q₁=8, q₂=4: exp ≈ 7.05, 12, holds. Actual: 8^0.483 · 4^0.816 = 2.728 · 3.104 = 8.47. vs 7.05 — mismatch.
+
+q₁=16, q₂=8: exp ≈ 14.2, 24, holds. Actual: 3.813 · 5.464 = 20.8. vs 14.2 — mismatch.
+
+q₁=2, q₂=100: exp ≈ 96.5, 102, holds. Actual: 1.397 · 38.8 = 54.2. vs 96.5 — mismatch.
+
+q₁=2, q₂=1000: exp ≈ 1450, 1002, fails. Actual: 1.397 · 257 = 359. vs 1450 — mismatch.
+
+So the table has a mix of correct and incorrect values. The first two rows seem to be with w_sum = 1.5, and later rows seem to be with different values (or computed with errors). The &quot;1450&quot; and &quot;96.5&quot; numbers don&#x27;t match w_sum=1.5 OR w_sum=1.25 (which gives 1302 and 132.6).
+
+Hmm actually with w_sum = 1.25: q₁=2, q₂=100 → 1.495 · 88.7 = 132.6. vs 96.5. Doesn&#x27;t match either.
+With w_sum = 1.2242 (containment): a = 0.592, b = 1. q₁=2, q₂=100 → 2^0.592 · 100/(102) = 1.508 · 100/102 = 1.478. No.
+With w_sum = 1.3: a = 0.557, b = 0.941. q₁=2, q₂=100 → 1.47 · 76.4 = 112. vs 96.5. Doesn&#x27;t match.
+With w_sum = 1.4: a = 0.517, b = 0.874. q₁=2, q₂=100 → 1.43 · 60.5 = 86.5. vs 96.5. Close-ish.
+With w_sum = 1.35: a = 0.537, b = 0.907. q₁=2, q₂=100 → 1.45 · 69.2 = 100. vs 96.5. Close!
+With w_sum = 1.37: a = 0.529, b = 0.893. q₁=2, q₂=100 → 1.44 · 65.8 = 94.8. vs 96.5. Close!
+With w_sum = 1.36: a = 0.533, b = 0.900. q₁=2, q₂=100 → 1.445 · 67.2 = 97.1. vs 96.5. Close!
+
+So the 96.5 number corresponds roughly to w_sum ≈ 1.36, not 1.5. And 1450 for q₂=1000... let me check w_sum=1.36: 1.445 · 1000^0.9 = 1.445 · 501 = 724. vs 1450. Doesn&#x27;t match.
+
+Hmm inconsistent even internally. I&#x27;ll just say the table had arithmetic errors and redo cleanly.
+
+Actually, let me look once more at the table values: 2.47, 3.49, 7.05, 14.2, 96.5, 1450.
+
+Consider these might be computed with the wrong formula e (...) e (...)
+  instead of
+2 (...) 2 (...), i.e., forgetting ln 2 factor:
+At w_sum = 1.5: exp((0.7245 · 1 + 1.2242 · 1)/1.5) = exp(1.949/1.5) = exp(1.299) = 3.67. vs 2.47. Not matching.
+At w_sum = 1.5: exp((0.7245·1 + 1.2242·2)/1.5) = exp(3.17/1.5) = exp(2.12) = 8.32. vs 3.49. No.
+
+Hmm. Maybe log base 2 was used but then exp applied... exp((0.7245·1 + 1.2242·2)/1.5) — but the 1, 2 are already log₂q values, so numerator is in &quot;bits × width&quot; units. Then divided by width gives bits. exp(bits) is not meaningful unless converted.
+
+(0.7245·1 + 1.2242·2)/1.5 = (0.7245 + 2.448)/1.5 = 3.173/1.5 = 2.115. exp(2.115) = 8.29. 2^{2.115} = 4.33. Neither is 3.49.
+
+(0.7245·2 + 1.2242·1)/1.5 = (1.449 + 1.224)/1.5 = 2.673/1.5 = 1.782. exp(1.782) = 5.94. 2^{1.782} = 3.44. YES! 3.44 ≈ 3.49. So for q₁=4, q₂=2 (swapped!): 2^{1.782} = 3.44. But reported 3.49 — slight rounding error perhaps.
+
+Wait so q₁=4 row gives q₂=2 (4^1 · 2^2 in log₂ = 2·1 + 1·2 = wait log₂4 = 2, log₂2 = 1). So (0.7245·2 + 1.2242·1)/1.5 = (1.449+1.224)/1.5 = 1.782, 2^1.782 = 3.44. And reported 3.49 — maybe rounded differently. Hmm 3.44 vs 3.49 — that&#x27;s a 1.4% error, might be rounding from different w values.
+
+For q₁=8, q₂=4: (0.7245·3 + 1.2242·2)/1.5 = (2.174 + 2.448)/1.5 = 4.622/1.5 = 3.081. 2^{3.081} = 8.46. vs 7.05. Mismatch!
+
+Hmm. But the first row (2.47) was very close to 2^1.299 = 2.46. Let me check: 2^{1.299} = 2.46 (using log₂ 2 = 1 each: (0.7245·1 + 1.2242·1)/1.5 = 1.949/1.5 = 1.299). 2^{1.299} = 2.46. ✓
+
+And 3.49 for q₁=4, q₂=2: let me try 2^{(0.7245·2 + 1.2242·1)/1.5} = 2^{1.782} = 3.44. Close to 3.49, slight error.
+
+And 7.05 for q₁=8, q₂=4: 2^{(0.7245·3 + 1.2242·2)/1.5} = 2^{3.081} = 8.45. vs 7.05. Doesn&#x27;t match!
+
+Or maybe q₁=8, q₂=4 swapped: 2^{(0.7245·3 + 1.2242·2)/1.5}... wait that&#x27;s the same.
+
+Hmm. Let me try w_sum=1.5 but only partial sum: maybe I only included w₁ or something. 8^0.483 · 4^0.816 = 2.728 · 3.104 = 8.47. Same.
+
+Try (0.7245·3 + 1.2242·1.5)/1.5 for q₁=8, q₂=4: = (2.174 + 1.836)/1.5 = 4.01/1.5 = 2.673. 2^{2.673} = 6.38. vs 7.05. Close-ish but no.
+
+I give up trying to reconstruct the exact error. Let me just note there were arithmetic inconsistencies and redo cleanly.
+
+Let me finalize.
+
+Actually one more: with the values given (2.47, 3.49, 7.05, 14.2, 96.5, 1450), notice the growth ratio: 2.47 → 3.49 (×1.41) → 7.05 (×2.02) → 14.2 (×2.01) → 96.5 (for q₂=100, larger jump) → 1450 (for q₂=1000).
+
+If the values follow q₂ growth... The rows for q₁=4,8,16 double the &quot;both&quot;. So they should scale like 2^s ≈ 2^{1.299} = 2.46 per doubling. And 2.47 → 3.49 is ×1.41 (not 2.46). Hmm.
+
+You know what, let me just move on and be honest: earlier numbers had inconsistencies; here&#x27;s the correct derivation.
+
+Let me now compute correctly for the response. Let me use a clean example:
+
+Example: w₁ = 0.7245 (Δ(2,3,7)), w₂ = 1.2242 (Δ(3,3,4)), w_sum = 1.3 (overlap).
+a = 0.557, b = 0.941, s = 1.499.
+
+Threshold: q₁* = [0.941^0.941 · 0.059^0.059]^{-1/0.499}
+0.941^{0.941} = e^{0.941·ln0.941} = e^{0.941·(-0.0608)} = e^{-0.0572} = 0.944 0.059^{0.059} = e^{0.059·ln0.059} = e^{0.059·(-2.830)} = e^{-0.167} = 0.846
+Product = 0.798 q₁* = 0.798^{-2.004} = 1.26
+
+So all q₁ ≥ 2 exceed q₁. Failure happens for some q₂.
+Optimal q₂ for q₁ = 2: q₂ = b/(1-b) · q₁ = 0.941/0.059 · 2 = 31.9 ≈ 32.
+
+Check g(32) with q₁=2: 2^0.557 · 32^0.941 / 34 = 1.47 · 25.3 / 34 = 1.09. Fails ✓.
+
+Bounded window: solve 2^0.557 · q₂^0.941 = 2 + q₂.
+Lower bound: try q₂ = 6: 1.47 · 5.42 = 7.97 vs 8. Holds.
+q₂ = 7: 1.47 · 6.23 = 9.16 vs 9. Fails. Lower bound ≈ 6.5-7.
+Upper bound: q₂ = 500: 1.47 · 347 = 510 vs 502. Fails.
+q₂ = 700: 1.47 · 474 = 697 vs 702. Holds.
+q₂ = 600: 1.47 · 411 = 604 vs 602. Fails.
+q₂ = 650: 1.47 · 442 = 650 vs 652. Holds.
+q₂ = 620: 1.47 · 423 = 622 vs 622. Borderline.
+So upper bound ≈ 620.
+
+So failing window for q₁ = 2: q₂ ∈ [7, 620].
+
+Good. Let me verify once more with correct arithmetic.
+q₁=2, q₂=32: 2^0.557 = 1.469, 32^0.941 = e^{0.941·3.466} = e^{3.262} = 26.1. Product = 38.3. /34 = 1.13. Fails ✓ q₁=2, q₂=7: 1.469 · 7^0.941 = 1.469 · e^{0.941·1.946} = 1.469 · e^{1.831} = 1.469 · 6.24 = 9.17. /9 = 1.019. Fails ✓ q₁=2, q₂=6: 1.469 · 6^0.941 = 1.469 · e^{0.941·1.792} = 1.469 · e^{1.686} = 1.469 · 5.40 = 7.93. /8 = 0.99. Holds ✓ q₁=2, q₂=620: 1.469 · 620^0.941 = 1.469 · e^{0.941·6.430} = 1.469 · e^{6.05} = 1.469 · 424 = 623. /622 = 1.002. Fails marginally.
+q₁=2, q₂=650: 1.469 · 650^0.941 = 1.469 · e^{0.941·6.477} = 1.469 · e^{6.095} = 1.469 · 443 = 651. /652 = 0.998. Holds marginally.
+
+So window ≈ [7, 625] for q₁ = 2.
+
+Symmetric case with these parameters (not directly applicable since w₁ ≠ w₂, but for the &quot;q₁ = q₂&quot; hypothetical): q^{0.499} &gt; 2, q &gt; 2^{2.004} = 4.01. So q ≥ 5 fails symmetrically.
+
+OK. Now write up.
+
+Also: should mention that the a, b, s are functions of the Crofton widths only, so the threshold is completely determined by geometry — no free parameters beyond (w₁, w₂, w_sum). And q₁, q₂ are combinatorial (index sizes).
+
+Also worth mentioning: the Lean formalization has croftonWidth_triple etc. so specific (w₁, w₂, w_sum) values could in principle be verified. But the threshold formula itself is a real-analytic statement — Lean would verify specific instances.
+
+Let me write the response now.
+
+Also I need to think about the earlier &quot;correction&quot; point. In my last message I said earlier table was L3 &quot;verified&quot;. But my L3 numbers were incorrect. Let me be honest. Looking at my previous response: &quot;q₁=2, q₂=1000: exp ≈ 1450, 1002, fails&quot;. The correct value depends on w_sum.
+
+For w_sum = 1.5: 359, holds.
+For w_sum = 1.3: 2^0.557 · 1000^0.941 = 1.47 · e^{6.5} = 1.47 · 665 = 977. vs 1002. Holds marginally (close).
+For w_sum = 1.25: 1.495 · 871 = 1302 vs 1002. Fails.
+For w_sum = 1.2242 (containment): 2^0.592 · 1000 / 1002 = 1.508 · 0.998 = 1.505. Fails (marginal, but yes).
+
+So the &quot;1450&quot; number is closest to the w_sum=1.25 or w_sum=1.2242 case. But the text said w_sum = 1.5.
+
+I&#x27;ll note: the earlier L3 table&#x27;s stated w_sum = 1.5 does not match the numbers in the table (which correspond to w_sum ≈ 1.25–1.3); the qualitative conclusion (failure possible with sufficient overlap) survives, but the specific table needs redoing. This is exactly the kind of &quot;minimodel&quot; issue the user is asking me to flag.
+
+OK let me write it.
+
+One more thing — should I also note the correction to &quot;asymmetric q₂ ≫ q₁&quot;? In my L3 response I said &quot;rikkoutuu... kun (ii) jaetut indeksit ovat hyvin epäsymmetrisiä (q₂ ≫ q₁)&quot;. Actually the failing window is centered at q₂ ≈ b/(1-b) · q₁, which for b close to 1 is q₂ ≫ q₁, but for b = 1/2 (equal widths) is q₂ ≈ q₁ (symmetric). So &quot;extreme asymmetry&quot; is only needed when b ≈ 1 (near-containment). For moderate overlap, symmetric failure is possible.
+
+Let me include that clarification too.
+
+Structure:
+
+Korjaus aiempaan: aikaisempi L3 taulukko oli epäjohdonmukainen; korjataan
+
+Yleinen muotoilu ja parametrit
+
+Tapaus 1: erilliset (s=1) - aina pätee
+
+Tapaus 2: tiukka subadditiivisuus (s&gt;1, b&lt;1) - kynnys ja ikkuna
+
+Tapaus 3: sisältyminen (b=1) - raja
+
+Symmetrinen tapaus
+
+Korjattu konkreettinen esimerkki
+
+Mitä tämä antaa ja mitä ei
+
+Let me write.</div></details>
+<div class="entry-pager"><a href="041_phase_2_l3_weak_claim_recap_and_general_threshold_plan.html">&larr; 041 · Edellinen</a><a href="043_phase_2_weak_subadditivity_and_three_regimes.html">Seuraava · 043 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

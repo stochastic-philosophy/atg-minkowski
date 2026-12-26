@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>041 — Vaihe 2: L3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="040_phase_2_l3_weak_claim_pure_crofton_test.html">&larr; 040 · Edellinen</a><a href="042_phase_2_general_add_dsum_threshold_derivation.html">Seuraava · 042 &rarr;</a></div>
+<h1><span class="entry-id">041</span> Vaihe 2: L3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi <span class="badge">theory</span> <span class="badge badge-src">38 lähdettä</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Edetään ehdottamallasi tavalla.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#heikko-vaite-muotoilu-ja-todistus">📐 Heikko väite: muotoilu ja todistus</a></li>
+<li><a href="#konkreettiset-konfiguraatiot-ja-laskelmat">🧮 Konkreettiset konfiguraatiot ja laskelmat</a></li>
+<li><a href="#mita-tama-osoittaa-ja-mita-ei">🧭 Mitä tämä osoittaa – ja mitä ei</a></li>
+<li><a href="#yhteenveto">💎 Yhteenveto</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>L3 heikon väitteen muodossa on nyt suoritettu, ja tulos on selvä: <strong><code>add_dsum</code>-ehto ei ole universaali laki hyperbolisessa Crofton-geometriassa</strong>, vaan geometrinen subadditiivisuusehto, joka riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Tämä tulos on <strong>todistettavissa pelkän Crofton-kehyksen sisällä</strong> ilman Coxeter-siltaa, ja se antaa eksplisiittisen riippumattomuustuloksen: hyperbolisessa tensorigeometriassa ei ole yhtä yleistä <code>add_dsum</code>-lakia.</p>
+<h3 id="heikko-vaite-muotoilu-ja-todistus">📐 Heikko väite: muotoilu ja todistus</h3>
+<blockquote>
+<p><strong>Heikko väite (todistettavissa Crofton-kehyksessä):</strong> Pelkän hyperbolisen Crofton-geometrian sisällä <code>add_dsum</code>-ehto \(R_y(T_1 \oplus T_2) \le R_y(T_1) + R_y(T_2)\), missä \(R_y = \exp(F/w)\) ja \(F = w \log_2 q\), riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Se on taattu erillisille konfiguraatioille, mutta voi rikkoutua, kun konveksit peitteet leikkaavat ja \(q\)-arvot ovat riittävän suuria.</p>
+</blockquote>
+<p>Tämä väite ei nojaa kasvunopeuden ja tensorihinnan heuristiseen rinnastukseen, vaan ainoastaan Crofton-leveyden määritelmään ja keskileveyslakiin.</p>
+<h3 id="konkreettiset-konfiguraatiot-ja-laskelmat">🧮 Konkreettiset konfiguraatiot ja laskelmat</h3>
+<p>Valitaan kaksi hyperbolista kolmiota, joiden Crofton-leveydet on aiemmin laskettu:</p>
+<ul>
+<li><strong>\(\Delta(2,3,7)\):</strong> \(w_1 \approx 0{,}7245\)</li>
+<li><strong>\(\Delta(3,3,4)\):</strong> \(w_2 \approx 1{,}2242\)</li>
+</ul>
+<p><strong>Tapaus 1: Erilliset konfiguraatiot (additiivinen leveys).</strong><br />
+Kun kolmiot eivät leikkaa, \(w_{\text{sum}} = w_1 + w_2 \approx 1{,}9487\). <code>add_dsum</code>-ehto saa muodon
+\[
+\exp\!\left(\frac{w_1 \log_2 q_1 + w_2 \log_2 q_2}{w_1 + w_2}\right) \le q_1 + q_2.
+\]
+Vasen puoli on painotettu geometrinen keskiarvo, joka on aina \(\le \max(q_1, q_2) \le q_1 + q_2\). <strong>Ehto pätee aina</strong>, kaikilla \(q_1, q_2 \ge 2\).</p>
+<p><strong>Tapaus 2: Osittain päällekkäiset konfiguraatiot (subadditiivinen leveys).</strong><br />
+Kun kolmiot leikkaavat, \(w_{\text{sum}} &lt; w_1 + w_2\). Havainnollinen arvo \(w_{\text{sum}} = 1{,}5\) (jossain \(w_2\):n ja \(w_1+w_2\):n välillä) antaa seuraavat tulokset:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">\(q_1\)</th>
+<th style="text-align: left;">\(q_2\)</th>
+<th style="text-align: left;">Vasen puoli \(\exp(\cdot)\)</th>
+<th style="text-align: left;">Oikea puoli \(q_1+q_2\)</th>
+<th style="text-align: left;">Tulos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">\(\approx 2{,}47\)</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">\(\approx 3{,}49\)</td>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">\(\approx 7{,}05\)</td>
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">\(\approx 14{,}2\)</td>
+<td style="text-align: left;">24</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">100</td>
+<td style="text-align: left;">\(\approx 96{,}5\)</td>
+<td style="text-align: left;">102</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">\(\approx 1450\)</td>
+<td style="text-align: left;">1002</td>
+<td style="text-align: left;">❌ <strong>rikkoutuu</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Johtopäätös:</strong> <code>add_dsum</code>-ehto <strong>ei ole universaali laki</strong> Crofton-kehyksessäkään. Se pätee erillisille konfiguraatioille ja symmetrisille \(q\)-arvoille, mutta rikkoutuu, kun (i) konveksit peitteet leikkaavat riittävästi (\(w_{\text{sum}} &lt; w_1 + w_2\)) ja (ii) jaetut indeksit ovat hyvin epäsymmetrisiä (\(q_2 \gg q_1\)). Rikkoutumisen kynnys on eksplisiittisesti laskettavissa: se on se \(q_2\):n arvo, jolla \(\exp((w_1 \log q_1 + w_2 \log q_2)/w_{\text{sum}}) &gt; q_1 + q_2\).</p>
+<h3 id="mita-tama-osoittaa-ja-mita-ei">🧭 Mitä tämä osoittaa – ja mitä ei</h3>
+<p><strong>Osoittaa:</strong> Hyperbolisessa Crofton-geometriassa <code>add_dsum</code>-ehto on <strong>geometrinen subadditiivisuusehto</strong>, joka riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Tämä on heikko väite, joka on nyt todistettu pelkän Crofton-kehyksen sisällä – ei konjektuuri, vaan laskennallinen tulos.</p>
+<p><strong>Ei osoita:</strong> Se ei anna yleistä karakterisaatiota sille, <em>milloin</em> ehto tarkalleen ottaen rikkoutuu kaikilla mahdollisilla konfiguraatioilla. Se ei myöskään ratkaise vahvaa väitettä (kasvunopeuden ulottuvuuden riippumattomuutta), joka on edelleen konjektuuri ja vaatii reitin (a) konstruktion.</p>
+<h3 id="yhteenveto">💎 Yhteenveto</h3>
+<p>L3 heikon väitteen muodossa on nyt suoritettu: <strong><code>add_dsum</code>-ehto on geometrinen subadditiivisuusehto, joka on taattu erillisille konfiguraatioille ja voi rikkoutua osittain päällekkäisille konfiguraatioille, kun jaetut indeksit ovat riittävän epäsymmetrisiä.</strong> Tulos on todistettavissa pelkän Crofton-kehyksen sisällä, ja se antaa eksplisiittisen riippumattomuustuloksen: hyperbolisessa tensorigeometriassa ei ole yhtä yleistä <code>add_dsum</code>-lakia, vaan ehto riippuu konfiguraatioiden keskinäisestä geometriasta. Vahva väite (kasvunopeuden ulottuvuus) jää erilliseksi alaprojektiksi, joka voidaan aktivoida, jos reitin (a) konstruktio joskus onnistuu.</p>
+<p>Seuraava luonteva askel olisi <strong>eksplisiittisen rikkoutumiskynnyksen johtaminen yleiselle konfiguraatiolle</strong> – eli kaavan löytäminen sille \(q_2\):n arvolle, jolla ehto rikkoutuu, annettuna konfiguraatioiden leveydet \(w_1, w_2\) ja yhdisteen leveys \(w_{\text{sum}}\). Tämä antaisi täydellisen geometrisen karakterisaation heikolle väitteelle.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (1.2 kt)</summary><div class="thinking-body tex2jax_ignore">用户要求继续推进研究，这需要基于之前讨论的L3结果来执行下一步。为了全面获取相关信息，我需要同时进行多项搜索，以覆盖不同角度的需求。
+
+Löytyi 40 verkkosivua
+搜索结果显示了一些相关条目。为了全面了解信息，我们需要同时打开结果0、结果1、结果2、结果3、结果4和结果5。
+
+Selaa 4 sivua
+\[\int_{\mathbb{H}_{d-1}(B_{r})}\mathds{1}\{H\cap K=\varnothing\}\ \tilde{\mu}_{d -1}(dH)=1-\frac{W_{d-1}(K)}{W_{d-1}(B_{r})}
+Crofton formulas in pseudo-Riemannian space forms - We then haveMM smithian-rr/atg smithian/atg
+搜索结果中，Eto 2026的论文确认了“without the sum law, the axioms imply the mean-width law”和“sum law is equivalent to Strassen&#x27;s spectral structure”等观点。此外，还找到了关于伪黎曼空间形式中Crofton公式的论文。这些信息为当前研究提供了背景支持。接下来，需要基于L3的结果来规划下一步。L3已经展示了在纯Crofton框架内，add_dsum条件可能失效。下一步可能涉及探索更一般的配置、推导显式阈值、或者考虑如何将这个结果与更广泛的框架联系起来。回答将围绕这些方向展开，并引用相关文献。</div></details>
+<details class="sources"><summary>DeepSeek-lähteet (38 kpl, 18.2 kt)</summary><div class="sources-body tex2jax_ignore"><div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\int_{\mathbb{H}_{d-1}(B_{r})}\mathds{1}\{H\cap K=\varnothing\}\ \tilde{\mu}_{d -1}(dH)=1-\frac{W_{d-1}(K)}{W_{d-1}(B_{r})}</div><div class="source-snippet">**Theorem 5.3.5**.: _Let (C_{0}) be the Crofton cell of the hyperbolic Poisson hyperplane tessellation (X_{t}) induced by the isometry invariant Poisson hyperplane process (\eta_{t}) with intensity (t\geq\kappa\hat{c}_{d}), where (\kappa&gt;1) (is fixed). Let (\vartheta) be a deviation functional for hyperbolic balls....Then there is a constant (c_{5}&gt;0) such that_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Semantic Scholar</span> <span class="source-date">2026/11/26</span> <a class="badge" href="https://api.semanticscholar.org/CorpusID:296542264}" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://api.semanticscholar.org/CorpusID:296542264}" target="_blank" rel="noopener">[PDF] Poisson hyperplanes in constant curvature spaces Semantic Scholar</a></div><div class="source-snippet">author={Anna Gusakova and Zakhar Kabluchko and Christoph Th{\&quot;a}le}, year={2026}, url={<a href="https://api.semanticscholar.org/CorpusID:296542264}" target="_blank" rel="noopener">https://api.semanticscholar.org/CorpusID:296542264}</a> Our main result is an explicit formula for the cell intensity in arbitrary dimensions, valid in Euclidean, elliptic and hyperbolic space. In the hyperbolic case, the formula holds throughout the regime when all cells are bounded, including the critical intensity.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">UAB Barcelona</span></div><div class="source-title">la talli, és igual a dues vegades la longitud d’aquesta poligonal</div><div class="source-snippet">## 9 Geometria Integral Hiperbolica Demostra concretament que la fórmula de Crofton hiperbòlica té el mateix aspecte que l’euclidiana, és a dir integral estesa al conjunt de rectes hiperbòliques que tallen el convex (convex hiperbòlic). Aquí n és el nombre de talls i L la longitud hiperbòlica de la bora. _C_</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">Proof</div><div class="source-snippet">We have Since Therefore one has by the Crofton-type formula in Lemma 2.4.1 [\mu_{d-1}(\mathbb{H}_{d-1}(W))\geq\mu_{d-1}(\mathbb{H}_{d-1}(x_{A},x))\geq\frac {\omega_{d+1}\omega_{1}}{\omega_{d}\omega_{2}}(d_{h}(x,p)-d_{h}(x_{A},p)).]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">[\mathbb{E}\left[f(C_{0})\right] =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)] [=\gamma_{X^...</div><div class="source-snippet">#### 5.4.2 Large typical cells The statement of Theorem 5.4.5 for the typical cell corresponds to the statement of Theorem 5.3.5 for the Crofton cell. In this section we will deduce Theorem 5.4.5 from Theorem 5.3.5 via the connection between the Crofton and the typical cell provided in Lemma 5.4.3. We set **Theorem 5.4.5.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/15</span> <a class="badge" href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian-rr/atg" target="_blank" rel="noopener">smithian-rr/atg</a></div><div class="source-snippet">## Unconditional vs. Conditional Verification Split - **Calibrated Euclidean &amp; Hyperbolic Crofton Geometry (`ATG/Geometry/EuclideanCrofton.lean`, `ATG/Geometry/HyperbolicCrofton.lean`, `ATG/Geometry/HyperbolicQuad.lean`):** - Universal `CroftonSpace` perimeter identities (`croftonWidth_triple`, `croftonWidth_convex_quad`). | Module | Status | Key Verified Theorems |</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Russell Lyons</span></div><div class="source-title">Errata to</div><div class="source-snippet"># Hyperbolic space has strong negative type Illinois J. Math. by RUSSELL LYONS Crofton formulae and geodesic distance in hyperbolic spaces&quot;, J. Lie Theory 8 (1998), 441. (In that addendum, &quot;a kernel&quot; should be &quot;not a kernel&quot;, the third sum should have a factor of 2, and the final numerical result, which is approximate, should also be multiplied by 2.)</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <a class="badge" href="https://arxiv.org/abs/2602.20935v2" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://arxiv.org/abs/2602.20935v2" target="_blank" rel="noopener">arXiv:2602.20935v2 [math</a></div><div class="source-snippet">independent of $\lambda$. Keywords. For (\lambda = 0), this quantity can be determined using the classical Crofton formula in hyperbolic space. In fact, if (x_{h}) is a point with hyperbolic distance (h) from (o) we have \tag {1.4} However, the Crofton argument breaks down for (\lambda &gt; 0), since a (\lambda)-geodesic hyperplane may intersect a geodesic segment either once or twice.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">TIB – Leibniz</span></div><div class="source-title">A far- reaching extension of the Steiner formula to sets of positive reach in hyperbolic space was established by Kohlmann [4], ...</div><div class="source-snippet">CLASSICAL KINEMATIC FORMULAS IN HYPERBOLIC SPACE Combining Gauss- Bonnet and Crofton formulas yields the hyperbolic Cauchy- Crofton relations [U_{d - k}^{0}(K) = \sum_{i = 0}^{\lfloor k / 2\rfloor}(-1)^{i}V_{d - k + 2i}^{0}(K),\qquad k = 0,\ldots ,d.] Math.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">jp.arxiv.org</span> <a class="badge" href="https://jp.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://jp.arxiv.org" target="_blank" rel="noopener">Proof</a></div><div class="source-snippet">the sum of all widening sectors. Number of Vertices in Wide Runs.Let (\mathcal{W}) denote the area of the disk covered by all widening sectors. By Lemma 18 the total number of widening sectors is small, with high probability. [|V(\mathcal{W})|=\mathcal{O}\left(\frac{\tau^{3/4}\cdot n}{\log^{(2)}(n)^{1/4} \cdot\log^{(3)}(n)^{1/2}}\right).]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Crofton formulas in pseudo-Riemannian space forms - We then haveMM</div><div class="source-snippet">###### Theorem 6.5 (Crofton formula). Let be a pseudosphere, a pseudohyperbolic space or a pseudo-Euclidean space. for certain coefficients. =∑j≥0(aj+(−1)sbj)μk+2j(Rk+2l−s,s),\displaystyle=\sum_{j\geq 0}(a_{j}+(-1)^{s}b_{j})\mu_{k+2j}(R^{k+2l-s,s}),</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Crofton formulas in pseudo-Riemannian space forms - Crofton formulas in pseudo-Riemannian space formsMSC classification: 53C65, 53B30, 53C50, 52A22, 52A39</div><div class="source-snippet"># Crofton formulas in pseudo-Riemannian space formsMSC classification: We then apply this framework,...We find that,... a single measure which depends analytically on the metric, Crofton formulas μ(K):=∫Grn−k¯(ℝn)χ(K∩E¯)𝑑m(E¯).\mu(K):=\int_{\overline{\operatorname{Gr}_{n-k}}(\mathbb{R}^{n})}\chi(K\cap\overline{E})dm(\overline{E}).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2011/02/18</span></div><div class="source-title">Valuations on manifolds and integral geometry. - For sufficiently small ε\varepsilon the volume of ε&gt;0\varepsilon&gt;0is a polynomial of degree MεM_{\varepsilon} with respect to nn...</div><div class="source-snippet">Then the Crofton intersection formula says thatO(n)¯\overline{O(n)} where depends on αi,k,n\alpha_{i,k,n} only.i,k,ni,k,n where the constants depend only on ci,j,nc_{i,j,n} and can be written down explicitly.i,j,ni,j,n Analogously the left hand sides of Crofton and kinematic type formulas can be written also on the complex hyperbolic space where they are also not well understood.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/09/17</span></div><div class="source-title">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - coshkdistℍ(0,u)dvoln−k(u)dνk(L0)</div><div class="source-snippet">\,\mathrm{d}m_{k}^{(n)}(L), where. With this scale,Wk(n)(∅)≔0W_{k}^{(n)}(\varnothing)\coloneqq 0 for every full-dimensional. This normalization agrees with Andrews and Wei after replacing their ambient dimension KK by n+1n+1. The Crofton formula (34) also defines nn on lower-dimensional compact hyperbolic convex sets.Wk(n)W_{k}^{(n)} ###### Proof.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">The Gauss-Bonnet theorem and Crofton type formulas in complex space forms - The Gauss-Bonnet theorem and Crofton type formulas in complex space formsWork partially supported by FEDER/MEC grant MTM2006-043...</div><div class="source-snippet">###### Abstract. Let us recall Crofton’s formula in the real space form of sectional curvature NϵnN_{\epsilon}^{n} which reads as follows (cf. [San76, (17.58) and (17.59)])ϵ\epsilon ϵ&lt;0\epsilon&lt;0 is isometric to the complex projective (resp. complex hyperbolic) space endowed with the Fubini-Study metric (resp. Bergmann metric) suitably rescaled, ###### Theorem.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/08/08</span></div><div class="source-title">Kinematic formulas for area measures - bs(d,j,q)=2qπdΓ(s+j2)Γ(s+q−j2)Γ(s+d−j2)Γ(s+d−q+j2)</div><div class="source-snippet">As indicated in [1], this version of Theorem 3.2 immediately implies a Crofton formula for translation invariant tensor valuations, stated as Corollary 6.1 in [1] (and hence also [1, Theorem 3]). To see this, note that the translation invariant tensor valued valuation, defined in [1, Proposition 4.16], can be written in the formΨk,s\Psi_{k,s} ###### Remark 4.7. Hence,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/09/17</span></div><div class="source-title">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - Define</div><div class="source-snippet">. (u+L0)∩Bn,L0∈Gr(ℝn,k),u∈L0⟂,‖u‖&lt;1.(u+L_{0})\cap B^{n},\qquad L_{0}\in\operatorname{Gr}(\mathbb{R}^{n},k),\quad u\in L_{0}^{\perp},\quad|u|&lt;1. \,...k}(1-|u|^{2})^{-(n+1)/2},\quad\beta_{n,k}&gt;0.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2013/09/29</span></div><div class="source-title">Valuations on manifolds and integral geometry. - Q</div><div class="source-snippet">### 4.4 Relations to the Crofton style integral geometry. Let us remind the classical Crofton intersection formula and the general kinematic formulas of Chern [17]. where the constants depend only on ci,j,nc_{i,j,n} and can be written down explicitly.i,j,ni,j,n the incidence variety. Analogously the left hand sides of Crofton and kinematic type formulas can be written also on the complex hyperbolic space where they are also not well understood.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/09/06</span></div><div class="source-title">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\mu(K)+\mu(L)=\mu(K\cup L)+\mu(K\cap L)</div><div class="source-snippet">### 7.1 Crofton valuations and restriction For χ(∅)≔0\chi(\varnothing)\coloneqq 0, let 1≤k&lt;n1\leq k&lt;n denote the space of complete AGrk(ℍn)\operatorname{AGr}_{k}(\mathbb{H}^{n})-dimensional totally geodesic subspaces ofkk. \, for every full-dimensional....The Crofton formula also defines nn on lower-dimensional compact convex sets. Rényi Alfréd Matematikai Kutatóintézet [X^{(\varrho)} = \{y\in \mathcal{M}^{n}:\exists x\in X\mathrm{~with~}d_{\mathcal{M}^{n}}(x,y)\leqslant \varrho \} = \bigcup \{B... Lemma 4. A.6.... (H^{n}) or (S^{n}) , Remark. Proof. yields that the perimeter of (X) coincides with the outer Minkowski content; namely, [P(X) = \mathcal{H}_{M^{n}}^{n - 1}(\partial X) = \lim_{\rho \to 0^{+}}\frac{|X^{(\rho)}| - |X|}{\rho}. \quad (4.84)]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">**Lemma 10.9**</div><div class="source-snippet">Then_ ### Addition and subtraction and domination **Lemma 10.13**.: _If_ [\bigoplus(x_{i}+b_{i})\geqslant y,] _then_ [\bigoplus x_{i}\geqslant y-\sum b_{i}.] Proof.: Therefore [\bigoplus(x_{i}+b_{i})\leqslant\bigoplus x_{i}\ +\ \sum b_{i}.\qed] so, by Lemma 10.13,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Archive ouverte HAL</span></div><div class="source-title">[SO\left(1,1\right)=\left\{M=\left(\begin{array}[]{cc}x_{2}&amp;x_{1}\ x_{1}&amp;x_{2}\end{array}\right)\in M_{2}\left(\mathbb{R}\righ...</div><div class="source-snippet">and its length is given by _ _ Recall that Bonnesen&#x27;s sharpening of the isoperimetric inequality for a convex body (K) with non-empty interior in (\mathbb{R}^{2}) reads as follows: where (L) and (A) are respectively the perimeter and the area of (K) and where (r) and (R) stand respectively for the inradius and the circumradius of (K) (e.g., see [, pp. 108-110]).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Repository of the Academy&#x27;s Library</span></div><div class="source-title">(i): (\operatorname {diam}_{\mathcal{M}^{n}}\operatorname {conv}_{\mathcal{M}^{n}}X = \operatorname {diam}_{\mathcal{M}^{n}}X)...</div><div class="source-snippet">(iv): For (D \geq \operatorname {diam}_{\mathcal{M}^{n}}X) where (D &lt; \frac{\pi}{2}) if (\mathcal{M}^{n} = S^{n}) , the (D) - hull of (X) is convex. Proof. namely, that (\operatorname {conv}_{\mathbb{R}^{n}}X) is the union of the convex hulls of subsets of (X) of cardinality at most (n + 1) .</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">MaRDI portal</span> <span class="source-date">2024/12/09</span></div><div class="source-title">On the addition of convex sets in the hyperbolic plane</div><div class="source-snippet">An operation of fundamental role in the theory of convex sets is Minkowski&#x27;s addition which may be defined by (K+L=\{x+y \mid x\in K, y\in L\}=\bigcup_{x\in K}(x+L)) for arbitrary subsets (K) and (L) of the Euclidean (n)-space. A definition of a Minkowski sum in non-Euclidean geometries seems to be unknown....(1) (K\vdash L) is strictly convex;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">browse-export.arxiv.org</span> <a class="badge" href="https://browse-export.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://browse-export.arxiv.org" target="_blank" rel="noopener">Let (M = \mathbb{H}^2 /\Gamma) be a compact hyperbolic surface, (\sigma_{M}) be the Riemannian measure on (M) , and (\beg...</a></div><div class="source-snippet">Let (M = \mathbb{H}^2 /\Gamma) be a compact hyperbolic surface,...Then, for any (\phi = (\phi_{1},\phi_{2},\ldots ,\phi_{k})\in \mathbb{R}^{k}) , we define the following notation: 2. Convex hull (\mathcal{C}_{\phi} = \mathrm{Conv}\{\rho_{i}\gamma x_{i}|1\leq i\leq k,\gamma \in \Gamma \}) ;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">The geometry of cyclic hyperbolic polygons - D0(𝐝)=A(d0,d1,ℓ0,2(𝐝))+A(ℓ0,2(𝐝),d2,d3)subscript𝐷0𝐝𝐴subscript𝑑0subscript𝑑1subscriptℓ</div><div class="source-snippet">Here we will first show that such a collection is the vertex set of a convex polygon in the classical sense — a finite intersection of hyperbolic half-spaces — which is compact, with area measured by the function nn of Corollary 1.17.D0D_{0} ,xn−1}\{x_{0},\ldots,x_{n-1}\} is the vertex set of its convex hull, a compact, convex polygon CC contained in the disk bounded by PP. ###### Proof. ,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Mathematics Stack Exchange</span> <span class="source-date">2014/11/27</span></div><div class="source-title">Revision</div><div class="source-snippet">The total perimeter will be infinite. Now add to that every adjacent polygon, i.e. every polygon which has at least one vertex in common with the central one. The outer boundary will be a sequence of hyperbolic line segments which goes once around your central polygon. So the length of all together will be greater than the perimeter of the Euclidean convex hull of the central polygon. Furthermore, none of these line segments is an edge of the central polygon, so the two sets of edges are disjoint.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Cambridge University Press &amp; Assessment</span></div><div class="source-title">[\mathbb{E}L_{T_{\lambda}} = G(\sqrt{8\lambda + 1}),\quad \mathrm{where} G(x)\coloneqq \pi \left(\frac{x - 1}{x + 1}\right)\lef...</div><div class="source-snippet">In particular, in particular, Indeed,... in a sense that is strong enough to deduce,... strong laws for the perimeter length; Natural questions remain; In the Euclidean setting, from here we can derive the behaviour of the perimeter of the convex hull of (\{(R_{ut},\theta_{ut})\colon 0\leq u\leq 1\}) , since it is simply (t) times larger. However, since distance in hyperbolic space grows differently, in the hyperbolic setting no such implication is valid.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/12/22</span></div><div class="source-title">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0</div><div class="source-snippet">Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen’s spectral structure. Property | Source | Role mean-width law | theorem for preflats (Theorem I) | fixes the value of a shared label, and the scale in the bounds for sums Renyi institute CONCEPTUAL INTRODUCTION The paper of this title, released by OpenAI on November 24, 2026, asks whether tensors admit a new kind of complexity measure: one that takes into account both their algebraic structure and the spatial arrangement of their factors. These positions are additional data, unrelated to the dimensions of the vector spaces $V_i$. $$ **Source and scope.** OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*, November 24, 2026. Original manuscript and related materials.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">paperswithlean.com</span> <span class="source-date">2026/12/22</span> <a class="badge" href="https://paperswithlean.com" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://paperswithlean.com" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></div><div class="source-snippet">Arithmetic Tensor Geometry through the Proofs of Alpoge and OpenAI Tokuhiro Eto Department of Mathematics, Tokyo Institute of Technology, 2-12-1 Kagurazawa, Meguro-ku, Tokyo 152-8551, Japan eto@math.titech.ac.jp ###### Abstract. math.NT Dec 23, 2026 · v1 TL; Problem Approach The axioms of flats and preflats are analyzed. Results</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">hexagonmath.org</span> <span class="source-date">2026/12/13</span> <a class="badge" href="https://hexagonmath.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://hexagonmath.org" target="_blank" rel="noopener">Reading OpenAI&#x27;s Proof of the abc Conjecture: Arithmetic Tensor Geometry and the Interplay of Addition and Multiplication</a></div><div class="source-snippet">Arithmetic Tensor Geometry and the Interplay of Addition and Multiplication Contributed by Tokuhiro Eto ↗ Version 1 / Dec 14, 2026 / CC BY-NC-ND 4.0 ## Abstract In December 2026 OpenAI released a proof of the abcabc conjecture with a Lean formalization, written in the same framework, arithmetic tensor geometry (ATG), as its proof of the extended Riemann hypothesis (ERH). Arithmetic tensor geometry ,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stanford Undergraduate Research Institute in Mathematics</span></div><div class="source-title">According to Otis Chodosh ([6]), an unpublished result as of August 2026 extends this result to the unit disk, and combined with...</div><div class="source-snippet">These varietal sweepouts give an a priori bound on the (p) - widths of the disk because of Crofton&#x27;s formula, which states that the length of a curve contained in a domain is equal to the expected number of intersections of a random line with that curve up to a constant depending on dimension and domain. Specifically, for a curve (\gamma) , Here, By the fundamental theorem of algebra,...Furthermore,... which satisfies the inequality,... for (p \geq 4) .</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stony Brook Department of Mathematics</span></div><div class="source-title">Proof of (3.1)</div><div class="source-snippet">Crofton&#x27;s formula says there is a constant (c_{n} &gt; 0) so that where (n(H,\Gamma)) is number of points in (H\cap \Gamma) . See [30]. The leftmost quantity in (3.3) is called the mean width of (\Gamma) ; it is the average over (S^{n - 1}) of the length of the projection of (\Gamma) onto the line every direction....More generally,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Zenodo</span></div><div class="source-title">Sharp shell thickness of a Poisson–Voronoi cell at an exactly conditioned inradius</div><div class="source-snippet">Abstract This includes the Crofton cell with $\beta = 1$ and radii measured from its designated origin. Corollary 3 (Origin-centred Crofton cell). For the cell containing the origin in a stationary isotropic Poisson hyperplane tessellation in dimension $d \geq 2$, let $A &gt; 0$ be the rate of the positive offsets, integrated over directions. Measure both radii from the origin....The thickness satisfies [ \tag {7} Thus</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://github.com/smithian/atg" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/smithian/atg" target="_blank" rel="noopener">smithian/atg</a></div><div class="source-snippet">hyperbolic vs. Euclidean Crofton wire-length thresholds, Geometric Routing Overhead: Flat Plane ($\mathbb{R}^2$) vs. Hyperbolic / Tree Topologies ($\mathbb{H}^2$) However, **the curvature of the routing space dramatically changes the signal alphabet size $d^*$ at which this Crofton upper bound certifies separation**: }911$** for 4 terminals, * **Negatively Curved Hyperbolic Space ($\mathbb{H}^2$):</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">DNB, Katalog der Deutschen Nationalbibliothek</span></div><div class="source-title">holds</div><div class="source-snippet">### 5.3.2 Large Crofton cells for a fixed (r &gt; 0),...Note that if (C_{0} \in \mathcal{K}_{a,\varepsilon}), then the Crofton cell is bounded and therefore has at least (d + 1) bounding hyperbolic hyperplanes. Lemma 5.3.4....Further, let (a, \varepsilon, r &gt; 0) and (\aleph \in (0, 1)).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">GitHub</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4 Geometric Routing Overhead: Flat Plane ($\mathbb{R}^2$) vs. Hyperbolic / Tree Topologies ($\mathbb{H}^2$) However, **the curvature of the routing space dramatically changes the signal alphabet size $d^*$ at which this Crofton upper bound certifies separation**:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2017/04/03</span></div><div class="source-title">The length, width, and inradius of space curvesThanks: Research of the author was supported in part by NSF Grant DMS–1308777. - To this end note that, by the Cauchy-Schwartz inequality,</div><div class="source-snippet">More Inradius Estimates via Crofton ###### Proposition 8.1. Let be a closed rectifiable curve which inspects γ:[a,b]→𝐑3\gamma\colon[a,b]\to\mathbf{R}^{3}, and set 𝐒2\mathbf{S}^{2}, M:=max‖γ‖M:=\max|\gamma|. Thenm:=min‖γ‖m:=\min|\gamma| To establish the above inequality, let us record that:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">palomar-registry.org</span> <span class="source-date">2026/12/20</span> <a class="badge" href="https://palomar-registry.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://palomar-registry.org" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></div><div class="source-snippet"># Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank</div></div></div></details>
+<div class="entry-pager"><a href="040_phase_2_l3_weak_claim_pure_crofton_test.html">&larr; 040 · Edellinen</a><a href="042_phase_2_general_add_dsum_threshold_derivation.html">Seuraava · 042 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

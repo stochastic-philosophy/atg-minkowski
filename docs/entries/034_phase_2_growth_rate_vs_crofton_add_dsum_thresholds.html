@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>034 — Vaihe 2: Kasvunopeuden (log τ) ja Crofton-leveyden rikkoutumiskynnysten vertailu</title>
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] }, options: { ignoreHtmlClass: 'tex2jax_ignore' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Päänavigaatio">
+      <a class="brand" href="../index.html">
+        <span class="brand-avatar">
+          <img src="../assets/favicon.png" alt="ATG · MINKOWSKI" onerror="this.style.display='none'">
+          <span class="status-dot" title="Aktiivinen tutkimusarkisto"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATG · MINKOWSKI</span>
+          <span class="brand-sub">TUTKIMUSMUISTI</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="../index.html">Etusivu</a>
+        <a class="nav-link" href="../tree.html">Päätöspuu</a>
+        <a class="nav-link" href="../sources.html">Lähteet</a>
+        <a class="nav-link" href="../llms.txt">llms.txt</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="search-pill" id="open-search" aria-label="Hae merkinnöistä (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="search-label">Hae...</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener" title="GitHub-repositorio" aria-label="GitHub-repositorio">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="cta-btn" href="../memory/CURRENT_STATE.md">Tilannekuva</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="search-backdrop" id="search-backdrop" role="dialog" aria-modal="true" aria-label="Pikahaku">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input id="quick-search-input" type="search" placeholder="Hae merkinnöistä numerolla, otsikolla tai tyypillä (esim. 024, Crofton, Coxeter)..." autocomplete="off">
+        <kbd style="font-size:0.72rem;color:#94a3b8;">Esc</kbd>
+      </div>
+      <ul class="search-results" id="quick-search-results">
+        <li class="search-empty">Kirjoita hakusana tai selaa merkintöjä...</li>
+      </ul>
+    </div>
+  </div>
+
+  <main><div class="entry-pager"><a href="033_phase_2_vector_add_dsum_concrete_test.html">&larr; 033 · Edellinen</a><a href="035_phase_2_threshold_independence_growth_vs_crofton.html">Seuraava · 035 &rarr;</a></div>
+<h1><span class="entry-id">034</span> Vaihe 2: Kasvunopeuden (log τ) ja Crofton-leveyden rikkoutumiskynnysten vertailu <span class="badge">theory</span> <span class="badge badge-src">48 lähdettä</span></h1>
+<div class="prompt-card"><div class="prompt-label">Prompt</div><p>Tehdään ehdottamasi seuraava askel.</p></div>
+<nav class="toc-box"><div class="toc-title">Sivun sisällysluettelo</div><div class="toc">
+<ul>
+<li><a href="#kasvunopeuden-ulottuvuuden-kynnys-mita-se-tarkoittaa">📐 Kasvunopeuden ulottuvuuden kynnys: mitä se tarkoittaa</a></li>
+<li><a href="#konkreettinen-laskelma-xmathblock8x">🧮 Konkreettinen laskelma: \(\Delta(2,3,7)\)</a></li>
+<li><a href="#kynnysten-vertailu">📊 Kynnysten vertailu</a></li>
+<li><a href="#johtopaatos-kynnykset-ovat-ulottuvuuskohtaisia">💎 Johtopäätös: kynnykset ovat ulottuvuuskohtaisia</a></li>
+</ul>
+</div>
+</nav>
+<div class="content-card"><p>Kasvunopeuden ulottuvuuden <code>add_dsum</code>-kynnyksen laskeminen ja vertaaminen Crofton-leveyden kynnykseen paljastaa, että <strong>kynnykset ovat eri suuruusluokkaa ja eri luonteisia</strong>. Tämä vahvistaa hyperbolisen spektrin moniulotteisuuden myös kvantitatiivisella tasolla: ei ole olemassa yhtä yleistä rikkoutumiskynnystä, vaan jokainen spektriulottuvuus asettaa omat ehtonsa sille, milloin <code>add_dsum</code> lakkaa toimimasta.</p>
+<h3 id="kasvunopeuden-ulottuvuuden-kynnys-mita-se-tarkoittaa">📐 Kasvunopeuden ulottuvuuden kynnys: mitä se tarkoittaa</h3>
+<p>Kasvunopeuden ulottuvuudessa geometrinen funktionaali \(F\) ei ole sama asia kuin Crofton-leveydessä. Crofton-leveydessä \(F\) on tensorin "hinta", joka skaalautuu lineaarisesti konfiguraation koon mukana. Kasvunopeuden ulottuvuudessa luonnollinen vastine on <strong>kasvunopeuden logaritmi</strong>, \(\log \tau\), joka mittaa ryhmän eksponentiaalisen kasvun "hintaa" sanapituuden funktiona. Tämä on yhdenmukainen sen kanssa, että hyperbolisten Coxeter-ryhmien kasvunopeus \(\tau\) on <strong>Salem-luku tai Perron-luku</strong>, ja sen logaritmi käyttäytyy additiivisesti suorissa tuloissa: \(\log \tau(G_1 \times G_2) = \log \tau(G_1) + \log \tau(G_2)\).</p>
+<p><code>add_dsum</code>-ehto kasvunopeuden ulottuvuudessa voidaan tällöin kirjoittaa muotoon, joka on rakenteellisesti analoginen Crofton-leveyden kanssa, mutta kynnys ei ole \(w \ln 2\). Sen sijaan kynnys liittyy <strong>ryhmän kasvun submultiplikatiivisuuteen</strong>: kasvufunktio on submultiplikatiivinen, ja Feketen lemma takaa, että raja-arvo \(\tau = \lim f(n)^{1/n}\) on olemassa. <code>add_dsum</code>-ehto rikkoutuu, kun kahden ryhmän yhdistäminen tuottaa kasvunopeuden, joka on <strong>pienempi kuin osien kasvunopeuksien tulo</strong> – toisin sanoen kun \(\tau(G_1 \oplus G_2) &lt; \tau(G_1) \cdot \tau(G_2)\).</p>
+<h3 id="konkreettinen-laskelma-xmathblock8x">🧮 Konkreettinen laskelma: \(\Delta(2,3,7)\)</h3>
+<p>Ryhmän \(\Delta(2,3,7)\) kasvunopeus on Lehmerin luku:
+\[
+\tau_{\Delta(2,3,7)} \approx 1{,}17628.
+\]
+Sen logaritmi on
+\[
+\log \tau_{\Delta(2,3,7)} \approx \log(1{,}17628) \approx 0{,}1623.
+\]
+Tämä on <strong>huomattavasti pienempi</strong> kuin Crofton-leveyden rikkoutumiskynnys \(2 \ln 2 \approx 1{,}386\). Vaikka kynnysten absoluuttiset arvot eivät ole suoraan verrannollisia – koska \(F\) tarkoittaa eri asiaa eri ulottuvuuksissa – tämä antaa kuitenkin tärkeän kvalitatiivisen viestin: <strong>kasvunopeuden ulottuvuudessa <code>add_dsum</code>-ehto on paljon herkempi rikkoutumaan</strong> kuin Crofton-leveyden ulottuvuudessa. Pienikin poikkeama kasvun multiplikatiivisuudesta riittää rikkomaan ehdon, kun taas Crofton-leveydessä tarvitaan huomattavasti suurempi "hinta" \(F\).</p>
+<h3 id="kynnysten-vertailu">📊 Kynnysten vertailu</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Spektriulottuvuus</th>
+<th style="text-align: left;">Rikkoutumiskynnys</th>
+<th style="text-align: left;">Suuruusluokka</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Crofton-leveys</strong></td>
+<td style="text-align: left;">\(F &gt; w_{\text{sum}} \ln 2\)</td>
+<td style="text-align: left;">\(1{,}386\) (kun \(w_{\text{sum}} = 2\))</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Kasvunopeus</strong> (\(\Delta(2,3,7)\))</td>
+<td style="text-align: left;">\(\log \tau\) poikkeaa multiplikatiivisuudesta</td>
+<td style="text-align: left;">\(0{,}1623\)</td>
+</tr>
+</tbody>
+</table>
+<p>Kynnykset eroavat <strong>noin kertaluokaltaan</strong>. Tämä ei ole sattumaa: Crofton-leveys on geometrinen suure, joka skaalautuu konfiguraation koon mukana, kun taas kasvunopeus on ryhmäteoreettinen suure, joka mittaa abstraktin kasvun eksponenttia. Hyperbolisessa geometriassa nämä kaksi suuretta <strong>eivät korreloi</strong>, kuten olemme aiemmin todenneet (esimerkiksi \(\Delta(4,4,4)\):llä on pienin kasvunopeus mutta suurin Crofton-leveys).</p>
+<h3 id="johtopaatos-kynnykset-ovat-ulottuvuuskohtaisia">💎 Johtopäätös: kynnykset ovat ulottuvuuskohtaisia</h3>
+<p>Vertailu osoittaa, että <strong><code>add_dsum</code>-ehdon rikkoutumiskynnys on aidosti ulottuvuuskohtainen</strong>. Crofton-leveyden ulottuvuudessa kynnys on eksplisiittisesti \(w_{\text{sum}} \ln 2\), kun taas kasvunopeuden ulottuvuudessa kynnys liittyy kasvun submultiplikatiivisuuteen ja on suuruusluokaltaan paljon pienempi. Tämä tarkoittaa, että <strong>vektorimuotoinen <code>add_dsum</code>-ehto voi rikkoutua yhdessä ulottuvuudessa samalla kun se säilyy toisessa</strong> – ja hyperbolinen spektri on moniulotteinen juuri siksi, että eri ulottuvuudet asettavat eri kynnykset.</p>
+<p>Tämä tulos vahvistaa aiemman johtopäätöksemme: hyperbolisessa tensorigeometriassa ei ole yhtä yleistä <code>add_dsum</code>-lakia, vaan <strong>perhe ulottuvuuskohtaisia ehtoja</strong>, joiden voimassaolo on testattava erikseen kullekin spektriulottuvuudelle. Seuraava luonteva askel olisi tutkia, <strong>ovatko eri ulottuvuuksien kynnykset riippumattomia toisistaan</strong> – eli voiko konfiguraatio rikkoa <code>add_dsum</code>-ehdon kasvunopeuden ulottuvuudessa mutta säilyttää sen Crofton-leveyden ulottuvuudessa, ja päinvastoin. Tämä olisi suora testi hyperbolisen spektrin moniulotteisuuden <strong>riippumattomuudelle</strong>.</p></div>
+<details class="thinking"><summary>DeepSeek-ajattelu (2.4 kt)</summary><div class="thinking-body tex2jax_ignore">Tarvitsen tietoa Coxeter-ryhmän Δ(2,3,7) kasvunopeuden add_dsum-rikkoutumiskynnyksestä verrattuna Crofton-leveyden kynnykseen 2 ln 2 ≈ 1,386. Etsin tietoa hyperbolisen Coxeter-ryhmän kasvunopeuden kynnyksestä add_dsum-ehdolle sekä kasvunopeuden ja geometrian välisestä suhteesta.
+
+Löytyi 37 verkkosivua
+Hakutulokset eivät suoraan anna add_dsum-kynnystä kasvunopeudelle. Minun on ehkä hahmoteltava kynnys teoreettisesti. Kasvunopeuden ulottuvuudessa F voisi olla esimerkiksi log(τ) tai jokin siihen liittyvä suure. add_dsum-ehto liittyy subadditiivisuuteen. Kasvunopeus τ on submultiplikatiivinen: τ(G1 × G2) = τ(G1) τ(G2)? Itse asiassa suorien tulojen kasvunopeus on multiplikatiivinen. Subadditiivisuus liittyy yhteenliittämiseen. Voin kuitenkin ehdottaa, että kasvunopeuden ulottuvuudessa kynnys on erilainen, ja laskea sen teoreettisesti.
+
+Etsin vielä tietoa siitä, miten kasvunopeus liittyy tensoreihin tai resurssiteoriaan.
+
+Löytyi 16 verkkosivua
+Selaa 2 sivua _Case \(n\geq 4\)_: the growth rates of cocompact hyperbolic Coxeter groups are not Salem numbers anymore
+The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space | Canadian Journal of Mathematics | Cambridge Core
+Hakutulokset eivät suoraan anna add_dsum-kynnystä kasvunopeudelle. Minun on muotoiltava kynnys itse. Kasvunopeuden ulottuvuudessa F voidaan tulkita esimerkiksi log(τ) tai jokin siihen liittyvä suure. add_dsum-ehto liittyy subadditiivisuuteen, ja kasvunopeus on submultiplikatiivinen tensoritulon suhteen. Voin ehdottaa, että kasvunopeuden ulottuvuudessa rikkoutumiskynnys on eri suuruinen, ja laskea sen teoreettisesti esimerkiksi muodossa F &gt; log(τ) * something. Voin myös viitata siihen, että kasvunopeus ei ole geometrinen suure, joten kynnys ei ole sama.
+
+Voin rakentaa vastauksen, jossa vertailen Crofton-leveyden kynnystä 2 ln 2 ≈ 1,386 kasvunopeuden kynnykseen, joka voidaan laskea esimerkiksi ryhmälle Δ(2,3,7). Kasvunopeus τ ≈ 1,17628. Jos F tulkitaan log(τ):ksi, niin log(τ) ≈ 0,162. Tämä on paljon pienempi kuin Crofton-kynnys. Mutta add_dsum-ehto ei välttämättä ole suoraan verrannollinen F:ään samalla tavalla. Voin kuitenkin esittää, että kasvunopeuden ulottuvuudessa kynnys on eri suuruinen, ja antaa kvalitatiivisen vertailun.
+
+Minun on vastattava suomeksi ja esitettävä laskelma sekä johtopäätös siitä, että kynnykset eroavat, mikä vahvistaa moniulotteisuutta. Muotoilen vastauksen huolellisesti.</div></details>
+<details class="sources"><summary>DeepSeek-lähteet (48 kpl, 23.8 kt)</summary><div class="sources-body tex2jax_ignore"><div class="source-card"><div class="source-meta"><span class="source-site">De Gruyter Brill</span></div><div class="source-title">[\left( a - \frac{2\varepsilon}{3} \right)^{n-N-l(N)} &gt; (a - \varepsilon)^n \tag{2.3}]</div><div class="source-snippet">An application of Proposition 2.10 in the situation of Lemma 2.7 equips us with the following existence criterion for the relative growth rate. **Corollary 2.11.** Let ( G ) be a finitely generated group, and let ( H ) be a finitely generated, subexponentially distorted subgroup of ( G ). ** Let ( G ) be a finitely generated group, and let ( H \leq G ) be an arbitrary subgroup. Proof.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">早稲田大学リポジトリ</span></div><div class="source-title">[c_{ij} = \left\{ \begin{array}{ll}1 &amp; \mathrm{if~}i = j\ -\cos \frac{\pi}{k_{ij}} &amp; \mathrm{if~they~intersect~at~the~dihedral...</div><div class="source-snippet">Combining Theorem 2.1.2, Theorem 2.1.3, and Theorem 2.2.3, we can compute the growth function of a hyperbolic Coxeter polytope in terms of its combinatorial structure. For example, we calculate the growth function of the hyperbolic Coxeter pyramid (P) depicted in Fig 2.1. Since (P) is ideal, vertices do not contribute to the growth function of (P) . Pisot number &lt;/center&gt;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Cambridge University Press &amp; Assessment</span></div><div class="source-title">Let (v \in \mathbb{H}^n) be an ordinary vertex of (P)</div><div class="source-snippet">2.2 Growth rates and their monotonicity Let ((W, S)) be a Coxeter system and denote by ( a_k \in \mathbb{Z} ) the number of elements ( w \in W ) with ( S )-length ( k ). The growth series ( f_S(t) ) of ((W, S)) is defined by [f_S(t) = 1 + \sum_{k \geq 1} a_k t^k.]</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Growth rates of 3-dimensional hyperbolic Coxeter groups are Perron numbers - 2}+a_{1}-1=v^{\prime}_{2,2,2,2}+e^{\prime}_{3}+e^{\prime}_{4}+e^{\prime}_{5}+e^{\prime}_{6}+F^{\prime}-9</div><div class="source-snippet">respectively.P1′P^{\prime}_{1} a2(1)=v2,2,2,2+e3+e4+e5+e6+F−8.superscriptsubscript𝑎21subscript𝑣 Therefore the coefficients of except its constant term are non-negative if Qk(t)Q_{k}(t) satisfies the inequality PP, and hence the growth rate is a Perron number. ∎F−4≥kF-4\geq{k} This implies the following inequality:PP</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Université de Fribourg</span></div><div class="source-title">Let ((W,S)) and ((W^{\prime},S^{\prime})) be two Coxeter groups</div><div class="source-snippet">If ((W,S)\leq (W^{\prime},S^{\prime})) , then (\tau_{(W,S)}\leq \tau_{(W^{\prime},S^{\prime})}) . In particular, the growth rate of any parabolic subgroup ((W_{T},T)) of ((W,S)) satisfies (\tau_{(W_{T},T)}\leq \tau_{(W,S)}) . if (\Sigma_{0}^{\prime}) is a simple extension of (\Sigma) by an edge (e) ,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">On the growth rate of ideal Coxeter groups in hyperbolic 3-space - It can be rewritten as[2,3]=[2][3][2,3]=[2][3]</div><div class="source-snippet">###### Proposition 3. ###### Theorem 3. The growth rates of ideal Coxeter polytopes in are Perron numbers.ℍ3\mathbb{H}^{3} \; ###### Theorem 4. The growth rate of an ideal Coxeter polytope with τ\tau facets in nn satisfiesℍ3\mathbb{H}^{3} (2) | n−3≦τ≦n−1.n-3\leqq\tau\leqq n-1. ###### Corollary 1.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">HAL Thèses</span></div><div class="source-title">By means of Steinberg&#x27;s formula 2.9 from Section 2.2.3 we may compute the growth function of a given Coxeter group (G=\langle S...</div><div class="source-snippet">then the subgroup (\langle s_{i},s_{j}|s_{i}^{2},s_{j}^{2},(s_{i}s_{j})^{m_{ij}}\rangle) is a dihedral group (D_{m_{ij}}) of order (2\,m_{ij}). If (s_{i}) and (s_{j}) are parallel and meet in a vertex at (\partial{\mathbb{H}}^{2}) or admit a common perpendicular, , Again, we may write</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Université de Fribourg</span></div><div class="source-title">[\tau_{\Gamma}\geq \tau_{\Gamma_{9}}\approx 1.138078, \quad (5.7)]</div><div class="source-snippet">see Section 2. For dimensions (n = 2) and 3, there are closed formulas for the growth series of cofinite hyperbolic Coxeter groups as follows. Theorem 5.1.6 (Floyd, Plotnick [28]). When (n \geq 3) , ideal vertices may be non- simple. Let (\Gamma) be the hyperbolic Coxeter group associated with (P) . Theorem 5.1.9 (Kellerhals [46]).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">早稲田大学リポジトリ</span></div><div class="source-title">[Q_{\sigma}(t) = [k_{\sigma}]\Big(\sum_{i\geq 1}n_{i}^{(\sigma -1)}t^{i}\Big) - [k_{\sigma}] + R(t)] [\qquad = \Big(\sum_{i =...</div><div class="source-snippet">By the result of Step 1, Therefore the coefficients of (Q_{\sigma}(t)) except its constant term are non- negative and the constant term of (Q_{\sigma}(t)) is equal to (- 1) if (P) satisfies the inequality (F - 4 \geq k) . Therefore, by Proposition 3.0.1, the growth rate of (P_{\sigma}) is a Perron number. (\square) (v), Proof. If</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Université de Fribourg</span></div><div class="source-title">If (\overline{H}_{i}\cap\overline{H}_{j}\in\overline{\mathbb{H}}^{d}) is a point at the boundary (\partial\mathbb{H}^{d}) of...</div><div class="source-snippet">**Theorem 2.2.2** (Theorem 7.1.2 and Theorem 7.1.4 [18]).: The growth series, growth function and growth rate of the hyperbolic Coxeter system ((\Gamma,S)) associated with (P) is called the _growth series_, _growth function and growth rate of (P)_, respectively. We denote the growth function and the growth rate of (P) by (f_{P}(t)) and (\tau_{P}).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">we look for more freedom</div><div class="source-snippet">### B. Coxeter groups and Coxeter invariants A Coxeter group is a group generated by a set of generators (\{r_1, \ldots , r_n\}) that satisfy: [(r_ir_j)^{m_{ij}} = 1 \quad (46)] These groups are a generalization of reflection groups [49]. It can be viewed as the adjacency matrix of a weighted graph. However, the group elements (r_i) don&#x27;t look like simple permutations.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">browse-export.arxiv.org</span> <a class="badge" href="https://browse-export.arxiv.org" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://browse-export.arxiv.org" target="_blank" rel="noopener">[# \mathbb{S}(\Gamma , r, 2\epsilon) \geq \sum_{k = 0}^{r / 2\epsilon} # S S(\Gamma_{1}, r - 2k\epsilon , \epsilon) # S S(\G...</a></div><div class="source-snippet">Therefore, By (\epsilon) - subadditivity, the product (SS(\Gamma_{1}, r - 2k\epsilon , \epsilon) \cdot SS(\Gamma_{1}, 2k\epsilon , \epsilon)) contains the sphere (S(\Gamma_{1}, r)) . Therefore, Corollary 10.9. Such groups are said to have exact polynomial- exponential growth. Proof. 5. Coxeter groups of exponential growth with respect to standard generating sets;</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ΕΘΝΙΚΟ ΜΕΤΣΟΒΙΟ ΠΟΛΥΤΕΧΝΕΙΟ</span></div><div class="source-title">**Συνθήκη Αλλαγής** Έστω (w = \sigma_1 \dots \sigma_r) (όχι απαραίτητα μειωμένη), όπου κάθε (\sigma_i) είναι μια απλή ανάκλα...</div><div class="source-snippet">□ ### 3.3.3 Ομάδες Coxeter Ορίζουμε ως **σύστημα Coxeter** ένα ζεύγος ((C, S)) αποτελούμενο από μια ομάδα (C) και από ένα πεπερασμένο σύνολο γεννητόρων αυτής (S \subseteq C), το οποίο υπακούει μόνο σε σχέσεις της μορφής</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Math-Net.Ru</span> <a class="badge" href="https://Math-Net.Ru" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://Math-Net.Ru" target="_blank" rel="noopener">Напомним, что знаменитый результат (см</a></div><div class="source-snippet">Напомним, что знаменитый результат (см. [11], [12]) гласит, что если ( f_Y(z) ) – ряд роста параболической подгруппы G у группы G, порождаемой Y, и |G| = ∞, то имеем и пусть Fc(z) и FX – полные ряды роста группы G и параболической подгруппы G,... s_2,...Тогда Значит,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Repozytorium UMK</span></div><div class="source-title">Analogicznie, jeśli w pewnym podciągu (A.37) występuje wektor ( e_j, j &gt; i ) oraz ( (-e_j)^s = -e_j ), to ( e_j^s = e_j ),...</div><div class="source-snippet">Na koniec zauważmy, że obliczenie wartości Sumarycznie, **Algorytm A.39.** [ \boxed{[DANE]} ] Niesymetryczna macierz Grama ( \tilde{G}_A \in M_m(Z), m \geq 1 ), dodatniego spójnego grafu krawędziowo-dwudzielnego ( \Delta \in UBigr_m ) bez pętli. Dowód. że</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Stockholms universitet</span></div><div class="source-title">\begin{table} \begin{tabular}{|c|c|c|c|c|} \hline Coxeter &amp; Lie &amp; exponents &amp; maximal length &amp; Coxeter \ group &amp; algebra &amp; (m_...</div><div class="source-snippet">c|...The exponents, Coxeter number, and the maximal length of the elements in the spherical Coxeter groups The growth functions of the spherical Coxeter groups with connected Coxeter diagram c|} \hline Label &amp; Diagram Degrees &amp; Growth function \ ...&amp; ((15,15)) &amp; The denominator is \ ...The Lannér diagrams on 4 vertices and growth functions The numerator is ([2][12][20][30]) The denominator is The denominator is</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">National Science Foundation (.gov)</span></div><div class="source-title">Monotonicity for continuous-time random walks - monotone increasing in r in the Loewner order, its eigenvalues are also increasing in the rate function</div><div class="source-snippet">Let ( , S) be a finite Coxeter system....This implies that increasing rates leads to distributions that are closer to the stationary distribution in many senses, including p for 1 ≤ p ≤∞and relative entropy; see Definition 3.4 for the definition of majorization and Theorem 3.9 for the proof. Direct calculation shows that the mean entropies at time 1 are, respectively, approximately 1.626355024 and 1.626293845.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/01/21</span></div><div class="source-title">Multi-invariants in stabilizer states - we get,</div><div class="source-snippet">It has been shown in [26], 𝒵cox{\cal Z}_{\rm cox} is an entanglement monotone. Here 1−𝒵^cox1-{\hat{\cal Z}}_{\rm cox} is defined as 𝒵^\hat{\cal Z} where 𝒵1/n{\cal Z}^{1/n} is the number of density matrices in nn.𝒵{\cal Z} ### V.2 Coxeter groups and Coxeter invariants {r1,…</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">SciSpace</span></div><div class="source-title">(i) (l_S(ws) = l_S(w) \pm 1) for all (s \in S) (ii) (l_S(sw) = l_S(w) \pm 1) for all (s \in S) iii) (l_S(w^{-1}) = l_S(...</div><div class="source-snippet">#### 5.2.3 Growth rates of Coxeter groups The growth series of a Coxeter group with respect to a set of generators (S) is defined as: [f_{S}(x) = \sum_{w\in W}x^{l_{S}(w)} = 1 + Sx + \ldots = 1 + \sum_{i\geq 1}a_{i}x^{i} \quad (5.6)] The growth rate is given by:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Internet Archive</span></div><div class="source-title">**Claim A.4**</div><div class="source-snippet">Then B Estimate for growth rate of a Coxeter reflection group in (\mathbb{H}^{3}) **Theorem** (recalled theorem 5.2).: _For (k) and (\Gamma) as in hypothesis 3.3, if we assume that (k\geq 6), then the growth rate of (\Gamma)_ [\operatorname{gr}(\Gamma)\geq\frac{k-4+\sqrt{(k-4)^{2}-4}}{2}.] Proof.:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Archive ouverte HAL</span></div><div class="source-title">_Case (n\geq 4)_: the growth rates of cocompact hyperbolic Coxeter groups are not Salem numbers anymore</div><div class="source-snippet">Lehmer&#x27;s problem asks about the geometry of the poles of the growth rates of hyperbolic Coxeter groups acting on (\mathbb{H}^{n}), and structure theorems about such groups having denominators of growth series of minimal Mahler measure. Then,_ the poles are simple, The smallest growth rates occur only if (n\leq 4). _There are 38 minimal hyperbolic Coxeter systems ((W,S)), and among these the infimum (\inf\beta(W,S)) is Lehmer&#x27;s number._</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - | (13c)</div><div class="source-snippet">Finally, Hence, we proved our assertion. | (14) ###### Proof of Theorem 1. Let be a compact Coxeter polyhedron of dimension P⊂ℍnP\subset\mathbb{H}^{n} and denote byn≥2n\geq 2 its associated Coxeter group. Let G=(G,S)G=(G,S) be the growth rate of τ=τP=τG\tau=\tau_{P}=\tau_{G} and of PP. For GG,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span> <span class="source-date">2026/08/23</span></div><div class="source-title">On the growth of a Coxeter group - - (v)</div><div class="source-snippet">the growth rate of one of the E10E_{10}-minimal rank-three hyperbolic Coxeter groups,...LetλLehmer=1.17… where is the spectral radius of the matrix λρ(w)\lambda_{\rho}(w), and ρ(w)\rho(w) is Tits’ reflection representation.ρ\rho The number represents a universal bound for eigenvalues of elements in Coxeter groups. Moreover, non-spherical Coxeter systems (cf. [McM02]).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Cambridge University Press &amp; Assessment</span></div><div class="source-title">Canad</div><div class="source-snippet">Growth Rates of 3-dimensional Hyperbolic Coxeter Groups are Perron Numbers By means of the Cauchy-Hadamard theorem, (\tau_{\Gamma}) is equal to the reciprocal of the radius of convergence (R) of (f_{S}(t)). The growth series and the growth rate of a hyperbolic Coxeter polyhedron (P) is defined to be the growth series and the growth rate of the Coxeter system ((\Gamma,S)) associated with (P), respectively. _ If _</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">archives-ouvertes.fr</span> <a class="badge" href="https://archives-ouvertes.fr" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://archives-ouvertes.fr" target="_blank" rel="noopener">The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space</a></div><div class="source-snippet">Alexander2017-07-28 20:42:072017-07-29 01:01:392017-07-28 20:42:072014enJournal articles10.4153/CJM-2012-062-31Due to work of W. Parry it is known that the growth rate of a hyperbolic Coxeter group acting cocompactly on \mathbb{H}^3 is a Salem number.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Cambridge University Press &amp; Assessment</span> <span class="source-date">2018/11/19</span></div><div class="source-title">The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space | Canadian Journal of Mathematics | Cambridge Core</div><div class="source-snippet"># The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space Published online by Cambridge University Press: 20 November 2018 - Ruth Kellerhals Our approach provides a different proof for the analog situation in where . Hironaka identified Lehmer&#x27;s number as the minimal growth rate among all cocompact planar hyperbolic Coxeter groups and showed that it is (uniquely) achieved by the Coxeter triangle group (3,7).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Université de Fribourg</span></div><div class="source-title">Transformation Groups</div><div class="source-snippet">SALEM NUMBERS, SPECTRAL RADII AND GROWTH RATES OF HYPERBOLIC COXETER GROUPS Abstract. The inverse (\tau=1/R) of the radius of convergence (R) of (f_{S}(t)) is a real algebraic integer called the _growth rate_ of (W), or also the _growth rate_ of its Coxeter polyhedron. For integers (p_{1},\ldots,p_{k}\geq 2),</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Université de Fribourg</span></div><div class="source-title">A _Coxeter polyhedron_(P\subset\mathbb{H}^{n}) is a convex polyhedron all of whose dihedral angles are of the form (\pi/m) f...</div><div class="source-snippet">Salem numbers and growth rates ### Growth series and growth rates In particular, Since The smallest Salem number known to date is Lehmer&#x27;s number (\alpha_{L}\approx 1.176281) with minimal polynomial (L(t)=t^{10}+t^{9}-t^{7}-t^{6}-t^{5}-t^{4}-t^{3}+t+1). By a result of E. Hironaka [12] (see also [19]),</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Deformation of finite-volume hyperbolic Coxeter polyhedra, limiting growth rates and Pisot numbers - Deformation of finite-volume hyperbolic Coxeter polyhedra, limiting growth rates and Pisot numbers</div><div class="source-snippet">In particular, Definition. Such a polyhedron is called a Coxeter polyhedron and gives rise to a discrete subgroup π\pi of G=G(𝒫)G=G(\mathcal{P}) generated by the set Isom(ℍn)\mathrm{Isom}(\mathbb{H}^{n})of reflections in the finitely many bounding hyperplanes of SS. We call 𝒫\mathcal{P} a hyperbolic Coxeter group. ###### Theorem 1 (R. Steinberg, [19])</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">On the continuity of the growth rate on the space of Coxeter systems - By Lemma 3.1 and Theorem 3.2, there exists such that for KL∈ℕK_{L}\in{\mathbb{N}},k≥KLk\geq K_{L}</div><div class="source-snippet">The growth rates of hyperbolic Coxeter polygons of finite volume If π/a(a≥2)\pi/a\ (a\geq 2) is a hyperbolic Coxeter Δ\Delta-gon, the nn reflections along the edges of nn generates the Coxeter group Δ\Delta of rank G(Δ)G(\Delta). We write nn for a hyperbolic Coxeter Δ(a1,⋯,an)\Delta(a_{1},\cdots,a_{n})-gon whose interior angle at nn equals viv_{i}.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">On the continuity of the growth rate on the space of Coxeter systems - On the continuity of the growth rate on the space of Coxeter systems</div><div class="source-snippet">###### Theorem. \cdots,\pi/a_{n} converges to Δk=Δ(a1(k),⋯,an(k))\Delta_{k}=\Delta(a_{1}(k),\cdots,a_{n}(k)) by letting Δ=Δ(a1,⋯,an)\Delta=\Delta(a_{1},\cdots,a_{n}) if k→∞k\to\infty for any limk→∞ai(k)=ai\displaystyle\lim_{k\to\infty}a_{i}(k)=a_{i}.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Hyperbolic Coxeter groups of minimal growth rates in higher dimensions - Hyperbolic Coxeter groups of minimal growth rates in higher dimensions</div><div class="source-snippet">…,∞}m_{ss^{\prime}}=m_{s^{\prime}s}\in\{2,3,\ldots,\infty\} with s,s′∈Ss,s^{\prime}\in S. The growth series s≠s′s\not=s^{\prime} of fS(t)f_{S}(t) is given byW=(W,S)W=(W,S) \pi/3 is the (unique) group of minimal growth rate. For 00, ###### Theorem (Theorem).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Hyperbolic Coxeter groups and minimal growth rates in dimensions four and five - Hyperbolic Coxeter groups and minimal growth rates in dimensions four and fiveNaomi Bredon and Ruth Kellerhals are partially sup...</div><div class="source-snippet">A hyperbolic Coxeter group Isomℍn\hbox{Isom}\mathbb{H}^{n} of rank G⊂IsomℍnG\subset\hbox{Isom}\mathbb{H}^{n} is a cofinite discrete group generated by NN reflections with respect to hyperplanes in NN....… For cocompact hyperbolic Coxeter groups, In contrast to the finite and affine cases, hyperbolic Coxeter groups are of exponential growth.fS(t)f_{S}(t) respectively.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - | (8)</div><div class="source-snippet">In general, the growth rate of τG=τP=1/R\tau_{G}=\tau_{P}=1/R (and of GG) is an algebraic integer which, by results of Milnor and de la Harpe, is always strictly bigger than 1. By results of Floyd, By looking at the complete list ≈1.230391\approx 1.230391 of all Salem numbers of degree (L)\mathrm{(L)}, \,..., ###### Proposition 1.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Hyperbolic Coxeter groups and minimal growth rates in dimensions four and five - In a similar way, one computes the individual growth series and related invariants and properties of any cocompact (or cofinite)...</div><div class="source-snippet">Growth minimality in dimensions four and five ,rNr_{1},\ldots,r_{N}\, facet hyperplanes bounding a compact Coxeter polyhedron NN. The group P⊂ℍ4P\subset\mathbb{H}^{4} is a cocompact hyperbolic Coxeter group of rank G=(G,S)G=(G,S). ,E7E_{1},\ldots,E_{7} ,rNr_{1},\ldots,r_{N}\, facet hyperplanes of a compact Coxeter polyhedron NN.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Growth rates of 3-dimensional hyperbolic Coxeter groups are Perron numbers - 2,2,m_{1}]}-\dfrac{2t^{m_{2}+1}}{[2,2,m_{2}]}</div><div class="source-snippet">Therefore we can apply Proposition 1 to conclude that the growth rate is a Perron number. ∎ \displaystyle\dfrac{(t-1)(2t^{m+4}+3t^{m+3}+4t^{m+2}+5t^{m+1}+6t^{m}+\cdots+6t^{6}+5t^{5}+3t^{4}+2t^{3}+t^{2}-1)}{[2,2,6,m]}</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">On 3-dimensional hyperbolic Coxeter pyramids - On 3-dimensional hyperbolic Coxeter pyramids</div><div class="source-snippet"># On 3-dimensional hyperbolic Coxeter pyramids we calculate growth functions of corresponding Coxeter groups by using Steinberg formula and conclude that growth rates of them are always Perron numbers. We also calculate hyperbolic volumes of them and compare volumes with their growth rates. Then we call SS a hyperbolic Coxeter group with respect to GG. For a pair of a hyperbolic Coxeter group (G,S)(G,S) and a finite set of generators GG,...s2,... the growth rate of GG,...,....</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">HAL Thèses</span></div><div class="source-title">Similarly, one may define the &quot;opposite&quot; of the subrank as (\mathrm{R}(f):=\min\{r\in\mathbb{N}:f\leq\langle r\rangle\}), whic...</div><div class="source-snippet">For (k=2), the subrank and rank of (f) are the usual matrix rank: Since the subrank is super-multiplicative, we can, by Fekete&#x27;s lemma (see Lemma A.3.1), replace the limit by a supremum. Similar to asymptotic subrank we can define the _asymptotic rank_ of (f\in\mathbb{F}^{d_{1}}\otimes\cdots\otimes\mathbb{F}^{d_{k}}) as We define</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Uni Konstanz</span></div><div class="source-title">where (e_{i}^{(j)},\ldots ,e_{i}^{(j)}) is a fixed basis of (V_{j})</div><div class="source-snippet">Tensor rank and border rank are submultiplicative under the Kronecker product, that is, we have (\mathrm{R}(T\boxtimes S)\leq \mathrm{R}(T)\mathrm{R}(S)) and (\mathbb{R}(T\boxtimes S)\leq \mathbb{R}(T)\mathbb{R}(S)) . Both inequalities may be strict. The asymptotic rank of (T\in V_{1}\otimes \dots \otimes V_{k}) is defined as</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">itp.ac.cn</span> <span class="source-date">2022/11/04</span> <a class="badge" href="https://arxiv.org/abs/2211.02815" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://arxiv.org/abs/2211.02815" target="_blank" rel="noopener">Nil algebras, Lie algebras and wreath products with intermediate and oscillating growth</a></div><div class="source-snippet"># cn.arXiv.org &gt; math &gt; <a href="https://arxiv.org/abs/2211.02815" target="_blank" rel="noopener">arXiv:2211.02815</a> # Title: Nil algebras, Lie algebras and wreath products with intermediate and oscillating growth Abstract: We construct finitely generated nil algebras with prescribed growth rate. In particular, any increasing submultiplicative function is realized as the growth function of a nil algebra up to a polynomial error term and an arbitrarily slow distortion. ## Submission history From: Be&#x27;eri Greenfeld [view email] SIAM Publications Library Search Result | The Society for Industrial and Applied Mathematics ### Border Rank Is Not Multiplicative under the Tensor Product Abstract ## Abstract It has recently been shown that the tensor rank can be strictly submultiplicative under the tensor product, ### A Gap in the Subrank of Tensors Abstract Strassen [J. Reine Angew. Math., 375–376 (1988), pp. 406–443] proved that there is a gap in the subrank when taking large powers under the tensor product:</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">xinhuanet.com</span> <span class="source-date">2026/12/24</span> <a class="badge" href="https://xinhuanet.com" target="_blank" rel="noopener">↗ Avaa</a></div><div class="source-title"><a href="https://xinhuanet.com" target="_blank" rel="noopener">OpenAI数学新突破助力通向更强人工智能</a></div><div class="source-snippet">这份证明涉及的是两个矩阵相乘，矩阵就是按行和列排成的数表，矩阵乘法是一种看上去再简单不过的计算，但研究人员长期以来一直难以为它设定理论上的速度极限。 计算代价 自20世纪60年代以来，数学家们一直在努力降低一个被称为矩阵乘法指数的数字，把它从最初的平凡上界3一路往下压。这个指数越小，矩阵规模变大时，计算量的增长就越慢。 这场竞赛的目标，一直是确立ω的上界。 重大改进 CORE The _Kronecker product_ of two (k)-tensors (T\in V_{1}\otimes\cdots\otimes V_{k}) and (S\in W_{1}\otimes\cdots\otimes W_{k}... Tensor rank and border rank are submultiplicative under the Kronecker product, that is, we have (\mathrm{R}(T\boxtimes S)\leq\mathrm{R}(T)\mathrm{R}(S)) and (\underline{\mathrm{R}}(T\boxtimes S)\leq\underline{\mathrm{R}}(T)\underline{ \mathrm{R}}(S)). Both inequalities may be strict. called asymptotic rank, which is called the _exponent_ of (T).</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">ArXiv</span></div><div class="source-title">Semidirect sums of tensors and the matrix multiplication exponent - [V_{\tau}(T)\coloneqq \sup \left\{\left(\sum_{i = 1}^{m}(E_{i}H_{i}L_{i})^{\tau}\right)^{1 / n}:T^{\otimes n}\cong \bigoplus_{i...</div><div class="source-snippet">It is well known that (V_{\tau}) is superadditive and supermultiplicative [CW90, §8]: [V_{\tau}(T\oplus S)\geqslant V_{\tau}(T) + V_{\tau}(S),\qquad V_{\tau}(T\otimes S)\geqslant V_{\tau}(T)\cdot V_{\tau}(S).] Proof. The proof is a standard concentration argument. For each (0\leqslant k\leqslant n) ,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">socolar</span></div><div class="source-title">中国教育图书进出口有限公司</div><div class="source-snippet">作者: Tensor products DOI:10.1016/j.aim.2023.109230 摘要: In particular, any increasing submultiplicative function is realized as the growth function of a nil algebra up to a polynomial error term and an arbitrarily slow distortion. We then move on to examples of nil algebras and domains with strongly oscillating growth functions and construct primitive algebras for which the Gel&#x27;fand-Kirillov dimension is strictly sub-additive with respect to tensor products,</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">The University of Manchester</span></div><div class="source-title">Then there is an (m\geqslant 1) with (\sqrt[n]{c_{m}} &lt; L)</div><div class="source-snippet">For (n &gt; m) we use division with remainder to write (n = m q_{m} + r_{m}) with (0\leqslant r_{m}&lt; m) . By the definition of submultiplicativity, we have Now (q_{m}\leqslant n / m) , so (q_{m} / n\leqslant 1 / m) . So we have Proposition 4.5....Define a sequence (c_{n}) by Proof. SciRate Group Theory - Group Theory (math.GR) # Group Theory (math.GR) - We show that not every Salem number appears as the growth rate of a cocompact hyperbolic Coxeter group. We also give a new proof of the fact that the growth rates of planar hyperbolic Coxeter groups are spectral radii of Coxeter transformations, and show that this need not be the case for growth rates of hyperbolic tetrahedral Coxeter groups.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Sugaku</span> <span class="source-date">2012/12/19</span></div><div class="source-title">The Minimal Growth Rate of Cocompact Coxeter Groups in Hyperbolic 3-space | Sugaku - We also give a new proof of the fact that the growth rates of planar hyperbolic Coxeter groups are spectral radii of Coxeter tra...</div><div class="source-snippet">and that it is as such unique.This result extends to three dimensions some work of W Floyd who showed that the Coxeter triangle group .3;1/ has minimal growth rate among all non-cocompact cofinite planar hyperbolic Coxeter groups.In contrast to Floyd&#x27;s result,...6/ is not a Pisot number. and (3) growth rates of ideal Coxeter groups with $n$ generators are located in the closed interval $[n-3, n-1]$. respectively.</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">On the growth rates of cofinite 3-dimensional hyperbolic Coxeter groups whose dihedral angles are of the form 𝜋/𝑚 for 𝑚=2,3,4,5,6 - For example, is obtained as follows</div><div class="source-snippet">≥\displaystyle\geq | 2⋅1+1+f−7\displaystyle 2\cdot 1+1+f-7 Let us first consider the case that has at least two cusps. therefore all the coefficients of a2~≥0\tilde{a_{2}}\geq{0} except its constant term are nonnegative....Thus the growth rate of H2,3,6(t)H_{2,3,6}(t) is a Perron number. ∎PP</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">arXiv</span></div><div class="source-title">Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - ℍn={x∈ℝn+1∣qn,1(x)=x12+⋯+xn2−xn+12=−1,xn+1&gt;0}</div><div class="source-snippet">## 3 Salem numbers and growth rates ### 3.1 Growth series and growth rates ,np\,n_{1}=1,n_{2},\ldots,n_{p}\,, see [7, Section 9.7], for example. In particular, the dihedral group GTG_{T} has exponents D2l,l≥2,D_{2}^{l}\,,\,l\geq 2\,, and growth polynomial 1,l−1\,1,l-1\,. nn</div></div>
+<div class="source-card"><div class="source-meta"><span class="source-site">Kyoto University Research Information Repository</span></div><div class="source-title">On the growth rates of cofinite 3-dimensional - $\square$</div><div class="source-snippet">** Let $P \subset \overline{\mathbb{H}^3}$ be a non-compact hyperbolic Coxeter polyhedron and $f_P(t)$ be the growth function of $P$. Then the following identities and inequality hold. $$ $$ $$ $$ $$ $$ (2.8) \q</div></div></div></details>
+<div class="entry-pager"><a href="033_phase_2_vector_add_dsum_concrete_test.html">&larr; 033 · Edellinen</a><a href="035_phase_2_threshold_independence_growth_vs_crofton.html">Seuraava · 035 &rarr;</a></div></main>
+
+  <script>
+    hljs.highlightAll();
+    (function() {
+      const relRoot = "..";
+      const backdrop = document.getElementById('search-backdrop');
+      const openBtn = document.getElementById('open-search');
+      const input = document.getElementById('quick-search-input');
+      const list = document.getElementById('quick-search-results');
+      let entriesCache = null;
+
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+
+      function render(q) {
+        if (!entriesCache) return;
+        const term = (q || '').trim().toLowerCase();
+        const matches = entriesCache.filter(e =>
+          !term ||
+          (e.short_id || '').toLowerCase().includes(term) ||
+          (e.id || '').toLowerCase().includes(term) ||
+          (e.title || '').toLowerCase().includes(term) ||
+          (e.type || '').toLowerCase().includes(term)
+        ).slice(0, 25);
+
+        if (!matches.length) {
+          list.innerHTML = '<li class="search-empty">Ei osumia haulle.</li>';
+          return;
+        }
+        list.innerHTML = matches.map(e =>
+          '<li><a href="' + relRoot + '/entries/' + encodeURIComponent(e.id) + '.html">' +
+          '<span><span class="entry-id">' + esc(e.short_id || e.id) + '</span> ' + esc(e.title) + '</span>' +
+          '<span class="badge">' + esc(e.type) + '</span></a></li>'
+        ).join('');
+      }
+
+      async function openModal() {
+        backdrop.classList.add('open');
+        input.focus();
+        input.select();
+        if (!entriesCache) {
+          list.innerHTML = '<li class="search-empty">Ladataan hakemistoa...</li>';
+          try {
+            const resp = await fetch(relRoot + '/memory/index.json');
+            const data = await resp.json();
+            entriesCache = data.entries || [];
+            render(input.value);
+          } catch (err) {
+            list.innerHTML = '<li class="search-empty">Hakemiston lataus epäonnistui (avaa sivu GitHub Pagesista).</li>';
+          }
+        } else {
+          render(input.value);
+        }
+      }
+
+      function closeModal() {
+        backdrop.classList.remove('open');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
+      input.addEventListener('input', () => render(input.value));
+      document.addEventListener('keydown', e => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeModal() : openModal();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

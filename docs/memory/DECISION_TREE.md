@@ -48,7 +48,6 @@ Lähde: `decision_tree.json`. Tila: `[VALITTU]`, `[TUTKIMATTA]`, `[UMPIKUJA]`, `
 
 ## 024 (024_phase_2_overlapping_triangle_square_add_dsum_violation.md) — Päällekkäinen kolmio + neliö (w=2): rikkoutumiskynnys → strateginen tarkastelu
   ├── [VALITTU → 025] Uusi suunta: Vaihtoehtoisten kehysten ja tavoitteen uudelleenmuotoilun kartoitus (Käynnistetty kohdassa 025 GitHub Pages -arkiston julkaisun jälkeen)
-  ├── [TUTKIMATTA] Koneellinen tark.: Colab/Lean-verifiointi: eksakti ε-kynnys sekä suoran summan ⊕ vs. tensoritulon ⊗ ehto (Avoimeksi jäänyt tarkistus: kohdan 024 lasku oletti F(T₁⊕T₂)=F₁+F₂ (oikeastaan ⊗-additiivisuus) ja likiarvon (2+ε)ln 2)
   ├── [TUTKIMATTA] Kaus. eristys: Kausaalinen eristysehto tai rajoitettu leikkaus add_dsum-ehdon pelastamiseksi (Tutkii, riittääkö kausaalinen eristys fysikaalisesti mielekkääseen hyperboliseen spektriin)
   └── [TUTKIMATTA] Vaihe 3: 2-komp.: Paluu kaksikomponenttiseen Minkowskin funktionaaliin F = (F_space, F_time) (Kytkee hyperbolisen avaruudellisen sektorin aikamaiseen komponenttiin)
 
@@ -60,11 +59,43 @@ Lähde: `decision_tree.json`. Tila: `[VALITTU]`, `[TUTKIMATTA]`, `[UMPIKUJA]`, `
   └── [TUTKIMATTA] Polku 1d: A–P: Hyperbolinen Ambartzumian–Pleijel-identiteetti vaihtoehtoisena Crofton-rakenteena (Sivupolku: vaihtoehtoinen reitti Crofton-kaavaan ja isoperimetriseen epäyhtälöön)
 
 ## 027 (027_phase_2_preflat_definition_and_hyperbolic_spectrum.md) — Polku 2: Preflat-spektri S_H = (y, δ) ja kolme hyperbolista analogiaa
-  ├── [VALITTU → 028] Coxeter-testi: Hyperbolisten Coxeter-ryhmien kasvunopeusanalogia (Δ(2,3,7), τ ≈ 1,17628) (Ensimmäinen testi tehty kohdassa 028: rakenteellinen (ei numeerinen) analogia)
+  ├── [VALITTU → 028] Coxeter-testi: Hyperbolisten Coxeter-ryhmien kasvunopeusanalogia (Δ(2,3,7) → 4 kolmioryhmää) (Laajennettu kohdissa 028–031: kasvunopeus τ ja geometrinen koko (W_C, A) järjestyvät eri tavoin)
   ├── [TUTKIMATTA] Gromov-normi: Hyperbolinen tilavuus ja Gromov-normi additiivisena referenssipisteenä (Yhdisteille additiivinen (||M#N|| = ||M||+||N||), isometrisessä liimauksessa subadditiivinen (Kuessner))
-  └── [TUTKIMATTA] Kvanttiresurssi: Kvanttipunoutumisen subadditiivisuus ja additiivisuuden esteet resurssiteoriassa (Suora rakenteellinen yhteys: tensor-additiiviset vs. subadditiiviset resurssimonotonit)
+  ├── [TUTKIMATTA] Kvanttiresurssi: Kvanttipunoutumisen subadditiivisuus ja additiivisuuden esteet resurssiteoriassa (Suora rakenteellinen yhteys: tensor-additiiviset vs. subadditiiviset resurssimonotonit)
+  └── [TUTKIMATTA] Berger/Cayley: Berger-massat ja Cayley–Menger-determinantit (euklidinen W vs. hyperbolinen puoliympärysmitta) (Kirjallisuusvihje kohdan 027 lähteistä (hexagonmath.org, joulukuu 2026))
 
-## 028 (028_phase_2_coxeter_growth_rate_analogy_test.md) — Coxeter Δ(2,3,7) testattu → seuraavat analogia- ja formalisointiaskeleet
-  ├── [TUTKIMATTA] Lisä-Coxeterit: Kasvunopeusvertailu ryhmille Δ(2,3,8), Δ(3,3,4) ja Δ(4,4,4) vs. k-gonien W_C (Ehdotettu seuraava askel kohdassa 028 hyperbolisten spektrisuureiden järjestyksen kartoittamiseksi)
-  ├── [TUTKIMATTA] δ(y)-tarkistus: Rikkoutumiskynnyksen δ(y) tarkistus Eton/OpenAI:n tarkan suoransummaehdon suhteen (Varmistaa, että S_H = (y, δ) nojaa tarkkaan suoran summan (⊕) eikä tensoritulon (⊗) sääntöön)
-  └── [TUTKIMATTA] Berger/Cayley: Berger-massat ja Cayley–Menger-determinantit (euklidinen W vs. hyperbolinen puoliympärysmitta) (Uusi kirjallisuusvihje kohdan 027 lähteistä (hexagonmath.org, joulukuu 2026))
+## 032 (032_phase_2_vector_add_dsum_and_dimension_specific_laws.md) — Moniulotteinen spektri → vektorimuotoinen add_dsum ja riippumattomuustesti
+  ├── [VALITTU → 033] M1: Δ(2,3,7): Kasvunopeus vs. Crofton-kynnys: eksplisiittinen minimimalli M1 (033–037) (Johti M1-auditointiin ja laajennusten L1–L3 nimeämiseen kohdassa 037)
+  └── [TUTKIMATTA] Pinta-alakynnys: Pinta-alan ulottuvuuden eksakti rikkoutumiskynnys hyperbolisille konfiguraatioille (Jäi sivuhaaraksi kohdasta 033 (pinta-ala korreloi W_C:n kanssa mutta skaalautuu eri tavoin))
+
+## 037 (037_phase_2_minimal_model_m1_audit_and_extensions.md) — Minimimallin M1 auditointi → laajennukset L1, L2 ja L3
+  ├── [VALITTU → 038] L2: Δ(3,3,4): Tiukin perhetesti: Δ(3,3,4):n tarkka kasvunopeus τ ≈ 1,4013 (suhde 0,398) (Toteutettu kohdassa 038: vahvisti riippumattomuussuunnan perheessä, jätti L1:n avoimeksi)
+  └── [KUMOTTU → 039] M1 (F=0,3): Arvo F = 0,3 Δ(2,3,7)-kolmiolle kokonaislukuindekseillä (Kohdassa 039 osoitettiin, ettei F = 0,3 toteudu kokonaislukuarvoisella q ≥ 2 (q=2 → F ≈ 0,502))
+
+## 038 (038_phase_2_l2_delta_334_exact_growth_threshold_test.md) — L2 valmis → valinta kriittisen L1:n ja L3:n välillä
+  ├── [VALITTU → 039] L1 (kriittisin): F_growth ≡ log τ -tunnistuksen ja Coxeter-sillan auditointi (reitit a ja b) (Valittu kohdassa 039: paljasti skaalaepäsopivuuden ja summaoperaation epämääräisyyden)
+  └── [KUMOTTU → 040] L3 (suoraan): Ei-identtiset ja ei-Coxeter-konfiguraatiot ilman L1-tarkistusta (Siirrettiin L1:n jälkeen puhtaaseen Crofton-muotoon kohdassa 040)
+
+## 039 (039_phase_2_l1_audit_coxeter_obstacles_and_reformulation.md) — L1-auditointi: korjaus τ(G₁×G₂)=max → vahva konjektuuri vs. heikko väite
+  ├── [VALITTU → 040] Reitti (b) + L3: Heikko väite puhtaassa Crofton-kehyksessä ilman Coxeter-siltaa (040–044) (Johti yleiseen rikkoutumiskynnykseen (042) ja kolmen alueen luokitteluun (043–044))
+  ├── [TUTKIMATTA] Reitti (a): Coxeter: Vahva väite (avoin konjektuuri): tensorisilta log τ:lle & summaoperaatio (× vs. *) (Erillinen alaprojekti: suorassa tulossa τ=max (ei rikkoudu), vapaassa tulossa τ(Z*Z)=3>2)
+  └── [UMPIKUJA] log τ additiiv.: Oletus τ(G₁ × G₂) = τ₁ τ₂ suoran tulon sanamitalla (Kumottu kohdassa 039: vakiomuotoisella sanamitalla τ(G₁ × G₂) = max(τ₁, τ₂))
+
+## 044 (044_phase_2_no_permanent_violation_without_containment.md) — Kolmijako (A, B, C): ei pysyvää rikkoutumista ilman sisältymistä (b < 1)
+  ├── [VALITTU → 045] Uniformi C?: Voidaanko ei-sisältyville konfiguraatioille konstruoida tasainen vakio C > 1? (Testattu kohdassa 045: homogeenisuus pakottaa C_min = ∞ kaikilla s > 1)
+  └── [TUTKIMATTA] Ei-konveksit: Crofton-rajoitteen ylitys ei-konvekseilla joukoilla tai painotetuilla mitoilla (Avoin suunta, jos pysyvää rikkoutumista haetaan ilman sisältymistä)
+
+## 045 (045_phase_2_uniform_weak_subadditivity_divergence_and_bounded_q.md) — Uniformi C_min = ∞ aina kun s > 1 → siirtymä malleihin M2 ja M3
+  ├── [VALITTU → 046] M2 + M3 (κ): Rajoitettu aakkoskoko q_i ≤ Q (M2) ja normalisoitu binäärientropiavakio κ (M3) (Johti eksaktiin skaalauslakiin C_min(Q) = κ Q^(s-1) ja korjaukseen κ = h(a) kohdassa 047)
+  └── [UMPIKUJA] Uniformi C: Äärellinen uniformi weak-subadditiivisuusvakio rajoittamattomille q ≥ 2 (Mahdoton aina kun s > 1 homogeenisuuden g(λq₁, λq₂) = λ^(s-1)g vuoksi)
+
+## 047 (047_phase_2_kappa_correction_and_triangle_numerical_test.md) — Korjaus κ = h(a) = 2^(-H₂(a)) (eksakti Q ≥ Q₀) → ei-Coxeterit ja yleinen teoreema
+  ├── [VALITTU → 048] Ei-Coxeter → M0: Suorakulmaiset viisikulmiot (048–050), yleinen preflat-teoreema M0 (051) ja vertailu (052) (Vahvisti κ:n muodosta riippumattomuuden ja yleisen M0-rajan F(S+T) ≤ max(F₁,F₂) + w log 2)
+  ├── [KUMOTTU → 047] κ = h(b): Kohdan 046 kaava suuremman osuuden b funktiona (Korjattu kohdassa 047: rajoite q_i ≤ Q pakottaa optimin pienemmän osuuteen a = w₁/w_sum)
+  └── [UMPIKUJA] Hyp. suorakulmio: Neljän suoran kulman hyperbolinen suorakulmio (ehdotettu 048:ssa) (Korjattu kohdassa 049: hyperbolisen nelikulmion kulmasumma < 2π → korvattiin viisikulmiolla)
+
+## 052 (052_phase_2_explicit_hyperbolic_inequality_vs_kappa_sharpness.md) — Yleinen preflat-raja M0 (+ w log 2) vs. κ-tarkennus (0,77 < 1) → seuraavat askeleet
+  ├── [TUTKIMATTA] Colab/Lean-audit: M0 vs. M2/M3 -mallien yhteismitallisuuden ja numeeristen arvojen (042–052) verifiointi (Tarkistaa suoran summan F_sum-määritelmän (w_sum log q vs. F₁+F₂) sekä eksaktit hyperboliset ympärysmitat Colabissa)
+  ├── [TUTKIMATTA] Minkowski / V3: M0-teoreeman ja κ-tarkennuksen laajennus Minkowskin signatuuriin (2-komponenttinen F) (Kytkee saavutetun hyperbolisen preflat-teorian takaisin projektin alkuperäiseen Minkowski-tavoitteeseen)
+  ├── [TUTKIMATTA] Polku 1a/1b: Paluu Funk-geometriaan tai pseudoriemannin Crofton-jakautumiin M0-rajan valossa (Testaa, siirtyykö heikennetty preflat-summalaki (+ w log 2) suoraan Funk- tai pseudoriemannin kehykseen)
+  └── [TUTKIMATTA] N ≥ 3 komponenttia: Heikon subadditiivisuuden ja κ-vakion yleistys kolmen tai useamman konfiguraation summalle (Purkaa minimimallien M2/M3 kahden komponentin rajoitteen)
