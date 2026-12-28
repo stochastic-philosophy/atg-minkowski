@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#044 Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen) — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/">← Portaali</a>
+      <a href="../index.html" class="active">Arkisto</a>
+      <a href="../tree.html">Päätöspuu</a>
+      <a href="../sources.html">Lähteet</a>
+      <a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>
+      <a href="../llms.txt">llms.txt</a>
+    </nav>
+  </header>
+  
+        <div class="hero" style="padding:20px 24px">
+          <div class="role-label"><span>#044 · MATG 01</span><span>2026-12-26 01:24</span></div>
+          <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen)</h1>
+          
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <a class="badge" href="../memory/clean/044.md">clean/044.md</a>
+            <a class="badge" href="../memory/sources/044-sources.md">sources/044-sources.md</a>
+            
+          </div>
+        </div>
+
+        <section class="card prompt-card">
+          <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 01:24</span></div>
+          
+          <div class="md-body"><p>Edetään ehdottamallasi tavalla.</p></div>
+          
+        </section>
+
+        <section class="card answer-card">
+          <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-26 01:24</span></div>
+          <details class="fold"><summary><span>🧠 DeepSeek-ajatteluketju (2 vaihetta · 6.9 s)</span><span style="font-size:0.8rem">Avaa</span></summary><div class="fold-body"><div class="thinking-step"><div class="thinking-meta">Vaihe 1 · 4.8756910730000005 s</div><div class="thinking-text">用户要求继续推进，核心是探索“在非包含的构型中，是否能存在 $C&gt;1$ 的永久性弱次可加性突破”，即是否存在一个构型使得 $g(q_2) &gt; 1$ 对所有 $q_2$ 都成立，而不仅仅是某个窗口。我需要从数学上分析 $g(q_2) = q_1^a q_2^b / (q_1 + q_2)$ 的行为。当 $q_2 \to 0$ 时，$g \to 0$（因为 $b&gt;0$）；当 $q_2 \to \infty$ 时，如果 $b&lt;1$，则 $g \to 0$；如果 $b=1$，则 $g \to q_1^a$，可能大于 1。但 $b=1$ 对应的是包含关系（$w_{sum} = w_2$），这是前面已经讨论过的区域 C。用户想要的是**非包含**构型中的永久性突破，即 $b&lt;1$ 且 $g(q_2) &gt; 1$ 对所有 $q_2$ 成立。但 $g(q_2)$ 在 $b&lt;1$ 时，当 $q_2 \to 0$ 和 $q_2 \to \infty$ 都趋于 0，所以它必然在某个有限 $q_2$ 处达到最大值，而且这个最大值是有限的。要使 $g(q_2) &gt; 1$ 对所有 $q_2$ 成立是不可能的，因为 $g \to 0$。因此，在非包含构型中，**不存在** $C&gt;1$ 的永久性突破。用户可能想要的是一个“永久性突破”的定义，但数学上这是不可能的。我需要明确指出这一点：在 $b&lt;1$ 时，突破只能发生在有限的窗口内，不可能永久持续。所以答案应该是：**不存在这样的非包含构型**。不过，用户可能想知道是否存在其他类型的永久性突破，例如 $C$ 值在某些条件下大于 1，但突破不是对所有 $q_2$ 成立，而是对某个区间成立。但“永久性”通常意味着对所有 $q_2$ 成立，这不可能。因此，结论是：**在 Crofton 框架内，非包含构型的弱次可加性突破必然是窗口化的，不存在永久性突破**。这回答了用户的问题。但用户可能还希望我搜索相关文献来确认这一点，或者探索是否有其他框架（如不同的度量）可能导致永久性突破。不过，基于现有的数学分析，结论已经明确。为了全面起见，我可以搜索关于“weak subadditivity”和“permanent violation”的内容，但可能没有直接相关的文献。我也可以搜索“Crofton width weak subadditivity”来确认。但考虑到用户只是要求“继续”，我应该基于数学推导给出答案。为了严谨，我可以快速搜索一下“weak subadditivity Crofton width”来验证是否有已知结果。</div></div><div class="thinking-step"><div class="thinking-meta">Vaihe 2 · 2.072697725 s</div><div class="thinking-text">搜索结果没有直接显示关于永久性突破的内容。不过，我可以基于数学分析来回答。用户的问题核心是：是否存在非包含的构型，使得 \(C &gt; 1\) 的弱次可加性突破是永久性的？我的分析表明，对于 \(b &lt; 1\)（非包含），\(g(q_2) \to 0\) 当 \(q_2 \to 0\) 或 \(q_2 \to \infty\)，因此突破只能发生在有限的窗口内。所以答案是：**不存在永久性突破**。但用户可能还想知道，是否存在其他类型的“永久性”突破，例如突破发生在所有 \(q_2\) 的某个子集上，而这个子集是无限的（比如所有大于某个阈值的 \(q_2\)）？对于 \(b &lt; 1\)，当 \(q_2\) 足够大时，\(g(q_2) \approx q_1^a q_2^{b-1} \to 0\)，所以突破不可能延伸到无穷。因此，突破必然是窗口化的。我可以给出这个结论，并指出唯一的例外是 \(b=1\)（包含关系），这对应于区域 C。用户可能还想确认是否有其他几何构型（比如非凸的）可能导致永久性突破，但 Crofton 宽度通常定义在凸集上，所以这个框架内可能没有其他情况。我可以提及，在更一般的框架中（比如允许非凸或非测地凸集），情况可能不同，但那是未来的工作。为了全面起见，我还可以搜索“permanent violation of subadditivity”的相关内容，但可能没有直接相关的。我也可以搜索“weak subadditivity constant Crofton width”来确认。不过，基于现有信息，我已经可以给出答案了。用户要求“继续”，所以我应该提供下一步的分析。我将首先给出数学上的论证，说明在 \(b&lt;1\) 时不存在永久性突破，然后讨论 \(b=1\) 的例外，并指出这对应于包含关系。最后，我会提出未来可能的方向，比如探索非凸集或不同的测度。现在开始组织回答。</div></div></div></details>
+          <div class="md-body"><p>在 Crofton 框架内，<strong>非包含构型的弱次可加性突破必然是窗口化的，不存在永久性突破</strong>。这一结论直接来自函数 \(g(q_2)\) 在 \(b &lt; 1\) 时的渐近行为，而 \(b=1\) 的永久性突破恰好对应<strong>包含关系</strong>，是 Crofton 宽度的固有退化情形。</p>
+<h3>📐 为什么 \(b &lt; 1\) 时突破只能是窗口化的</h3>
+<p>弱次可加性突破的条件是 \(g(q_2) := q_1^a q_2^b / (q_1 + q_2) &gt; 1\)。当 \(b &lt; 1\) 时（即 \(w_{\text{sum}} &gt; w_2\)，不存在包含关系），考察两端渐近行为：</p>
+<ul>
+<li>当 \(q_2 \to 0^+\)，\(g(q_2) \approx q_1^{a-1} q_2^b \to 0\)（因 \(b&gt;0\)）。</li>
+<li>当 \(q_2 \to \infty\)，\(g(q_2) \approx q_1^a q_2^{b-1} \to 0\)（因 \(b&lt;1\)）。</li>
+</ul>
+<p>连续函数在两端都趋于 0，因此<strong>最大值必然在某个有限 \(q_2^*\) 处取得</strong>。突破区域是 \(\{q_2 : g(q_2) &gt; 1\}\)，它被夹在 \(g(q_2) = 1\) 的两个根之间（如果最大值超过 1），<strong>不可能是无界的</strong>。这正是前文“区域 B”的精确含义：突破只发生在有限区间 \([q_2^-, q_2^+]\) 内。</p>
+<h3>🧩 唯一可能的永久性突破：\(b = 1\)（包含关系）</h3>
+<p>当 \(b = 1\)（即 \(w_{\text{sum}} = w_2\)，一个构型完全包含在另一个构型的凸包中），\(g(q_2) = q_1^a q_2 / (q_1 + q_2)\)。此时</p>
+<ul>
+<li>当 \(q_2 \to \infty\)，\(g(q_2) \to q_1^a\)。</li>
+</ul>
+<p>如果 \(q_1^a &gt; 1\)，即 \(q_1 &gt; 1\) 且 \(a &gt; 0\)（这几乎总是成立），则 \(g(q_2) &gt; 1\) 对<strong>所有充分大的 \(q_2\)</strong> 成立。这就是前文“区域 C”的永久性突破：<strong>它之所以可能，是因为一个构型被另一个完全包含，凸包没有产生新的“宽度”</strong>，导致 \(q_2\) 的指数 \(b\) 恰好等于 1，压过了分母的线性增长。</p>
+<p>因此，在 Crofton 宽度框架内，<strong>永久性突破与包含关系是同一现象的两面</strong>：只要 \(b &lt; 1\)（非包含），突破就必然是有限窗口的。</p>
+<h3>🔭 这对项目意味着什么</h3>
+<p>这个结论将弱次可加性的图景补全为一个<strong>三分结构</strong>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">情形</th>
+<th style="text-align: left;">\(b\)</th>
+<th style="text-align: left;">突破行为</th>
+<th style="text-align: left;">几何对应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">纯次可加</td>
+<td style="text-align: left;">\(b \le a\)（\(s=1\)）</td>
+<td style="text-align: left;">无突破</td>
+<td style="text-align: left;">构型凸包不相交</td>
+</tr>
+<tr>
+<td style="text-align: left;">窗口化突破</td>
+<td style="text-align: left;">\(a &lt; b &lt; 1\)</td>
+<td style="text-align: left;">有限区间 \([q_2^-, q_2^+]\)</td>
+<td style="text-align: left;">凸包部分重叠，无包含</td>
+</tr>
+<tr>
+<td style="text-align: left;">永久性突破</td>
+<td style="text-align: left;">\(b = 1\)</td>
+<td style="text-align: left;">\(q_2 &gt; q_1/(q_1^a - 1)\)</td>
+<td style="text-align: left;">一个凸包包含另一个</td>
+</tr>
+</tbody>
+</table>
+<p><strong>非包含构型的突破不可能“永久”</strong>，这是 Crofton 宽度作为几何不变量的一个结构性限制。如果希望超越这一限制，就需要离开 Crofton 框架，例如引入<strong>非凸集</strong>、<strong>带权测度</strong>，或者回到更一般的<strong>弱次可加性常数 \(C\)</strong> 的定义中，考察 \(C\) 是否能在非包含情形下一致地大于 1（而不是要求突破对所有 \(q_2\) 成立）。</p>
+<p>下一步自然的问题是：<strong>能否在非包含构型中构造一个一致的 \(C &gt; 1\)</strong>，使得 \(w(A \cup B) \le C[w(A)+w(B)]\) 对所有 \(A, B\) 成立，而 \(C\) 的最小值由几何参数 \((a,b,s)\) 显式给出？这将是弱次可加性常数的完整刻画，也是从“窗口化突破”走向“一致弱次可加性”的桥梁。</p></div>
+          
+          <details class="fold"><summary><span>🔗 Verkkolähteet (28 kpl)</span><span style="font-size:0.8rem">Alkuperäinen numerointi 1–28</span></summary><div class="fold-body"><div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Hakukyselyt:</strong> weak subadditivity Crofton width hyperbolic permanent violation / Crofton width subadditivity counterexample hyperbolic geometry / &quot;weak subadditivity&quot; Crofton width hyperbolic / hyperbolic Crofton width subadditivity window</div><ul class="source-list"><li><span class="source-num">[1]</span><a href="http://library.vu.edu.pk/cgi-bin/nph-proxy.cgi/000100A/http/arxiv.org/pdf/2404.02737#5" target="_blank" rel="noopener">For the non-extremal modified geometries, the weak monotonicity cannot be saturated due to the geometrical reasons the same as t...</a></li><li><span class="source-num">[2]</span><a href="https://madars.org/crypto-notes/#10" target="_blank" rel="noopener">crypto-notes — Annotated Index (222 Research Notes) - All three main theorems are proved in Lean 4, though the unoptimized constant overtakes 2^(1.282√n) only past n = 2^(400,000)</a></li><li><span class="source-num">[3]</span><a href="https://zenodo.org/records/21267443/files/Paper_CCCXXX_singularity_theorem_note.pdf?download=1#1" target="_blank" rel="noopener">Incompleteness Without a Singularity: The Engelhardt-Nagar Quantum Singularity Theorem, the Wick-Rotated Interior, and a GSL For...</a></li><li><span class="source-num">[4]</span><a href="http://library.vu.edu.pk/cgi-bin/nph-proxy.cgi/000100A/http/arxiv.org/pdf/2404.02737#4" target="_blank" rel="noopener">The RT surface of a boundary subregion with a length greater than the critical length will extend through the IR region</a></li><li><span class="source-num">[5]</span><a href="https://arxiv.org/html/2612.39031v1#2" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Main results</a></li><li><span class="source-num">[7]</span><a href="https://www.themoonlight.io/en/review/generalised-entanglement-wedges-in-three-dimensions#1" target="_blank" rel="noopener">Literature Review Generalised entanglement wedges in three dimensions</a></li><li><span class="source-num">[8]</span><a href="https://scispace.com/pdf/psychophysical-maps-for-subadditive-dissimilarity-ratings-22uita2fe0.pdf?_x_output_type_b6db407c4_=embedded_pdf#1" target="_blank" rel="noopener">Psychophysical maps for subadditive dissimilarity ratings</a></li><li><span class="source-num">[9]</span><a href="https://www.math.stonybrook.edu/~bishop/papers/TST_final_AIM.pdf#3" target="_blank" rel="noopener">Proof of (3.1)</a></li><li><span class="source-num">[10]</span><a href="https://www.zenodo.org/records/22808369#4" target="_blank" rel="noopener">Counterexample: the spherical meridian \(\gamma (t) = (R\sin t, 0, R\cos t)\) (a great circle, hence a geodesic) projects along ...</a></li><li><span class="source-num">[11]</span><a href="https://ar5iv.labs.arxiv.org/html/2501.13311#3" target="_blank" rel="noopener">The p-widths of R P 2 - where by convention, we assume that and p1e,2d=1p_{1}^{e,2d}=1.p2e,2d=x2p_{2}^{e,2d}=x^{2}</a></li><li><span class="source-num">[12]</span><a href="https://seminarchive.wordpress.com/wp-content/uploads/2019/07/faesslerleviconotes-6.pdf#10" target="_blank" rel="noopener">and \(\partial A\) is \((2n + 1)\) - regular</a></li><li><span class="source-num">[13]</span><a href="https://d-nb.info/1229514767/34#49" target="_blank" rel="noopener">\\mathbb{E}\leftf(C_{0})\right =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)\ \=\gamma_{X^...</a></li><li><span class="source-num">[14]</span><a href="https://www.math.stonybrook.edu/~bishop/papers/tst.pdf#3" target="_blank" rel="noopener">Crofton&#x27;s formula says there is a constant \(c_{n}&gt;0\) so that</a></li><li><span class="source-num">[15]</span><a href="https://seminarchive.wordpress.com/wp-content/uploads/2018/03/faessler21feb2018jyvaskyla.pdf#2" target="_blank" rel="noopener">Lemma 2.3 (Chousionis, F, Orponen (2017))</a></li><li><span class="source-num">[16]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.28310v1#5" target="_blank" rel="noopener">Rigidity of projective area widths and a weighted Crofton formula on RP3RP^{3} - Then(S3,gS3)(S^{3},g_{S^{3}})</a></li><li><span class="source-num">[17]</span><a href="https://science.psu.edu/math/mass/sites/default/files/reu2004/dna1.pdf#2" target="_blank" rel="noopener">There is a Crofton formula on the sphere which is the exact analog of that in the plane</a></li><li><span class="source-num">[18]</span><a href="https://d-nb.info/1229514767/34#38" target="_blank" rel="noopener">Proof</a></li><li><span class="source-num">[19]</span><a href="https://www.ams.org/journals/tran/2020-373-08/S0002-9947-2020-08146-X/tran8146_AM.pdf#8" target="_blank" rel="noopener">Next, if (4.14) holds for some hyperplane \(P\ni 0\) and some \(\epsilon_{P} &gt; 0\) , it also holds for all hyperplanes \(P^{\pri...</a></li><li><span class="source-num">[20]</span><a href="https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/35444/220_2011_Article_1205.pdf;jsessionid=0CBA32D5E9525641CE2A6E4EA78C68EE?sequence=2#6" target="_blank" rel="noopener">value \(\mathbb{E}_{S^{n - 1}}\sum_{k = 1}^{n}x_{k}^{2}E_{k}\) , which turns out to be the mean value \(\frac{1}{n} (E_{1} + E_{...</a></li><li><span class="source-num">[21]</span><a href="https://arxiv.org/html/2610.07176v1#3" target="_blank" rel="noopener">Generalized entanglement wedges in three dimensions - =∂2S(p,q)∂p∂qdpdq=h(p,q)dpdq,\displaystyle=\frac{\partial^{2}S(p,q)}{\partial p\,\partial q}\,dp\,dq=h(p,q)\,dp\,dq, (20)</a></li><li><span class="source-num">[22]</span><a href="https://link.springer.com/content/pdf/10.1007/s00440-026-01514-9.pdf#13" target="_blank" rel="noopener">The following description of a proper, left- invariant structure of space with walls on \(\Gamma\) is from 16</a></li><li><span class="source-num">[23]</span><a href="https://d-nb.info/1229514767/34#32" target="_blank" rel="noopener">In this section we make the special choice \(W = B_r\) for some \(r &gt; 0\)</a></li><li><span class="source-num">[24]</span><a href="https://jp.arxiv.org/pdf/2010.02787.pdf#5" target="_blank" rel="noopener">Proof</a></li><li><span class="source-num">[25]</span><a href="https://ricerca.sns.it/retrieve/e3aacdfe-001e-4c98-e053-3705fe0acb7e/ANTONELLI_Tesi.pdf#9" target="_blank" rel="noopener">Footnote 6: While of course \({\rm dS}_{2}={\rm AdS}_{2}\) up to exchanging time and space, the higher-dimensional equivalent of...</a></li><li><span class="source-num">[26]</span><a href="https://core.ac.uk/download/588864869.pdf#3" target="_blank" rel="noopener">Recall that for \(k\in\{0,1,\ldots,d-1\}\)\(\mathbf{A}_{\kappa}(d,k)\) denotes the space of \(k\)-dimensional totally geodesic s...</a></li><li><span class="source-num">[27]</span><a href="https://katalog.hcu-hamburg.de/vufind/Search2Record/OLC2124838849#1" target="_blank" rel="noopener">Does a central limit theorem hold for the k-skeleton of Poisson hyperplanes in hyperbolic space? - Does a central limit theorem hold for the k-skeleton of Poisson hyperplanes in hyperbolic space?</a></li><li><span class="source-num">[28]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li><li><span class="source-num">[29]</span><a href="https://www.mas.ncl.ac.uk/~nagr1/frontiers1.pdf#1" target="_blank" rel="noopener">Distances in Hyperbolic Spaces and Negative Definite Kernels</a></li></ul></div></details>
+        </section>
+
+        <nav class="pager"><a href="043.html">← #043</a><a href="../index.html">↑ Arkisto</a><a href="045.html">#045 →</a></nav>
+        
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 11:16
+  </footer>
+</div>
+</body>
+</html>
