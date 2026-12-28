@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>#037 Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3 — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
-<link rel="icon" href="../assets/favicon.png">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -24,42 +24,47 @@
   <header class="topbar">
     <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
     <nav class="nav">
-      <a href="https://stochastic-philosophy.github.io/research-portal/">← Portaali</a>
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
       <a href="../index.html" class="active">Arkisto</a>
       <a href="../tree.html">Päätöspuu</a>
       <a href="../sources.html">Lähteet</a>
-      <a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>
-      <a href="../llms.txt">llms.txt</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/037.html">EN</a>
+      </span>
     </nav>
   </header>
-  
-        <div class="hero" style="padding:20px 24px">
-          <div class="role-label"><span>#037 · MATG 01</span><span>2026-12-26 00:48</span></div>
-          <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3</h1>
-          
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <a class="badge" href="../memory/clean/037.md">clean/037.md</a>
-            
-            
-          </div>
-        </div>
 
-        <section class="card prompt-card">
-          <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 00:48</span></div>
-          
-          <div class="md-body"><p>Jatketaan ehdottamallasi tavalla. Jos valitsemme minimimallit se on ok mutta ne pitää eksplisitisesti nimetä sellaisiksi, jotta tiedämme myöhemmin, missä kohtaa tarvitaan lisää työtä, jotta lopputulos ei ole kapea erikoistapaus. Aluksi tietysti hyvä etsiä minimiedellytykset, mutta jotta ei jää erikoistapaukseksi, pitää aika-ajoin arvioida kuinka oletettavaa on, että mahdollisesti valitsemamme erikoistapaus on todennäköisin tapaus ja missä kohtaa pitää selvittää isompaa mallia.</p></div>
-          
-        </section>
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#037 · MATG 01</span><span>2026-12-26 00:48</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/037.md">clean/037.md</a>
+  </div>
+</div>
 
-        <section class="card answer-card">
-          <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-26 00:48</span></div>
-          <details class="fold"><summary><span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 17.1 s)</span><span style="font-size:0.8rem">Avaa</span></summary><div class="fold-body"><div class="thinking-step"><div class="thinking-meta">Vaihe 1 · 17.063937301 s</div><div class="thinking-text">The user is asking me to continue the work but with a specific methodological note: when we choose minimal models (like the Δ(2,3,7) triangle with specific angles, or specific F values), we should explicitly name them as minimal models, so that later we know where more work is needed to avoid the result being a narrow special case. They want periodic assessment of how likely the chosen special case is to represent the general case, and where we need to explore larger models.
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 00:48</span></div>
+  <div class="md-body"><p>Jatketaan ehdottamallasi tavalla. Jos valitsemme minimimallit se on ok mutta ne pitää eksplisitisesti nimetä sellaisiksi, jotta tiedämme myöhemmin, missä kohtaa tarvitaan lisää työtä, jotta lopputulos ei ole kapea erikoistapaus. Aluksi tietysti hyvä etsiä minimiedellytykset, mutta jotta ei jää erikoistapaukseksi, pitää aika-ajoin arvioida kuinka oletettavaa on, että mahdollisesti valitsemamme erikoistapaus on todennäköisin tapaus ja missä kohtaa pitää selvittää isompaa mallia.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-26 00:48</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 17.1 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 17.063937301 s</div>
+        <div class="thinking-text">The user is asking me to continue the work but with a specific methodological note: when we choose minimal models (like the Δ(2,3,7) triangle with specific angles, or specific F values), we should explicitly name them as minimal models, so that later we know where more work is needed to avoid the result being a narrow special case. They want periodic assessment of how likely the chosen special case is to represent the general case, and where we need to explore larger models.
 
 This is a methodological point about research rigor. Let me think about what the actual next step should be, and also address the methodological concern seriously.
 
 Current state:
-- We&#x27;ve established that hyperbolinen spektri is multi-dimensional
-- We&#x27;ve established add_dsum is dimension-specific
+- We&#39;ve established that hyperbolinen spektri is multi-dimensional
+- We&#39;ve established add_dsum is dimension-specific
 - We found explicit example: Δ(2,3,7) triangle with F=0.3 breaks growth-rate dimension but preserves Crofton-width dimension
 
 The user wants me to:
@@ -69,19 +74,19 @@ The user wants me to:
 4. Identify where larger models need to be explored
 
 So I should:
-- Explicitly label what we&#x27;ve done as &quot;minimal model&quot; (Minimimalli M1: Δ(2,3,7) kolmio, F=0.3)
+- Explicitly label what we&#39;ve done as &#34;minimal model&#34; (Minimimalli M1: Δ(2,3,7) kolmio, F=0.3)
 - Assess generality
 - Propose what larger models would test
 
 Let me think about the mathematical substance. What are the specific concerns about the minimal model?
 
-1. **Choice of Δ(2,3,7)**: This is the smallest hyperbolic Schwarz triangle (smallest area, π/42). Is it representative? It&#x27;s the most &quot;hyperbolic&quot; case (smallest area), but also has very asymmetric angles (π/2, π/3, π/7). Would a more symmetric triangle (like Δ(3,3,4) or Δ(4,4,4)) behave differently?
+1. **Choice of Δ(2,3,7)**: This is the smallest hyperbolic Schwarz triangle (smallest area, π/42). Is it representative? It&#39;s the most &#34;hyperbolic&#34; case (smallest area), but also has very asymmetric angles (π/2, π/3, π/7). Would a more symmetric triangle (like Δ(3,3,4) or Δ(4,4,4)) behave differently?
 
 2. **Choice of F=0.3**: This is arbitrary. The actual F value depends on the tensor. We need to understand what F values are actually achievable/realistic in the tensor geometry framework.
 
-3. **The threshold log τ for growth rate**: This is a heuristic—we assumed the &quot;cost&quot; in growth-rate dimension is log τ. But is this the right identification? The growth rate dimension&#x27;s F might not be exactly log τ—the analogy was structural, not proven.
+3. **The threshold log τ for growth rate**: This is a heuristic—we assumed the &#34;cost&#34; in growth-rate dimension is log τ. But is this the right identification? The growth rate dimension&#39;s F might not be exactly log τ—the analogy was structural, not proven.
 
-4. **Whether growth-rate dimension&#x27;s add_dsum can even be formulated rigorously**: The growth rate is a property of the group, not of a specific tensor/configuration. How does add_dsum apply to a group-theoretic quantity? This is genuinely unclear.
+4. **Whether growth-rate dimension&#39;s add_dsum can even be formulated rigorously**: The growth rate is a property of the group, not of a specific tensor/configuration. How does add_dsum apply to a group-theoretic quantity? This is genuinely unclear.
 
 5. **The specific configuration (two identical triangles partially overlapping)**: Is this general? What about non-identical configurations, more than two components, etc.?
 
@@ -94,11 +99,11 @@ So the honest assessment is:
 Let me structure the response:
 
 1. Explicitly name the minimal model (M1)
-2. Assess generality—what&#x27;s robust, what&#x27;s fragile
+2. Assess generality—what&#39;s robust, what&#39;s fragile
 3. Identify what larger models to build
 4. Propose concrete next steps
 
-Actually, the user said &quot;Jatketaan ehdottamallasi tavalla&quot; (let&#x27;s continue in the way you proposed) — so I should continue with the next step I proposed, but with the methodological discipline they asked for. The next step I proposed was... well, I just completed the &quot;find explicit configuration&quot; step. So what&#x27;s next?
+Actually, the user said &#34;Jatketaan ehdottamallasi tavalla&#34; (let&#39;s continue in the way you proposed) — so I should continue with the next step I proposed, but with the methodological discipline they asked for. The next step I proposed was... well, I just completed the &#34;find explicit configuration&#34; step. So what&#39;s next?
 
 I should propose the next step AND apply the minimal-model labeling discipline. Let me think about what the natural next step is:
 
@@ -119,7 +124,7 @@ For Δ(3,3,4):
 - Crofton width = (0.8607+0.8607+0.7270)/2 ≈ 1.2242
 - Growth rate: need to estimate. Known to be ~1.3-1.5? Actually let me think. The growth rate of Δ(3,3,4)...
 
-Actually I don&#x27;t have exact numbers for Δ(3,3,4) growth rate. Let me be careful. In the previous turn I said &quot;~1.3-1.5 (arvio)&quot;. I should be honest about uncertainty.
+Actually I don&#39;t have exact numbers for Δ(3,3,4) growth rate. Let me be careful. In the previous turn I said &#34;~1.3-1.5 (arvio)&#34;. I should be honest about uncertainty.
 
 Key point for minimal model assessment: Δ(2,3,7) has:
 - log τ ≈ 0.1623
@@ -142,19 +147,19 @@ So Δ(3,3,4) has the smallest gap (ratio ~0.4), which would be a more stringent 
 
 This is actually a good observation: the gap between thresholds varies across the family, and Δ(2,3,7) is not the most extreme case in either direction. This supports the idea that the independence phenomenon is robust, not an artifact of picking an extreme.
 
-But I need to be honest: the identification F ↔ log τ is heuristic. The structural analogy is that both are &quot;exponential growth rates&quot; of some kind, but they&#x27;re not the same mathematical object. In Crofton dimension, F is the &quot;hinta&quot; (tensor cost). In growth-rate dimension, what is F? The growth rate is a property of the Coxeter group, not of a tensor. So how does the tensor geometry&#x27;s F map onto the growth-rate dimension?
+But I need to be honest: the identification F ↔ log τ is heuristic. The structural analogy is that both are &#34;exponential growth rates&#34; of some kind, but they&#39;re not the same mathematical object. In Crofton dimension, F is the &#34;hinta&#34; (tensor cost). In growth-rate dimension, what is F? The growth rate is a property of the Coxeter group, not of a tensor. So how does the tensor geometry&#39;s F map onto the growth-rate dimension?
 
 This is the key fragility. Let me think about this more carefully.
 
-Actually, the deeper issue: in the preflat framework, F is a functional on tensors. The growth rate dimension needs its own tensor functional. We assumed it&#x27;s log τ, but τ is a group invariant—not obviously a functional on tensors.
+Actually, the deeper issue: in the preflat framework, F is a functional on tensors. The growth rate dimension needs its own tensor functional. We assumed it&#39;s log τ, but τ is a group invariant—not obviously a functional on tensors.
 
 Possible resolutions:
-1. The growth rate dimension is not really a &quot;tensor geometry dimension&quot;—it&#x27;s a separate mathematical structure that we&#x27;re comparing to tensor geometry. In that case, the &quot;independence&quot; claim is about two different theories, not two dimensions of one theory.
+1. The growth rate dimension is not really a &#34;tensor geometry dimension&#34;—it&#39;s a separate mathematical structure that we&#39;re comparing to tensor geometry. In that case, the &#34;independence&#34; claim is about two different theories, not two dimensions of one theory.
 2. There is a way to define a tensor functional whose value is log τ for a specific class of tensors (e.g., tensors associated with Coxeter groups via some construction). This would need to be made explicit.
 
 I should flag this as the main weakness of the current approach, and propose ways to address it.
 
-Let me also think: the user&#x27;s methodological point is well-taken and I should structure the response around it:
+Let me also think: the user&#39;s methodological point is well-taken and I should structure the response around it:
 - Name M1 explicitly
 - Assess robustness
 - Identify what needs larger models
@@ -180,7 +185,7 @@ Let me compute the ratios more carefully:
 - ratio = 0.16236/0.5022 = 0.3233
 
 Δ(3,3,4):
-- Need τ. Let me think. The growth series of (3,3,4) Coxeter triangle group... I&#x27;m not certain. I&#x27;ll say &quot;arvio ~1.3-1.5&quot; and flag it as needing verification.
+- Need τ. Let me think. The growth series of (3,3,4) Coxeter triangle group... I&#39;m not certain. I&#39;ll say &#34;arvio ~1.3-1.5&#34; and flag it as needing verification.
 - W_C ≈ 1.2242
 - threshold ≈ 1.2242 × 0.6931 = 0.8485
 - If τ ≈ 1.4, log τ ≈ 0.3365, ratio ≈ 0.397
@@ -200,7 +205,7 @@ Now, the fragility analysis:
 
 Fragile assumptions:
 1. F ↔ log τ identification (heuristic, not rigorous)
-2. Growth-rate dimension&#x27;s add_dsum might not even be well-defined as a tensor functional
+2. Growth-rate dimension&#39;s add_dsum might not even be well-defined as a tensor functional
 3. Δ(2,3,7) is the most asymmetric, smallest-area case
 
 Robust elements:
@@ -218,8 +223,12 @@ Let me write this up in Finnish, matching the style of previous responses (using
 
 I should be honest and rigorous about the fragile points. The user explicitly asked for this.
 
-Let me write.</div></div></div></details>
-          <div class="md-body"><p>Minimimallien nimeäminen ja niiden yleisyyden arviointi on juuri oikea menetelmä, ja se on syytä tehdä nyt eksplisiittisesti. Olemme käyttäneet useita minimivalintoja, joiden varassa viimeisin tulos seisoo. Nimetään ne, arvioidaan kunkin kriittisyyttä ja katsotaan, missä kohtaa tarvitaan isompaa mallia.</p>
+Let me write.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Minimimallien nimeäminen ja niiden yleisyyden arviointi on juuri oikea menetelmä, ja se on syytä tehdä nyt eksplisiittisesti. Olemme käyttäneet useita minimivalintoja, joiden varassa viimeisin tulos seisoo. Nimetään ne, arvioidaan kunkin kriittisyyttä ja katsotaan, missä kohtaa tarvitaan isompaa mallia.</p>
 <h3>🏷️ Minimimalli M1: mitä se sisältää</h3>
 <p>Viimeisin riippumattomuustulos (kasvunopeus rikkoutuu, Crofton säilyy) nojaa kolmeen erilliseen minimivalintaan:</p>
 <table>
@@ -311,15 +320,17 @@ Let me write.</div></div></div></details>
 </ol>
 <p><strong>Laajennus L1</strong> jätän tietoisesti myöhemmäksi, mutta merkitsen sen projektin dokumentaatioon <strong>avoimena kriittisenä kohtana</strong>: ilman sitä riippumattomuustulos on ehdollinen sille, että \(\log \tau\):n ja \(F\):n rinnastus hyväksytään. Tämä on juuri se kohta, jossa myöhemmin tarvitaan joko konstruktiivinen todistus tai väitteen uudelleenmuotoilu — ja se on syytä pitää näkyvissä, jotta tulos ei jää kapeaksi erikoistapaukseksi.</p>
 <p>Jatketaanko L2:lla?</p></div>
-          
-          
-        </section>
 
-        <nav class="pager"><a href="036.html">← #036</a><a href="../index.html">↑ Arkisto</a><a href="038.html">#038 →</a></nav>
-        
+
+</section>
+
+<nav class="pager">
+<a href="036.html">← #036</a>  <a href="../index.html">↑ Arkisto</a>
+<a href="038.html">#038 →</a></nav>
   <footer class="footer">
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 12:04
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 17:55
   </footer>
 </div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

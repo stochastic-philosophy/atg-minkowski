@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#004 Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/004.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/004.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#004 · MATG 01</span><span>2026-12-25 16:41</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/004.md">clean/004.md</a>
+<a class="badge" href="../../memory/sources/004-sources.md">sources/004-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 16:41</span></div>
+  <div class="md-body"><p>Aloitetaan vaiheesta 1.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-25 16:41</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (5 steps · 16.4 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 2.711936852 s</div>
+        <div class="thinking-text">Käyttäjä haluaa aloittaa vaiheen 1: aritmeettisen tensorigeometrian euklidisen ytimen formaalin auki kirjoittamisen. Tavoitteena on saada selkeä, formaali kuvaus nykyisen teorian keskeisistä määritelmistä ja aksioomista. Tämä on välttämätön perusta mahdolliselle Minkowskin yleistämiselle.
+
+Minun on etsittävä tietoa aritmeettisesta tensorigeometriasta. Käytän hakusanoja: &#34;arithmetic tensor geometry&#34;, &#34;Euclidean geometry in the asymptotic spectrum of tensors&#34;, &#34;OpenAI arithmetic tensor geometry&#34;, &#34;geometric functional tensor&#34;, &#34;axioms arithmetic tensor geometry&#34;, &#34;tensor geometry cost function&#34;, &#34;asymptotic spectrum of tensors&#34;, &#34;Strassen tensor geometry&#34;. Lisäksi etsin suomeksi: &#34;aritmeettinen tensorigeometria&#34;, &#34;tensorigeometria&#34;, &#34;euklidinen tensorigeometria&#34;. Voin myös etsiä &#34;Minkowski tensor geometry&#34; ja &#34;pseudo-Euclidean tensor geometry&#34; nähdäkseni, onko aiheesta jotain.
+
+Aloitan hauilla.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 1.10588858 s</div>
+        <div class="thinking-text">Tuloksia on. Wikipedian artikkeli &#34;Arithmetic tensor geometry&#34; (tulos 3) näyttää lupaavalta. Avaan sen. Lisäksi arXiv-artikkeli &#34;Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI&#34; (tulos 0) ja &#34;Euclidean Tensor Geometry and Diversity Theory&#34; (tulos 1) sekä OpenAI:n GitHub-sivu (tulos 3). Avaan myös &#34;Arithmetic Tensor Geometry and the Cost of Sharing Information&#34; (tulos 2).</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 1.837091083 s</div>
+        <div class="thinking-text">Wikipedia-artikkelissa (6) on hyvää perustietoa. Siinä viitataan &#34;geometric axioms&#34; -aksioomiin. arXiv-paperi 2612.39031 (7) sisältää osion &#34;Geometric axioms and the spectral core&#34;. Se on keskeinen lähde. Avaan sen tarkemmin. Myös &#34;Euclidean Tensor Geometry and Diversity Theory&#34; (8) ja OpenAI:n GitHub-sivu (9) ovat hyödyllisiä. Tarvitsen aksioomat: todennäköisesti &#34;sum law&#34;, &#34;mean-width law&#34;, &#34;product inequality&#34; jne. Etsin tarkempia tietoja aksioomista. Teen haun &#34;geometric axioms&#34; &#34;sum law&#34; &#34;mean-width law&#34; tensor.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 4 · 1.5839171090000002 s</div>
+        <div class="thinking-text">Nyt minulla on aksioomat: &#34;preflat laws&#34; ja &#34;sum law&#34;. Keskeiset lait: monotonisuus (&#34;mono&#34;), multiplikatiivisuus (&#34;mul&#34;), &#34;push&#34; (työntö?), &#34;sum law&#34; (&#34;add&#34;), &#34;const&#34; (vakio), &#34;mean-width law&#34;. Minun on selitettävä nämä formaalisti. Wikipedia antaa hyvän yleiskuvan. arXiv-paperi 2612.39031 sisältää osion &#34;Geometric axioms and the spectral core&#34;. Luen sitä tarkemmin. Avaan PDF:n rivejä 40-100 ja 140-180.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 5 · 9.174132298 s</div>
+        <div class="thinking-text">Nyt minulla on neljä peruslakia:
+1. F ei kasva, kun lineaarikuvauksia sovelletaan yksittäisiin jalkoihin (monotonisuus paikallisissa lineaarikuvauksissa).
+2. F on additiivinen tensoritulojen suhteen.
+3. F on invariantti uudelleenryhmittelyn suhteen, kun jalat sijaitsevat samassa pisteessä.
+4. F antaa arvon |p-q| log d EPR-parille pisteiden p ja q välillä.
+
+Näiden lisäksi on &#34;sum law&#34; ja &#34;mean-width law&#34;. &#34;Sum law&#34; liittyy suoriin summiin ja on yhtäpitävä Strassenin spektrirakenteen kanssa. &#34;Mean-width law&#34; sanoo, että jaetun bitin hinta on konveksin peitteen normalisoitu keskileveys.
+
+Tarvitsen myös määritelmän &#34;placed tensor&#34; ja &#34;format&#34;. Tensorilla on formaatti (d_1, ..., d_r), ja se on moniulotteinen taulukko. &#34;Placed tensor&#34; tarkoittaa, että kullekin indeksille on annettu sijainti jossakin euklidisessa avaruudessa (Hilbertin avaruudessa). Formaalisti: tensor T, jonka formaatti on (d_1,...,d_r), ja sijoitus x = (x_1,...,x_r) ∈ (ℝ^n)^r.
+
+Geometrinen funktionaali F on kuvaus, joka antaa jokaiselle sijotetulle tensorille reaaliluvun (tai -∞ nollatensorille). Se toteuttaa aksioomat.
+
+Haluan myös selittää &#34;spectral point&#34; -käsitteen: F:n normalisoitu eksponentti exp(F(T)/W(S)) on Strassenin asymptoottisen spektrin piste. Tämä yhteys on keskeinen.
+
+Minun on esitettävä tämä ymmärrettävästi maallikolle, mutta formaalisti. Käytän apuna Wikipediaa ja arXiv-papereita. Wikipedia (6) antaa hyvän yleiskuvan, ja arXiv-paperi (15) antaa tarkat neljä lakia. &#34;Sum law&#34; ja &#34;mean-width law&#34; ovat lisäksi.
+
+Rakennan vastauksen seuraavasti:
+1. Johdanto: mitä vaihe 1 tarkoittaa.
+2. Peruskäsitteet: tensorit, formaatit, sijoitukset (placed tensors).
+3. Geometrinen funktionaali F: määritelmä ja neljä peruslakia.
+4. Keskeiset geometriset lait: mean-width law ja sum law.
+5. Yhteys Strassenin asymptoottiseen spektriin (spectral points).
+6. Yhteenveto ja mitä tästä seuraa Minkowskin yleistystä ajatellen.
+
+Minun on varmistettava, että käytän oikeita termejä ja viittauksia. Viittaan lähteisiin: Wikipedia (6), arXiv 2612.39031 (15, 16), OpenAI GitHub (9). Mainitsen myös &#34;Euclidean Tensor Geometry and Diversity Theory&#34; (8) vaihtoehtoisena muotoiluna.
+
+Kirjoitan vastauksen suomeksi, selkeästi ja jäsennellysti. Käytän matemaattisia merkintöjä, mutta selitän ne. Varmistan, että en väitä liikaa: kyse on esipainoksista, ja osa asioista on avoimia.
+
+Aloitan.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Hyvä. Aloitetaan vaiheesta 1. Tavoitteena on kirjoittaa mahdollisimman selkeästi auki se <strong>euklidinen ydin</strong>, jota lähdemme myöhemmin yleistämään. Käyn läpi peruskäsitteet, funktionaalin määritelmän, neljä peruslakia sekä kaksi keskeistä geometrista lakia. Lopuksi kytken tämän Strassenin asymptoottiseen spektriin, koska juuri se yhteys tekee teoriasta voimakkaan.</p>
+<hr>
+<h3>1. Peruskäsitteet: tensorit, formaatit ja sijoitukset</h3>
+<p>Lähtökohtana on tavallinen monilineaarinen algebra. <strong>Tensorilla</strong> \(T\) on <strong>formaatti</strong> \((d_1,\dots,d_r)\): se on \(r\)-ulotteinen taulukko, jonka \(k\). indeksi saa \(d_k\) eri arvoa. Esimerkiksi matriisi on tensorin erikoistapaus, jolla on kaksi jalkaa.</p>
+<p>Aritmeettisessa tensorigeometriassa tensorin indeksit <strong>sijoitetaan</strong> eli "placement" annetaan pisteinä jossakin avaruudessa. Tyypillisesti pisteet ovat tasossa \(\mathbb{R}^2\), mutta yleisemmin ne voivat olla missä tahansa äärellisulotteisessa euklidisessa avaruudessa (tai jopa reaalisessa Hilbertin avaruudessa). Muodollisesti <strong>sijoitettu tensori</strong> on pari \((T, x)\), missä \(x = (x_1,\dots,x_r)\) ja kukin \(x_k\) on sen pisteen koordinaatti, jossa \(k\). indeksi "asuu".</p>
+<p>Tämä on koko teorian tärkein rakenteellinen valinta: tensorin <strong>algebraa</strong> (miten indeksit liittyvät toisiinsa) ja <strong>geometriaa</strong> (missä indeksit sijaitsevat) ei eroteta toisistaan, vaan ne kietoutuvat yhteen funktionaalin kautta.</p>
+<hr>
+<h3>2. Geometrinen funktionaali \(F\): mitä se mittaa</h3>
+<p><strong>Geometrinen funktionaali</strong> on kuvaus \(F\), joka antaa jokaiselle sijotetulle tensorille reaaliluvun \(F(T;x)\) (ja nollatensorille arvon \(-\infty\)). Se ei ole mikä tahansa funktio: se toteuttaa tietyt <strong>lait</strong>, jotka on valittu niin, että \(F\) mittaa tensorin "geometrista hintaa" eli sitä, kuinka paljon korrelaatiota tensorissa on ja kuinka kauas sen täytyy "matkustaa".</p>
+<p>Neljä <strong>peruslakia</strong> ovat seuraavat. Ne pätevät kaikille geometrisille funktionaaleille, ja ne muodostavat sen "ytimen", jota myöhemmin yleistämme.</p>
+<ol>
+<li><strong>Monotonisuus paikallisissa lineaarikuvauksissa.</strong> Jos tensorin yksittäiseen jalkaan sovelletaan lineaarikuvausta (esimerkiksi matriisia), \(F\) ei kasva. Intuitiivisesti: paikallinen käsittely ei voi lisätä korrelaation määrää eikä siirtää sitä kauemmaksi.</li>
+<li><strong>Additiivisuus tensoritulossa.</strong> \(F(T_1 \otimes T_2) = F(T_1) + F(T_2)\). Tämä takaa, että kun tensorista otetaan tensoripotentti \(T^{\otimes N}\), sen hinta skaalautuu lineaarisesti: \(F(T^{\otimes N}) = N F(T)\). Tämä on ratkaisevaa asymptoottisissa argumenteissa.</li>
+<li><strong>Invaarianssi uudelleenryhmittelyssä.</strong> Jos kaksi tai useampi jalka sijaitsee <strong>samassa pisteessä</strong>, niiden uudelleenryhmittely ei muuta \(F\):n arvoa. Tämä heijastaa sitä, että samassa paikassa oleva informaatio voidaan järjestää uudelleen vapaasti.</li>
+<li><strong>EPR-parin arvo.</strong> Jos kaksi pistettä \(p\) ja \(q\) jakavat \(d\)-arvoisen indeksin (täydellisesti korreloituneen "EPR-parin"), niin \(F = |p-q| \log_2 d\). Tämä kiinnittää asteikon: kahden pisteen välinen etäisyys kertoo, kuinka kallis jaettu bitti on.</li>
+</ol>
+<p>Näistä neljästä laista seuraa jo paljon. Erityisesti <strong>keskileveyslaki (mean-width law)</strong> voidaan johtaa ilman lisäoletuksia: jos \(S\) on äärellinen joukko pisteitä ja yksi \(q\)-arvoinen indeksi jaetaan kaikkien \(S\):n pisteiden kesken, sen hinta on
+\[
+F = W(S) \log_2 q,
+\]
+missä \(W(S)\) on \(S\):n konveksin peitteen <strong>normalisoitu keskileveys</strong> (mean width). Normalisointi on valittu niin, että janalla \(W(S)\) on janan pituus. Tasossa kolmiolle \(W(S)\) on puolet kolmion ympärysmitasta, joten esimerkiksi yksikkösivuisen tasasivuisen kolmion kolmen kärjen jakama bitti maksaa \(3/2\).</p>
+<p>Tämä on teorian ensimmäinen "geometrinen ihme": pelkät algebralliset aksioomat pakottavat hinnan konveksin peitteen keskileveydeksi, joka on puhtaasti euklidinen geometrinen suure.</p>
+<hr>
+<h3>3. Summalaki: yhteys Strassenin spektriin</h3>
+<p>Neljän peruslain lisäksi tarvitaan <strong>summalaki (sum law)</strong>, joka koskee tensorien <strong>suoraa summaa</strong> (entrywise sum). Se sanoo karkeasti, että summan hinta ei ylitä suurimman komponentin hintaa kuin keskileveydestä ja komponenttien lukumäärästä riippuvalla virheellä.</p>
+<p>Summalaki on ratkaiseva, koska se on <strong>yhtäpitävä Strassenin asymptoottisen spektrirakenteen kanssa</strong>. Tämä tarkoittaa seuraavaa. Strassenin asymptoottinen spektri on joukko "spektripisteitä", jotka ovat tensoritulon suhteen multiplikatiivisia funktionaaleja ja jotka karakterisoivat tensorien asymptoottista monimutkaisuutta. Jokaiselle geometriselle funktionaalille \(F\) ja jokaiselle positiivisen halkaisijan omaavalle pistejoukolle \(S\) pätee, että
+\[
+T \mapsto \exp\!\left(\frac{F(T;S)}{W(S)}\right)
+\]
+on <strong>spektripiste</strong> Strassenin mielessä. Toisin sanoen geometriset funktionaalit <strong>upotetaan</strong> Strassenin spektriin, ja tämä upotus on yhteensopiva tensoritulon ja asymptoottisen approksimaation kanssa.</p>
+<p>Summalaki on se ehto, joka takaa, että tämä upotus on riittävän "tiukka" – että geometriset funktionaalit todella koodaavat Strassenin spektrin rakennetta eivätkä ole liian löysiä. Ilman summalakia saadaan ns. <strong>preflat</strong>, jotka toteuttavat neljä peruslakia ja keskileveyslain, mutta eivät välttämättä ole yhtäpitäviä Strassenin spektrin kanssa. Tämä ero on tärkeä myöhemmässä yleistämisessämme: Minkowskin versiota rakennettaessa on päätettävä, mitä "summalain" kaltaista ehtoa tarvitaan, jotta yhteys spektriin säilyy.</p>
+<hr>
+<h3>4. Miksi tämä on "euklidista" geometriaa?</h3>
+<p>Koko rakenne nojaa siihen, että pisteet sijaitsevat <strong>euklidisessa avaruudessa</strong>, jossa on käytettävissä:</p>
+<ul>
+<li><strong>etäisyys</strong> \( |p-q| \), joka on aina ei-negatiivinen ja toteuttaa kolmioepäyhtälön;</li>
+<li><strong>konveksi peite</strong> ja sen <strong>keskileveys</strong>, joka on positiivinen ja käyttäytyy ennustettavasti konveksin geometrian lakien mukaisesti;</li>
+<li><strong>normi</strong>, jonka avulla EPR-parin hinta \( |p-q| \log d \) on hyvin määritelty ja skaalautuu oikein.</li>
+</ul>
+<p>Nämä ovat täsmälleen ne euklidiset käsitteet, joihin aksioomat nojaavat. Siksi sanon, että aritmeettinen tensorigeometria on <strong>eksplisiittisesti euklidinen viitekehys</strong>: se ei vain "satu" käyttämään euklidista metriikkaa, vaan sen koko funktionaalien määrittely ja aksioomien yhteensopivuus on viritetty euklidisen geometrian ominaisuuksien ympärille.</p>
+<hr>
+<h3>Yhteenveto vaiheesta 1</h3>
+<p>Olemme nyt kirjoittaneet auki sen ytimen, jota lähdemme muokkaamaan:</p>
+<ul>
+<li>Tensorit sijoitetaan pisteisiin euklidisessa avaruudessa.</li>
+<li>Geometrinen funktionaali \(F\) mittaa korrelaation ja etäisyyden yhteisvaikutusta.</li>
+<li>Neljä peruslakia (monotonisuus, additiivisuus, uudelleenryhmittely, EPR-arvo) pakottavat keskileveyslain.</li>
+<li>Summalaki kytkee teorian Strassenin asymptoottiseen spektriin.</li>
+<li>Kaikki tämä nojaa euklidisiin käsitteisiin: etäisyys, konveksi peite, keskileveys, normi.</li>
+</ul>
+<p>Seuraava askel (vaihe 2) olisi kokeilla, mitä tapahtuu, jos korvaamme euklidisen metriikan <strong>pseudo-euklidisella</strong> metriikalla \(d^2 = \Delta x^2 - \Delta t^2\) ja katsomme, mitkä näistä laeista säilyvät, mitkä rikkoutuvat ja millainen uusi "hinta" syntyy. Haluatko, että jatkamme siihen, vai haluatko ensin tarkentaa jotain tämän ytimen kohtaa?</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (63 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–63</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> arithmetic tensor geometry axioms definitions / &#34;Euclidean geometry in the asymptotic spectrum of tensors&#34; / &#34;arithmetic tensor geometry&#34; OpenAI / geometric functional tensor asymptotic spectrum axioms / &#34;tensor geometry&#34; Minkowski pseudo-Euclidean / aritmeettinen tensorigeometria määritelmä / &#34;geometric axioms&#34; &#34;sum law&#34; tensor / &#34;mean-width law&#34; tensor geometry / &#34;product inequality&#34; tensor geometry axioms / &#34;spectral point&#34; &#34;geometric tensor functional&#34; definition</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://arxiv.org/html/2612.39031v1#1" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0</a></li>
+        <li><span class="source-num">[2]</span><a href="https://archive.org/stream/gujinshuxuesixiang/5.%20%E9%AB%98%E8%A7%82%E7%82%B9%E4%B8%8B%E7%9A%84%E5%88%9D%E7%AD%89%E6%95%B0%E5%AD%A6%28Klein%29_djvu.txt#61" target="_blank" rel="noopener">Full text of &#34;古今数学思想&#34;</a></li>
+        <li><span class="source-num">[3]</span><a href="https://arxiv.org/html/2612.39031v1#4" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Definition 2.8 (Spectral points; asymptotic spectrum).</a></li>
+        <li><span class="source-num">[4]</span><a href="https://archive.org/download/in.ernet.dli.2015.285878/2015.285878.Memoirs-Of_text.pdf#4" target="_blank" rel="noopener">\\{\mathbf{w}\} &#39; = \{\mathbf{w}\} (\mathbf{A}) = 2\times 10 = 20. \quad (-1 - 7)\</a></li>
+        <li><span class="source-num">[5]</span><a href="http://www.ippt.pan.pl/attachments/wyklady-i-seminaria/Ziolkowski-Parametrization_of_Cauchy_stress_tensor_theory_and_applications.pdf#3" target="_blank" rel="noopener">it is associative</a></li>
+        <li><span class="source-num">[6]</span><a href="https://makingscience.royalsociety.org/pdf?arcId=ap_42_9#9" target="_blank" rel="noopener">(66.) If \(A, B, CD\) be in the same straight line, or be in parallel lines, then the operation \(A, B\) is formed a scalar (65,...</a></li>
+        <li><span class="source-num">[7]</span><a href="https://pattern.swarma.org/wechat_article/6233#1" target="_blank" rel="noopener">攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？ - 攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？</a></li>
+        <li><span class="source-num">[8]</span><a href="http://www2020.ippt.pan.pl/attachments/wyklady-i-seminaria/Ziolkowski-Parametrization_of_Cauchy_stress_tensor_theory_and_applications.pdf#3" target="_blank" rel="noopener">The following algebraic structures (ideas/concepts) of growing complexity, from the most simple to the most complex, can be iden...</a></li>
+        <li><span class="source-num">[9]</span><a href="http://www.damtp.cam.ac.uk/user/us248/Lectures/Notes/shortgrII.pdf#4" target="_blank" rel="noopener">\(\mathcal{T}^{*}_{p}({\boldsymbol{M}}):=\)   _Cotangent space_ of all covectors at \(p\in{\boldsymbol{M}}\)</a></li>
+        <li><span class="source-num">[10]</span><a href="https://eu.36kr.com/en/p/4094426831880965#1" target="_blank" rel="noopener">More Sensational Than the Riemann Hypothesis? OpenAI&#39;s 86-Page Blockbuster Paper Breaks Human &#34;Convex Hull&#34; Milestone, Taking the Industry by Storm</a></li>
+        <li><span class="source-num">[11]</span><a href="https://static.renyi.hu/ai-shared/daniel/tensor_geometry_explained.pdf#1" target="_blank" rel="noopener">CONCEPTUAL INTRODUCTION</a></li>
+        <li><span class="source-num">[12]</span><a href="https://raw.githubusercontent.com/openai/math/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#1" target="_blank" rel="noopener">Euclidean geometry - Euclidean geometry</a></li>
+        <li><span class="source-num">[13]</span><a href="https://github.com/ImChong/Robotics_Notebooks/blob/ad3c5578667e0a8b7432bd55658ca702cd433d9c/sources/papers/openai_euclidean_tensor_spectrum_2026_11_24.md#1" target="_blank" rel="noopener">Euclidean geometry in the asymptotic spectrum of tensors · sources/papers/openai_euclidean_tensor_spectrum_2026_11_24.md · ImChong/Robotics_Notebooks</a></li>
+        <li><span class="source-num">[14]</span><a href="https://github.com/ImChong/Robotics_Notebooks/blob/ad3c5578667e0a8b7432bd55658ca702cd433d9c/wiki/entities/paper-euclidean-tensor-spectrum.md#1" target="_blank" rel="noopener">张量渐近谱中的欧几里得几何（Euclidean geometry in the asymptotic spectrum of tensors） · wiki/entities/paper-euclidean-tensor-spectrum.md · ImChong/Robotics_Notebooks</a></li>
+        <li><span class="source-num">[15]</span><a href="https://github.com/arr-research/arr-research.github.io/releases/download/ARR-2026-6RK7HQEYXP94Q81T-v1/ARR-2026-6RK7HQEYXP94Q81T-v1.pdf#1" target="_blank" rel="noopener">Constructive Rational and Exterior-Algebra Certificates for - Constructive Rational and Exterior-Algebra Certificates for</a></li>
+        <li><span class="source-num">[16]</span><a href="https://36kr.com/p/4094426831880965?f=rss#1" target="_blank" rel="noopener">比黎曼猜想更轰动？OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」-36氪</a></li>
+        <li><span class="source-num">[17]</span><a href="https://cloud.kepuchina.cn/h5/detail?id=7533666357658415104#1" target="_blank" rel="noopener">学界数百人联名谴责数学家Levent Alpöge；轰动一时的“断崖式衰老”或是统计假象 科技周览</a></li>
+        <li><span class="source-num">[18]</span><a href="https://coaa.istic.ac.cn/preprint/article/26615560#1" target="_blank" rel="noopener">Arithmetic Tensor Geometry and the Cost of Sharing Information</a></li>
+        <li><span class="source-num">[19]</span><a href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/#1" target="_blank" rel="noopener">OpenAI claims another Millennium Prize Problem Quanta Magazine</a></li>
+        <li><span class="source-num">[20]</span><a href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/" target="_blank" rel="noopener">OpenAI claims another Millennium Prize Problem | Quanta Magazine</a></li>
+        <li><span class="source-num">[21]</span><a href="https://eu.36kr.com/zh/p/4110195588892423#1" target="_blank" rel="noopener">OpenAI新研究证明π与e代数独立 仅21页论文攻克数学百年难题</a></li>
+        <li><span class="source-num">[22]</span><a href="https://eu.36kr.com/en/p/4110135068083969#1" target="_blank" rel="noopener">OpenAI Breakthrough: AI Now Generates Unfathomable Mathematical Theories Beyond Human Comprehension</a></li>
+        <li><span class="source-num">[23]</span><a href="https://mathworld.wolfram.com/ArithmeticTensorGeometry.html" target="_blank" rel="noopener">Arithmetic Tensor Geometry -- from Wolfram MathWorld</a></li>
+        <li><span class="source-num">[24]</span><a href="https://eu.36kr.com/zh/p/4110135068083969#1" target="_blank" rel="noopener">OpenAI重磅发布！AI已创造出人类难以理解的全新数学理论</a></li>
+        <li><span class="source-num">[25]</span><a href="https://link-hkg.springer.com/article/10.1007/s00023-024-01486-3#2" target="_blank" rel="noopener">Interpolating Between Rényi Entanglement Entropies for Arbitrary Bipartitions via Operator Geometric Means - Annales Henri Poincaré - A quantum Rényi divergence of order is a functional on pairs of positive operators that is invariant under isometries and reduce...</a></li>
+        <li><span class="source-num">[26]</span><a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#9" target="_blank" rel="noopener">math/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex at 0a7d702ba75db81ba09de7600adeefcd637588c1 · openai/math · GitHub - When all</a></li>
+        <li><span class="source-num">[27]</span><a href="https://link.springer.com/content/pdf/10.1007/s00023-024-01486-3.pdf#4" target="_blank" rel="noopener">If \(\mathcal{H}\) and \(\mathcal{K}\) are two Hilbert spaces then \(\mathcal{H}^{\otimes n} \otimes \mathcal{K}^{\otimes n} \si...</a></li>
+        <li><span class="source-num">[28]</span><a href="https://zenodo.org/records/18690476/files/Redux%20CPTMMT%20.pdf?download=1#2" target="_blank" rel="noopener">from a manifold of geometric parameters \(\mathcal{G}\) into self- adjoint operators on a Hilbert space \(\mathcal{H}\) , such t...</a></li>
+        <li><span class="source-num">[29]</span><a href="https://export.arxiv.org/pdf/0710.5903#5" target="_blank" rel="noopener">\\left(\begin{array}{ccc}\mathrm{N}\\ \mathrm{a}\end{array}\right)\quad\mathrm{L}_{\mathrm{a}},\qquad\mathrm{H}\;, \qquad\lef...</a></li>
+        <li><span class="source-num">[30]</span><a href="https://books.google.com/books?id=PJjSPd70vpcC&amp;newbks=0&amp;hl=zh-CN#1" target="_blank" rel="noopener">Tensor Geometry</a></li>
+        <li><span class="source-num">[31]</span><a href="https://arxiv.org/html/2612.39031v1#3" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Phrases such as “a tensor on 𝒯k(V)⊆𝒯k′(V)\mathcal{T}_{k}(V)\subseteq\mathcal{T}_{k^{\prime}}(V)” and “tensors of the same format...</a></li>
+        <li><span class="source-num">[32]</span><a href="https://arxiv.org/html/2612.39031v1#7" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - The proofs, which compare the laws one by one, are in Section A.3.𝒢\mathcal{G}</a></li>
+        <li><span class="source-num">[33]</span><a href="https://www.roma1.infn.it/~boncianr/vectors.pdf#3" target="_blank" rel="noopener">\g_{ij}^{\prime} = \delta_{ij} = \left\{ \begin{array}{ll}1 &amp; \mathrm{for} i\leq p(i = j)\\ -1 &amp; \mathrm{for} p + 1\leq i\leq p...</a></li>
+        <li><span class="source-num">[34]</span><a href="https://archive.org/stream/SpecialTheoryOfRelativityByUgarov/Special_Theory_of_Relativity%20by%20Ugarov_djvu.txt#18" target="_blank" rel="noopener">Full text of &#34;Special Theory Of Relativity&#34; - Consequently, from physical considerations we can take the</a></li>
+        <li><span class="source-num">[35]</span><a href="https://graphsearch.epfl.ch/fr/concept/10962546#1" target="_blank" rel="noopener">Espace pseudo-euclidien</a></li>
+        <li><span class="source-num">[36]</span><a href="https://link.springer.com/content/pdf/bbm:978-3-642-17381-3/1#6" target="_blank" rel="noopener">\d s^{2} = |d\mathbf{r}|^{2} = d\mathbf{r}\cdot d\mathbf{r} = \left\{ \begin{array}{l l}{(d x_{i}\mathbf{u}^{i})\cdot (d x_{j}\...</a></li>
+        <li><span class="source-num">[37]</span><a href="https://www.math.nagoya-u.ac.jp/~richard/teaching/f2024/Differential.pdf#15" target="_blank" rel="noopener">In this final chapter, we just touch the surface of the subject, and refer to more specialized courses for a real introduction t...</a></li>
+        <li><span class="source-num">[38]</span><a href="http://zenodo.org/records/10520141/files/11%20version.pdf?download=1#146" target="_blank" rel="noopener">Mida lähemale gravitatsiooni tsentrile, seda enam väheneb kahe ruumipunkti vaheline kaugus ehk ruumi eksisteerimine lakkab</a></li>
+        <li><span class="source-num">[39]</span><a href="https://baike.baidu.com/item/%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E5%BC%A0%E9%87%8F%E5%87%A0%E4%BD%95/70098989?bst=1797377871.ffb5987a1a3f55fb#1" target="_blank" rel="noopener">欧几里得张量几何</a></li>
+        <li><span class="source-num">[40]</span><a href="https://cloud.kepuchina.cn/h5/detail?id=7533666357658415104" target="_blank" rel="noopener">学界数百人联名谴责数学家Levent Alpöge；轰动一时的“断崖式衰老”或是统计假象 | 科技周览</a></li>
+        <li><span class="source-num">[41]</span><a href="https://scirate.com/arxiv/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[42]</span><a href="https://github.com/Igrekess/PT_MATHEMATICS/blob/main/M1/m1_persistence.pdf?_x_output_type_b6db407c4_=embedded_pdf#6" target="_blank" rel="noopener">(P3) T6c — Information-geometric proof</a></li>
+        <li><span class="source-num">[43]</span><a href="https://zenodo.org/records/17691126/files/PAPER.pdf?download=1#2" target="_blank" rel="noopener">2. Construction of a Polygon: A convex polygon can be defined as the intersection of a finite number of half-plane regions</a></li>
+        <li><span class="source-num">[44]</span><a href="https://github.com/TauCetiProject/TauCetiRoadmapJobs/issues/35957#1" target="_blank" rel="noopener">Target Arithmetic prices of placed tensors, part II: convexity in the placement and residue prices, implications among the archimedean obstruction, the height inequality and the product formula, two-error duality and the crossing criterion on four parties, and the existence statements of the source collection&#39;s formal library · Issue #35957 · TauCetiProject/TauCetiRoadmapJobs - Target Arithmetic prices of placed tensors, part II: convexity in the placement and residue prices, implications among the arc...</a></li>
+        <li><span class="source-num">[45]</span><a href="https://chatgpt.com/share/6b0db3ea-9e7c-83eb-bedf-f30cceac8d1f#1" target="_blank" rel="noopener">Check out this chat</a></li>
+        <li><span class="source-num">[46]</span><a href="https://github.com/alanoursland/euclidean_tensor_spectrum#1" target="_blank" rel="noopener">alanoursland/euclidean_tensor_spectrum</a></li>
+        <li><span class="source-num">[47]</span><a href="https://paperswithlean.com/paper/2612.39031.html" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[48]</span><a href="https://www.alphaxiv.org/en/abs/2612.openai-euclidean-geometry-in-the-asymptotic-spectrum-of-tensors#1" target="_blank" rel="noopener">Euclidean geometry in the asymptotic spectrum of tensors</a></li>
+        <li><span class="source-num">[49]</span><a href="https://binaryverseai.com/asymptotic-spectrum-of-tensors-openai-proof/#10-the-diagonal-contradiction-and-the-general-hilbert-space-theorem#1" target="_blank" rel="noopener">Asymptotic Spectrum Of Tensors: OpenAI’s Geometry Proof</a></li>
+        <li><span class="source-num">[50]</span><a href="https://eu.36kr.com/en/p/4094737249419776#1" target="_blank" rel="noopener">For the first time, AI has independently created a brand new mathematical theory. OpenAI &#34;prices&#34; tensors and takes on six major key challenges.</a></li>
+        <li><span class="source-num">[51]</span><a href="https://arxiv.org/pdf/2612.39031#1" target="_blank" rel="noopener">arXiv:2612.39031v1 math</a></li>
+        <li><span class="source-num">[52]</span><a href="https://www.alphaxiv.org/abs/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[53]</span><a href="https://artofproblemsolving.com/community/c364309h1480887s3_rank_inequalities_and_some_consequences#1" target="_blank" rel="noopener">Problems : Rank inequalities and some consequences</a></li>
+        <li><span class="source-num">[54]</span><a href="https://github.com/the-omega-institute/trureturing/blob/9e5e6b4178f450c75fca2d98d9e70134cab6068c/Problems/marinescu-niculescu-2024-multiplicative-hornich-hlawka.md#1" target="_blank" rel="noopener">trureturing/Problems/marinescu-niculescu-2024-multiplicative-hornich-hlawka.md at 9e5e6b4178f450c75fca2d98d9e70134cab6068c · the-omega-institute/trureturing</a></li>
+        <li><span class="source-num">[55]</span><a href="https://github.com/TauCetiProject/TauCeti/pull/62573#1" target="_blank" rel="noopener">feat(Analysis/InnerProductSpace): lower bound for positive products by bjbraams · Pull Request #62573 · TauCetiProject/TauCeti - Skip to content</a></li>
+        <li><span class="source-num">[56]</span><a href="https://zenodo.org/records/22993864/files/Review_of_Categorical_Information_Geometry.pdf?download=1#1" target="_blank" rel="noopener">Categorical Information - Categorical Information</a></li>
+        <li><span class="source-num">[57]</span><a href="https://scirate.com/search?q=au:Chang_S+in:math#2" target="_blank" rel="noopener">au:Chang_S in:math - SciRate Search - At the end, the generalized Hanson-Wright inequality for the Ky Fan k-norm for the polynomial function of the quadratic sum of r...</a></li>
+        <li><span class="source-num">[58]</span><a href="https://arxiv.org/html/2612.39031v1#6" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Proof.</a></li>
+        <li><span class="source-num">[59]</span><a href="https://link.springer.com/content/pdf/10.1007/s00023-024-01486-3.pdf#5" target="_blank" rel="noopener">The idea behind the present section is to consider instead of \(\Delta (S,\preccurlyeq)\) a (closed) subset \(H\subset \Delta (S...</a></li>
+        <li><span class="source-num">[60]</span><a href="https://browse-export.arxiv.org/pdf/2612.06725#4" target="_blank" rel="noopener">arXiv:2612.06725v1 cs - An order-r tensor of format $(d_1, \ldots, d_r)$ is an array</a></li>
+        <li><span class="source-num">[61]</span><a href="https://pubs.aip.org/aip/acp/article-pdf/doi/10.1063/1.5130127/14196429/090005_1_online.pdf?__cf_chl_tk=EkrU2POP5I9bL1Iu5siJi2O.z9nVvTk0Jg_BcRxYZ60-1766031276-1.0.1.1-xSkYtGqS28Yd9XGy34t2nh3r2DXRgY0CZvXt2eFEb6Q#1" target="_blank" rel="noopener">Bimetric gravity from the spectral point of view FREE</a></li>
+        <li><span class="source-num">[62]</span><a href="https://repozitorium.omikk.bme.hu/server/api/core/bitstreams/a9cdbc4c-c720-4f17-a0f6-9fb43ec528ec/content#18" target="_blank" rel="noopener">(v) On the semiring of graphs Zui19, the independence number is a lower functional (equal to the abstract subrank), while the ...</a></li>
+        <li><span class="source-num">[63]</span><a href="https://github.com/seoulinside/seoulinside.github.io#29" target="_blank" rel="noopener">seoulinside/seoulinside.github.io - Writing P for the largest value over the geometric spectral functionals described below, P(U) ≤ log&amp;#832...</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="003.html">← #003</a>  <a href="../index.html">↑ Archive</a>
+<a href="005.html">#005 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

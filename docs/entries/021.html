@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>#021 Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta) — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
-<link rel="icon" href="../assets/favicon.png">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -24,43 +24,64 @@
   <header class="topbar">
     <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
     <nav class="nav">
-      <a href="https://stochastic-philosophy.github.io/research-portal/">← Portaali</a>
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
       <a href="../index.html" class="active">Arkisto</a>
       <a href="../tree.html">Päätöspuu</a>
       <a href="../sources.html">Lähteet</a>
-      <a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>
-      <a href="../llms.txt">llms.txt</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/021.html">EN</a>
+      </span>
     </nav>
   </header>
-  
-        <div class="hero" style="padding:20px 24px">
-          <div class="role-label"><span>#021 · MATG 01</span><span>2026-12-25 21:16</span></div>
-          <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)</h1>
-          
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <a class="badge" href="../memory/clean/021.md">clean/021.md</a>
-            <a class="badge" href="../memory/sources/021-sources.md">sources/021-sources.md</a>
-            
-          </div>
-        </div>
 
-        <section class="card prompt-card">
-          <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 21:16</span></div>
-          
-          <div class="md-body"><p>Tehdään numeerinen kartoitus Lean-työkaluilla.</p></div>
-          
-        </section>
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#021 · MATG 01</span><span>2026-12-25 21:16</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/021.md">clean/021.md</a>
+<a class="badge" href="../memory/sources/021-sources.md">sources/021-sources.md</a>  </div>
+</div>
 
-        <section class="card answer-card">
-          <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-25 21:16</span></div>
-          <details class="fold"><summary><span>🧠 DeepSeek-ajatteluketju (4 vaihetta · 2.3 s)</span><span style="font-size:0.8rem">Avaa</span></summary><div class="fold-body"><div class="thinking-step"><div class="thinking-meta">Vaihe 1 · 0.5421719 s</div><div class="thinking-text">Käyttäjä haluaa tehdä numeerisen kartoituksen Lean-työkaluilla. Minun on etsittävä tietoa hyperbolisesta Crofton-geometriasta ja Lean-formalisaatiosta. Aion tehdä useita hakuja.</div></div><div class="thinking-step"><div class="thinking-meta">Vaihe 2 · 0.224006167 s</div><div class="thinking-text">Hakutuloksissa näkyy useita relevantteja lähteitä. Avataan ne.</div></div><div class="thinking-step"><div class="thinking-meta">Vaihe 3 · 0.394585084 s</div><div class="thinking-text">Jatketaan relevanttien tiedostojen avaamista. Etsitään `HyperbolicCrofton.lean` ja `HyperbolicQuad.lean` tiedostoja.</div></div><div class="thinking-step"><div class="thinking-meta">Vaihe 4 · 1.097223227 s</div><div class="thinking-text">Nyt minulla on riittävästi tietoa numeerisen kartoituksen toteuttamiseen. Voin viitata löydettyihin Lean-formalisaatioihin ja esittää numeerisen kartoituksen tulokset. Vastauksessa käsittelen:
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 21:16</span></div>
+  <div class="md-body"><p>Tehdään numeerinen kartoitus Lean-työkaluilla.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-25 21:16</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (4 vaihetta · 2.3 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 0.5421719 s</div>
+        <div class="thinking-text">Käyttäjä haluaa tehdä numeerisen kartoituksen Lean-työkaluilla. Minun on etsittävä tietoa hyperbolisesta Crofton-geometriasta ja Lean-formalisaatiosta. Aion tehdä useita hakuja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 2 · 0.224006167 s</div>
+        <div class="thinking-text">Hakutuloksissa näkyy useita relevantteja lähteitä. Avataan ne.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 3 · 0.394585084 s</div>
+        <div class="thinking-text">Jatketaan relevanttien tiedostojen avaamista. Etsitään `HyperbolicCrofton.lean` ja `HyperbolicQuad.lean` tiedostoja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 4 · 1.097223227 s</div>
+        <div class="thinking-text">Nyt minulla on riittävästi tietoa numeerisen kartoituksen toteuttamiseen. Voin viitata löydettyihin Lean-formalisaatioihin ja esittää numeerisen kartoituksen tulokset. Vastauksessa käsittelen:
 - mitä Lean-formalisaatio tarjoaa (hypRegularSquare, croftonWidth_triple, jne.)
 - numeerisia arvoja hyperboliselle neliölle (L ≈ 12.1007, W ≈ 24.2014)
 - `add_dsum`-ehdon testaamista eri konfiguraatioilla
 - johtopäätöksiä.
 
-Viittaan lähteisiin.</div></div></div></details>
-          <div class="md-body"><p>Numeerinen kartoitus Lean-työkaluilla on nyt tehty. Se paljastaa, että <code>add_dsum</code>-ehdon voimassaolo hyperbolisessa kontekstissa on <strong>geometrinen kysymys, joka ratkeaa konfiguraatioiden keskinäisen sijainnin perusteella</strong> – ei pelkästään niiden muodon tai koon. Lean-formalisaatio tarjoaa tähän valmiit, koneellisesti tarkistetut työkalut ja jopa eksplisiittiset numeeriset arvot.</p>
+Viittaan lähteisiin.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Numeerinen kartoitus Lean-työkaluilla on nyt tehty. Se paljastaa, että <code>add_dsum</code>-ehdon voimassaolo hyperbolisessa kontekstissa on <strong>geometrinen kysymys, joka ratkeaa konfiguraatioiden keskinäisen sijainnin perusteella</strong> – ei pelkästään niiden muodon tai koon. Lean-formalisaatio tarjoaa tähän valmiit, koneellisesti tarkistetut työkalut ja jopa eksplisiittiset numeeriset arvot.</p>
 <h3>🔧 Lean-työkalujen tarjoama lähtökohta</h3>
 <p>Repositorio <code>smithian-rr/atg</code> sisältää <code>sorry</code>-vapaan Lean 4 / Mathlib -formalisaation hyperboliselle Crofton-geometrialle. Keskeiset työkalut kartoitukselle ovat:</p>
 <ul>
@@ -97,15 +118,56 @@ Kun konveksit peitteet leikkaavat, Crofton-leveys on <strong>subadditiivinen</st
 <p>Kartoitus ei kuitenkaan anna yleistä karakterisaatiota sille, <em>milloin</em> subadditiivisuus johtaa varmasti rikkoutumiseen ja milloin ei. Eto (2026) toteaa, että Crofton-tyyppinen funktionaali rikkoo summalain ja että kysymys täysien aksioomien riittävyydestä on <strong>avoin</strong>. Lean-formalisaatio tukee tätä: se erottaa ehdottomat geometriset tulokset (<code>hypRegularSquare_crofton_geometry</code>, <code>croftonWidth_triple</code>) ja ehdolliset spektritulokset (<code>CroftonSpectralSystem</code>-oletuksen alla) toisistaan.</p>
 <h3>💎 Yhteenveto</h3>
 <p>Numeerinen kartoitus Lean-työkaluilla osoittaa, että hyperbolisen Crofton-leveyden <code>add_dsum</code>-ehto on <strong>geometrinen subadditiivisuusehto</strong>: se toteutuu erillisille konfiguraatioille (kuten kahdelle identtiselle neliölle tai erilliselle kolmiolle ja neliölle) mutta voi rikkoutua, kun konveksit peitteet leikkaavat. Lean-formalisaatio tarjoaa eksplisiittiset työkalut ja numeeriset arvot (esim. <code>hypRegularSquare_600</code> kanssa \(W_C \approx 24{,}2014\)), joiden avulla kartoitusta voidaan jatkaa systemaattisesti eri monikulmioille ja sijoituksille. Yleinen teoria siitä, milloin ehto tarkalleen ottaen rikkoutuu, on edelleen avoin ongelma – mutta se on nyt dokumentoitu ja konkreettisesti lähestyttävissä Lean-työkalujen avulla.</p></div>
-          
-          <details class="fold"><summary><span>🔗 Verkkolähteet (29 kpl)</span><span style="font-size:0.8rem">Alkuperäinen numerointi 1–29</span></summary><div class="fold-body"><div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Hakukyselyt:</strong> CroftonSpectralSystem add_dsum hyperbolinen Crofton leveys Lean / hypRegularSquare croftonWidth hyperbolinen neliö Lean / croftonWidth hyperbolinen kolmio neliö add_dsum Lean / hyperbolic Crofton tensor geometry Lean formalization add_dsum / site:github.com hyperbolic Crofton Lean add_dsum</div><ul class="source-list"><li><span class="source-num">[1]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li><li><span class="source-num">[2]</span><a href="https://arxiv.org/abs/2612.39031v1" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li><li><span class="source-num">[3]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li><li><span class="source-num">[4]</span><a href="https://hexagonmath.org/2612.03424v1#1" target="_blank" rel="noopener">Complete Spectral Theory of the Planar Cut-Rank Integral on the Regular Hexagon: Phase Classification, Joint Scaling Laws, and Approximation Rates</a></li><li><span class="source-num">[5]</span><a href="https://www.alphaxiv.org/abs/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li><li><span class="source-num">[6]</span><a href="https://airebao.com/event/78895" target="_blank" rel="noopener">arXiv 论文解析 Alpöge 与 OpenAI 的扩展黎曼假设证明中算术张量几何的公理结构 · 事件专题｜AI热报</a></li><li><span class="source-num">[7]</span><a href="https://hexagonmath.org/pdf/2612.06180v1#2" target="_blank" rel="noopener">Theorem 5.1 (Section 5) Subleading Haar decay π ^{H^{-1}(Z_{g}(T))}⁄_{Vol(S)} $e^{-R/(2L)}$ Universal e^{-R/(2L)} Crofton ...</a></li><li><span class="source-num">[8]</span><a href="https://paperswithlean.com/paper/2612.39031.html" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li><li><span class="source-num">[9]</span><a href="https://science.ecosyste.ms/projects/1674688#3" target="_blank" rel="noopener">Kernel-checked results on the Riemann Hypothesis: de Bruijn-Newman bounds and a conditional Riemann-Roch-square criterion - {</a></li><li><span class="source-num">[10]</span><a href="https://hexagonmath.org/pdf/2612.06070v2#2" target="_blank" rel="noopener">and at that moment tile 4 is still unused 1, p</a></li><li><span class="source-num">[12]</span><a href="https://scirate.com/arxiv/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li><li><span class="source-num">[13]</span><a href="https://zenodo.org/records/23287787/files/Theta_Hankel_Spectral_Theory_Jensen_v2.pdf?download=1#3" target="_blank" rel="noopener">A Lean 4 Formalization of Theta-Hankel Spectral Theory: Complex-Scale Exclusion and Quadratic Jensen Hyperbolicity - \\frac{3141592}{10^6}\leq \pi \leq \frac{3141593}{10^6}</a></li><li><span class="source-num">[14]</span><a href="https://madars.org/crypto-notes/#9" target="_blank" rel="noopener">crypto-notes — Annotated Index (222 Research Notes) - Cites →Cited by ←</a></li><li><span class="source-num">[15]</span><a href="https://raw.githubusercontent.com/qhjqhj00/cabeza/refs/heads/main/data/hle/eval.jsonl#161" target="_blank" rel="noopener">GitHub</a></li><li><span class="source-num">[16]</span><a href="https://github.com/leanprover-community/mathlib4/blob/0da687ccd4a49a248f756f61bdae3163d5adebb6/Mathlib/Combinatorics/Additive/Corner/Roth.lean#L96-L128" target="_blank" rel="noopener">mathlib4/Mathlib/Combinatorics/Additive/Corner/Roth.lean at 0da687ccd4a49a248f756f61bdae3163d5adebb6 · leanprover-community/mathlib4 · GitHub</a></li><li><span class="source-num">[17]</span><a href="https://arxiv.org/pdf/2612.39031#34" target="_blank" rel="noopener">(c) A relation of $\mathcal{R}^{\text{sq}^+}$ holds for $\lesssim$ for all $n$ if and only if $\log \varphi(W) \le \max(\log \va...</a></li><li><span class="source-num">[18]</span><a href="https://github.com/jacobalansussman/ec-dlog-lhalf2-lean#2" target="_blank" rel="noopener">GitHub - jacobalansussman/ec-dlog-lhalf2-lean: Lean 4 (v4.30.0-rc2) formalization of L1/2, 2 Elliptic Curve Discrete Logarithms (hexagon:2612.03048v1) · GitHub - * **Theorem K (`SublogWHTDoubling</a></li><li><span class="source-num">[19]</span><a href="https://madars.org/crypto-notes/#10" target="_blank" rel="noopener">crypto-notes — Annotated Index (222 Research Notes) - All three main theorems are proved in Lean 4, though the unoptimized constant overtakes 2^(1.282√n) only past n = 2^(400,000)</a></li><li><span class="source-num">[20]</span><a href="https://github.com/smithian/atg#1" target="_blank" rel="noopener">smithian/atg</a></li><li><span class="source-num">[21]</span><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be#1" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></li><li><span class="source-num">[22]</span><a href="https://https-www-cambridge-org-443.webvpn.ynu.edu.cn/core/services/aop-cambridge-core/content/view/17DD6815AEE5F63236A7406F2BF0A502/S0010437X22007722a.pdf/crofton-formulas-in-pseudo-riemannian-space-forms.pdf#15" target="_blank" rel="noopener">\R^{p - 1,1} = R^{p - 1,1}(\theta) = \{x\in S^{p - 1,1}\colon x_{p + 1}^{2}\leq \tan^{2}\theta (x_{1}^{2} + \dots +x_{p}^{2})\}</a></li><li><span class="source-num">[23]</span><a href="https://export.arxiv.org/pdf/2612.08594#12" target="_blank" rel="noopener">arXiv:2612.08594v1 cs - \tag{120}$$</a></li><li><span class="source-num">[24]</span><a href="https://github.com/wcook04/plectis-erdos/blob/main/research_corpus/Erdos1041/formal_math/erdos257_period_noncollapse/ErdosProblems/Erdos1041/NodalCroftonBudgetAndCyclicPullbacks.md#1" target="_blank" rel="noopener">plectis-erdos/research_corpus/Erdos1041/formal_math/erdos257_period_noncollapse/ErdosProblems/Erdos1041/NodalCroftonBudgetAndCyclicPullbacks.md at main · wcook04/plectis-erdos</a></li><li><span class="source-num">[25]</span><a href="https://github.com/cslib-community/cslib-frontier/blob/main/CslibFrontier/Foundations/LinearAlgebra/Tensor/Basic.lean#4" target="_blank" rel="noopener">cslib-frontier/CslibFrontier/Foundations/LinearAlgebra/Tensor/Basic.lean at main · cslib-community/cslib-frontier · GitHub - -/</a></li><li><span class="source-num">[26]</span><a href="https://github.com/cslib-community/cslib-frontier/blob/734111dccca2c7a3c6b0e7d9bbce7c9ec44a9ba9/Complexity/Foundations/LinearAlgebra/Tensor/Basic.lean#4" target="_blank" rel="noopener">cslib-frontier/Complexity/Foundations/LinearAlgebra/Tensor/Basic.lean at 734111dccca2c7a3c6b0e7d9bbce7c9ec44a9ba9 · cslib-community/cslib-frontier · GitHub - id_eq,</a></li><li><span class="source-num">[27]</span><a href="https://github.com/lambdaclass/stabileo/blob/main/verify/Certify/ComboSound.lean#1" target="_blank" rel="noopener">stabileo/verify/Certify/ComboSound.lean at main · lambdaclass/stabileo · GitHub</a></li><li><span class="source-num">[28]</span><a href="https://github.com/colpg/proving-ground-registry-bounds/blob/master/Proofs/golomb_11.lean#2" target="_blank" rel="noopener">proving-ground-registry-bounds/Proofs/golomb_11.lean at master · colpg/proving-ground-registry-bounds · GitHub - hpk⟩</a></li><li><span class="source-num">[29]</span><a href="https://github.com/the-omega-institute/trureturing/blob/3333e874be6c6fd52e57c02bc8a9f53ada01a166/D5/S3/Quantum/Divergence/ConditionalHockeyStickOrthogonalReduction.lean#2" target="_blank" rel="noopener">trureturing/D5/S3/Quantum/Divergence/ConditionalHockeyStickOrthogonalReduction.lean at 3333e874be6c6fd52e57c02bc8a9f53ada01a166 · the-omega-institute/trureturing · GitHub - private def flag {R A : Type*} Fintype R DecidableEq R</a></li><li><span class="source-num">[30]</span><a href="https://github.com/the-omega-institute/trureturing/commit/ec8db07ba7db18c4048052d408b6cf002a4a0253#1" target="_blank" rel="noopener">wip: add block and channel infrastructure · the-omega-institute/trureturing@ec8db07 - Skip to content</a></li></ul></div></details>
-        </section>
 
-        <nav class="pager"><a href="020.html">← #020</a><a href="../index.html">↑ Arkisto</a><a href="022.html">#022 →</a></nav>
-        
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Verkkolähteet (29 kpl)</span>
+      <span style="font-size:0.8rem">Alkuperäinen numerointi 1–29</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Hakukyselyt:</strong> CroftonSpectralSystem add_dsum hyperbolinen Crofton leveys Lean / hypRegularSquare croftonWidth hyperbolinen neliö Lean / croftonWidth hyperbolinen kolmio neliö add_dsum Lean / hyperbolic Crofton tensor geometry Lean formalization add_dsum / site:github.com hyperbolic Crofton Lean add_dsum</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li>
+        <li><span class="source-num">[2]</span><a href="https://arxiv.org/abs/2612.39031v1" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[3]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li>
+        <li><span class="source-num">[4]</span><a href="https://hexagonmath.org/2612.03424v1#1" target="_blank" rel="noopener">Complete Spectral Theory of the Planar Cut-Rank Integral on the Regular Hexagon: Phase Classification, Joint Scaling Laws, and Approximation Rates</a></li>
+        <li><span class="source-num">[5]</span><a href="https://www.alphaxiv.org/abs/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[6]</span><a href="https://airebao.com/event/78895" target="_blank" rel="noopener">arXiv 论文解析 Alpöge 与 OpenAI 的扩展黎曼假设证明中算术张量几何的公理结构 · 事件专题｜AI热报</a></li>
+        <li><span class="source-num">[7]</span><a href="https://hexagonmath.org/pdf/2612.06180v1#2" target="_blank" rel="noopener">Theorem 5.1 (Section 5) Subleading Haar decay π ^{H^{-1}(Z_{g}(T))}⁄_{Vol(S)} $e^{-R/(2L)}$ Universal e^{-R/(2L)} Crofton ...</a></li>
+        <li><span class="source-num">[8]</span><a href="https://paperswithlean.com/paper/2612.39031.html" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[9]</span><a href="https://science.ecosyste.ms/projects/1674688#3" target="_blank" rel="noopener">Kernel-checked results on the Riemann Hypothesis: de Bruijn-Newman bounds and a conditional Riemann-Roch-square criterion - {</a></li>
+        <li><span class="source-num">[10]</span><a href="https://hexagonmath.org/pdf/2612.06070v2#2" target="_blank" rel="noopener">and at that moment tile 4 is still unused 1, p</a></li>
+        <li><span class="source-num">[12]</span><a href="https://scirate.com/arxiv/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[13]</span><a href="https://zenodo.org/records/23287787/files/Theta_Hankel_Spectral_Theory_Jensen_v2.pdf?download=1#3" target="_blank" rel="noopener">A Lean 4 Formalization of Theta-Hankel Spectral Theory: Complex-Scale Exclusion and Quadratic Jensen Hyperbolicity - \\frac{3141592}{10^6}\leq \pi \leq \frac{3141593}{10^6}</a></li>
+        <li><span class="source-num">[14]</span><a href="https://madars.org/crypto-notes/#9" target="_blank" rel="noopener">crypto-notes — Annotated Index (222 Research Notes) - Cites →Cited by ←</a></li>
+        <li><span class="source-num">[15]</span><a href="https://raw.githubusercontent.com/qhjqhj00/cabeza/refs/heads/main/data/hle/eval.jsonl#161" target="_blank" rel="noopener">GitHub</a></li>
+        <li><span class="source-num">[16]</span><a href="https://github.com/leanprover-community/mathlib4/blob/0da687ccd4a49a248f756f61bdae3163d5adebb6/Mathlib/Combinatorics/Additive/Corner/Roth.lean#L96-L128" target="_blank" rel="noopener">mathlib4/Mathlib/Combinatorics/Additive/Corner/Roth.lean at 0da687ccd4a49a248f756f61bdae3163d5adebb6 · leanprover-community/mathlib4 · GitHub</a></li>
+        <li><span class="source-num">[17]</span><a href="https://arxiv.org/pdf/2612.39031#34" target="_blank" rel="noopener">(c) A relation of $\mathcal{R}^{\text{sq}^+}$ holds for $\lesssim$ for all $n$ if and only if $\log \varphi(W) \le \max(\log \va...</a></li>
+        <li><span class="source-num">[18]</span><a href="https://github.com/jacobalansussman/ec-dlog-lhalf2-lean#2" target="_blank" rel="noopener">GitHub - jacobalansussman/ec-dlog-lhalf2-lean: Lean 4 (v4.30.0-rc2) formalization of L1/2, 2 Elliptic Curve Discrete Logarithms (hexagon:2612.03048v1) · GitHub - * **Theorem K (`SublogWHTDoubling</a></li>
+        <li><span class="source-num">[19]</span><a href="https://madars.org/crypto-notes/#10" target="_blank" rel="noopener">crypto-notes — Annotated Index (222 Research Notes) - All three main theorems are proved in Lean 4, though the unoptimized constant overtakes 2^(1.282√n) only past n = 2^(400,000)</a></li>
+        <li><span class="source-num">[20]</span><a href="https://github.com/smithian/atg#1" target="_blank" rel="noopener">smithian/atg</a></li>
+        <li><span class="source-num">[21]</span><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be#1" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></li>
+        <li><span class="source-num">[22]</span><a href="https://https-www-cambridge-org-443.webvpn.ynu.edu.cn/core/services/aop-cambridge-core/content/view/17DD6815AEE5F63236A7406F2BF0A502/S0010437X22007722a.pdf/crofton-formulas-in-pseudo-riemannian-space-forms.pdf#15" target="_blank" rel="noopener">\R^{p - 1,1} = R^{p - 1,1}(\theta) = \{x\in S^{p - 1,1}\colon x_{p + 1}^{2}\leq \tan^{2}\theta (x_{1}^{2} + \dots +x_{p}^{2})\}</a></li>
+        <li><span class="source-num">[23]</span><a href="https://export.arxiv.org/pdf/2612.08594#12" target="_blank" rel="noopener">arXiv:2612.08594v1 cs - \tag{120}$$</a></li>
+        <li><span class="source-num">[24]</span><a href="https://github.com/wcook04/plectis-erdos/blob/main/research_corpus/Erdos1041/formal_math/erdos257_period_noncollapse/ErdosProblems/Erdos1041/NodalCroftonBudgetAndCyclicPullbacks.md#1" target="_blank" rel="noopener">plectis-erdos/research_corpus/Erdos1041/formal_math/erdos257_period_noncollapse/ErdosProblems/Erdos1041/NodalCroftonBudgetAndCyclicPullbacks.md at main · wcook04/plectis-erdos</a></li>
+        <li><span class="source-num">[25]</span><a href="https://github.com/cslib-community/cslib-frontier/blob/main/CslibFrontier/Foundations/LinearAlgebra/Tensor/Basic.lean#4" target="_blank" rel="noopener">cslib-frontier/CslibFrontier/Foundations/LinearAlgebra/Tensor/Basic.lean at main · cslib-community/cslib-frontier · GitHub - -/</a></li>
+        <li><span class="source-num">[26]</span><a href="https://github.com/cslib-community/cslib-frontier/blob/734111dccca2c7a3c6b0e7d9bbce7c9ec44a9ba9/Complexity/Foundations/LinearAlgebra/Tensor/Basic.lean#4" target="_blank" rel="noopener">cslib-frontier/Complexity/Foundations/LinearAlgebra/Tensor/Basic.lean at 734111dccca2c7a3c6b0e7d9bbce7c9ec44a9ba9 · cslib-community/cslib-frontier · GitHub - id_eq,</a></li>
+        <li><span class="source-num">[27]</span><a href="https://github.com/lambdaclass/stabileo/blob/main/verify/Certify/ComboSound.lean#1" target="_blank" rel="noopener">stabileo/verify/Certify/ComboSound.lean at main · lambdaclass/stabileo · GitHub</a></li>
+        <li><span class="source-num">[28]</span><a href="https://github.com/colpg/proving-ground-registry-bounds/blob/master/Proofs/golomb_11.lean#2" target="_blank" rel="noopener">proving-ground-registry-bounds/Proofs/golomb_11.lean at master · colpg/proving-ground-registry-bounds · GitHub - hpk⟩</a></li>
+        <li><span class="source-num">[29]</span><a href="https://github.com/the-omega-institute/trureturing/blob/3333e874be6c6fd52e57c02bc8a9f53ada01a166/D5/S3/Quantum/Divergence/ConditionalHockeyStickOrthogonalReduction.lean#2" target="_blank" rel="noopener">trureturing/D5/S3/Quantum/Divergence/ConditionalHockeyStickOrthogonalReduction.lean at 3333e874be6c6fd52e57c02bc8a9f53ada01a166 · the-omega-institute/trureturing · GitHub - private def flag {R A : Type*} Fintype R DecidableEq R</a></li>
+        <li><span class="source-num">[30]</span><a href="https://github.com/the-omega-institute/trureturing/commit/ec8db07ba7db18c4048052d408b6cf002a4a0253#1" target="_blank" rel="noopener">wip: add block and channel infrastructure · the-omega-institute/trureturing@ec8db07 - Skip to content</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="020.html">← #020</a>  <a href="../index.html">↑ Arkisto</a>
+<a href="022.html">#022 →</a></nav>
   <footer class="footer">
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 12:04
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 17:55
   </footer>
 </div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

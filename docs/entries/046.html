@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>#046 Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä) — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
-<link rel="icon" href="../assets/favicon.png">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -24,36 +24,41 @@
   <header class="topbar">
     <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
     <nav class="nav">
-      <a href="https://stochastic-philosophy.github.io/research-portal/">← Portaali</a>
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
       <a href="../index.html" class="active">Arkisto</a>
       <a href="../tree.html">Päätöspuu</a>
       <a href="../sources.html">Lähteet</a>
-      <a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>
-      <a href="../llms.txt">llms.txt</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/046.html">EN</a>
+      </span>
     </nav>
   </header>
-  
-        <div class="hero" style="padding:20px 24px">
-          <div class="role-label"><span>#046 · MATG 01</span><span>2026-12-26 01:34</span></div>
-          <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä)</h1>
-          
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <a class="badge" href="../memory/clean/046.md">clean/046.md</a>
-            
-            
-          </div>
-        </div>
 
-        <section class="card prompt-card">
-          <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 01:34</span></div>
-          
-          <div class="md-body"><p>Edetään ehdottamallasi tavalla.</p></div>
-          
-        </section>
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#046 · MATG 01</span><span>2026-12-26 01:34</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä)</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/046.md">clean/046.md</a>
+  </div>
+</div>
 
-        <section class="card answer-card">
-          <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-26 01:34</span></div>
-          <details class="fold"><summary><span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 12.6 s)</span><span style="font-size:0.8rem">Avaa</span></summary><div class="fold-body"><div class="thinking-step"><div class="thinking-meta">Vaihe 1 · 12.6254066 s</div><div class="thinking-text">Käyttäjä haluaa jatkaa ehdotetulla tavalla: laskea κ(a,b) eksplisiittisesti kaavasta (6) ja tulkita se hyperbolisen Crofton-leveyden funktiona. Vastataan suomeksi.
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 01:34</span></div>
+  <div class="md-body"><p>Edetään ehdottamallasi tavalla.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-26 01:34</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 12.6 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 12.6254066 s</div>
+        <div class="thinking-text">Käyttäjä haluaa jatkaa ehdotetulla tavalla: laskea κ(a,b) eksplisiittisesti kaavasta (6) ja tulkita se hyperbolisen Crofton-leveyden funktiona. Vastataan suomeksi.
 
 Meidän pitää siis laskea κ(a,b) = C_min(a,b;Q)/Q^{s-1} eli raja-arvo kun Q→∞, tai tarkemmin supremum yli t∈(0,∞) kaavasta (6) normalisoituna.
 
@@ -63,7 +68,7 @@ Kun Q→∞, rajat laajenevat koko positiiviselle reaaliakselille. Joten κ(a,b)
 
 Lasketaan nämä supremumit. Funktio f_p(t) = t^p/(1+t), t&gt;0, 0&lt;p&lt;1 (tai p=1?).
 
-Derivaatta: f_p&#x27;(t) = [p t^{p-1}(1+t) - t^p]/(1+t)^2 = t^{p-1}[p(1+t)-t]/(1+t)^2 = t^{p-1}[p + pt - t]/(1+t)^2 = t^{p-1}[p - (1-p)t]/(1+t)^2.
+Derivaatta: f_p&#39;(t) = [p t^{p-1}(1+t) - t^p]/(1+t)^2 = t^{p-1}[p(1+t)-t]/(1+t)^2 = t^{p-1}[p + pt - t]/(1+t)^2 = t^{p-1}[p - (1-p)t]/(1+t)^2.
 
 Nollakohta t* = p/(1-p). Maksimi f_p(t*) = (p/(1-p))^p / (1 + p/(1-p)) = (p/(1-p))^p / (1/(1-p)) = p^p (1-p)^{1-p}. (Koska (1-p)^{-p} * (1-p) = (1-p)^{1-p}.)
 
@@ -97,9 +102,9 @@ Tarkistetaan: jos a=b (symmetrinen), s=2a&gt;1 =&gt; a&gt;1/2, ja κ=h(a)=h(b). 
 
 Joten κ(a,b) = b^b (1-b)^{1-b}, kun a≤b ja s&gt;1. Tämä on kaunis tulos: κ riippuu vain suuremmasta suhteellisesta leveydestä b = w2/w_sum, ja on ≥1/2, &lt;1 (koska b&lt;1). Kun b→1 (sisältymisraja), κ→1. Kun b→1/2 (symmetrinen, s→1+), κ→1/2? Mutta s&gt;1 ja a≤b, b&gt;1/2, joten κ∈(1/2,1).
 
-Tulkinta: κ on &quot;geometrinen vakio&quot;, joka kertoo kuinka paljon weak-subadditiivisuus heikkenee skaalassa Q^{s-1}. C_min(Q) ≈ κ Q^{s-1}. κ∈(1/2,1), joten se on melko lähellä 1:tä, paitsi lähellä symmetristä rajaa b→1/2 jolloin κ→1/2.
+Tulkinta: κ on &#34;geometrinen vakio&#34;, joka kertoo kuinka paljon weak-subadditiivisuus heikkenee skaalassa Q^{s-1}. C_min(Q) ≈ κ Q^{s-1}. κ∈(1/2,1), joten se on melko lähellä 1:tä, paitsi lähellä symmetristä rajaa b→1/2 jolloin κ→1/2.
 
-Hyperbolisen Crofton-leveyden funktiona: b = w2/w_sum. Crofton-leveys w on puoli ympärysmittaa. w_sum on yhdisteen leveys. b on suuremman konfiguraation suhteellinen osuus yhdisteen leveydestä. κ = b^b (1-b)^{1-b} = exp(-H(b)). Tämä on &quot;entropinen&quot; tekijä: se on käänteinen binäärientropian eksponentti.
+Hyperbolisen Crofton-leveyden funktiona: b = w2/w_sum. Crofton-leveys w on puoli ympärysmittaa. w_sum on yhdisteen leveys. b on suuremman konfiguraation suhteellinen osuus yhdisteen leveydestä. κ = b^b (1-b)^{1-b} = exp(-H(b)). Tämä on &#34;entropinen&#34; tekijä: se on käänteinen binäärientropian eksponentti.
 
 Voidaan tulkita: κ = 2^{-H_2(b)}? Ei, H on luonnollinen logaritmi. h(b)=exp(-H(b)) missä H(b)=-b ln b -(1-b)ln(1-b) on binäärientropia natteina. Joten κ = e^{-H(b)}. Jos käytetään log2, H_2(b) = H(b)/ln2, niin κ = 2^{-H_2(b)}.
 
@@ -126,8 +131,12 @@ Rakenne:
 
 Mainitse myös, että tämä on Crofton-kehyksen sisäinen tulos, ei koske kasvunopeuden ulottuvuutta (vahva väite edelleen konjektuuri).
 
-Kirjoitetaan tiiviisti mutta kattavasti.</div></div></div></details>
-          <div class="md-body"><p>Laskelma onnistuu ja antaa yllättävän siistin tuloksen: <strong>normalisoitu weak-subadditiivisuusvakio \(\kappa(a,b)\) on eksplisiittisesti binäärientropian funktio</strong>, ja se riippuu vain suuremman konfiguraation suhteellisesta leveydestä \(b = w_2/w_{\text{sum}}\), kun \(a \le b\) ja \(s &gt; 1\).</p>
+Kirjoitetaan tiiviisti mutta kattavasti.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Laskelma onnistuu ja antaa yllättävän siistin tuloksen: <strong>normalisoitu weak-subadditiivisuusvakio \(\kappa(a,b)\) on eksplisiittisesti binäärientropian funktio</strong>, ja se riippuu vain suuremman konfiguraation suhteellisesta leveydestä \(b = w_2/w_{\text{sum}}\), kun \(a \le b\) ja \(s &gt; 1\).</p>
 <h3>📐 Määritelmä ja raja-arvo</h3>
 <p>Aiemmasta kaavasta (6) saadaan rajoitetulle aakkoselle \(q_i \le Q\)</p>
 <p>\[
@@ -198,15 +207,17 @@ p^p (1-p)^{1-p}
 \]</p>
 <p>kun \(a \le b\) ja \(s&gt;1\). Se on hyperbolisen Crofton-leveyden funktio: \(b = w_2/w_{\text{sum}}\) on suuremman konfiguraation suhteellinen leveys, ja \(\kappa\) mittaa weak-subadditiivisuuden heikkenemistä skaalassa \(Q^{s-1}\). Tulos on kaunis sikäli, että geometrinen vakio paljastuu suoraan informaatioteoreettiseksi suureeksi — binäärientropiaksi — mikä viittaa siihen, että Crofton-leveyden subadditiivisuuden rikkoutumisella on <strong>informaatioteoreettinen tulkinta</strong>: jaettu leveys vastaa jaettua informaatiota, ja \(\kappa\) on sen entropinen hinta.</p>
 <p>Seuraava konkreettinen askel olisi <strong>testata kaavaa (11) konkreettisilla konfiguraatioilla</strong>: laskea \(\kappa\) arvoille, jotka saadaan \(\Delta(2,3,7)\):n ja \(\Delta(3,3,4)\):n eri päällekkäisyysasteilla (\(w_{\text{sum}} \in [w_2, w_1+w_2]\)), ja verrata numeerisesti kaavan (6) antamiin \(C_{\min}(Q)\):n arvoihin. Tämä vahvistaisi, että asymptoottinen kaava (11) todella kuvaa äärellisen \(Q\):n käyttäytymistä, ja antaisi ensimmäisen numeerisen taulukon \(\kappa\):n arvoista hyperbolisille konfiguraatioille.</p></div>
-          
-          
-        </section>
 
-        <nav class="pager"><a href="045.html">← #045</a><a href="../index.html">↑ Arkisto</a><a href="047.html">#047 →</a></nav>
-        
+
+</section>
+
+<nav class="pager">
+<a href="045.html">← #045</a>  <a href="../index.html">↑ Arkisto</a>
+<a href="047.html">#047 →</a></nav>
   <footer class="footer">
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 12:04
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 17:55
   </footer>
 </div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

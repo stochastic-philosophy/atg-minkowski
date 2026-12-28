@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#010 Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/010.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/010.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#010 · MATG 01</span><span>2026-12-25 17:36</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/010.md">clean/010.md</a>
+<a class="badge" href="../../memory/sources/010-sources.md">sources/010-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 17:36</span></div>
+  <div class="md-body"><p>Edetään ehdotuksesi mukaan.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-25 17:36</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (5 steps · 13.3 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 1.643091933 s</div>
+        <div class="thinking-text">Käyttäjä haluaa jatkaa kandidaatti C:n työstöä hyperbolisen Hadwigerin lauseen parissa. Tavoitteena on kirjoittaa auki hyperbolinen Hadwigerin lause ja tutkia, mitkä sen virittäjistä voisivat toimia keskileveyden korvikkeena. Tarvitsen tietoa hyperbolisesta Hadwiger-lauseesta, SO(n,1)-invarianteista valuaatioista, hyperbolisesta keskileveydestä ja siitä, miten euklidinen keskileveys yleistyy hyperboliseen avaruuteen. Etsin sekä suomenkielisiä että englanninkielisiä lähteitä.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 1.192103066 s</div>
+        <div class="thinking-text">Tuloksista löytyi useita relevantteja artikkeleita. Erityisesti &#34;HADWIGER&#39;S THEOREM ON HYPERBOLIC SPACE&#34; (tulos 0) ja &#34;Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets&#34; (tulos 4) vaikuttavat suoraan relevanteilta. Lisäksi &#34;Integral geometry of complex space forms&#34; (tulos 3) käsittelee Aleskerin valuaatioteoriaa hyperbolisessa avaruudessa. Avaan nämä sivut saadakseni tarkempaa tietoa.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 2.66954454 s</div>
+        <div class="thinking-text">Tärkeimmät löydökset: Hyperbolisen avaruuden Hadwigerin lause (Knoerr) sanoo, että jatkuvat isometria-invariantit valuaatiot hyperbolisessa avaruudessa ovat lineaarikombinaatioita &#34;intrinsic volumeista&#34; (sisäisistä tilavuuksista). Monotone Hadwiger -lause (tulos 6) tarkentaa, että hyperbolisessa avaruudessa isometria-invariantti reaaliarvoinen valuaatio kompakteilla konvekseilla joukoilla on jatkuva jos ja vain jos se on Eulerin karakteristikan ja hyperbolisten quermassintegraalien lineaarikombinaatio. Aleskerin valuaatioteoriaa voidaan soveltaa hyperboliseen avaruuteen (tulos 8). Tarvitsen vielä tietoa siitä, mikä näistä vastaa parhaiten keskileveyttä. Etsin tarkemmin hyperbolisista quermassintegraaleista ja niiden suhteesta keskileveyteen.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 4 · 2.601637506 s</div>
+        <div class="thinking-text">Tulokset viittaavat siihen, että hyperbolisessa avaruudessa &#34;keskileveys&#34; ei ole yhtä luonnollinen käsite kuin euklidisessa. On olemassa &#34;hyperbolic mean-width&#34; -käsite, mutta se liittyy harmonisiin kuvauksiin ja näyttää eroavan geometrisestä keskileveydestä. Hyperboliset quermassintegraalit ovat olemassa, ja ne ovat Hadwigerin lauseen virittäjiä. Keskileveys euklidisessa mielessä on suhteessa ensimmäiseen sisäiseen tilavuuteen (V1). Hyperbolisessa avaruudessa vastaava saattaa olla jokin quermassintegraali, mutta sen geometrinen tulkinta on epäselvä. Tarvitsen vielä tietoa siitä, miten hyperboliset quermassintegraalit määritellään ja miten ne liittyvät keskileveyteen. Ehkä etsin &#34;hyperbolic intrinsic volumes&#34; tai &#34;hyperbolic quermassintegrals definition&#34;.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 5 · 5.181798648 s</div>
+        <div class="thinking-text">Hyperbolisessa avaruudessa on monia erilaisia &#34;leveyden&#34; käsitteitä (Santalo, Lassak, jne.), eikä yhtä kanonista keskileveyttä ole. Hyperboliset quermassintegraalit ovat olemassa, ja ne voidaan määritellä induktiivisesti tai integraaligeometrian kautta. Hadwigerin lause sanoo, että ne virittävät invarianttien valuaatioiden avaruuden. Keskileveys euklidisessa mielessä on suhteessa ensimmäiseen sisäiseen tilavuuteen (V1). Hyperbolisessa avaruudessa ensimmäinen quermassintegraali W1 on suhteessa keskimääräiseen kaarevuuteen, ei suoraan keskileveyteen. On kuitenkin olemassa käsite &#34;hyperbolic mean width&#34;, jota käytetään harmonisten kuvausten yhteydessä, mutta se ei ole sama asia kuin geometrinen keskileveys. Näyttää siltä, että hyperbolisessa avaruudessa ei ole yksikäsitteistä keskileveyden käsitettä, joka vastaisi euklidista. Tämä on tärkeä havainto. Voin nyt kirjoittaa vastauksen, jossa esittelen hyperbolisen Hadwigerin lauseen, sen virittäjät (Eulerin karakteristika ja hyperboliset quermassintegraalit), ja analysoin, mikä niistä voisi toimia keskileveyden korvikkeena. Johtopäätös on, että mikään ei suoraan vastaa keskileveyttä, mutta quermassintegraalit tarjoavat joukon kandidaatteja, joista W1 (tai jokin muu) saattaisi olla lähimpänä. Lisäksi on huomattava, että hyperbolisessa avaruudessa on useita erilaisia leveyskäsitteitä, mikä heijastaa samaa ongelmaa. Lopuksi ehdotan seuraavaa askelta: tarkastellaan W1:n ominaisuuksia ja verrataan niitä euklidisen keskileveyden vaatimuksiin.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Hyperbolisen Hadwigerin lauseen auki kirjoittaminen paljastaa jotain ratkaisevaa: <strong>hyperbolisessa avaruudessa ei ole olemassa yhtä kanonista valuaatiota, joka vastaisi euklidisen teorian keskileveyttä.</strong> Sen sijaan on olemassa kokonainen perhe hyperbolisia quermassintegraaleja, joista jokainen on itsessään luonnollinen geometrinen suure – mutta mikään niistä ei peri euklidisen keskileveyden roolia sellaisenaan.</p>
+<hr>
+<h3>1. Hyperbolinen Hadwigerin lause: mitä se sanoo</h3>
+<p>Euklidisessa avaruudessa Hadwigerin lause kuuluu: jos \(\mu\) on jatkuva, translaatio- ja \(\mathrm{SO}(n)\)-invariantti valuaatio konvekseille kappaleille \(\mathbb{R}^n\):ssä, niin \(\mu\) on lineaarinen kombinaatio sisäisistä tilavuuksista \(V_0,\dots,V_n\).</p>
+<p>Hyperbolisessa avaruudessa \(\mathbb{H}^n\) vastaava tulos on hiljattain todistettu (Knoerr 2026): <strong>jatkuvat isometria-invariantit valuaatiot hyperbolisen avaruuden polytopeille ovat lineaarinen kombinaatio sisäisistä tilavuuksista</strong>. Toisin sanoen hyperbolisella avaruudella on oma "intrinsic volume" -perheensä, ja ne virittävät invarianttien valuaatioiden avaruuden täsmälleen kuten euklidisessa tapauksessa.</p>
+<p>Monotonisuuden näkökulmasta tulos on vielä konkreettisempi: <strong>isometria-invariantti reaaliarvoinen valuaatio hyperbolisen avaruuden kompakteille konvekseille joukoille on jatkuva jos ja vain jos se on Eulerin karakteristikan ja hyperbolisten quermassintegraalien lineaarinen kombinaatio</strong>. Representaatio on yksikäsitteinen, ja monotonisuus vastaa ei-negatiivisia kertoimia. Tämä on hyperbolinen vastine euklidisen teorian Hadwiger-lauseelle: siinä missä euklidisessa tapauksessa virittäjinä ovat \(V_0,\dots,V_n\), hyperbolisessa tapauksessa virittäjinä ovat \(\chi\) (Eulerin karakteristika) ja hyperboliset quermassintegraalit \(W_0,\dots,W_{n-1}\).</p>
+<h3>2. Hyperboliset quermassintegraalit: mitä ne ovat</h3>
+<p>Hyperboliset quermassintegraalit \(W_k(K)\) voidaan määritellä usealla yhtenevällä tavalla. Integraaligeometrinen määritelmä on suora yleistys euklidisesta:</p>
+<p>\[
+W_k(K) \propto \int_{\mathcal{L}_k} \chi(L_k \cap K)\, dL_k,
+\]</p>
+<p>missä integroidaan \(k\)-ulotteisten täysgeodeesisten aliavaruuksien \(\mathcal{L}_k\) yli ja \(\chi\) on Eulerin karakteristika. Induktiivinen määritelmä puolestaan lähtee tilavuudesta ja reunasta: \(W_0(\Omega) = |\Omega|\), \(W_1(\Omega) = \frac{1}{n+1}|M|\), ja korkeammat \(W_k\):t määritellään normitettujen keskikaarevuuksien kautta.</p>
+<p>Tärkeä ero euklidiseen tapaukseen: <strong>hyperboliset quermassintegraalit eivät ole pelkkiä euklidisten vastineidensa "käyrän korjauksia"</strong> – niiden kaarevuusintegraalien lausekkeet sisältävät ylimääräisiä alemman kertaluvun termejä, jotka tulevat ympäristön kaarevuudesta. Tämä tarkoittaa, että hyperbolinen quermassintegraali \(W_1\) ei ole suoraan "hyperbolinen keskileveys" vaan pikemminkin keskimääräiseen kaarevuuteen liittyvä suure, joka sisältää hyperbolisen avaruuden kaarevuuden \(-1\) vaikutuksen.</p>
+<h3>3. Mikä quermassintegraali voisi korvata keskileveyden?</h3>
+<p>Euklidisessa avaruudessa keskileveys on <strong>suoraan verrannollinen ensimmäiseen sisäiseen tilavuuteen \(V_1\)</strong>: \(W = \text{vakio} \cdot V_1\). Kysymys kuuluu: mikä hyperbolisista virittäjistä vastaa parhaiten \(V_1\):n roolia?</p>
+<p>Vertailtaessa ehdokkaita euklidisen keskileveyden vaatimuksiin (Lorentz-invarianssi, homogeenisuus, valuaatio-ominaisuus, reduktio euklidiseen rajaan) tilanne on seuraava:</p>
+<ul>
+<li><strong>\(W_1\) (ensimmäinen quermassintegraali)</strong> on lähin vastine \(V_1\):lle, mutta sen geometrinen tulkinta on keskimääräinen kaarevuus, ei keskileveys. Suuressa mittakaavassa (kun kappale on paljon suurempi kuin kaarevuussäde 1) \(W_1\) kyllä skaalautuu kuten keskileveys, mutta pienessä mittakaavassa hyperbolisen kaarevuuden termit dominoivat.</li>
+<li><strong>\(W_{n-1}\) (viimeinen quermassintegraali)</strong> on suhteessa keskimääräiseen kaarevuusintegraaliin ja käyttäytyy eri tavalla.</li>
+<li><strong>Eulerin karakteristika \(\chi\)</strong> on topologinen invariantti, ei geometrinen leveys – se ei skaalaudu lainkaan.</li>
+</ul>
+<p>Kriittinen havainto on, että <strong>hyperbolisessa avaruudessa on olemassa useita keskenään yhteensopimattomia "leveyden" käsitteitä</strong> (Santalo, Lassak, Leichtweiss, jne.), ja ne antavat eri arvoja samoille kappaleille. Tämä ei ole sattumaa: se heijastaa sitä, että hyperbolisessa geometriassa ei ole olemassa yhtä symmetriaryhmän kiinnittämää "luonnollista" leveysfunktionaalia, joka toteuttaisi kaikki euklidisen keskileveyden ominaisuudet. Euklidisessa tapauksessa kierto- ja translaatioinvarianssi yhdessä valuaatio-ominaisuuden kanssa pakottavat keskileveyden yksikäsitteisesti; hyperbolisessa tapauksessa symmetriaryhmä \(\mathrm{SO}^+(1,n)\) on ei-kompakti, eikä vastaavaa yksikäsitteisyysargumenttia ole.</p>
+<h3>4. Mitä tämä tarkoittaa kandidaatti C:lle</h3>
+<p>Kandidaatti C:n alkuperäinen idea oli käyttää hyperbolisen integraaligeometrian koneistoa keskileveysfunktionaalin rakentamiseen. Nyt näemme tarkemmin, mihin kohtaan se pysähtyy:</p>
+<ol>
+<li><strong>Hyperbolinen Hadwigerin lause on olemassa</strong> ja antaa täydellisen luokittelun invariantteista valuaatioista: ne ovat Eulerin karakteristikan ja quermassintegraalien lineaarikombinaatioita.</li>
+<li><strong>Mikään näistä virittäjistä ei ole "keskileveys"</strong> siinä mielessä, jota tensorigeometrian keskileveyslaki tarvitsisi. \(W_1\) on lähimpänä, mutta sen geometrinen sisältö on keskimääräinen kaarevuus, ei keskileveys.</li>
+<li><strong>Hyperbolisessa avaruudessa on useita keskenään ristiriitaisia leveyskäsitteitä</strong>, mikä vahvistaa, että ongelma ei ole tekninen vaan rakenteellinen: hyperbolisen geometrian symmetriat eivät pakota yhtä kanonista leveysfunktionaalia.</li>
+</ol>
+<p>Tämä ei tarkoita, että kandidaatti C olisi umpikuja. Se tarkoittaa, että <strong>keskileveyden korvikkeen valinta on tehtävä eksplisiittisesti</strong> – emme voi johtaa sitä aksioomista, vaan meidän on päätettävä, minkä hyperbolisen valuaation katsomme parhaiten palvelevan tensorigeometrian tarpeita. Luontevin kandidaatti on \(W_1\) (tai sen skaalattu versio), koska se on ainoa quermassintegraali, joka on homogeeninen asteen 1 suhteen ja redusoituu euklidiseen \(V_1\):een suuressa mittakaavassa. Mutta tämä valinta on <strong>perusteltava erikseen</strong> – se ei seuraa geometriasta automaattisesti.</p>
+<h3>5. Seuraava askel</h3>
+<p>Ehdotan, että seuraavaksi tutkimme <strong>\(W_1\):n käyttäytymistä tensorigeometrian kannalta</strong>. Konkreettisesti: otamme hyperbolisen \(W_1\):n, testaamme sitä samoilla laskuesimerkeillä, joilla kandidaatti D kaatui (kaksi pistettä, kolme pistettä avaruudellisella viivalla, tasasivuinen kolmio hyperbolisessa tasossa), ja katsomme, toteutuuko keskileveyslain kaltainen suhde \(F = W_1(S) \log q\) johdonmukaisesti. Jos \(W_1\) ei toimi, siirrymme muihin quermassintegraaleihin tai harkitsemme eksplisiittistä uutta konstruktiota, joka yhdistää hyperbolisen geometrian ja tensorigeometrian aksioomat.</p>
+<p>Jatketaanko tällä linjalla?</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (98 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–98</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> hyperbolinen Hadwiger lause SO(n,1)-invariantit valuaatiot / hyperbolic Hadwiger theorem SO(n,1) invariant valuations / hyperbolic mean width valuation SO(n,1) / Alesker valuation theory hyperbolic space kinematic formula / Hadwigerin lause hyperbolisessa avaruudessa valuaatiot / hyperbolic quermassintegrals mean width / hyperboliset quermassintegraalit keskileveys / intrinsic volumes hyperbolic space mean width / Alesker valuation hyperbolic mean width / hyperbolic intrinsic volumes definition quermassintegrals / &#34;hyperbolic quermassintegrals&#34; definition / mean width hyperbolic space convex body</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://browse-export.arxiv.org/pdf/2609.29716#1" target="_blank" rel="noopener">HADWIGER&#39;S THEOREM ON HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[2]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.29716v1#6" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - Remark 4.17.</a></li>
+        <li><span class="source-num">[3]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.07105v1#5" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - Proposition 4.1.</a></li>
+        <li><span class="source-num">[4]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.29716v1#4" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - Remark 4.7.</a></li>
+        <li><span class="source-num">[5]</span><a href="https://arxiv.org/html/2609.07105v1#1" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - License: CC BY 4.0</a></li>
+        <li><span class="source-num">[6]</span><a href="https://www.um.es/summer_school2018/files/pdfs/course_ludwig_I.pdf#3" target="_blank" rel="noopener">- **Proof</a></li>
+        <li><span class="source-num">[7]</span><a href="https://arxiv.org/html/2609.07105v2#5" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - ωn+1∫Ω‖Φ‖∞dσn(x)\displaystyle\leq\frac{1}{\omega_{n+1}}\int_{\Omega}\|\Phi\|_{\infty}\,\mathrm{d}\sigma_{n}(x)</a></li>
+        <li><span class="source-num">[8]</span><a href="https://repositum.tuwien.at/bitstream/20.500.12708/8031/2/Hack%20Thomas%20-%202016%20-%20Invariant%20smooth%20valuations%20on%20the%20Euclidean%20unit%20sphere.pdf#1" target="_blank" rel="noopener">Die approbierte Originalversion dieser Diplom-Masterarbeit ist in der Hauptbibliothek der Technischen Universität Wien aufgestel...</a></li>
+        <li><span class="source-num">[9]</span><a href="https://8ecm.eu/system/admin/abstracts/presentations/000/000/984/original/talk_8ECM.pdf?1630063623#2" target="_blank" rel="noopener">\(\exists c_0, c_n \in \mathbb{R}, a \geq 0\) such that</a></li>
+        <li><span class="source-num">[10]</span><a href="https://arxiv.org/html/2609.07105v1#7" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - Lemma 6.1.</a></li>
+        <li><span class="source-num">[11]</span><a href="https://browse-export.arxiv.org/pdf/2609.29716#5" target="_blank" rel="noopener">for all \(P \in \mathcal{P}(e_{0}^{\perp})\) and \(\psi \in C_{c}^{\infty}(U_{0})\)</a></li>
+        <li><span class="source-num">[12]</span><a href="https://arxiv.org/html/2609.29716v1#4" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - Remark 4.7.</a></li>
+        <li><span class="source-num">[13]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2608.27305v1#5" target="_blank" rel="noopener">The Spherical Hadwiger Theorem - η:=μ−∑j=0n−1ajVj</a></li>
+        <li><span class="source-num">[14]</span><a href="https://hal.science/hal-00943624v1/preview/Corrections_25_janvier_2008.pdf#page=2#14" target="_blank" rel="noopener">les cycles \(\sigma_i(\mathbf{D}) : \ell \subset V_i \subset H\) pour \(i\) de 1 à \(k-1\) engendrent la cohomologie de \(\mathc...</a></li>
+        <li><span class="source-num">[15]</span><a href="https://browse-export.arxiv.org/pdf/2608.26015#6" target="_blank" rel="noopener">\\lim_{j\to \infty}c_{j} = \lim_{j\to \infty}\frac{\mu_{j}(P_{0})}{V_{n}(P_{0})} = \frac{\mu(P_{0})}{V_{n}(P_{0})}\</a></li>
+        <li><span class="source-num">[16]</span><a href="https://mat.uab.es/~solanes/IGCSF.pdf#3" target="_blank" rel="noopener">\\pi_{2r,r}:=(-1)^{r}(2n-4r+1)</a></li>
+        <li><span class="source-num">[17]</span><a href="https://export.arxiv.org/pdf/math/0007204#7" target="_blank" rel="noopener">(g\(^1\);x)f (g\(^1\)x) = f (x) for all g 2 G and almost every x 2 X , then there is a -xed point for its original action on H</a></li>
+        <li><span class="source-num">[18]</span><a href="https://arxiv.org/html/2605.24400#infobox#1" target="_blank" rel="noopener">Non-Property (T) for SO(n,1)</a></li>
+        <li><span class="source-num">[19]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1#8" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - (prh)′(θ)=−2(n−1)r(1−r2)n−1sinθ(1−2rcosθ+r2)n&lt;0,0&lt;θ&lt;π</a></li>
+        <li><span class="source-num">[20]</span><a href="https://theses.hal.science/tel-01088737/document#12" target="_blank" rel="noopener">where \(\varepsilon^{\prime}=\varepsilon^{\prime}(s,t)=\frac{\varepsilon\cdot\sqrt{s^ {2}+t^{2}}}{t}\)</a></li>
+        <li><span class="source-num">[22]</span><a href="https://hal.science/hal-01370230v1/preview/yapahp.pdf#page=2#6" target="_blank" rel="noopener">\\frac{B(w,v_{1})\ B(w^{\prime},v_{\alpha})}{B(w,v_{\alpha})\ B(w,v_{1})}=\frac{ \alpha cx^{2}+a}{\alpha c+a}\frac{\alpha c^{\p...</a></li>
+        <li><span class="source-num">[23]</span><a href="https://www.ihes.fr/~wheeler/files/MVarticle24.pdf#12" target="_blank" rel="noopener">Therefore, we can replace the sum over decorations of half- edges \(\mathrm{d}\colon \mathrm{H}_{\Gamma}\to \mathbb{N}\) by the ...</a></li>
+        <li><span class="source-num">[24]</span><a href="https://archive.org/details/arxiv-1204.0604/1204.0604?wrapper=false#1" target="_blank" rel="noopener">Integral geometry of complex space forms : Andreas Bernig : Free Download, Borrow, and Streaming : Internet Archive</a></li>
+        <li><span class="source-num">[25]</span><a href="https://archive.org/details/arxiv-1204.0604/1204.0604?ui=embed&amp;view=theater#1" target="_blank" rel="noopener">Integral geometry of complex space forms : Andreas Bernig : Free Download, Borrow, and Streaming : Internet Archive</a></li>
+        <li><span class="source-num">[26]</span><a href="https://core.ac.uk/works/2396307/#1" target="_blank" rel="noopener">Integral geometry of complex space forms</a></li>
+        <li><span class="source-num">[27]</span><a href="https://rd.springer.com/article/10.1007/s00208-024-02929-2#1" target="_blank" rel="noopener">Tube formulas for valuations in complex space forms - Mathematische Annalen - Typesetting math: 91%</a></li>
+        <li><span class="source-num">[28]</span><a href="https://msp.org/gt/2026/30-7/gt-v30-n7-p.pdf#86" target="_blank" rel="noopener">More recently, the theory of valuations, introduced by Alesker in the early 2000s, has enriched the context for these classical ...</a></li>
+        <li><span class="source-num">[29]</span><a href="https://arxiv.org/html/1204.0604v2#1" target="_blank" rel="noopener">Integral geometry of complex space formsThanks: AB supported by DFG grants BE 2484/3-1 and BE 2484/5-1. JHGF supported by NSF grant DMS-1007580. GS supported by FEDER/MEC grant MTM2009-07594. - License: arXiv</a></li>
+        <li><span class="source-num">[30]</span><a href="https://oa.tib.eu/renate/bitstreams/3f4001df-c151-47f9-9b94-4288bf3738c6/download#3" target="_blank" rel="noopener">A far- reaching extension of the Steiner formula to sets of positive reach in hyperbolic space was established by Kohlmann 4, ...</a></li>
+        <li><span class="source-num">[31]</span><a href="https://arxiv.org/html/1204.0604v3#1" target="_blank" rel="noopener">Integral geometry of complex space formsThanks: AB supported by DFG grants BE 2484/3-1 and BE 2484/5-1. JHGF supported by NSF grant DMS-1007580. GS supported by FEDER/MEC grant MTM2009-07594. - License: arXiv</a></li>
+        <li><span class="source-num">[32]</span><a href="https://www.semanticscholar.org/paper/Integral-geometry-of-complex-space-forms-Bernig-Fu/b3ebdd84f959eefa10968fb93e58d8ab25dd4403#1" target="_blank" rel="noopener">PDF Integral geometry of complex space forms | Semantic Scholar</a></li>
+        <li><span class="source-num">[33]</span><a href="https://scixplorer.org/abs/2026arXiv260907105F/abstract?fromADS=true&amp;ads_compat=1#1" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets</a></li>
+        <li><span class="source-num">[34]</span><a href="https://www.deltami.edu.pl/media/articles/1987/03/delta-1987-03-hipoteza-hadwigera-o-pokryciu-bryl-wypuklych.pdf#1" target="_blank" rel="noopener">Hipoteza Hadwigera o pokryciu brył-wypukłych zmniejszonymi obrazami jednokładnymi</a></li>
+        <li><span class="source-num">[35]</span><a href="https://arxiv.org/html/2609.29716#2" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - In order to relate valuations on ℍn={x∈ℝn,1:⟨x,x⟩=−1,x0&gt;0}\mathbb{H}^{n}=\{x\in\mathbb{R}^{n,1}:\langle x,x\rangle=-1,x_{0}&gt;0\} ...</a></li>
+        <li><span class="source-num">[36]</span><a href="https://arxiv.org/html/2609.29716v1#2" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - - (1)</a></li>
+        <li><span class="source-num">[37]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.29716v1#5" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - Proof.</a></li>
+        <li><span class="source-num">[38]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.29716v1#3" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - Since is a homogeneous space with respect to the action of U0U_{0} considered in 3.2, we obtain a well defined and continuous ac...</a></li>
+        <li><span class="source-num">[39]</span><a href="https://www.ams.org/journals/tran/2018-370-10/S0002-9947-2018-07233-6/S0002-9947-2018-07233-6.pdf#3" target="_blank" rel="noopener">(cf</a></li>
+        <li><span class="source-num">[40]</span><a href="https://arxiv.org/html/2608.17315#7" target="_blank" rel="noopener">Sharp pp-Capacity Estimates via Quermassintegrals in Hyperbolic SpaceThanks: X. Jin was supported by ‘the Fundamental Research Funds for the Central Universities’, HUST: # 2025BRSXB002; Y. Wan was supported by Hong Kong RGC grant (Early Career Scheme) of Hong Kong # 24304222 and # 14300623, and NNSF of China # 12222122; J. Xiao was supported by NSERC of Canada # 202979. - Cap}_{2}(K)\leq\frac{n(n-1)}{\left(\int_{0}^{\infty}\Biggl(e^{\big(\frac{n-2}{n-1}\big)t}\biggl(W_{2}(K)+\frac{\int_{0}^{t}e^{-\...</a></li>
+        <li><span class="source-num">[41]</span><a href="https://arxiv.org/html/2608.17315v1#11" target="_blank" rel="noopener">Sharp pp-Capacity Estimates via Quermassintegrals in Hyperbolic SpaceThanks: X. Jin was supported by ‘the Fundamental Research Funds for the Central Universities’, HUST: # 2025BRSXB002; Y. Wan was supported by Hong Kong RGC grant (Early Career Scheme) of Hong Kong # 24304222 and # 14300623, and NNSF of China # 12222122; J. Xiao was supported by NSERC of Canada # 202979. - Thus, (5.10)’s first part provides a refinement of (2.5) under</a></li>
+        <li><span class="source-num">[42]</span><a href="https://mat.uab.cat/~egallego/gil/tesiEng.pdf#5" target="_blank" rel="noopener">The latter theorem holds for hypersurfaces \(S\) in any Riemann manifold \(N\) if one changes \(L\) by \(\exp_{x}L\) for some li...</a></li>
+        <li><span class="source-num">[43]</span><a href="https://users.utu.fi/vuorinen/PhDTheses/Zhang.pdf#13" target="_blank" rel="noopener">where \(B(b,c-b)=\Gamma(b)\Gamma(c-b)/\Gamma(c)\)</a></li>
+        <li><span class="source-num">[44]</span><a href="https://publikationen.bibliothek.kit.edu/1000201093/197642324#20" target="_blank" rel="noopener">We build upon these findings by exploring the *mean visible volume* around a given point $p$</a></li>
+        <li><span class="source-num">[45]</span><a href="https://www.imo.universite-paris-saclay.fr/~stephane.nonnenmacher/publis/EswarathasanNonnenmacher2017.pdf#2" target="_blank" rel="noopener">In 1, 2 it was specified that the semiclassical measures associated with quasimodes of width \(f(\hbar)=o\big{(}\frac{\hbar}{\...</a></li>
+        <li><span class="source-num">[46]</span><a href="https://zbmath.org:443/pdf/07846390.pdf#1" target="_blank" rel="noopener">Gao, Chaoqun; Zhou, Rong Geometric inequalities and their stabilities for modified quermassintegrals in hyperbolic space</a></li>
+        <li><span class="source-num">[47]</span><a href="https://link.springer.com/article/10.1007/s12220-023-01453-0?fromPaywallRec=true#2" target="_blank" rel="noopener">Stability of the Quermassintegral Inequalities in Hyperbolic Space - The Journal of Geometric Analysis - Proof</a></li>
+        <li><span class="source-num">[48]</span><a href="https://rd.springer.com/article/10.1007/s12220-023-01453-0#1" target="_blank" rel="noopener">Stability of the Quermassintegral Inequalities in Hyperbolic Space - The Journal of Geometric Analysis - Loading MathJax/jax/output/HTML-CSS/config</a></li>
+        <li><span class="source-num">[49]</span><a href="https://archive.org/download/commentariidebon52unse/commentariidebon52unse.pdf#41" target="_blank" rel="noopener">\end{align*}</a></li>
+        <li><span class="source-num">[50]</span><a href="https://math.univ-lille1.fr/~heinrich/proba2008/slidesexpo/cohen.pdf#2" target="_blank" rel="noopener">Theorem (Lévy Khintchine)</a></li>
+        <li><span class="source-num">[51]</span><a href="https://rosdok.uni-rostock.de/file/rosdok_disshab_0000003312/rosdok_derivate_0000225382/Kulossa_Dissertation_2025.pdf#29" target="_blank" rel="noopener">Geometry r(z) Sphere (r0²-z²)1/2 : -r0≤z≤r0&lt;/t...</a></li>
+        <li><span class="source-num">[52]</span><a href="https://rd.springer.com/article/10.1007/s12220-023-01453-0#3" target="_blank" rel="noopener">Stability of the Quermassintegral Inequalities in Hyperbolic Space - The Journal of Geometric Analysis - Hence</a></li>
+        <li><span class="source-num">[53]</span><a href="https://www.mi-ras.ru/dis/ref26/balkanova/dis.pdf#19" target="_blank" rel="noopener">\mathcal{M}_2(l, 1/2) = 2 \sum_{m \ll T^{1+\epsilon}} \frac{1}{m^{1/2}} \sum_{d|(l^2, m^2)} \frac{1}{G\pi^{1/2}} \int_T^{T+H} \l...</a></li>
+        <li><span class="source-num">[54]</span><a href="https://books.google.com.sg/books/download/Trait%C3%A9_du_calcul_diff%C3%A9rentiel_et_du_ca.pdf?id=uzY_AAAAcAAJ&amp;hl=fr&amp;output=pdf&amp;sig=ACfU3U1hpb-K8oa5-IQK7PXS5nEJ8jv84Q#37" target="_blank" rel="noopener">l&#39;expression \(\frac{np^n}{m+n}x^n\) s&#39;anéantit d&#39;elle-même quand on y fait \(x=0\)</a></li>
+        <li><span class="source-num">[55]</span><a href="http://www.e-rara.ch/download/pdf/1292158?name=Vincentii%20Riccati%20Opusculorum%20ad%20res%20physicas%20&amp;%20mathematicas%20pertinentium#43" target="_blank" rel="noopener">g D \bar{z} x = - (A) \frac{q d \bar{z} \sqrt{f + g \bar{z} \bar{z}}}{\sqrt{p - q \bar{z} \bar{z}}} - (B) \frac{f d \bar{x} \sqr...</a></li>
+        <li><span class="source-num">[56]</span><a href="https://ria.ua.pt/bitstream/10773/36924/3/Hyperbolic-linear-canonical-transforms-of-quater_2023_Applied-Mathematics-an.pdf#2" target="_blank" rel="noopener">1. \((f\pm g)_{h}^{\prime} = f_{h}^{\prime}\pm g_{h}^{\prime}\)</a></li>
+        <li><span class="source-num">[57]</span><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1112/mtk.12175?__cf_chl_tk=lQgifDCYpNSOkOit9UzOovotrAtyjHsQ_uTy_8oydiU-1786020123-1.0.1.1-Xdavx6JH0ttd3cpNPJm03mXM4C2viwberWmAzPssTYo#6" target="_blank" rel="noopener">Example 1. Let \(B\) be the closed unit disk centered at \(o\) , let \(0 &lt; \epsilon \leq 1\) , and set</a></li>
+        <li><span class="source-num">[58]</span><a href="https://browse-export.arxiv.org/pdf/2206.04323v1#6" target="_blank" rel="noopener">We remark that since by central projection, an open hemisphere in \(\mathbb{S}^{d}\) can be represented as the Euclidean space \...</a></li>
+        <li><span class="source-num">[59]</span><a href="https://arxiv.org/html/2609.09316#2" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - More generally, if</a></li>
+        <li><span class="source-num">[60]</span><a href="https://arxiv.org/html/2609.09316v1#8" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - (prh)′(θ)=−2(n−1)r(1−r2)n−1sinθ(1−2rcosθ+r2)n&lt;0,0&lt;θ&lt;π</a></li>
+        <li><span class="source-num">[61]</span><a href="https://arxiv.org/html/2609.09316v1#7" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - Otherwise Urysohn’s inequality (16) and Theorem 1.4 imply|Kr|=0|K_{r}|=0</a></li>
+        <li><span class="source-num">[62]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1#2" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - By (3), its degree-one multiplier is</a></li>
+        <li><span class="source-num">[63]</span><a href="https://onlinelibrary.wiley.com/doi/10.1002/mana.70206?AllField=global+submanifolds&amp;ConceptID=15941&amp;af=R&amp;content=articlesChapters&amp;mi=2or9o2m&amp;target=default#1" target="_blank" rel="noopener">Visibility and Intersection Density for Boolean Models in Hyperbolic Space</a></li>
+        <li><span class="source-num">[64]</span><a href="https://zbmath.org/?q=ci%3A691164+ai%3Akellerhals.ruth#1" target="_blank" rel="noopener">Document Zbl 1054.57019</a></li>
+        <li><span class="source-num">[65]</span><a href="https://ddd.uab.cat/pub/tesis/2009/hdl_10803_3111/jab1de1.pdf#32" target="_blank" rel="noopener">δΓ0,0(Ω) = 2ε(−(3n − 1)B˜1,0(Ω) + (n − 1)Γ1,0(Ω) + 3ε(n − 1)B˜3,1(Ω))</a></li>
+        <li><span class="source-num">[66]</span><a href="https://www.projecteuclid.org/journalArticle/Download?urlid=10.4310%2Fjdg%2F1143593748&amp;isResultClick=True#2" target="_blank" rel="noopener">\\phi =\sum_{i=1}^{N}a_{i}\mu_{K_{i}}^{G}\ \=\sum_{i=1}^{N}a_{i}\int_{\overline{G}}\chi(\,\cdot\,\cap\bar{g}K _{i})\,d\bar{g}...</a></li>
+        <li><span class="source-num">[67]</span><a href="https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00065672/s00039-023-00630-1.pdf#4" target="_blank" rel="noopener">A particularly important technical innovation introduced by Alesker is the notion of smooth valuation</a></li>
+        <li><span class="source-num">[68]</span><a href="http://alpha.math.uga.edu/~fu/crm%20notes.pdf#11" target="_blank" rel="noopener">\(\mathbb{R}^{n},\overline{SO(n)}),\ (S^{n},SO(n+1)),\ (H^{n},SO(n,1))</a></li>
+        <li><span class="source-num">[69]</span><a href="https://www.e-periodica.ch/cntmng?pid=com-001%3A2009%3A84%3A%3A913#2" target="_blank" rel="noopener">\\begin{array}{r}\langle \Lambda \mu_1,\mu_2\rangle = \langle \mu_1,\Lambda \mu_2\rangle ,\\ \langle \mathfrak{F}\mu_1,\mu_2\ra...</a></li>
+        <li><span class="source-num">[70]</span><a href="https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00050616/Kotrbaty_thesis.pdf#5" target="_blank" rel="noopener">**Theorem 1.34** (Alesker13, 11)</a></li>
+        <li><span class="source-num">[71]</span><a href="http://alpha.math.uga.edu/~fu/crm%20notes.pdf#5" target="_blank" rel="noopener">\\begin{array}{ccc}TE|_{\bar{F}}&amp;\longrightarrow&amp;T\left(G\times SM\right)|_{F}\\ &amp;\downarrow&amp;&amp;\downarrow\\ T_{\bar{o}}SM\time...</a></li>
+        <li><span class="source-num">[72]</span><a href="https://fenix.tecnico.ulisboa.pt/downloadFile/3378094857520194/Tese-3.pdf#14" target="_blank" rel="noopener">Now, we would like to obtain the complex version of the kinematic formulas obtained in the previous chapter</a></li>
+        <li><span class="source-num">[73]</span><a href="https://dev.ems.press/content/serial-article-files/46937?nt=1#11" target="_blank" rel="noopener">A valuation is a function \(\phi\colon\mathcal{K}(\mathbb{R}^{n})\to\mathbb{C}\) on the space of convex bodies in \(\mathbb{R}^{...</a></li>
+        <li><span class="source-num">[75]</span><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/mana.70206?_x_output_type_b6db407c4_=embedded_pdf#2" target="_blank" rel="noopener">where \(\omega_{i} = 2\pi^{i / 2} / \Gamma (i / 2) = i\kappa_{i}\) denotes the surface area of the \(i\) - dimensional Euclidean...</a></li>
+        <li><span class="source-num">[76]</span><a href="https://zenodo.org/records/18704394/files/nonlinear_integral_geometry.pdf?download=1#18" target="_blank" rel="noopener">\V_{i}(K) = \frac{\binom{n}{i}}{\kappa_{n - i}}\int_{\mathrm{Aff}(n,n - i)}\mathrm{Vol}_{i}(K|E)dE</a></li>
+        <li><span class="source-num">[77]</span><a href="https://www.mi.fu-berlin.de/en/math/groups/discgeom/dates/2nd_ERC_Workshop/slides/Berlin13Shapes.pdf#2" target="_blank" rel="noopener">\core_k(W) = \{x \in \mathbb{R}^m \mid \forall y \text{ s</a></li>
+        <li><span class="source-num">[78]</span><a href="https://www.ams.org/journals/tran/2020-373-12/S0002-9947-2020-08217-8/S0002-9947-2020-08217-8.pdf#2" target="_blank" rel="noopener">1.4. Central limit theorems in Hilbert geometries</a></li>
+        <li><span class="source-num">[79]</span><a href="https://ar5iv.labs.arxiv.org/html/2203.16764#7" target="_blank" rel="noopener">Exclusion Volumes of Convex Bodies in High Space Dimensions: Applications to Virial Coefficients and Continuum Percolation - However, the quermassintegrals of a body do actually depend on the dimension of the embedding space: nevertheless, there is a no...</a></li>
+        <li><span class="source-num">[80]</span><a href="https://s-space.snu.ac.kr/bitstream/10371/121273/1/000000013965.pdf#3" target="_blank" rel="noopener">\\operatorname{Im}\widehat{V}_{D} = \sum_{k}\sigma_{k}\operatorname{Im}\operatorname{Li}_{2}\left( \Delta_{k}^{\;\sigma_{k}}\ri...</a></li>
+        <li><span class="source-num">[81]</span><a href="https://arxiv.org/pdf/2609.21571v2#5" target="_blank" rel="noopener">Theorem 3.1 (Internal and external angles of boxes)</a></li>
+        <li><span class="source-num">[82]</span><a href="https://ar5iv.labs.arxiv.org/html/1912.11067#4" target="_blank" rel="noopener">All-Mass 𝑛-gon Integrals in 𝑛 Dimensions - Plugging this relation into equation (2.12) and projectively rescaling, we obtainαi↦αi/−Q(vi,vi)\alpha_{i}\mapsto\alpha_{i}/\sqr...</a></li>
+        <li><span class="source-num">[83]</span><a href="https://rd.springer.com/article/10.1007/s12220-023-01453-0#2" target="_blank" rel="noopener">Stability of the Quermassintegral Inequalities in Hyperbolic Space - The Journal of Geometric Analysis - However, \(\min _{\partial \Omega }r = \rho _{-}(\Omega )\) and hence</a></li>
+        <li><span class="source-num">[84]</span><a href="https://arxiv.org/html/2306.17610v1#2" target="_blank" rel="noopener">Stability of the quermassintegral inequalities in hyperbolic spaceThanks: This project was funded by a DTP Programme of EPSRC, Project Reference EP/T517951/1, and in particular within the sub-project “Stability in physical systems governed by curvature quantities”, Project Reference 2601534. - Proof.</a></li>
+        <li><span class="source-num">[85]</span><a href="https://link.springer.com/article/10.1007/s12220-023-01453-0?fromPaywallRec=true#1" target="_blank" rel="noopener">Stability of the Quermassintegral Inequalities in Hyperbolic Space - The Journal of Geometric Analysis - Stability of the Quermassintegral Inequalities in Hyperbolic Space</a></li>
+        <li><span class="source-num">[86]</span><a href="https://export.arxiv.org/pdf/2610.35707#1" target="_blank" rel="noopener">CURVATURE QUOTIENT FLOWS AND ALEXANDROV-FENCHEL INEQUALITIES IN HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[87]</span><a href="https://www.themoonlight.io/en/review/sharp-p-capacity-estimates-via-quermassintegrals-in-hyperbolic-space#1" target="_blank" rel="noopener">Literature Review Sharp $p$-Capacity Estimates via Quermassintegrals in Hyperbolic Space</a></li>
+        <li><span class="source-num">[88]</span><a href="https://scholarstack.ai/blog-article/scholarstack-blog-monotone-hadwiger-theorems-on-spherical-and-hyperbolic-convex-sets#1" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets ScholarStack</a></li>
+        <li><span class="source-num">[89]</span><a href="https://www.paperpeel.com/paper/2608.17315#1" target="_blank" rel="noopener">arXiv:2608.17315</a></li>
+        <li><span class="source-num">[90]</span><a href="https://www.semanticscholar.org/author/Xiaoshang-Jin/2346309948#1" target="_blank" rel="noopener">Xiaoshang Jin | Semantic Scholar</a></li>
+        <li><span class="source-num">[91]</span><a href="https://arxivlens.com/paperview/details/sharp-p-capacity-estimates-via-quermassintegrals-in-hyperbolic-space-1651-77abc480#1" target="_blank" rel="noopener">Sharp $p$-Capacity Estimates via Quermassintegrals in...</a></li>
+        <li><span class="source-num">[92]</span><a href="https://link.springer.com/article/10.1007/s00022-021-00613-3#5" target="_blank" rel="noopener">Diameter, width and thickness in the hyperbolic plane - Journal of Geometry - Obviously \(d_K(YX)\ge d^\star &gt;d\) which is a contradiction</a></li>
+        <li><span class="source-num">[93]</span><a href="https://browse-export.arxiv.org/pdf/2502.04427#1" target="_blank" rel="noopener">PÁL&#39;S ISOMINWIDTH PROBLEM IN THE HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[94]</span><a href="https://export.arxiv.org/pdf/2011.14739#5" target="_blank" rel="noopener">There is a nice recent result of M</a></li>
+        <li><span class="source-num">[95]</span><a href="https://browse-export.arxiv.org/pdf/2502.04427#5" target="_blank" rel="noopener">We suppose that \(p\notin C\) , and seek a contradiction</a></li>
+        <li><span class="source-num">[96]</span><a href="https://ar5iv.labs.arxiv.org/html/2306.04412#2" target="_blank" rel="noopener">Width of Convex Bodies in Hyperbolic Space - Hence |cf|≥|ck||cf|\geq|ck</a></li>
+        <li><span class="source-num">[97]</span><a href="http://export.arxiv.org/pdf/2306.04412#1" target="_blank" rel="noopener">Width of convex bodies in hyperbolic space</a></li>
+        <li><span class="source-num">[98]</span><a href="https://ar5iv.labs.arxiv.org/html/2303.16814#1" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space</a></li>
+        <li><span class="source-num">[99]</span><a href="https://bssm.ulb.ac.be/data/past_conference/2015_slides_anciaux.pdf#1" target="_blank" rel="noopener">The width of a convex body</a></li>
+        <li><span class="source-num">[100]</span><a href="https://export.arxiv.org/pdf/2011.14739#1" target="_blank" rel="noopener">Diameter, width and thickness in the hyperbolic plane</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="009.html">← #009</a>  <a href="../index.html">↑ Archive</a>
+<a href="011.html">#011 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

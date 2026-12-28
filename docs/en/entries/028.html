@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#028 Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/028.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/028.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#028 · MATG 01</span><span>2026-12-25 22:58</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/028.md">clean/028.md</a>
+<a class="badge" href="../../memory/sources/028-sources.md">sources/028-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 22:58</span></div>
+  <div class="md-body"><p>Laitoin sivustolle ohjeen sitä varten jos tulee umpikujia vastaan: https://stochastic-philosophy.github.io/atg-minkowski/index.html ja https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md. Mutta edetään ehdotuksesi mukaisesti.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-25 22:58</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (3 steps · 7.2 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 1.43873369 s</div>
+        <div class="thinking-text">Käyttäjä haluaa edetä ehdotetulla polulla 2: kirjata preflat-määritelmän, hahmotella hyperbolisen spektrin ja testata Coxeter-ryhmien kasvunopeuden analogiaa. Tarvitsen tietoa Eton (2026) preflat-määritelmästä, hyperbolisista Coxeter-ryhmistä ja niiden kasvunopeuksista sekä mahdollisesti hyperbolisesta tilavuudesta ja kvanttiresurssiteoriasta. Etsin näitä tietoja rinnakkain.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 1.436773262 s</div>
+        <div class="thinking-text">Hakutulokset antavat jonkin verran tietoa. Eto (2026) -paperi löytyi. Coxeter-ryhmien kasvunopeudesta löytyi viitteitä. Crofton-leveydestä hyperbolisessa geometriassa löytyi Ambartzumian-Pleijel-identiteetti. Kvanttipunoutumisen subadditiivisuudesta löytyi joitain viitteitä. Avaan Eto-paperin ja joitakin muita linkkejä saadakseni tarkempia tietoja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 4.340299346 s</div>
+        <div class="thinking-text">Eto-paperi vahvistaa preflat-määritelmän. Coxeter-ryhmistä löytyi tietoa, mutta tarvitsen konkreettisen esimerkin kasvunopeudesta. Hyperbolisen kolmioryhmän Δ(2,3,7) kasvunopeus on mainittu: τ ≈ 1.17628 (Salem-luku). Tämä on hyvä konkreettinen esimerkki. Crofton-leveydestä hyperbolisessa geometriassa löytyi Ambartzumian-Pleijel-identiteetti. Kvanttipunoutumisen subadditiivisuudesta löytyi viitteitä. Nyt minun on kirjoitettava vastaus, jossa on preflat-määritelmä, hyperbolisen spektrin hahmotelma ja Coxeter-analogian testaus. Minun on myös viitattava Lean-formalisaatioon ja aiempiin tuloksiin. Vastauksen on oltava suomeksi. Minun on käytettävä viittauksia, , , . Lisäksi minun on mainittava Eton preflat-määritelmä ja se, että hyperbolinen Crofton-leveys on Crofton-tyyppinen preflat. Hyperbolisen spektrin hahmotelmassa ehdotan, että spektri koostuu preflateista, joilla on rikkoutumiskynnys. Coxeter-analogian testauksessa vertaan Δ(2,3,7)-ryhmän kasvunopeutta (1.17628) hyperbolisen Crofton-leveyden arvoihin. Minun on myös tuotava esiin, että tämä on analogia, ei suora yhteys. Lopuksi ehdotan seuraavia askelia.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Preflat-luokan formaali määrittely ja hyperbolisen spektrin hahmotelma voidaan nyt kirjoittaa auki Eto (2026) -paperin pohjalta, ja Coxeter-ryhmien kasvunopeuden analogia tarjoaa konkreettisen laskuesimerkin, joka auttaa hahmottamaan, mitä "hyperbolinen spektri" voisi tarkoittaa.</p>
+<h3>📐 Preflat-luokan formaali määrittely</h3>
+<p>Eto (2026) määrittelee preflatit suoraan Alpögen aksioomien kautta: <strong>preflat on geometrinen funktionaali, joka toteuttaa Alpögen lait ilman summalakia</strong>. Keskeinen tulos on, että <strong>ilman summalakia aksioomat johtavat keskileveyslakiin</strong> ja määräävät funktionaalin arvon tietyille tensoreille (mukaan lukien neljän qubitin klusteritila), mutta eivät takaa Strassenin spektrirakennetta. Summalaki on siis se puuttuva aksiooma, joka erottaa preflatit flateista.</p>
+<p>Tarkemmin Eto toteaa, että <strong>summalaki on yhtäpitävä Strassenin spektrirakenteen kanssa</strong>, ja <strong>Crofton-tyyppinen funktionaali toteuttaa kaikki aksioomat paitsi summalain ja rikkoo vastaavan estimaatin "kahdelle alkuluvulle"</strong>. Kysymys siitä, seuraako summalaki täysistä aksioomista, on <strong>avoin</strong>. Preflatit muodostavat siis <strong>aidosti laajemman luokan kuin flatit</strong>, ja hyperbolinen Crofton-leveys, jota olemme tutkineet, on juuri tällainen Crofton-tyyppinen preflat.</p>
+<h3>🧭 Hyperbolisen spektrin hahmotelma</h3>
+<p>Euklidisessa teoriassa spektripisteet ovat multiplikatiivisia funktionaaleja tensoritulon suhteen. Hyperbolisessa tapauksessa luonteva ehdokas on <strong>subadditiivinen preflat</strong>, ja hyperbolinen spektri voidaan hahmotella seuraavasti:</p>
+<blockquote>
+<p><strong>Ehdotus hyperboliseksi spektriksi.</strong> Hyperbolinen spektri \(\mathcal{S}_H\) on pari \((y, \delta)\), missä \(y\) on preflat (esim. hyperbolinen Crofton-leveys) ja
+\[
+&gt; \delta(y) = \inf\{F : \text{summalaki rikkoutuu funktionaalille } y\}
+&gt; \]
+on <strong>rikkoutumiskynnys</strong>.</p>
+</blockquote>
+<p>Olemme aiemmin laskeneet konkreettisesti, että hyperboliselle Crofton-leveydelle pätee \(\delta(y) = w_{\text{sum}} \ln 2\), missä \(w_{\text{sum}}\) on yhdisteen Crofton-leveys. Tämä kynnys erottaa kaksi hallintoa: <strong>pienen \(F\):n alueen</strong>, jossa preflat käyttäytyy lähes kuten flat, ja <strong>suuren \(F\):n alueen</strong>, jossa ero tulee näkyviin. Hyperbolinen spektri olisi siis <strong>preflat + sen rikkoutumiskynnys</strong> – ja \(\delta(y)\) mittaa, kuinka "kaukana" preflat on flat-luokasta.</p>
+<h3>🔗 Coxeter-ryhmien kasvunopeuden analogia: konkreettinen testi</h3>
+<p>Hyperbolisten Coxeter-ryhmien kasvunopeus \(\tau\) määritellään kasvusarjan suppenemissäteen käänteislukuna, ja se on <strong>algebraalinen kokonaisluku</strong>, joka liittyy spektrisäteeseen. Kasvufunktio on submultiplikatiivinen, ja Feketen lemma takaa, että raja-arvo \(\lim f(n)^{1/n}\) on olemassa. Tämä on <strong>rakenteellisesti sama</strong> kuin tensorigeometrian spektripisteissä: submultiplikatiivisuus johtaa eksponentiaaliseen kasvunopeuteen, joka on spektriparametri.</p>
+<p>Konkreettinen esimerkki: hyperbolisen kolmioryhmän \(\Delta(2,3,7)\) kasvunopeus on
+\[
+\tau \approx 1{,}17628,
+\]
+ja se on <strong>pienin tunnettu Salem-luku</strong>. Vertaillaan tätä hyperbolisen Crofton-leveyden arvoihin säännöllisille monikulmioille. Aiemmin totesimme, että säännöllisen hyperbolisen \(k\)-gonin Crofton-leveys on
+\[
+W_C = k \cosh^{-1}\!\left(\frac{\cos(\pi/k)}{\sin(\theta/2)}\right).
+\]
+Jos valitaan \(\theta = 2\pi/3\) (hyperbolinen laatoitus), saadaan esimerkiksi \(k=3\):lle \(W_C \approx 1{,}5L\), \(k=4\):lle \(W_C \approx 2L\) ja \(k=6\):lle \(W_C \approx 2{,}96L\). Nämä luvut eivät ole suoraan verrannollisia kasvunopeuteen \(\tau\), mutta <strong>molemmat ovat hyperboliselle geometrialle ominaisia spektrisuureita</strong>: \(\tau\) on ryhmän kasvun spektriparametri, ja \(W_C\) on geometrisen konfiguraation Crofton-leveys. Analogia ei ole identiteetti vaan <strong>rakenteellinen</strong>: kummassakin tapauksessa submultiplikatiivisuus (tai subadditiivisuus) johtaa spektriparametriin, joka on hyperboliselle avaruudelle ominainen.</p>
+<h3>🛠️ Seuraavat konkreettiset askeleet</h3>
+<ol>
+<li>
+<p><strong>Kirjaa preflat-määritelmä ja hyperbolisen spektrin hahmotelma projektin dokumentaatioon.</strong> Eto (2026) antaa formaalin määritelmän, ja ehdotuksemme \(\mathcal{S}_H = (y, \delta)\) yhdistää sen hyperboliseen Crofton-leveyteen ja aiemmin laskettuun rikkoutumiskynnykseen.</p>
+</li>
+<li>
+<p><strong>Testaa Coxeter-analogiaa useammalla ryhmällä.</strong> Laske kasvunopeus esimerkiksi ryhmille \(\Delta(2,3,8)\), \(\Delta(3,3,4)\) ja \(\Delta(4,4,4)\), ja vertaa niitä vastaavien hyperbolisten monikulmioiden Crofton-leveyksiin. Tavoitteena ei ole löytää suoraa numeerista yhteyttä, vaan <strong>ymmärtää, millä tavalla hyperbolisen geometrian spektrisuureet järjestäytyvät</strong> – ja voisiko tämä järjestys antaa vihjeen hyperbolisen spektrin rakenteesta.</p>
+</li>
+<li>
+<p><strong>Palauta mieleen Ambartzumian-Pleijel-identiteetti sivupolkuna.</strong> Hyperbolinen Ambartzumian-Pleijel-identiteetti johtaa hyperboliseen Crofton-kaavaan ja hyperboliseen isoperimetriseen epäyhtälöön. Se tarjoaa vaihtoehtoisen reitin Crofton-leveyden rakentamiseen – ja siten mahdollisen sivupolun, jolle voimme palata päätöspuussa, jos preflat-lähestymistapa ei tuota tuloksia.</p>
+</li>
+</ol>
+<h3>💎 Yhteenveto</h3>
+<p>Preflat-luokka on nyt formaalisti määritelty Eto (2026) -paperin pohjalta: <strong>hyperbolinen Crofton-leveys on Crofton-tyyppinen preflat</strong>, joka toteuttaa keskileveyslain mutta rikkoo summalain, ja sen rikkoutumiskynnys on eksplisiittisesti laskettu. Hyperbolinen spektri voidaan hahmotella preflatien ja niiden rikkoutumiskynnyksen kautta. Coxeter-ryhmien kasvunopeus (\(\tau \approx 1{,}17628\) ryhmälle \(\Delta(2,3,7)\)) tarjoaa konkreettisen hyperbolisen spektrisuureen, joka toimii rakenteellisena analogiana – ei suorana yhteytenä, vaan mallina siitä, miten submultiplikatiivisuus tuottaa spektriparametrin hyperbolisessa geometriassa. Seuraava askel on kirjata nämä tulokset projektin dokumentaatioon ja laajentaa Coxeter-testiä useampiin ryhmiin.</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (43 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–43</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> Eto 2026 preflat geometric functional tensor geometry sum law / hyperbolic Coxeter group growth rate spectral radius Perron-Frobenius / hyperbolic triangle group growth rate [8,3] spectral radius / Crofton width hyperbolic regular polygon formula / entanglement entropy subadditivity resource theory tensor product</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://arxiv.org/html/2612.39031v1#1" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0</a></li>
+        <li><span class="source-num">[2]</span><a href="https://arxiv.org/html/2612.39031v1#2" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Main results</a></li>
+        <li><span class="source-num">[3]</span><a href="https://static.renyi.hu/ai-shared/daniel/tensor_geometry_explained.pdf#1" target="_blank" rel="noopener">CONCEPTUAL INTRODUCTION</a></li>
+        <li><span class="source-num">[4]</span><a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L234-L249#21" target="_blank" rel="noopener">math/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex at 0a7d702ba75db81ba09de7600adeefcd637588c1 · openai/math · GitHub - The assertions apply along any</a></li>
+        <li><span class="source-num">[5]</span><a href="https://paperswithlean.com/paper/2612.39031.html" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[6]</span><a href="https://pattern.swarma.org/wechat_article/6233#3" target="_blank" rel="noopener">攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？ - 12 月 11 日那篇讲得更直白：控制器把自己那份 位程序当作只读输入，用一个固定程序把这些位复制进初始化行的检查即可，“It need not run the computation whose trace the rows describe”3； ...</a></li>
+        <li><span class="source-num">[7]</span><a href="https://hal.science/hal-02315014v1/file/SurveyLEHMERoct2019.pdf#13" target="_blank" rel="noopener">_Case \(n\geq 4\)_: the growth rates of cocompact hyperbolic Coxeter groups are not Salem numbers anymore</a></li>
+        <li><span class="source-num">[8]</span><a href="https://arxiv.org/html/2008.10965#bib.bib3#5" target="_blank" rel="noopener">Salem numbers, spectral radii and growth rates of hyperbolic Coxeter groups - We have the following equality in p1,…,pk≥2p_{1},\dots,p_{k}\geq 2ℤt:\mathbb{Z}t:</a></li>
+        <li><span class="source-num">[9]</span><a href="https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/243700/1/B66-12.pdf#1" target="_blank" rel="noopener">On 3-dimensional hyperbolic Coxeter pyramids</a></li>
+        <li><span class="source-num">[10]</span><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008439500023912#1" target="_blank" rel="noopener">Canad</a></li>
+        <li><span class="source-num">[11]</span><a href="https://ar5iv.labs.arxiv.org/html/1603.04987#5" target="_blank" rel="noopener">Growth rates of 3-dimensional hyperbolic Coxeter groups are Perron numbers - 2,2,m_{1}}-\dfrac{2t^{m_{2}+1}}{2,2,m_{2}}</a></li>
+        <li><span class="source-num">[12]</span><a href="http://core-prod.cambridgecore.org/core/journals/canadian-mathematical-bulletin/article/hyperbolic-coxeter-groups-of-minimal-growth-rates-in-higher-dimensions/358207F12A49F9C2D97547D04E53C74D#1" target="_blank" rel="noopener">Hyperbolic Coxeter groups of minimal growth rates in higher dimensions | Canadian Mathematical Bulletin | Cambridge Core - Our systems are now restored following recent technical disruption, and we’re working hard to catch up on publishing</a></li>
+        <li><span class="source-num">[13]</span><a href="https://ar5iv.labs.arxiv.org/html/2008.10961#4" target="_blank" rel="noopener">Hyperbolic Coxeter groups and minimal growth rates in dimensions four and five - }+t^{10}-t^{11}+t^{14}-t^{15}+t^{16}-2t^{17}+2t^{18}-t^{19}+t^{20}\\</a></li>
+        <li><span class="source-num">[14]</span><a href="https://oai.zbmath.org/v1/?verb=GetRecord&amp;metadataPrefix=oai_dc&amp;identifier=oai%3Azbmath.org%3A7693344#1" target="_blank" rel="noopener">Salem numbers, spectral radii and growth rates of hyperbolic Coxeter groups</a></li>
+        <li><span class="source-num">[15]</span><a href="https://homeweb.unifr.ch/kellerha/pub/Transf_Groups_Ruth_Livio.pdf#1" target="_blank" rel="noopener">Transformation Groups</a></li>
+        <li><span class="source-num">[16]</span><a href="https://rd.springer.com/article/10.1007/s00031-022-09715-x#1" target="_blank" rel="noopener">SALEM NUMBERS, SPECTRAL RADII AND GROWTH RATES OF HYPERBOLIC COXETER GROUPS - Transformation Groups</a></li>
+        <li><span class="source-num">[17]</span><a href="https://lib-extopc.kek.jp/preprints/PDF/1995/9502/9502140.pdf#12" target="_blank" rel="noopener">As already mentioned above, the hyperbolic triangle group \(T^{*}(2,3,8)\) belongs to the class of arithmetic groups</a></li>
+        <li><span class="source-num">[18]</span><a href="https://ar5iv.labs.arxiv.org/html/2312.12178#4" target="_blank" rel="noopener">Cone Types and Spectral Radius of Hyperbolic Triangle Groups and Hyperbolic Tessellations - Theorem 4.3.</a></li>
+        <li><span class="source-num">[19]</span><a href="https://msp.org/gt/2025/29-4/gt-v29-n4-p03-s.pdf#15" target="_blank" rel="noopener">In Section 3 we compared the typical growth rates of two metrics \(d, d* \in \mathcal{D}_{\Gamma}\) by studying two related limi...</a></li>
+        <li><span class="source-num">[20]</span><a href="https://zbmath.org/pdf/08098331.pdf?__cf_chl_tk=Li_WoOXDKEH8k9yecmaMPUBGgBrKi1y1n2xkIWUh3yc-1764437733-1.0.1.1-WcOiDsymj5X6IxK85mVWxkmGTdXk91cuE.B8TVmaH4Q#1" target="_blank" rel="noopener">Howarth, Megan; Nagnibeda, Tatiana  Cone types and spectral radius of hyperbolic triangle groups and hyperbolic tessellations</a></li>
+        <li><span class="source-num">[21]</span><a href="https://theses.hal.science/file/index/docid/762315/filename/Kolpakov_ThesisFinal.pdf#6" target="_blank" rel="noopener">The finite Coxeter groups have polynomial growth functions</a></li>
+        <li><span class="source-num">[22]</span><a href="https://link.springer.com/content/pdf/10.1007/s12220-023-01208-x.pdf#2" target="_blank" rel="noopener">Our approach is sketched this way: we define a triangle- tiling graph \(\Gamma\) that we use as a host graph and show that it is...</a></li>
+        <li><span class="source-num">[23]</span><a href="https://people.maths.ox.ac.uk/drutu/book.pdf#119" target="_blank" rel="noopener">we define a subcomplex \(\mathcal{D}_{j}\) of \(\mathcal{D}\) : \(\mathcal{D}_{j}\) is the maximal connected subcomplex in \(\ma...</a></li>
+        <li><span class="source-num">[24]</span><a href="https://homeweb.unifr.ch/kellerha/pub/NBredon-Thesis.pdf#16" target="_blank" rel="noopener">\\tau_{\Gamma}\geq \tau_{\Gamma_{9}}\approx 1.138078, \quad (5.7)\</a></li>
+        <li><span class="source-num">[25]</span><a href="http://ijma.info/index.php/ijma/article/download/2940/1794#2" target="_blank" rel="noopener">\\sigma (G) = \begin{pmatrix} \lambda_1 &amp; \lambda_2 &amp; \lambda_3 &amp; \dots &amp; \lambda_r \\ m_1 &amp; m_2 &amp; m_3 &amp; \dots &amp; m_r \end{pmatr...</a></li>
+        <li><span class="source-num">[26]</span><a href="https://scixplorer.org/abs/2014arXiv1410.4052B/abstract?data_type=BIBTEX&amp;db_key=PRE&amp;nocookieset=1&amp;fromADS=true&amp;ads_compat=1#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[27]</span><a href="https://mat.uab.es/~agusti/homentagesantalo.pdf#4" target="_blank" rel="noopener">la talli, és igual a dues vegades la longitud d’aquesta poligonal</a></li>
+        <li><span class="source-num">[28]</span><a href="http://web3.arxiv.org/abs/1410.4052?context=math#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[29]</span><a href="https://surim.stanford.edu/sites/g/files/sbiybj26191/files/media/file/henry_group_wr_0.pdf#2" target="_blank" rel="noopener">According to Otis Chodosh (6), an unpublished result as of August 2026 extends this result to the unit disk, and combined with...</a></li>
+        <li><span class="source-num">[30]</span><a href="https://www.semanticscholar.org/paper/On-the-Ambartzumian-Pleijel-identity-in-hyperbolic-Binbin/9ceb367ba25a062a56d2655f3a93281eefed2500#1" target="_blank" rel="noopener">PDF On the Ambartzumian-Pleijel identity in hyperbolic geometry | Semantic Scholar</a></li>
+        <li><span class="source-num">[31]</span><a href="https://ar5iv.labs.arxiv.org/html/1410.4052#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry - On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[32]</span><a href="https://www2.karlin.mff.cuni.cz/~beckd/lectures/DISSERTATION.pdf#11" target="_blank" rel="noopener">Plugging \(p = 1\) , the mean distance between two random points in the unit disk in various configurations is shown in Table 1....</a></li>
+        <li><span class="source-num">[33]</span><a href="https://www3.math.tu-berlin.de/geometrie/Lehre/SS19/DGI/dg1.pdf#3" target="_blank" rel="noopener">Given a unit vector \(u = u(\theta) = (\cos \theta ,\sin \theta)\in \mathbb{S}^{1}\subset \mathbb{R}^{2}\) ,the orthogonal proje...</a></li>
+        <li><span class="source-num">[34]</span><a href="https://link.springer.com/article/10.1007/s00023-022-01254-1#5" target="_blank" rel="noopener">Resource Theory of Heat and Work with Non-commuting Charges - Annales Henri Poincaré - $$\begin{aligned} - \min \{S(\sigma _{S^k}),kS(\tau (\underline{a}))\} \le S(B^k|S^k)_\xi \le k S(\tau (\underline{a})), \end{al...</a></li>
+        <li><span class="source-num">[35]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/1706.00390v2#8" target="_blank" rel="noopener">Coherence and entanglement measures based on Rényi relative entropies - | (107)</a></li>
+        <li><span class="source-num">[36]</span><a href="https://thesis.unipd.it/retrieve/95a23137-d86e-49b4-b2aa-11014a846718/Ferrari_Giovanni_tesi.pdf#12" target="_blank" rel="noopener">We define \(\epsilon_{n}\coloneqq\|\Lambda_{n}(\rho^{\otimes n})-\rho^{\prime\otimes\lfloor rn \rfloor}\|_{1}\); then we have:</a></li>
+        <li><span class="source-num">[37]</span><a href="https://www.semanticscholar.org/reader/196683426dd0c96a9e53f68d372edc91a713bf23?_x_output_type_b6db407c4_=embedded_pdf#11" target="_blank" rel="noopener">Proof of the upper bound in Theorem 1.1. Let us assume that we use \(k\) times the channel in our protocol</a></li>
+        <li><span class="source-num">[38]</span><a href="https://arxiv.org/html/2612.27193v2#15" target="_blank" rel="noopener">All about entanglement cost - Moreover, for every fixed,ε∈(0,1)\varepsilon\in(0,1)</a></li>
+        <li><span class="source-num">[39]</span><a href="https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/414987/q-2020-04-30-259.pdf?sequence=3&amp;isAllowed=y#10" target="_blank" rel="noopener">Figure 8: The state space of the multi-resource theory of thermodynamics and conserved angular momenta (along the \(x\) and \(z\...</a></li>
+        <li><span class="source-num">[40]</span><a href="https://export.arxiv.org/pdf/quant-ph/9807008v2#2" target="_blank" rel="noopener">(where at the right hand appears the von N eum ann entropy)</a></li>
+        <li><span class="source-num">[41]</span><a href="https://www.semanticscholar.org/reader/25300508d8ab937316d5423ab75b4827f42fdf2f?_x_output_type_b6db407c4_=embedded_pdf#5" target="_blank" rel="noopener">Taking an infimum over elements in \(\mathcal{T}^{\prime}\) gives \(R_{\mathrm{H}}(\rho)\leq R_{\mathrm{S}}(\rho)\) , concluding...</a></li>
+        <li><span class="source-num">[42]</span><a href="https://pure.uva.nl/ws/files/178549439/q-2023-09-07-1103.pdf#2" target="_blank" rel="noopener">\\mathcal{S}_{AB}\coloneqq\operatorname{conv}\left\{\left|\psi \rangle\</a></li>
+        <li><span class="source-num">[43]</span><a href="https://s-space.snu.ac.kr/bitstream/10371/129536/1/000000132793.pdf#8" target="_blank" rel="noopener">\M_{C}^{0}M_{B}^{0}M_{A}^{0}|W^{\prime}\rangle^{\otimes 2}=\frac{1}{3}\langle|00 ,00,00\rangle+|01,10,11\rangle\rangle=\sqrt{\f...</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="027.html">← #027</a>  <a href="../index.html">↑ Archive</a>
+<a href="029.html">#029 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

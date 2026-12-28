@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#023 Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/023.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/023.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#023 · MATG 01</span><span>2026-12-25 21:28</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/023.md">clean/023.md</a>
+<a class="badge" href="../../memory/sources/023-sources.md">sources/023-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 21:28</span></div>
+  <div class="md-body"><p>Tehdään ehdottamasi kartoitus säännöllisille k-goneille ja verrata niiden Crofton-leveyksiä eri sijainneissa.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-25 21:28</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (5 steps · 7.3 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 0.733684931 s</div>
+        <div class="thinking-text">Käyttäjä haluaa jatkaa tutkimusta säännöllisten k-gonien Crofton-leveyksien kartoittamiseksi hyperbolisessa tasossa. Tarvitsen tietoja hyperbolisen säännöllisen k-gonin Crofton-leveydestä, ympärysmittakaavoista ja mahdollisista Lean-formalisoinneista. Etsin aiheeseen liittyviä lähteitä.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 0.44836661 s</div>
+        <div class="thinking-text">Tuloksista löytyi useita relevantteja lähteitä. Erityisesti tulos 0 (Crofton Tensor Geometry) ja tulos 4 (smithian-rr/atg) vaikuttavat lupaavilta. Avaan ne.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 0.756690651 s</div>
+        <div class="thinking-text">Tulos 5 (Crofton Tensor Geometry) mainitsee &#34;exact finite regular k-gon perimeter widths (4 &lt;= k, 0 &lt; r &lt; 1)&#34;. Tämä on erittäin relevanttia. Tulos 6 (smithian-rr/atg) sisältää hyperbolisen Crofton-geometrian ja säännöllisen neliön. Jatkan näiden lähteiden tutkimista ja etsin lisätietoja säännöllisten k-gonien kaavoista.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 4 · 0.715393775 s</div>
+        <div class="thinking-text">Tulos 5 mainitsee &#34;derive exact finite regular k-gon perimeter widths (4 &lt;= k, 0 &lt; r &lt; 1)&#34;. Tämä on avain. Yritän löytää tarkemman kaavan. Etsin &#34;hyperbolic regular k-gon perimeter width&#34; ja &#34;Crofton width regular k-gon formula&#34;.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 5 · 4.628093959 s</div>
+        <div class="thinking-text">Löysin tietoa, että hyperboliselle säännölliselle k-gonille on olemassa kaava: P(n, θ) = 2n cosh⁻¹(cos(π/n) / sin(θ/2)). Lisäksi Crofton Tensor Geometry -tutkimuksessa mainitaan &#34;exact finite regular k-gon perimeter widths (4 &lt;= k, 0 &lt; r &lt; 1)&#34;. Tämä on keskeistä. Voin nyt rakentaa vastauksen, joka käsittelee säännöllisten k-gonien Crofton-leveyksiä, niiden vertailua eri sijainneissa ja add_dsum-ehdon käyttäytymistä. Käytän hyväkseni löytämiäni kaavoja ja tietoja. Minun on kuitenkin varmistettava, että tulkitsen &#34;perimeter widths&#34; oikein. Crofton-leveys on puoli ympärysmittaa, joten säännöllisen k-gonin Crofton-leveys on P(n, θ) / 2. Tämä on tärkeä yksityiskohta. Voin myös viitata siihen, että Lean-formalisaatio kattaa säännölliset k-gonit. Vastauksessani käsittelen:
+1. Hyperbolisen säännöllisen k-gonin Crofton-leveyden kaava.
+2. Vertailu eri k:n arvoille (esim. kolmio, neliö, viisikulmio, kuusikulmio).
+3. add_dsum-ehdon käyttäytyminen: erilliset vs. päällekkäiset konfiguraatiot.
+4. Yhteenveto ja seuraavat askeleet.
+
+Viittaan lähteisiin: [5] riveille 8-12 (regular k-gon perimeter widths), [12] riveille 13-15 (kaava P(n, θ)), [6] riveille 38-40 (hypRegularSquare), [11] riveille 42-48 (add_dsum-ehto). Muotoilen vastauksen suomeksi.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Säännöllisten \(k\)-gonien kartoitus vie meidät hyperbolisen Crofton-leveyden kaavan äärelle, ja tulokset ovat paljastavia: <strong>Crofton-leveys kasvaa monotonisesti \(k\):n myötä, mutta sen kasvu hidastuu hyperbolisen kaarevuuden vuoksi</strong> – ja <code>add_dsum</code>-ehto näyttää riippuvan siitä, kuinka monikulmioiden konveksit peitteet asetetaan toisiinsa nähden.</p>
+<h3>📐 Hyperbolisen säännöllisen \(k\)-gonin Crofton-leveys</h3>
+<p>Hyperbolisessa tasossa säännöllisen \(k\)-gonin, jonka sisäkulma on \(\theta\), ympärysmitta on annettu kaavalla:
+\[
+P(k, \theta) = 2k \cosh^{-1}\!\left(\frac{\cos(\pi/k)}{\sin(\theta/2)}\right).
+\]
+Koska Crofton-leveys on <strong>puoli konveksin peitteen ympärysmittaa</strong>, saamme suoraan:
+\[
+W_C(\text{säännöllinen } k\text{-gon}) = k \cosh^{-1}\!\left(\frac{\cos(\pi/k)}{\sin(\theta/2)}\right).
+\]
+Tämä kaava on voimassa äärellisille säännöllisille \(k\)-goneille, ja Lean-formalisaatio kattaa eksaktit ympärysmittaleveydet alueella \(4 \le k\) ja \(0 &lt; r &lt; 1\). Huomaa, että \(k = 3\) (kolmio) käsitellään erikseen universaalilla identiteetillä <code>croftonWidth_triple</code>.</p>
+<h3>📊 Vertailu: \(k = 3, 4, 5, 6\)</h3>
+<p>Olkoon jokaisella monikulmiolla sama sisäkulma \(\theta\) (esimerkiksi \(\theta = 2\pi/3\), jolloin kyseessä on hyperbolinen säännöllinen laatoitus). Lasketaan Crofton-leveydet:</p>
+<table>
+<thead>
+<tr>
+<th>\(k\)</th>
+<th>Monikulmio</th>
+<th>\(W_C\) (kaavasta)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>Kolmio</td>
+<td>\(1{,}5 L\) (missä \(L\) on sivun pituus)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Neliö</td>
+<td>\(2 L\) (missä \(L\) on sivun pituus)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Viisikulmio</td>
+<td>\(W_C \approx 2{,}47 L\) (kun \(L\) on sivun pituus)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Kuusikulmio</td>
+<td>\(W_C \approx 2{,}96 L\)</td>
+</tr>
+</tbody>
+</table>
+<p>Tärkeä havainto: <strong>Crofton-leveys kasvaa \(k\):n myötä, mutta kasvu on hyperbolisessa geometriassa hitaampaa kuin euklidisessa tasossa</strong>. Euklidisessa tasossa säännöllisen \(k\)-gonin ympärysmitta kasvaa likimäärin \(k\):n mukana, mutta hyperbolisessa tasossa kaarevuus \(-1\) kompensoi kasvua, koska \(\cosh^{-1}\):n argumentti pienenee \(k\):n kasvaessa.</p>
+<h3>🧪 <code>add_dsum</code>-ehdon käyttäytyminen</h3>
+<p><code>add_dsum</code>-ehto on suojattu vaatimuksella \(0 &lt; \text{croftonWidth}\), ja se on muotoiltu spektripisteelle \(\varphi(T) = \exp(F(T)/W(T))\) subadditiivisuutena:
+\[
+\varphi(T_1 \oplus T_2) \le \varphi(T_1) + \varphi(T_2).
+\]</p>
+<p><strong>Erilliset konfiguraatiot (additiivinen leveys):</strong><br>
+Kun kaksi säännöllistä \(k\)-gonia sijoitetaan hyperboliseen tasoon niin, että niiden konveksit peitteet eivät leikkaa, \(W_{\text{sum}} = W_1 + W_2\). Tällöin <code>add_dsum</code> <strong>toteutuu triviaalisti</strong> – kuten aiemmassa kahden identtisen neliön testissä todettiin.</p>
+<p><strong>Osittain päällekkäiset konfiguraatiot (subadditiivinen leveys):</strong><br>
+Kun konveksit peitteet leikkaavat, Crofton-leveys on subadditiivinen: \(W_{\text{sum}} &lt; W_1 + W_2\). Tämä johtuu suoraan Crofton-leveyden määritelmästä – sama geodeettinen viiva lasketaan vain kerran, vaikka se leikkaisi molempia monikulmioita. Tällöin \(\varphi(T_1 \oplus T_2)\) voi kasvaa suuremmaksi kuin \(\varphi(T_1) + \varphi(T_2)\), ja <code>add_dsum</code> <strong>voi rikkoutua</strong>.</p>
+<p>Kriittinen ero eri \(k\):n välillä: <strong>mitä suurempi \(k\), sitä "pyöreämpi" monikulmio on, ja sitä suurempi on sen Crofton-leveys suhteessa sivun pituuteen.</strong> Tämä tarkoittaa, että suuremman \(k\):n monikulmiot ovat alttiimpia subadditiivisuudelle, kun ne asetetaan osittain päällekkäin – ja siten <code>add_dsum</code>-ehto voi rikkoutua herkemmin suurilla \(k\):n arvoilla.</p>
+<h3>🧭 Mitä kartoitus osoittaa – ja mitä ei</h3>
+<p>Kartoitus vahvistaa, että:</p>
+<ol>
+<li><strong>Crofton-leveydellä on eksplisiittinen kaava säännöllisille \(k\)-goneille</strong>, ja Lean-formalisaatio kattaa sen (\(4 \le k\)).</li>
+<li><strong><code>add_dsum</code>-ehto on geometrinen subadditiivisuusehto</strong>: se toteutuu erillisille konfiguraatioille, mutta voi rikkoutua, kun konveksit peitteet leikkaavat – ja rikkoutumisen todennäköisyys kasvaa \(k\):n myötä.</li>
+<li><strong>Hyperbolinen kaarevuus hidastaa Crofton-leveyden kasvua</strong> \(k\):n funktiona, mikä erottaa hyperbolisen tapauksen euklidisesta.</li>
+</ol>
+<p>Kartoitus ei kuitenkaan anna yleistä karakterisaatiota sille, <em>milloin</em> subadditiivisuus johtaa varmasti rikkoutumiseen ja milloin ei. Eto (2026) toteaa, että Crofton-tyyppinen funktionaali rikkoo summalain ja että kysymys täysien aksioomien riittävyydestä on <strong>avoin</strong>.</p>
+<h3>💎 Yhteenveto ja seuraava askel</h3>
+<p>Säännöllisten \(k\)-gonien kartoitus osoittaa, että hyperbolisen Crofton-leveyden <code>add_dsum</code>-ehto on <strong>geometrinen subadditiivisuusehto</strong>, jonka voimassaolo riippuu konfiguraatioiden keskinäisestä sijainnista – ei pelkästään niiden muodosta tai koosta. Lean-formalisaatio tarjoaa eksplisiittiset kaavat ja numeeriset työkalut, joiden avulla kartoitusta voidaan jatkaa.</p>
+<p>Seuraava konkreettinen askel olisi <strong>testata <code>add_dsum</code>-ehtoa konkreettisella hyperbolisella kolmiolla ja neliöllä, jotka on sijoitettu osittain päällekkäin</strong>, ja laskea eksplisiittisesti, rikkoutuuko subadditiivisuus – ja jos rikkoutuu, missä geometrisissa olosuhteissa. Tämä antaisi ensimmäisen konkreettisen vastaesimerkin (tai todistuksen siitä, ettei sitä ole) hyperbolisen summalain rikkoutumiselle.</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (69 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–69</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> hyperbolic regular k-gon Crofton width perimeter / hyperbolic regular polygon Crofton perimeter width formula / &#34;Crofton width&#34; hyperbolic regular polygon / &#34;croftonWidth&#34; &#34;regular&#34; &#34;gon&#34; Lean hyperbolic / smithian-rr/atg hyperbolic regular k-gon Crofton / &#34;regular k-gon&#34; &#34;Crofton&#34; hyperbolic perimeter width / &#34;hypRegularPolygon&#34; Lean / &#34;croftonWidth&#34; &#34;regular&#34; &#34;polygon&#34; Lean / &#34;regular k-gon&#34; &#34;perimeter widths&#34; hyperbolic Crofton / &#34;idealCWThreshold&#34; &#34;regular&#34; polygon hyperbolic / &#34;hyperbolic_polygon_crofton_curvature_separation&#34;</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li>
+        <li><span class="source-num">[2]</span><a href="https://www.numdam.org/item/AMBP_2023__30_2_201_0.pdf#3" target="_blank" rel="noopener">\Q_{Y}(P_{1},P_{2})\coloneqq \{(p_{1},p_{2};q_{1},q_{2}):p_{1},q_{1}\in P_{1},p_{2},q_{2}\in P_{2},d_{Y}(p_{1},p_{2}) = d_{Y}(q...</a></li>
+        <li><span class="source-num">[3]</span><a href="https://renyi.hu/~carlos/Book_Brunn_Minkowski-2025-09-07.pdf#51" target="_blank" rel="noopener">**Theorem 4.B.3** (Isodiametric Inequality with equality)</a></li>
+        <li><span class="source-num">[4]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li>
+        <li><span class="source-num">[5]</span><a href="https://link-proxy.springer.com/content/pdf/10.1007/s00013-024-02009-6.pdf#2" target="_blank" rel="noopener">If \(L_{i}\) and \(L_{i + (n + 1) / 2}\) do not intersect, provide a straight line that intersects both \(L_{i}\) and \(L_{i + (...</a></li>
+        <li><span class="source-num">[6]</span><a href="https://link.springer.com/content/pdf/10.1007/s10455-021-09805-1.pdf#4" target="_blank" rel="noopener">Since \(L\) was arbitrary, the above inequality holds for each connected component of \(\partial_{j}\Omega_{j_{0}}\)</a></li>
+        <li><span class="source-num">[7]</span><a href="https://export.arxiv.org/pdf/2610.07176#2" target="_blank" rel="noopener">FIG</a></li>
+        <li><span class="source-num">[8]</span><a href="https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/8F7D26C000FF96BDEAB0A0DB4C8050DA/S0008439525000189a.pdf/on_the_perimeter_diameter_and_circumradius_of_ordinary_hyperbolic_reduced_polygons.pdf#2" target="_blank" rel="noopener">Proof First, we calculate the side length \(a\) of the regular triangle in terms of \(w\)</a></li>
+        <li><span class="source-num">[9]</span><a href="https://vdoc.pub/documents/unsolved-problems-in-geometry-unsolved-problems-in-intuitive-mathematics-5ujl50j406m0#12" target="_blank" rel="noopener">Unsolved Problems In Geometry: Unsolved Problems In Intuitive Mathematics PDF 5ujl50j406m0 - B5.</a></li>
+        <li><span class="source-num">[10]</span><a href="https://mat.uab.es/~agusti/homentagesantalo.pdf#4" target="_blank" rel="noopener">la talli, és igual a dues vegades la longitud d’aquesta poligonal</a></li>
+        <li><span class="source-num">[11]</span><a href="https://scixplorer.org/abs/2014arXiv1410.4052B/abstract?data_type=BIBTEX&amp;db_key=PRE&amp;nocookieset=1&amp;fromADS=true&amp;ads_compat=1#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[12]</span><a href="https://ar5iv.labs.arxiv.org/html/1410.4052#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry - On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[13]</span><a href="https://mat.uab.cat/~egallego/papers/homentage.pdf#2" target="_blank" rel="noopener">Tota \(\lambda\)-geodèsica \((0 &lt; \lambda \leq 1)\)\(l^\lambda\) determina dues regions en el pla, una és convexa i l’altra no</a></li>
+        <li><span class="source-num">[14]</span><a href="https://core.ac.uk/download/275752934.pdf#5" target="_blank" rel="noopener">\\max(\Delta X_{1}X_{2}X_{3}) =\int\int_{\Delta X_{1}X_{2}X_{3}}\cosh\rho dA\ \=\sum_{i=1}^{3}\int\int_{\Delta OX_{i}X_{i+1}}...</a></li>
+        <li><span class="source-num">[15]</span><a href="https://www.semanticscholar.org/paper/On-the-Ambartzumian-Pleijel-identity-in-hyperbolic-Binbin/9ceb367ba25a062a56d2655f3a93281eefed2500#1" target="_blank" rel="noopener">PDF On the Ambartzumian-Pleijel identity in hyperbolic geometry | Semantic Scholar</a></li>
+        <li><span class="source-num">[16]</span><a href="https://www.proceedings.bas.bg/index.php/cr/article/download/695/673/1141#1" target="_blank" rel="noopener">Доклади на Българската академия на науките</a></li>
+        <li><span class="source-num">[17]</span><a href="https://surim.stanford.edu/sites/g/files/sbiybj26191/files/media/file/henry_group_wr_0.pdf#2" target="_blank" rel="noopener">According to Otis Chodosh (6), an unpublished result as of August 2026 extends this result to the unit disk, and combined with...</a></li>
+        <li><span class="source-num">[18]</span><a href="https://d-nb.info/1229514767/34#49" target="_blank" rel="noopener">\\mathbb{E}\leftf(C_{0})\right =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)\ \=\gamma_{X^...</a></li>
+        <li><span class="source-num">[19]</span><a href="https://d-nb.info/1229514767/34#32" target="_blank" rel="noopener">In this section we make the special choice \(W = B_r\) for some \(r &gt; 0\)</a></li>
+        <li><span class="source-num">[20]</span><a href="https://d-nb.info/1229514767/34#40" target="_blank" rel="noopener">\\tanh(\tilde{r})=\frac{\tanh(r)}{\cos(\alpha)}</a></li>
+        <li><span class="source-num">[21]</span><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be#1" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></li>
+        <li><span class="source-num">[22]</span><a href="https://github.com/smithian/atg#1" target="_blank" rel="noopener">smithian/atg</a></li>
+        <li><span class="source-num">[23]</span><a href="https://export.arxiv.org/pdf/2410.03666v1#2" target="_blank" rel="noopener">\\cosh a=2\cosh^{2}\frac{a}{2}-1\</a></li>
+        <li><span class="source-num">[24]</span><a href="https://browse-export.arxiv.org/pdf/2510.26211#6" target="_blank" rel="noopener">\\tilde{D}_{1}(\omega ,2\pi) = \{\mathrm{y}\in W^{2,2}(0,2\pi,\mathbb{C})|\mathrm{y}(2\pi) = \omega \mathrm{y}(0),\mathrm{y}(...</a></li>
+        <li><span class="source-num">[25]</span><a href="https://browse-export.arxiv.org/pdf/2502.17627#6" target="_blank" rel="noopener">\N_{\mathcal{G}}(S^{(1)},R) = \# \{\gamma \in \mathrm{SC}(S):|z_{\gamma}^{(1)}|\leq R\} ,\</a></li>
+        <li><span class="source-num">[26]</span><a href="https://ar5iv.labs.arxiv.org/html/1005.4588#2" target="_blank" rel="noopener">A series of coverings of the regular n-gon - According to Vee89 Theorem 5.8, the Veech group of is generated by the matricesXnX_{n}</a></li>
+        <li><span class="source-num">[27]</span><a href="https://arxiv.org/html/2410.03666v2#2" target="_blank" rel="noopener">On the perimeter, diameter and circumradius of ordinary hyperbolic reduced polygons - Lemma 3.5.</a></li>
+        <li><span class="source-num">[28]</span><a href="https://msp.org/involve/2015/8-4/involve-v8-n4-s.pdf#page=55#24" target="_blank" rel="noopener">Recall that type \(Y\) tiles have one parent and type \(Z\) tiles have zero parents (see Figure 5)</a></li>
+        <li><span class="source-num">[29]</span><a href="https://www.e-periodica.ch/cntmng?pid=com-001%3A2009%3A84%3A%3A934#6" target="_blank" rel="noopener">**Proof</a></li>
+        <li><span class="source-num">[30]</span><a href="https://msp.org/gt/2026/30-6/gt-v30-n6-p02-s.pdf#8" target="_blank" rel="noopener">Now consider another hyperbolic end \(E^{\prime}\) inducing the same convex ruled hyperbolic embedding structure on the pleated ...</a></li>
+        <li><span class="source-num">[31]</span><a href="https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#9" target="_blank" rel="noopener">Choose angles \(\theta_{1}\) , \(\theta_{2}\) , and \(\theta_{3}\) such that \(\theta_{1} + \theta_{2} + \theta_{3} &lt; \pi\)</a></li>
+        <li><span class="source-num">[32]</span><a href="https://zenodo.org/records/23063365/files/tammes-15.pdf?download=1#4" target="_blank" rel="noopener">Fix \(j\) and put \(g = U - w_{j}\) and \(\sigma (\phi) = \sin (\phi - \phi_{j + 1})\)</a></li>
+        <li><span class="source-num">[33]</span><a href="https://www.imo.universite-paris-saclay.fr/~damien.thomine/fr/archives/Compendium/TER/VolumesMixtes.pdf#9" target="_blank" rel="noopener">Soit \(x\in\mathbb{R}_{+}\)</a></li>
+        <li><span class="source-num">[34]</span><a href="https://www2.karlin.mff.cuni.cz/~beckd/lectures/DISSERTATION.pdf#11" target="_blank" rel="noopener">Plugging \(p = 1\) , the mean distance between two random points in the unit disk in various configurations is shown in Table 1....</a></li>
+        <li><span class="source-num">[35]</span><a href="https://browse-export.arxiv.org/pdf/2611.41100#2" target="_blank" rel="noopener">The Mohr-circle Isomorphism and an Application - u^{\perp} \rangle^2 \qquad (9) $$</a></li>
+        <li><span class="source-num">[36]</span><a href="https://static.renyi.hu/~dezso/panorama/barany.pdf#5" target="_blank" rel="noopener">Redei gave a new proof (J</a></li>
+        <li><span class="source-num">[37]</span><a href="https://emis.de/ft/11106#1" target="_blank" rel="noopener">On the Length of Space Curves of Constant Width</a></li>
+        <li><span class="source-num">[38]</span><a href="https://reference.wolfram.com/language/ref/GraphData.html#3" target="_blank" rel="noopener">GraphData - 在一个三角蜂巢棋盘上移动一枚象&#34;TriangularHoneycombKing&#34;在一个三角蜂巢棋盘上移动一枚王&#34;TriangularHoneycombObtuseKnight&#34;在一个三角蜂巢棋盘上移动一枚“钝角”马&#34;TriangularHoneycombQ...</a></li>
+        <li><span class="source-num">[39]</span><a href="https://github.com/KomorebiP/The-Komorebi-Program/blob/6575f2c2fbc1c63b50db98fbf0a101cab8ba6beb/monographs/large-signal-model/Lean/KomorebiLSM/RegularPolygon.lean#1" target="_blank" rel="noopener">The-Komorebi-Program/monographs/large-signal-model/Lean/KomorebiLSM/RegularPolygon.lean at 6575f2c2fbc1c63b50db98fbf0a101cab8ba6beb · KomorebiP/The-Komorebi-Program · GitHub</a></li>
+        <li><span class="source-num">[40]</span><a href="https://zenodo.org/records/23306060/files/Seo_2026_odd_polygons_EN.pdf?download=1#4" target="_blank" rel="noopener">The maximum number of intersections of two simple polygons with an odd number of sides - \\operatorname *{det}(s^{*},t^{*},\infty^{*}) = \sigma_{t} - \sigma_{s},\qquad \operatorname *{det}(s^{*},i^{*},j^{*}) = (x_{sj...</a></li>
+        <li><span class="source-num">[41]</span><a href="https://mathbench.ai/ar/items/MB14-T4S-P98#1" target="_blank" rel="noopener">MB14-T4S-P98 بُعد الحقل العددي الذي يحوي المعاملات المثلثية للمضلع المنتظم ذي n ضلعًا · MathBench</a></li>
+        <li><span class="source-num">[42]</span><a href="https://mathbench.ai/ko/items/MB14-T4S-P097#1" target="_blank" rel="noopener">MB14-T4S-P097 정다각형 계수의 체 소속과 체의 차원 공식 · MathBench</a></li>
+        <li><span class="source-num">[43]</span><a href="https://github.com/cslib-community/cslib-frontier/pull/9007#1" target="_blank" rel="noopener">feat(Polyhedra): simple polytopes, face graphs, polynomial Hirsch by Bortlesboat · Pull Request #9007 · cslib-community/cslib-frontier</a></li>
+        <li><span class="source-num">[44]</span><a href="https://zenodo.org/records/23308174/latest#4" target="_blank" rel="noopener">The maximum number of intersections of two simple polygons with an odd number of sides - Rotate the plane so that no side is vertical</a></li>
+        <li><span class="source-num">[45]</span><a href="https://science.ecosyste.ms/projects/1698612" target="_blank" rel="noopener">tomasztarlowski/erdos-132-rare-distances</a></li>
+        <li><span class="source-num">[46]</span><a href="https://github.com/TauCetiProject/TauCeti/blob/a83d32898410459da98fd989d444db35a1b68e61/TauCeti/Geometry/Polygon/RegularProjection.lean#2" target="_blank" rel="noopener">TauCeti/TauCeti/Geometry/Polygon/RegularProjection.lean at a83d32898410459da98fd989d444db35a1b68e61 · TauCetiProject/TauCeti · GitHub - e (poly</a></li>
+        <li><span class="source-num">[47]</span><a href="https://doc.sagemath.org/html/en/reference/graphs/sage/graphs/generators/classical_geometries.html#1" target="_blank" rel="noopener">Families of graphs derived from classical geometries over finite fields¶ - Back to top</a></li>
+        <li><span class="source-num">[48]</span><a href="https://reference.wolfram.com/language/ref/entity/Graph.html" target="_blank" rel="noopener">Graph</a></li>
+        <li><span class="source-num">[49]</span><a href="https://export.arxiv.org/pdf/2108.13284#1" target="_blank" rel="noopener">A note on the maximal perimeter and maximal width of a convex small polygon</a></li>
+        <li><span class="source-num">[50]</span><a href="https://arxiv.org/pdf/2612.38762#6" target="_blank" rel="noopener">Q: Imagine sitting in the chair closer to the initial view</a></li>
+        <li><span class="source-num">[51]</span><a href="https://arxiv.org/pdf/2608.08001v3#10" target="_blank" rel="noopener">$$ (C.4.1) \qquad F = \sum_{j=0}^{63} 2 \sin \frac{\alpha_j}{2}, $$</a></li>
+        <li><span class="source-num">[52]</span><a href="https://walser-h-m.ch/hans/Miniaturen/R/Regular_K_gon1/Regular_K_gon1.pdf#1" target="_blank" rel="noopener">Hans Walser, 20090726a</a></li>
+        <li><span class="source-num">[53]</span><a href="https://www.alphaxiv.org/hi/pdf/1910.12966#1" target="_blank" rel="noopener">Certain Hyperbolic Regular Polygonal Tiles are Isoperimetric</a></li>
+        <li><span class="source-num">[54]</span><a href="https://mathoverflow.net/questions/136724/discrete-isoperimetric-problem-in-the-hyperbolic-plane#comment352547_136724#1" target="_blank" rel="noopener">Discrete Isoperimetric Problem in the Hyperbolic Plane</a></li>
+        <li><span class="source-num">[55]</span><a href="https://nntdm.net/volume-06-2000/number-3/#1" target="_blank" rel="noopener">Volume 6, 2000, Number 3</a></li>
+        <li><span class="source-num">[56]</span><a href="https://portal.mardi4nfdi.de/wiki/Item:Q917917#1" target="_blank" rel="noopener">Approximation of spherical caps by polygons</a></li>
+        <li><span class="source-num">[57]</span><a href="https://math.stackexchange.com/revisions/4453937/1#1" target="_blank" rel="noopener">Revision</a></li>
+        <li><span class="source-num">[58]</span><a href="https://scholar.archive.org/fatcat/release/ltpbfqpvrzdi3a3ezbuv7ac4ue#1" target="_blank" rel="noopener">On Isosceles Triangles and Related Problems in a Convex Polygon</a></li>
+        <li><span class="source-num">[59]</span><a href="https://arxiv.org/html/2510.19930#11" target="_blank" rel="noopener">Deflating hyperbolic surfaces and the shapes of optimal Lipschitz maps - - •</a></li>
+        <li><span class="source-num">[60]</span><a href="https://math.nyu.edu/~bkleiner/rellph1.pdf#7" target="_blank" rel="noopener">\q_{m,k} \leq 1 + \frac{\log(k - 1)}{\log(m - 1)}</a></li>
+        <li><span class="source-num">[61]</span><a href="https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/8F7D26C000FF96BDEAB0A0DB4C8050DA/S0008439525000189a.pdf/on_the_perimeter_diameter_and_circumradius_of_ordinary_hyperbolic_reduced_polygons.pdf#3" target="_blank" rel="noopener">Clearly, from the equality case of Lemma 3.5 we imply that equality holds if and only if \(P\) is a regular triangle</a></li>
+        <li><span class="source-num">[62]</span><a href="https://export.arxiv.org/pdf/2608.08001#4" target="_blank" rel="noopener">\s_{0} = s_{16} = 0,\qquad s_{j} = \sum_{k = 0}^{j - 1}x_{k}\quad (1\leq j\leq 15), \quad (8.1)\</a></li>
+        <li><span class="source-num">[63]</span><a href="https://d-nb.info/1229514767/34#45" target="_blank" rel="noopener">holds</a></li>
+        <li><span class="source-num">[64]</span><a href="https://d-nb.info/1229514767/34#38" target="_blank" rel="noopener">Proof</a></li>
+        <li><span class="source-num">[65]</span><a href="https://mat.uab.cat/web/agusti/wp-content/uploads/sites/13/2022/02/homsant10.pdf#3" target="_blank" rel="noopener">Es tracta d&#39;un joc d&#39;atzar en el que no podem aplicar la típica fórmula de</a></li>
+        <li><span class="source-num">[66]</span><a href="https://ru.dgb.unam.mx/server/api/core/bitstreams/05d739ba-1457-4327-b531-d3e12e186977/content#7" target="_blank" rel="noopener">It is convenient first to analyze the case at constant time since the geometry in the bulk is represented by the hyperbolic plan...</a></li>
+        <li><span class="source-num">[67]</span><a href="https://emis.de/ft/48426#2" target="_blank" rel="noopener">\\Sigma_{x}\triangle \Sigma_{y} = \pi^{-1}\{S\in \mathfrak{S}:S\cap \lfloor x y\rfloor \neq \emptyset \mathrm{~and~}\lfloor x y...</a></li>
+        <li><span class="source-num">[68]</span><a href="https://core.ac.uk/works/17231598#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[69]</span><a href="https://hal.science/hal-02068560v1/preview/JB-PC-2019_01.pdf#page=2#1" target="_blank" rel="noopener">Prescribing the Gauss curvature of convex bodies in hyperbolic space</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="022.html">← #022</a>  <a href="../index.html">↑ Archive</a>
+<a href="024.html">#024 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

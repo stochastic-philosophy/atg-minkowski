@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#013 Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/013.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/013.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#013 · MATG 01</span><span>2026-12-25 18:01</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/013.md">clean/013.md</a>
+<a class="badge" href="../../memory/sources/013-sources.md">sources/013-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 18:01</span></div>
+  <div class="md-body"><p>Edetään ehdottamaasi kausaalisen summalain muotoilemiseen hyperbolisessa kontekstissa.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-25 18:01</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (5 steps · 16.9 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 1.702107736 s</div>
+        <div class="thinking-text">Käyttäjä haluaa jatkaa hyperbolisen tensorigeometrian kausaalisen summalain muotoilua. Aiemmassa keskustelussa on käsitelty euklidisen tensorigeometrian perusteita, pseudo-euklidista yleistystä, keskileveyden korviketta (Crofton-leveys) ja nyt pitäisi muotoilla kausaalinen summalaki hyperbolisessa kontekstissa. Minun on etsittävä tietoa hyperbolisesta tensorigeometriasta, Crofton-leveydestä, summalaeista ja Strassenin spektristä. Tehdään hakuja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 1.547169116 s</div>
+        <div class="thinking-text">Hakutulokset eivät suoraan anna hyperbolisen tensorigeometrian summalakia. Ensimmäinen tulos (aqora.io) käsittelee asymptoottista spektriä ja puumetriikoita. Toinen tulos (hexagon) käsittelee asymptoottista spektriteoriaa aika-avaruudessa. Kolmas tulos (ar5iv) on &#34;The edge of the asymptotic spectrum of tensors&#34;. Neljäs tulos (dagstuhl) käsittelee asymptoottista summaepäyhtälöä. Viides tulos (Crofton) käsittelee Crofton-kaavaa hyperbolisessa avaruudessa. Kuudes tulos (smithian-rr/atg) näyttää olevan GitHub-repositorio, jossa on hyperbolisen Crofton-geometrian Lean-formalisointi. Se saattaa sisältää tietoa summalaeista. Avataan joitakin näistä.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 1.327736443 s</div>
+        <div class="thinking-text">GitHub-repositorio (smithian-rr/atg) sisältää hyperbolisen Crofton-geometrian Lean-formalisoinnin. Sieltä saattaa löytyä summalakeja koskevia teoreemoja. Avaan repositorion tiedostoja tarkemmin. Myös &#34;Asymptotic Spectral Theory of Spacetime&#34; -paperi saattaa sisältää kausaalisen geometrian ja asymptoottisen spektrin yhteyksiä. Etsin lisää.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 4 · 3.346638576 s</div>
+        <div class="thinking-text">Tärkeä löydös: &#34;The Integers We Thought We Knew&#34; -paperi (tulos 4) sanoo: &#34;Without the sum law, the axioms imply the mean-width law... the sum law is equivalent to Strassen&#39;s spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open.&#34; Tämä on olennaista: Crofton-tyyppinen funktionaali ei toteuta summalakia, ja summalaki on yhtäpitävä Strassenin spektrirakenteen kanssa. Tämä tarkoittaa, että hyperbolisessa kontekstissa Crofton-leveys ei automaattisesti toteuta summalakia. Meidän on muotoiltava kausaalinen summalaki erikseen, ja se saattaa olla yhtäpitävä hyperbolisen Strassenin spektrin kanssa.
+
+Toinen tulos (12, rivi 0) sanoo: &#34;Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors... the sum law is equivalent to Strassen&#39;s spectral structure.&#34; Tämä vahvistaa saman.
+
+GitHub-repositoriossa (6) on `CroftonSpectralSystem.add_dsum` -niminen teoreema, joka liittyy summaan. Se saattaa olla hyperbolisen summalain formalisointi. Avaan repositorion tarkemmin ja etsin `add_dsum`-kohtaa.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 5 · 8.982519232 s</div>
+        <div class="thinking-text">Yhteenveto löydöistä: Hyperbolinen tensorigeometria on olemassa, ja Crofton-leveys on sen keskeinen geometrinen funktionaali. Summalaki (add) on kuitenkin erillinen aksiooma, joka ei seuraa muista aksioomista. Crofton-tyyppinen funktionaali ei välttämättä toteuta summalakia, ja summalaki on yhtäpitävä Strassenin spektrirakenteen kanssa. Kausaalinen summalaki hyperbolisessa kontekstissa vaatisi siis uuden aksiooman, joka kytkee hyperbolisen Crofton-leveyden Strassenin spektriin. Tämä on avoin ongelma.
+
+Vastauksessani minun on selitettävä tämä tilanne: hyperbolinen tensorigeometria on olemassa, Crofton-leveys on määritelty, mutta kausaalinen summalaki on muotoiltava erikseen. Voin ehdottaa, että kausaalinen summalaki olisi hyperbolisen Crofton-leveyden subadditiivisuus tensorien summassa, ja että se saattaisi olla yhtäpitävä hyperbolisen Strassenin spektrin kanssa. Voin myös viitata Lean-formalisointiin (`CroftonSpectralSystem.add_dsum`), joka näyttää olevan yritys formalisoida tällainen laki.
+
+Minun on vastattava käyttäjän pyyntöön: &#34;Edetään ehdottamaasi kausaalisen summalain muotoilemiseen hyperbolisessa kontekstissa.&#34; Vastauksen tulee olla keskustelun jatkoa, ja siinä on esitettävä kausaalisen summalain muotoilu, sen ongelmat ja mahdolliset ratkaisut.
+
+Vastauksen rakenne:
+1. Tilannekatsaus: Hyperbolinen tensorigeometria ja Crofton-leveys ovat olemassa, mutta summalaki on erillinen aksiooma.
+2. Miksi kausaalinen summalaki on välttämätön: Ilman sitä Crofton-leveys ei ole Strassenin spektripiste, ja teoria on liian löysä.
+3. Muotoiluyritys: Hyperbolinen kausaalinen summalaki voidaan kirjoittaa subadditiivisuutena: \(F(T_1 \oplus T_2) \le F(T_1) + F(T_2)\), missä \(F\) on Crofton-leveys ja \(\oplus\) on tensorien summa. Hyperbolisessa tapauksessa tämä saa kausaalisen tulkinnan: summa vastaa rinnakkaisia tai peräkkäisiä kausaalisia prosesseja.
+4. Ongelmat: Crofton-leveys ei automaattisesti toteuta tätä; se on &#34;preflat&#34;, ei &#34;flat&#34;. Tarvitaan lisäehtoja.
+5. Yhteys Strassenin spektriin: Summalaki on yhtäpitävä sen kanssa, että Crofton-leveys määrittelee Strassenin spektripisteen.
+6. Avoimet kysymykset: Onko olemassa hyperbolinen Crofton-funktionaali, joka toteuttaa summalain? Vai onko hyperbolinen versio väistämättä &#34;preflat&#34;?
+7. Seuraava askel: Voisimme tutkia Lean-formalisointia (`CroftonSpectralSystem.add_dsum`) ja yrittää ymmärtää, miten se muotoilee summalain hyperbolisessa kontekstissa.
+
+Lopuksi kysyn, jatketaanko tällä linjalla.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Kausaalisen summalain muotoilu hyperbolisessa kontekstissa paljastaa jotain olennaista: <strong>hyperbolinen tensorigeometria on olemassa ja Crofton-leveys on sen kanoninen geometrinen funktionaali, mutta summalaki ei seuraa muista aksioomista.</strong> Se on erillinen, itsenäinen ehto, jonka voimassaolo on avoin kysymys. Tämä tarkoittaa, että joudumme muotoilemaan kausaalisen summalain eksplisiittisesti ja tutkimaan, mitä sen toteutuminen vaatisi.</p>
+<h3>🧭 Lähtökohta: mitä tiedämme nyt</h3>
+<p>Aiemmat vaiheet ovat vahvistaneet seuraavat asiat:</p>
+<ol>
+<li><strong>Hyperbolinen Crofton-leveys on määritelty</strong> ja kalibroitu eksaktisti: <code>hyp_croftonDist_eq_dist : croftonDist z₁ z₂ = dist z₁ z₂</code> Lean-formalisoinnissa. Se toteuttaa \(\mathrm{SL}_2(\mathbb{R})\)-Möbius-invarianssin ja redusoituu euklidiseen keskileveyteen suuressa mittakaavassa.</li>
+<li><strong>Crofton-leveys ei kuitenkaan ole "spectral point"</strong> ilman summalakia. Tuore katsaus (Eto 2026) toteaa suoraan: <em>"Without the sum law, the axioms imply the mean-width law... the sum law is equivalent to Strassen's spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open."</em></li>
+<li><strong>Crofton-tyyppinen funktionaali on "preflat"</strong>, ei "flat". Preflat toteuttavat kaikki muut aksioomat paitsi summalain, ja ne muodostavat aidosti laajemman luokan kuin flatit.</li>
+</ol>
+<p>Näin ollen kausaalinen summalaki hyperbolisessa kontekstissa on <strong>se puuttuva aksiooma</strong>, joka nostaisi hyperbolisen Crofton-leveyden preflatista flatiksi eli Strassenin spektripisteeksi.</p>
+<h3>📐 Kausaalisen summalain muotoilu</h3>
+<p>Euklidisessa tensorigeometriassa summalaki voidaan kirjoittaa spektripisteelle \(\varphi(T) = \exp(F(T)/W(S))\) subadditiivisuutena:
+\[
+\varphi(T_1 + T_2) \le \varphi(T_1) + \varphi(T_2).
+\]
+Tämä on se ehto, joka takaa, että \(\varphi\) on Strassenin spektripiste ja että funktionaali rajoittaa tensorien asymptoottista monimutkaisuutta.</p>
+<p>Hyperbolisessa kontekstissa ehdotan seuraavaa <strong>kausaalista muotoilua</strong>. Olkoon \(F_H\) hyperbolinen Crofton-leveys ja \(\varphi_H(T) = \exp(F_H(T)/W_C(S))\), missä \(W_C(S)\) on konfiguraation Crofton-leveys. Kausaalinen summalaki kuuluu:</p>
+<blockquote>
+<p><strong>Kausaalinen summalaki:</strong> Tensorien \(T_1\) ja \(T_2\) summa \(T_1 \oplus T_2\) (joka vastaa kahden kausaalisesti eristetyn prosessin rinnakkaista tai peräkkäistä suoritusta) toteuttaa
+\[
+&gt; \varphi_H(T_1 \oplus T_2) \le \varphi_H(T_1) + \varphi_H(T_2).
+&gt; \]</p>
+</blockquote>
+<p>Kausaalinen tulkinta on suora: \(\varphi_H\) on "resurssimitta", ja summa vastaa kahden prosessin yhdistämistä. Subadditiivisuus sanoo, että <strong>yhdistetyn prosessin resurssitarve ei ylitä osaprosessien resurssitarpeiden summaa</strong>. Tämä on hyperbolisen version euklidisesta summal aista.</p>
+<h3>⚠️ Miksi tämä ei ole triviaali</h3>
+<p>Crofton-leveys <strong>ei automaattisesti toteuta tätä epäyhtälöä</strong>. Eto (2026) osoittaa, että Crofton-tyyppinen funktionaali rikkoo vastaavan estimaatin "kahdelle alkuluvulle" — toisin sanoen se ei ole subadditiivinen kaikissa tapauksissa. Lean-formalisoinnissa on kuitenkin olemassa <code>CroftonSpectralSystem.add_dsum</code> -niminen rakenne, joka näyttää olevan yritys pakottaa summalaki hyperboliselle Crofton-järjestelmälle. Tämä viittaa siihen, että <strong>summalaki voidaan lisätä aksioomaksi</strong>, mutta sen yhteensopivuus Crofton-leveyden geometrian kanssa on vielä tutkittava.</p>
+<h3>🧩 Mitä summalain toteutuminen vaatisi?</h3>
+<p>Jotta hyperbolinen Crofton-leveys toteuttaisi kausaalisen summalain, tarvitsemme todennäköisesti <strong>lisärakenteen</strong>, joka kytkee yhteenlaskun geometrisen tulkinnan Crofton-mittaan. Luonteva ehdokas on <strong>kausaalinen konveksisuus</strong>: jos \(T_1\) ja \(T_2\) sijaitsevat kausaalisesti eristetyissä alueissa, niiden summan Crofton-leveys voisi olla rajoitettu osien leveydellä. Tämä vaatisi kuitenkin, että <strong>Crofton-leveys toteuttaa valuaatio-ominaisuuden myös kausaalisesti eristetyille joukoille</strong> — ja tämä on juuri se kohta, jossa hyperbolinen geometria eroaa euklidisesta: hyperbolisessa avaruudessa ei ole translaatioinvarianssia, joten "kausaalisesti eristetty" ei ole yhtä yksinkertainen käsite kuin euklidisessa avaruudessa.</p>
+<h3>🧭 Seuraava askel</h3>
+<p>Ehdotan, että seuraavaksi tutkimme <strong>Lean-formalisoinnin <code>CroftonSpectralSystem.add_dsum</code> -rakennetta</strong> ja yritämme ymmärtää, miten se muotoilee summalain hyperbolisessa kontekstissa. Konkreettisesti: mitä ehtoja <code>add_dsum</code> vaatii Crofton-leveydeltä, ja onko olemassa hyperbolisia konfiguraatioita, joissa se toteutuu? Tämä antaisi meille konkreettisen vastauksen siihen, onko kausaalinen summalaki hyperbolisessa kontekstissa <strong>mahdollinen</strong> vai <strong>väistämättä rikkoutuva</strong>.</p>
+<p>Jatketaanko tällä linjalla?</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (63 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–63</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> hyperbolic tensor geometry causal sum law Strassen asymptotic spectrum / hyperbolic Crofton width valuation sum law tensor geometry / site:arxiv.org hyperbolic tensor geometry sum law / &#34;hyperbolic tensor geometry&#34; &#34;sum law&#34; / Crofton width hyperbolic plane valuation additivity / &#34;CroftonSpace&#34; &#34;sum&#34; hyperbolic tensor geometry / &#34;hyperbolic Crofton&#34; &#34;subadditivity&#34; tensor / &#34;Asymptotic Spectral Theory of Spacetime&#34; causal sum law / &#34;atg&#34; &#34;sum law&#34; hyperbolic Crofton Lean / &#34;add_dsum&#34; CroftonSpectralSystem hyperbolic</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://aqora.io/papers/W7250324924#1" target="_blank" rel="noopener">Known explicit points of the asymptotic spectrum give only tree metrics on wires, and the rank metric that decides Anthropic&#39;s contracting hypothesis is CAT(0) but not Euclidean - Known explicit points of the asymptotic spectrum give only tree metrics on wires, and the rank metric that decides Anthropic&#39;s c...</a></li>
+        <li><span class="source-num">[2]</span><a href="https://hexagonmath.org/pdf/2612.07265v1#1" target="_blank" rel="noopener">hexagon:2612.07265v1</a></li>
+        <li><span class="source-num">[3]</span><a href="https://people.tamu.edu/~jml/simons662.pdf#16" target="_blank" rel="noopener">Write \(M_{\langle 1,\mathbf{m},\mathbf{n}\rangle}\in A_{1}\otimes B_{1}\otimes C_{1}\) and \(M_{\langle N,1,1\rangle}\in A_{2}\...</a></li>
+        <li><span class="source-num">[4]</span><a href="https://ar5iv.labs.arxiv.org/html/2604.01386#18" target="_blank" rel="noopener">The edge of the asymptotic spectrum of tensors - In other words, is cut out by hyperplanesΠ(T)\Pi(T)</a></li>
+        <li><span class="source-num">[5]</span><a href="https://drops.dagstuhl.de/storage/00lipics/lipics-vol383-ccc2026/LIPIcs.CCC.2026/LIPIcs.CCC.2026.pdf#262" target="_blank" rel="noopener">\\langle 1,5,20\rangle \oplus \langle 10,2,5\rangle \oplus \langle 10,10,1\rangle \cong \langle 132\rangle \oplus 5\odot \langl...</a></li>
+        <li><span class="source-num">[6]</span><a href="https://github.com/odonnell-cmu/drafts/blob/main/papers/lookup-monograph.pdf#5" target="_blank" rel="noopener">The Lookup Lower Bound - Asymptotic comparison supplies a local restriction from $(Y^{\otimes h})^{\oplus k_h}$ to $A^{\otimes h}$</a></li>
+        <li><span class="source-num">[7]</span><a href="https://export.arxiv.org/pdf/1808.05585#7" target="_blank" rel="noopener">\c_{k,\varepsilon}=\begin{cases}-\varepsilon\pi\,\frac{k^{2}-3k+1}{6k}&amp;\text{if $ \varepsilon=\pm 1$, and}\\ \frac{\pi\varepsil...</a></li>
+        <li><span class="source-num">[8]</span><a href="https://export.arxiv.org/pdf/1411.3578#6" target="_blank" rel="noopener">\\operatorname{tr}\left(\mathbb{S}^{2}\right) =\int_{\mathcal{M}}d^{2}\zeta_{1}\int_{\mathcal{M}}d^{2}\zeta_{2}\, \frac{2}{(2\p...</a></li>
+        <li><span class="source-num">[9]</span><a href="https://www.zenodo.org/records/21286585/files/paper_38_su2_propinquity_convergence.pdf?download=1#6" target="_blank" rel="noopener">The flat- torus result of Leimbach- van Suijlekom 18 proceeds by Schur multiplier analysis on the abelian dual \(\mathbb{Z}^{d...</a></li>
+        <li><span class="source-num">[10]</span><a href="https://scirate.com/arxiv/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[11]</span><a href="https://https-www-cambridge-org-443.webvpn.ynu.edu.cn/core/services/aop-cambridge-core/content/view/17DD6815AEE5F63236A7406F2BF0A502/S0010437X22007722a.pdf/crofton-formulas-in-pseudo-riemannian-space-forms.pdf#15" target="_blank" rel="noopener">\R^{p - 1,1} = R^{p - 1,1}(\theta) = \{x\in S^{p - 1,1}\colon x_{p + 1}^{2}\leq \tan^{2}\theta (x_{1}^{2} + \dots +x_{p}^{2})\}</a></li>
+        <li><span class="source-num">[12]</span><a href="https://export.arxiv.org/pdf/2612.08594#12" target="_blank" rel="noopener">arXiv:2612.08594v1 cs - \tag{120}$$</a></li>
+        <li><span class="source-num">[13]</span><a href="https://d-nb.info/1229514767/34#49" target="_blank" rel="noopener">\\mathbb{E}\leftf(C_{0})\right =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)\ \=\gamma_{X^...</a></li>
+        <li><span class="source-num">[14]</span><a href="https://mat.uab.es/~agusti/homentagesantalo.pdf#4" target="_blank" rel="noopener">la talli, és igual a dues vegades la longitud d’aquesta poligonal</a></li>
+        <li><span class="source-num">[15]</span><a href="http://web.math.unifi.it/users/cime/Courses/2004/03/CIME_Schneider_3.pdf#14" target="_blank" rel="noopener">\h(B^{o},u) = \int_{S^{n - 1}}|\langle u,v\rangle |\rho (\mathrm{d}v)\qquad \mathrm{for} u\in \mathbb{R}^{n}</a></li>
+        <li><span class="source-num">[16]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li>
+        <li><span class="source-num">[17]</span><a href="http://www.math.elte.hu/thesisupload/thesisfiles/2023bsc_alkmat3y-a7zjpa.pdf#7" target="_blank" rel="noopener">\\int_{a}^{b} \|\gamma&#39;(t)\| \int_{0}^{\pi} |\cos(\theta)| \, d\theta \, dt = \int_{a}^{b} \|\gamma&#39;(t)\| \cdot 2 \, dt = 2\ell...</a></li>
+        <li><span class="source-num">[18]</span><a href="https://arxiv.org/html/2609.07105#10" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - coshkdistℍ(0,u)dvoln−k(u)dνk(L0)</a></li>
+        <li><span class="source-num">[19]</span><a href="https://github.com/smithian/atg#1" target="_blank" rel="noopener">smithian/atg</a></li>
+        <li><span class="source-num">[20]</span><a href="https://ar5iv.labs.arxiv.org/html/0711.5001#4" target="_blank" rel="noopener">Complex hyperbolic hyperplane complements - Convention: In this section, ⟨⋅,⋅⟩\langle\cdot,\cdot\rangle, RR denote the metric, the curvature tensor, and the complex structu...</a></li>
+        <li><span class="source-num">[21]</span><a href="https://arxiv.org/html/1303.4785#5" target="_blank" rel="noopener">Instructions for reporting errors - }}\mathbf{v})\\6.0pt</a></li>
+        <li><span class="source-num">[22]</span><a href="https://ar5iv.labs.arxiv.org/html/2507.17787v1#2" target="_blank" rel="noopener">Hyperbolic Deep Learning for Foundation Models: A Survey - 2021) were proposed</a></li>
+        <li><span class="source-num">[23]</span><a href="https://ar5iv.labs.arxiv.org/html/1106.4045#15" target="_blank" rel="noopener">Contents - Mab≡QabW+QabV\displaystyle M_{ab}\equiv Q^{W}_{ab}+Q^{V}_{ab} (C.190)</a></li>
+        <li><span class="source-num">[24]</span><a href="https://arxiv.org/html/2310.02027v3#A4.T9#7" target="_blank" rel="noopener">DeepHGCN: Recipe for Efficient and Scalable Deep Hyperbolic Graph Convolutional Networks - g𝐱𝔻=(λ𝐱κ)2g𝔼,g^{\mathbb{D}}_{\mathbf{x}}=(\lambda_{\mathbf{x}}^{\kappa})^{2}g^{\mathbb{E}}, | (26)</a></li>
+        <li><span class="source-num">[25]</span><a href="https://ar5iv.labs.arxiv.org/html/2402.02478#5" target="_blank" rel="noopener">Why are hyperbolic neural networks effective? A study on hierarchical representation capability - Name | Nodes | Edges | IBI_{B} | IDI_{D} | Classes</a></li>
+        <li><span class="source-num">[26]</span><a href="https://ar5iv.labs.arxiv.org/html/2302.03547#3" target="_blank" rel="noopener">Contents - dλS(x)\displaystyle d_{\lambda}^{\text{S}}(x) | :=∑l∈ℐ(S)(uλlS)∗(x)⋅(uλlS)(x),\displaystyle:=\sum_{l\in\mathscr{I}(\mathrm{S})}\...</a></li>
+        <li><span class="source-num">[27]</span><a href="https://arxiv.org/html/2412.14695v1#4" target="_blank" rel="noopener">Lorentzian Residual Neural Networks - italic_w start_POSTSUBSCRIPT italic_y end_POSTSUBSCRIPT end_POSTSUBSCRIPT italic_f ( bold_x ) ⟩ start_POSTSUBSCRIPT caligraphic_...</a></li>
+        <li><span class="source-num">[28]</span><a href="https://browse-export.arxiv.org/pdf/2510.20626#12" target="_blank" rel="noopener">\\begin{array}{r l} &amp; {S_{\alpha \beta}^{N} = S_{\mu \nu}\Phi_{\alpha}^{N\mu}\Phi_{\beta}^{N\nu} = S_{00} + 2(x^{a} / r)S_{a0} ...</a></li>
+        <li><span class="source-num">[29]</span><a href="https://arxiv.org/html/2211.06875#26" target="_blank" rel="noopener">Hyperbolic pp-sum and Horospherical pp-Brunn-Minkowski theory in hyperbolic space - Inserting (3.33) into (7.55) therefore yields⟨(Dh,0),X−ν⟩=0\langle\left(Dh,0\right),X-\nu\rangle=0</a></li>
+        <li><span class="source-num">[30]</span><a href="https://cs.hse.ru/mirror/pubs/share/1098026830#1" target="_blank" rel="noopener">Mixed Geometry Tensor Factorization</a></li>
+        <li><span class="source-num">[31]</span><a href="https://eqworld.ipmnet.ru/ru/library/books/Ninul2025en.pdf#106" target="_blank" rel="noopener">We note repeatedly, that the very wonderful in STR and non- Euclidean geometries - see in Ch</a></li>
+        <li><span class="source-num">[32]</span><a href="https://eqworld.ipmnet.ru/ru/library/books/Ninul2025en.pdf#103" target="_blank" rel="noopener">\\mathbf{p}_{\alpha} = \left \begin{array}{c}\cosh \gamma_{i}\cdot \mathbf{e}_{\alpha}\\ \sinh \gamma_{i} \end{array} \right,...</a></li>
+        <li><span class="source-num">[33]</span><a href="https://eqworld.ipmnet.ru/ru/library/books/Ninul2025en.pdf#60" target="_blank" rel="noopener">\-1\leq \cos \beta_{12}^{(i)} = \frac{\cos\beta_{12}^{(j)} - \cos\varepsilon_{1}\cdot\cos\varepsilon_{2}\cdot\tanh^{2}\gamma}{\...</a></li>
+        <li><span class="source-num">[34]</span><a href="https://books.google.com.hk/books/download/Tensor_Trigonometry.pdf?id=YE05EQAAQBAJ&amp;output=pdf&amp;sig=ACfU3U0pTNuqbiYGydnnvo0bM1NOMKx64g#70" target="_blank" rel="noopener">For the motions angles as segments \(\gamma = \lambda /R\) on hyperboloid- II and Lobachevsky- Bolyai non- Euclidean plane, thei...</a></li>
+        <li><span class="source-num">[35]</span><a href="https://repositories.lib.utexas.edu/server/api/core/bitstreams/c6d9f413-966a-4fe1-ae5f-9a43a2245d6e/content#28" target="_blank" rel="noopener">Having pinned the \(\sigma_{1}^{\prime}\) site spin, we are free to move to bond spin variables: \(\beta_{\ell} = \alpha_{i}\alp...</a></li>
+        <li><span class="source-num">[36]</span><a href="https://www.ams.org/journals/tran/2020-373-08/S0002-9947-2020-08146-X/tran8146_AM.pdf#8" target="_blank" rel="noopener">Next, if (4.14) holds for some hyperplane \(P\ni 0\) and some \(\epsilon_{P} &gt; 0\) , it also holds for all hyperplanes \(P^{\pri...</a></li>
+        <li><span class="source-num">[37]</span><a href="https://arxiv.org/html/2609.07105v1#10" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\mu(K)+\mu(L)=\mu(K\cup L)+\mu(K\cap L)</a></li>
+        <li><span class="source-num">[38]</span><a href="https://ru.dgb.unam.mx/server/api/core/bitstreams/05d739ba-1457-4327-b531-d3e12e186977/content#7" target="_blank" rel="noopener">It is convenient first to analyze the case at constant time since the geometry in the bulk is represented by the hyperbolic plan...</a></li>
+        <li><span class="source-num">[39]</span><a href="https://ricerca.sns.it/retrieve/e3aacdfe-001e-4c98-e053-3705fe0acb7e/ANTONELLI_Tesi.pdf#9" target="_blank" rel="noopener">Footnote 6: While of course \({\rm dS}_{2}={\rm AdS}_{2}\) up to exchanging time and space, the higher-dimensional equivalent of...</a></li>
+        <li><span class="source-num">[40]</span><a href="https://legacy-www.math.harvard.edu/theses/senior/tng/tng.pdf#5" target="_blank" rel="noopener">Next, we show continuity of \(V_{n,k}\)</a></li>
+        <li><span class="source-num">[41]</span><a href="https://arxiv.org/html/1301.6866v1#11" target="_blank" rel="noopener">Convex valuations invariant under the Lorentz group - h1(α,Cn,ϵ)=max(η|sinα|,|cosα|)h_{1}(\alpha;C_{n,\epsilon})=\max(\eta|\sin\alpha|,|\cos\alpha|)</a></li>
+        <li><span class="source-num">[42]</span><a href="https://arxiv.org/abs/2612.39031v1" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[43]</span><a href="https://home.hiroshima-u.ac.jp/tasakih/lecture/ln2005/2005t.pdf#27" target="_blank" rel="noopener">\= \bigwedge_{1 \leq p \leq k} (e_p,0,0) \land \bigwedge_{k+1 \leq \alpha \leq n} (e_\alpha,0,e_\alpha) \land \bigwedge_{k+1 \l...</a></li>
+        <li><span class="source-num">[44]</span><a href="https://theses.hal.science/tel-01872314v2/file/Frenkel_Elena_2018_ED269.pdf#14" target="_blank" rel="noopener">\\nu(U)=\int_{Gr_{2}(\mathbb{H}^{n})}\operatorname{Vol}_{2}(E\cap U)\,d\mu_{Gr_{ 2}(\mathbb{H}^{n})}(E)\</a></li>
+        <li><span class="source-num">[45]</span><a href="https://d-nb.info/1229514767/34#23" target="_blank" rel="noopener">which are contained in a block of \(\sigma\) that has at least one element in a row below \(p\), and we let \(c(p)\) be the numb...</a></li>
+        <li><span class="source-num">[46]</span><a href="https://github.com/PalomarArchive/smithian--atg--e45a950cd1be#1" target="_blank" rel="noopener">PalomarArchive/smithian--atg--e45a950cd1be</a></li>
+        <li><span class="source-num">[47]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li>
+        <li><span class="source-num">[48]</span><a href="https://d-nb.info/1229514767/34#45" target="_blank" rel="noopener">holds</a></li>
+        <li><span class="source-num">[49]</span><a href="https://arxiv.org/html/1505.05515v1#4" target="_blank" rel="noopener">Integral Geometry and Holography - (43):δθiL,δθiR\delta\theta_{i}^{L},\delta\theta_{i}^{R}</a></li>
+        <li><span class="source-num">[50]</span><a href="https://ar5iv.labs.arxiv.org/html/1505.05515#1" target="_blank" rel="noopener">Integral Geometry and Holography - Integral Geometry and Holography</a></li>
+        <li><span class="source-num">[51]</span><a href="https://www.ams.org/journals/tran/2019-372-01/S0002-9947-2019-07683-3/S0002-9947-2019-07683-3.pdf#5" target="_blank" rel="noopener">\\sum_{i = 0}^{N}\frac{a^{\frac{i}{p}}b^{\frac{N - i}{p}}}{\left(\frac{i}{p}\right)</a></li>
+        <li><span class="source-num">[52]</span><a href="https://sinoxiv.napstic.cn/article/4153156#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[53]</span><a href="https://arxiv.org/html/2604.04222v1#2" target="_blank" rel="noopener">Causality, the Kovtun-Son-Starinets bound, and a novel sum rule for spectral densities - ∂p⟂∂T|a\displaystyle\frac{\partial p_{\perp}}{\partial T}\Big|_{a} | =\displaystyle= | −2πρAd(d−1)2Γ(d)∫0∞dμμ2K0(μρ)\displaystyl...</a></li>
+        <li><span class="source-num">[54]</span><a href="https://ar5iv.labs.arxiv.org/html/1302.0847#6" target="_blank" rel="noopener">Dispersing quasinormal modes in2+1 dimensional conformal field theories - | (39)</a></li>
+        <li><span class="source-num">[55]</span><a href="https://export.arxiv.org/pdf/2607.24909#8" target="_blank" rel="noopener">\G_{R}(t_{b} - z) = \sum_{n}r_{n}^{+}e^{-i\omega_{n}^{+}t_{b}}e^{i\omega_{n}^{+}z} + \sum_{n}r_{n}^{-}e^{-i\omega_{n}^{-}t_{b}}...</a></li>
+        <li><span class="source-num">[56]</span><a href="https://indico.ph.ed.ac.uk/event/37/contributions/478/attachments/464/506/DiClementeMain.pdf#1" target="_blank" rel="noopener">Spectral Methods in</a></li>
+        <li><span class="source-num">[57]</span><a href="https://kclpure.kcl.ac.uk/ws/portalfiles/portal/73252324/2017_Watchaangkool_Apimook_1240992_ethesis.pdf#14" target="_blank" rel="noopener">\g_{ab}v^{a}v^{b}=\eta_{\mu\nu}v^{\mu}v^{\nu}+\frac{1}{|m_{i}|^{2}}\geq 0\ ,\</a></li>
+        <li><span class="source-num">[58]</span><a href="https://scipost.org/10.21468/SciPostPhys.17.3.079/pdf#3" target="_blank" rel="noopener">\c^{UV} = 8\pi^2 \int_{-\infty}^{-1} d\sigma \left -1 - \sigma \left( \log \left( \frac{1 - \sigma}{2} \right) + 1 \right) \ri...</a></li>
+        <li><span class="source-num">[59]</span><a href="https://arxiv.org/pdf/2612.39031#21" target="_blank" rel="noopener">RH, L = Q ERH same upper-bound form, tag pressure argument and connection as the row above; H remains over Q</a></li>
+        <li><span class="source-num">[60]</span><a href="https://github.com/TauCetiProject/TauCetiRoadmapJobs/pull/37120#12" target="_blank" rel="noopener">Package ArithmeticTensorPricesPartII: submission · Pull Request #37120 · TauCetiProject/TauCetiRoadmapJobs - - Locators verified: 9 of 9 into ATG, ACT, OAI26 and FritzVS2 (lemma or theorem and printed page);</a></li>
+        <li><span class="source-num">[61]</span><a href="https://medium.com/@rantnrave31/taking-arithmetic-tensor-geometry-apart-3122f2d92d75#1" target="_blank" rel="noopener">Taking Arithmetic Tensor Geometry Apart</a></li>
+        <li><span class="source-num">[62]</span><a href="https://hexagonmath.org/pdf/2612.06180v1#2" target="_blank" rel="noopener">Theorem 5.1 (Section 5) Subleading Haar decay π ^{H^{-1}(Z_{g}(T))}⁄_{Vol(S)} $e^{-R/(2L)}$ Universal e^{-R/(2L)} Crofton ...</a></li>
+        <li><span class="source-num">[63]</span><a href="https://www.alphaxiv.org/abs/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="012.html">← #012</a>  <a href="../index.html">↑ Archive</a>
+<a href="014.html">#014 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

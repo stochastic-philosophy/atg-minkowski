@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#011 Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/011.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/011.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#011 · MATG 01</span><span>2026-12-25 17:42</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/011.md">clean/011.md</a>
+<a class="badge" href="../../memory/sources/011-sources.md">sources/011-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 17:42</span></div>
+  <div class="md-body"><p>Edetään ehdotuksesimukaisesti.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-25 17:42</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (7 steps · 25.2 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 2.138304413 s</div>
+        <div class="thinking-text">Käyttäjä haluaa jatkaa keskustelua hyperbolisen tensorigeometrian parissa. Edellisessä viestissä ehdotin, että tutkitaan hyperbolisen \(W_1\):n käyttäytymistä tensorigeometrian kannalta. Nyt minun pitäisi toteuttaa tämä. Tarvitsen tietoa hyperbolisista quermassintegraaleista, erityisesti \(W_1\):stä, ja siitä, miten ne käyttäytyvät yksinkertaisissa konfiguraatioissa (kaksi pistettä, kolme pistettä, tasasivuinen kolmio). Lisäksi minun on selvitettävä, onko olemassa valmista teoriaa hyperbolisesta tensorigeometriasta tai sen sovelluksista. Tehdään hakuja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 1.4461369 s</div>
+        <div class="thinking-text">Hakutuloksista löytyy mielenkiintoinen viite: &#34;Sekinal/atg-theory - GitHub&#34; (tulos 2), jossa mainitaan &#34;Hyperbolic Tensor Geometry&#34;. Tämä saattaa olla suoraan relevantti. Avataan se. Samoin tulos 3 &#34;Arithmetic tensor geometry - Wikipedia&#34; ja tulos 0 &#34;THE INTEGERS WE THOUGHT WE KNEW...&#34; ovat kiinnostavia. Avataan myös hyperbolista Hadwigerin lausetta käsittelevä tulos 0 ja quermassintegraaleja käsittelevä tulos 0.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 1.436585894 s</div>
+        <div class="thinking-text">GitHub-sivulla (Sekinal/atg-theory) näyttää olevan &#34;Hyperbolic Tensor Geometry&#34; -luku. Se saattaa sisältää juuri sitä, mitä etsimme. Avataan se tarkemmin. Lisäksi Wikipedia-artikkeli vahvistaa, että aritmeettinen tensorigeometria on euklidista. Hyperbolista Hadwigerin lausetta käsittelevä artikkeli (tulos 0) saattaa antaa tietoa valuaatioista. Avataan GitHub-sivun hyperbolinen luku.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 4 · 1.265694899 s</div>
+        <div class="thinking-text">GitHub-sivulla on luku &#34;V · Hyperbolic Tensor Geometry&#34; (rivi 116). Se sisältää tuloksia: &#34;Up to four sites admit simultaneous Crofton widths. Hyperbolic circles admit the wire metric.&#34; Tämä on erittäin relevanttia. Se viittaa siihen, että hyperbolista tensorigeometriaa on jo olemassa ja että Crofton-leveydet ovat keskeisiä. Tämä saattaa vastata suoraan kysymykseemme. Lisäksi luku &#34;IX · Hadwiger–Minkowski rigidity&#34; (rivi 136) saattaa liittyä keskileveyden yksikäsitteisyyteen.
+
+Meidän on nyt tarkasteltava tätä hyperbolista lukua tarkemmin. Linkki siihen on `theorems/05_hyperbolic_existence.md`. Avataan se.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 5 · 7.560255688 s</div>
+        <div class="thinking-text">Hyperbolista tensorigeometriaa käsittelevä luku (Chapter V) on olemassa. Se käsittelee &#34;simultaneous Crofton realization&#34; -käsitettä ja toteaa, että kokonaisen hyperbolisen tason hintafunktion olemassaolo on avoin ongelma. Tämä on erittäin relevanttia. Se ei kuitenkaan suoraan kerro, mikä on keskileveyden korvike, mutta se viittaa Crofton-leveyksiin ja &#34;wire metric&#34; -metriikkaan.
+
+Käyttäjän pyyntö oli &#34;Edetään ehdotuksesimukaisesti&#34;, eli minun pitäisi tutkia \(W_1\):n käyttäytymistä tensorigeometrian kannalta. Löydetty aineisto kuitenkin osoittaa, että hyperbolista tensorigeometriaa on jo tutkittu (ainakin tässä GitHub-varastossa). Se saattaa tarjota vastauksia tai ainakin viitteitä.
+
+Minun tulisi nyt analysoida, mitä tämä tarkoittaa aiemmalle keskustelullemme. Aiemmin päättelimme, että hyperbolinen keskileveys ei ole yksikäsitteinen ja että \(W_1\) saattaa olla ehdokas. Nyt löysimme lähteen, joka käsittelee hyperbolista tensorigeometriaa ja Crofton-leveyksiä. Se saattaa osoittaa, että Crofton-leveydet (eivätkä quermassintegraalit) ovat oikea lähestymistapa.
+
+Chapter V:ssä mainitaan &#34;simultaneous Crofton realization&#34; ja &#34;wire metric&#34;. Se saattaa tarkoittaa, että hyperbolisessa tensorigeometriassa hinta määritellään Crofton-leveyksien kautta, ei quermassintegraalien kautta. Tämä on olennainen ero.
+
+Meidän pitäisi nyt raportoida käyttäjälle, mitä löysimme: hyperbolista tensorigeometriaa on jo olemassa (Chapter V), ja se käyttää Crofton-leveyksiä. Se saattaa vastata kysymykseemme keskileveyden korvikkeesta. Crofton-leveys ei ole sama asia kuin keskileveys, mutta se on geometrinen funktionaali, joka on määritelty hyperbolisessa avaruudessa.
+
+Tarvitsemme kuitenkin lisätietoja siitä, miten Crofton-leveys määritellään ja miten se liittyy \(W_1\):een. Chapter V:ssä viitataan &#34;Crofton widths&#34;. Saatamme tarvita lisähakuja aiheesta &#34;Crofton width hyperbolic tensor geometry&#34;.
+
+Lisäksi Chapter IX &#34;Hadwiger–Minkowski rigidity&#34; saattaa liittyä keskileveyden yksikäsitteisyyteen hyperbolisessa avaruudessa. Se saattaa sanoa, että keskileveys on ainoa valuaatio, joka antaa tietyt leveydet.
+
+Tehdään hakuja: &#34;Crofton width hyperbolic tensor geometry&#34;, &#34;hyperbolic Crofton width tensor price&#34;, &#34;Hadwiger Minkowski rigidity hyperbolic mean width&#34;.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 6 · 0.992474549 s</div>
+        <div class="thinking-text">Löysimme &#34;Crofton Tensor Geometry: Hyperbolic Phase Shifts...&#34; -tuloksen (tulos 0). Se saattaa olla suoraan aiheeseen liittyvä. Avataan se. Lisäksi &#34;smithian-rr/atg&#34; -GitHub-varasto (tulos 1) saattaa sisältää hyperbolisen Crofton-geometrian Lean-formalisointeja. Avataan sekin.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 7 · 10.348012023 s</div>
+        <div class="thinking-text">Nyt löytyi useita lähteitä, jotka osoittavat, että hyperbolista tensorigeometriaa on jo olemassa ja että siinä käytetään Crofton-leveyksiä (Crofton widths) eikä quermassintegraaleja. Tämä on ratkaisevaa.
+
+Aiemmassa keskustelussa olimme pohtineet, että hyperbolinen keskileveys ei ole yksikäsitteinen ja että \(W_1\) saattaisi olla ehdokas. Nyt näyttää siltä, että oikea lähestymistapa on Crofton-leveys, joka on määritelty hyperbolisessa avaruudessa geodeettisten viivojen leikkausmittojen kautta. Crofton-leveys on eri asia kuin quermassintegraali \(W_1\), vaikka ne saattavat liittyä toisiinsa.
+
+Chapter V (Sekinal/atg-theory) osoittaa, että hyperbolisessa tensorigeometriassa käytetään &#34;simultaneous Crofton realization&#34; -käsitettä ja &#34;Crofton widths&#34;. Se myös toteaa, että kokonaisen hyperbolisen tason hintafunktion olemassaolo on avoin ongelma, mutta äärellisille pistejoukoille (enintään neljä pistettä) on olemassa ratkaisu.
+
+Tämä tarkoittaa, että vastaus käyttäjän aiempaan kysymykseen &#34;onko olemassa Minkowskin avaruuden versiota&#34; on: kyllä, on olemassa hyperbolinen versio (hyperbolinen tensorigeometria), mutta se ei ole suoraan Minkowskin avaruuden versio, vaan hyperbolisen geometrian versio. Hyperbolinen avaruus on negatiivisen kaarevuuden Riemannin monisto, ei pseudo-Riemannin monisto kuten Minkowskin avaruus. Kuitenkin hyperbolinen geometria on läheistä sukua Minkowskin geometrialle (hyperboloidimalli upotettuna Minkowskin avaruuteen). Joten tämä saattaa olla askel kohti Minkowskin versiota.
+
+Käyttäjän pyyntö oli &#34;Edetään ehdotuksesimukaisesti&#34;, eli minun pitäisi jatkaa \(W_1\):n tutkimista. Mutta nyt löysimme, että hyperbolisessa tensorigeometriassa käytetään Crofton-leveyksiä, ei \(W_1\):tä. Minun tulisi raportoida tämä ja korjata suunnitelmaa.
+
+Vastauksessani minun tulisi:
+1. Tunnustaa, että hyperbolista tensorigeometriaa on jo olemassa (Chapter V, Crofton Tensor Geometry).
+2. Selittää, että keskeinen geometrinen funktionaali ei ole \(W_1\) vaan Crofton-leveys (croftonWidth).
+3. Kuvata, mitä Crofton-leveys on hyperbolisessa avaruudessa: se perustuu geodeettisten viivojen leikkausmittaan (Liouville-Santalo-mitta) ja on SL(2,R)-invariantti.
+4. Kertoa, että hyperbolinen Crofton-leveys redusoituu euklidiseen Crofton-leveyteen (joka on keskileveys) jossakin raja-arvossa? Tai ainakin se on hyperbolinen analogia.
+5. Mainita, että hyperbolisen tensorigeometrian olemassaolo on todistettu enintään neljälle pisteelle, ja että kokonaisen tason tapaus on avoin.
+6. Ehdottaa seuraavaa askelta: perehtyä Crofton-leveyteen ja sen rooliin tensorigeometriassa, ja ehkä verrata sitä \(W_1\):een.
+
+Käytän lähteitä: Chapter V (Sekinal/atg-theory) ja Crofton Tensor Geometry -artikkeli (Palomar). Myös Wikipedia-artikkeli vahvistaa, että alkuperäinen teoria on euklidinen.
+
+Minun on vastattava suomeksi, koska käyttäjä kirjoittaa suomeksi. Vastauksen tulee olla melko tekninen mutta ymmärrettävä.
+
+Kirjoitan vastauksen, jossa korjaan aiemman suunnitelman ja esittelen Crofton-leveyden keskeisenä käsitteenä. Lopuksi ehdotan seuraavaa askelta.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Kun lähdimme etsimään hyperbolista keskileveyttä, törmäsimme odottamattomaan tulokseen: <strong>hyperbolista tensorigeometriaa on jo olemassa</strong>, eikä se nojaa quermassintegraaleihin tai \(W_1\):een, vaan <strong>Crofton-leveyteen</strong>. Tämä muuttaa suunnitelmaa, ja on rehellistä korjata kurssia ennen kuin jatkamme pidemmälle.</p>
+<h3>🔍 Löydös: hyperbolinen tensorigeometria on jo olemassa</h3>
+<p>Sekinal/atg-theory -varaston <strong>Chapter V: Hyperbolic Tensor Geometry</strong> käsittelee suoraan kysymystämme. Se toteaa, että hyperbolisessa tasossa voidaan määritellä <strong>yhtäaikainen Crofton-toteutus</strong> (<em>simultaneous Crofton realization</em>) jokaiselle enintään neljän pisteen joukolle, ja että hyperboliset ympyrät tukevat eksaktia <strong>wire-metriikkaa</strong>. Samassa luvussa todetaan kuitenkin, että <strong>kokonaisen hyperbolisen tason hintafunktion olemassaolo on avoin ongelma</strong>.</p>
+<p>Toinen lähde, <em>Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-\(p^q\) Slice-Rank Rigidity in Lean 4</em>, vahvistaa tämän: se formalisoi hyperbolisen Crofton-leveyden ylemmässä puolitasossa \(\mathbb{H}^2\) ja todistaa <strong>SL(2,\(\mathbb{R}\))-Möbius-invarianssin</strong> äärellisille pistejoukoille. Kolmas lähde, smithian-rr/atg, sisältää Lean-formalisoinnin hyperbolisesta Crofton-geometriasta ja eksaktin kalibroinnin kahden pisteen väliselle Crofton-etäisyydelle.</p>
+<h3>📐 Mikä on Crofton-leveys, ja miksi se eroaa \(W_1\):stä?</h3>
+<p>Aiemmassa keskustelussa päättelimme, että hyperbolinen keskileveys ei ole yksikäsitteinen ja että \(W_1\) saattaisi olla lähin vastine euklidiselle keskileveydelle. Löydös osoittaa, että tämä päättely oli osittain väärä: <strong>hyperbolisessa tensorigeometriassa keskeinen geometrinen funktionaali ei ole quermassintegraali vaan Crofton-leveys</strong>.</p>
+<p>Crofton-leveys määritellään <strong>geodeettisten viivojen leikkausmittojen kautta</strong>. Hyperbolisessa tasossa \(\mathbb{H}^2\) varustettuna Liouville–Santaló-geodeettisella mitalla \(2(v-u)^{-2}\,du\,dv\) Crofton-leveys mittaa sitä, kuinka monta geodeettista viivaa leikkaa annettua pistejoukkoa tai käyrää. Tämä on suora hyperbolinen analogia euklidiselle Crofton-kaavalle, jossa keskileveys voidaan ilmaista integraalina hyperplanejen yli.</p>
+<p>Ero \(W_1\):een on olennainen:</p>
+<ul>
+<li><strong>\(W_1\)</strong> on <strong>quermassintegraali</strong>, joka määritellään keskikaarevuuden kautta ja joka hyperbolisessa avaruudessa sisältää ympäristön kaarevuuden \(-1\) vaikutuksen. Se ei ole "keskileveys" vaan keskimääräinen kaarevuusintegraali.</li>
+<li><strong>Crofton-leveys</strong> puolestaan on <strong>integroitu leikkauslukumäärä geodeettisten viivojen yli</strong>, ja se on suoraan geometrinen leveyden käsite. Se on SL(2,\(\mathbb{R}\))-invariantti ja redusoituu euklidiseen keskileveyteen siinä mielessä, että euklidisessa tasossa Crofton-kaava antaa keskileveyden.</li>
+</ul>
+<p>Näin ollen hyperbolinen tensorigeometria ei tarvitse \(W_1\):tä tai muuta quermassintegraalia keskileveyden korvikkeena: <strong>Crofton-leveys itsessään on se geometrinen funktionaali, joka korvaa euklidisen keskileveyden hyperbolisessa ympäristössä</strong>.</p>
+<h3>🧭 Mitä tämä tarkoittaa projektillemme</h3>
+<p>Olemme nyt tilanteessa, jossa:</p>
+<ol>
+<li><strong>Hyperbolinen versio on olemassa</strong> – ei vain teoreettinen mahdollisuus, vaan Lean 4:llä formalisoitu ja osittain todistettu kehys.</li>
+<li><strong>Keskileveyden korvike on Crofton-leveys</strong>, ei quermassintegraali. Tämä ratkaisee aiemman ongelmamme hyperbolisen keskileveyden yksikäsitteisyydestä: Crofton-leveys on kanoninen valinta, joka nousee suoraan hyperbolisen integraaligeometrian Crofton-kaavasta.</li>
+<li><strong>Avoin ongelma on koko tason tapaus</strong>: enintään neljän pisteen konfiguraatioille Crofton-toteutus on todistettu, mutta yleinen tapaus on avoin.</li>
+</ol>
+<h3>🧪 Seuraava askel</h3>
+<p>Ehdotan, että seuraavaksi perehdymme <strong>Crofton-leveyden eksplisiittiseen määritelmään hyperbolisessa avaruudessa</strong> ja siihen, miten se käyttäytyy samoissa laskuesimerkeissä, joilla kandidaatti D kaatui (kaksi pistettä, kolme pistettä, tasasivuinen kolmio). Tavoitteena on ymmärtää, miksi Crofton-leveys onnistuu siinä, missä \(W_1\) ja aiemmat kandidaatit epäonnistuivat – ja mitkä ovat sen rajoitteet (kuten neljän pisteen raja).</p>
+<p>Jos haluat, voin seuraavaksi kirjoittaa auki Crofton-leveyden määritelmän hyperbolisessa tasossa ja laskea sen arvot näille kolmelle perusesimerkille. Jatketaanko tällä linjalla?</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (65 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–65</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> hyperbolic quermassintegrals W1 mean width tensor geometry / hyperbolic intrinsic volumes valuation mean width / hyperbolic geometry tensor network complexity / &#34;arithmetic tensor geometry&#34; hyperbolic / hyperbolic Hadwiger valuation quermassintegral W1 / &#34;Crofton width&#34; hyperbolic tensor geometry price / &#34;Hyperbolic Tensor Geometry&#34; Crofton widths / hyperbolic mean width valuation rigidity tensor geometry</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://www.ams.org/journals/tran/2018-370-10/S0002-9947-2018-07233-6/S0002-9947-2018-07233-6.pdf#3" target="_blank" rel="noopener">(cf</a></li>
+        <li><span class="source-num">[2]</span><a href="https://arxiv.org/html/2608.17315#7" target="_blank" rel="noopener">Sharp pp-Capacity Estimates via Quermassintegrals in Hyperbolic SpaceThanks: X. Jin was supported by ‘the Fundamental Research Funds for the Central Universities’, HUST: # 2025BRSXB002; Y. Wan was supported by Hong Kong RGC grant (Early Career Scheme) of Hong Kong # 24304222 and # 14300623, and NNSF of China # 12222122; J. Xiao was supported by NSERC of Canada # 202979. - Cap}_{2}(K)\leq\frac{n(n-1)}{\left(\int_{0}^{\infty}\Biggl(e^{\big(\frac{n-2}{n-1}\big)t}\biggl(W_{2}(K)+\frac{\int_{0}^{t}e^{-\...</a></li>
+        <li><span class="source-num">[3]</span><a href="https://arxiv.org/html/2608.17315#1" target="_blank" rel="noopener">Sharp pp-Capacity Estimates via Quermassintegrals in Hyperbolic SpaceThanks: X. Jin was supported by ‘the Fundamental Research Funds for the Central Universities’, HUST: # 2025BRSXB002; Y. Wan was supported by Hong Kong RGC grant (Early Career Scheme) of Hong Kong # 24304222 and # 14300623, and NNSF of China # 12222122; J. Xiao was supported by NSERC of Canada # 202979. - License: arXiv</a></li>
+        <li><span class="source-num">[4]</span><a href="http://export.arxiv.org/pdf/2205.13372#2" target="_blank" rel="noopener">In this section, we first discuss the notion of quermassintegrals (or mixed volumes) for a convex domain in \({\mathbb{H}}^{n}\)</a></li>
+        <li><span class="source-num">[5]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2606.01771v2#3" target="_blank" rel="noopener">On Santaló’s ProblemThanks: The research was supported by Dr. and Mrs. Milton Leong Fellowships in Science, and ISM graduate scholarship. - ddtM(Γt)=\displaystyle\frac{d}{dt}M(\Gamma_{t})= | ∫Γ(ddt(Ht)dμt+Htddt(dμt))\displaystyle\int_{\Gamma}\left(\frac{d}{dt}(H_{t})d...</a></li>
+        <li><span class="source-num">[6]</span><a href="https://arxiv-export-lb.library.cornell.edu/pdf/2207.04281#4" target="_blank" rel="noopener">where \(\nu\) is the unit normal of \(M_{t}=X(M_{0},t)\) and \(\mathcal{F}\) is a smooth and strictly monotone function of the p...</a></li>
+        <li><span class="source-num">[7]</span><a href="https://www.x-mol.com/paper/oa/url?paperId=1719912678401265664&amp;host=link.springer.com&amp;type=PDF#2" target="_blank" rel="noopener">Furthermore, one can extract an estimate on the support function</a></li>
+        <li><span class="source-num">[8]</span><a href="https://rd.springer.com/article/10.1007/s12220-023-01453-0#2" target="_blank" rel="noopener">Stability of the Quermassintegral Inequalities in Hyperbolic Space - The Journal of Geometric Analysis - However, \(\min _{\partial \Omega }r = \rho _{-}(\Omega )\) and hence</a></li>
+        <li><span class="source-num">[9]</span><a href="https://ar5iv.labs.arxiv.org/html/1304.1674#2" target="_blank" rel="noopener">Isoperimetric type problems and Alexandrov-Fenchel type inequalities in the hyperbolic space - 1≤k≤n−11\leq k\leq n-1 attains its minimum at a geodesic ball among the domains in Vn−1−kV_{n-1-k} with given area 𝒦\mathcal{K} ...</a></li>
+        <li><span class="source-num">[10]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2606.01771v2#1" target="_blank" rel="noopener">On Santaló’s ProblemThanks: The research was supported by Dr. and Mrs. Milton Leong Fellowships in Science, and ISM graduate scholarship. - License: CC BY 4.0</a></li>
+        <li><span class="source-num">[11]</span><a href="https://arxiv.org/html/2609.09316v1#7" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - Otherwise Urysohn’s inequality (16) and Theorem 1.4 imply|Kr|=0|K_{r}|=0</a></li>
+        <li><span class="source-num">[12]</span><a href="https://arxiv.org/html/2609.09316v1#8" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - (prh)′(θ)=−2(n−1)r(1−r2)n−1sinθ(1−2rcosθ+r2)n&lt;0,0&lt;θ&lt;π</a></li>
+        <li><span class="source-num">[13]</span><a href="https://publikationen.bibliothek.kit.edu/1000201093/197642324#20" target="_blank" rel="noopener">We build upon these findings by exploring the *mean visible volume* around a given point $p$</a></li>
+        <li><span class="source-num">[14]</span><a href="https://zenodo.org/records/18704394/files/nonlinear_integral_geometry.pdf?download=1#18" target="_blank" rel="noopener">\V_{i}(K) = \frac{\binom{n}{i}}{\kappa_{n - i}}\int_{\mathrm{Aff}(n,n - i)}\mathrm{Vol}_{i}(K|E)dE</a></li>
+        <li><span class="source-num">[15]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1#1" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - License: CC BY 4.0</a></li>
+        <li><span class="source-num">[16]</span><a href="https://science.uptrusthq.com/paper/a8740f3f11d2d9e425dec2ca1ce10f56fc85b1e2#1" target="_blank" rel="noopener">Quermassintegrals of quasi-concave functions and generalized… — Sci-Trust</a></li>
+        <li><span class="source-num">[17]</span><a href="https://discovery.ucl.ac.uk/id/eprint/10200972/7/HarrietApel_thesis_signaturesblanked.pdf#29" target="_blank" rel="noopener">170 of 223</a></li>
+        <li><span class="source-num">[18]</span><a href="https://ar5iv.labs.arxiv.org/html/2510.20939#4" target="_blank" rel="noopener">Tensor-Network study of Ising model on infinite hyperbolic dodecahedral lattice - 8 (top right)</a></li>
+        <li><span class="source-num">[19]</span><a href="https://zenodo.org/records/19478669/files/Spacetime%20and%20Gravity%20as%20Emergent%20Quantum%20Entanglement-A%20Proof%20of%20Concept%20Summary%20of%20a%20three-paper%20series_v3.pdf?download=1#1" target="_blank" rel="noopener">Spacetime and Gravity as Emergent Quantum Entanglement - Spacetime and Gravity as Emergent Quantum Entanglement</a></li>
+        <li><span class="source-num">[20]</span><a href="https://www.nature.com/articles/s41598-021-04375-5#1" target="_blank" rel="noopener">Conformal properties of hyperinvariant tensor networks - Scientific Reports - - Article</a></li>
+        <li><span class="source-num">[21]</span><a href="https://arxiv.org/html/2510.20939v1#3" target="_blank" rel="noopener">Tensor-Network study of Ising model on infinite hyperbolic dodecahedral lattice - V.3.mPm_{\rm P}</a></li>
+        <li><span class="source-num">[22]</span><a href="https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/html/LIPIcs.SoCG.2026.58/LIPIcs.SoCG.2026.58.html#4" target="_blank" rel="noopener">On Sparse Representations of 3‑Manifolds - – will be useful:Tr(A1A2⋯An)=Tr(AnA1⋯An−1)</a></li>
+        <li><span class="source-num">[23]</span><a href="https://github.com/sneed-and-feed/adelic-spectral-zeta/blob/main/docs/padic_ryu_takayanagi_tensor_networks.md#1" target="_blank" rel="noopener">adelic-spectral-zeta/docs/padic_ryu_takayanagi_tensor_networks.md at main · sneed-and-feed/adelic-spectral-zeta</a></li>
+        <li><span class="source-num">[24]</span><a href="https://www.zenodo.org/records/18166925/files/Lorentz-Manifold_Transformers_A_Geometric%E2%80%93Dynamical_Framework_for_Hierarchical_Representation_Learning.pdf?download=1#3" target="_blank" rel="noopener">Only the full combination (Negative Curvature + Oscillatory Dynamics) successfully recovers \(\beta_{1} = 1\) with low Gromov- W...</a></li>
+        <li><span class="source-num">[25]</span><a href="https://browse-export.arxiv.org/pdf/2510.20939#5" target="_blank" rel="noopener">This formulation respects the non- interchangeable difference between \(m_{\mathrm{L}}\) and \(m_{\mathrm{P}}\) , originating fr...</a></li>
+        <li><span class="source-num">[26]</span><a href="https://arxiv.org/html/2409.02029v1#3" target="_blank" rel="noopener">Bulk–boundary correspondence from hyper-invariant tensor networks - ⟨ϕcyl(x1)ϕcyl(x2)⟩=R−2Δ14sin(x1−x2R)Δ,\langle\phi_{cyl}(x_{1})\phi_{cyl}(x_{2})\rangle=R^{-2\Delta}\frac{1}{\left4\sin\left(\...</a></li>
+        <li><span class="source-num">[27]</span><a href="https://arxiv.org/html/2612.39031v1#1" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - License: CC BY-NC-ND 4.0</a></li>
+        <li><span class="source-num">[28]</span><a href="https://github.com/Sekinal/atg-theory#1" target="_blank" rel="noopener">Sekinal/atg-theory - Sekinal/atg-theory</a></li>
+        <li><span class="source-num">[29]</span><a href="https://www.jiqizhixin.com/articles/2026-12-13-4?source=rss#1" target="_blank" rel="noopener">OpenAI震撼首发！AI开始创造人类读不懂的数学理论了 ｜ 机器之心</a></li>
+        <li><span class="source-num">[30]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li>
+        <li><span class="source-num">[31]</span><a href="https://eu.36kr.com/zh/p/4110135068083969#1" target="_blank" rel="noopener">OpenAI重磅发布！AI已创造出人类难以理解的全新数学理论</a></li>
+        <li><span class="source-num">[32]</span><a href="https://36kr.com/p/4110135068083969?f=rss#1" target="_blank" rel="noopener">OpenAI震撼首发！AI开始创造人类读不懂的数学理论了-36氪</a></li>
+        <li><span class="source-num">[33]</span><a href="https://search.ltn.com.tw/list?keyword=%e8%a7%a3%e6%b1%ba&amp;sort=date&amp;start_time=20261217&amp;end_time=20261224&amp;type=aichannel" target="_blank" rel="noopener">解決 - 全域查詢 - 自由時報電子報</a></li>
+        <li><span class="source-num">[34]</span><a href="https://arxiv.org/html/2609.07105v1#10" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\mu(K)+\mu(L)=\mu(K\cup L)+\mu(K\cap L)</a></li>
+        <li><span class="source-num">[35]</span><a href="https://arxiv.org/html/2609.07105#10" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - coshkdistℍ(0,u)dvoln−k(u)dνk(L0)</a></li>
+        <li><span class="source-num">[36]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.29716v1#6" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - Remark 4.17.</a></li>
+        <li><span class="source-num">[37]</span><a href="https://hal.science/hal-00943624v1/preview/Corrections_25_janvier_2008.pdf#page=2#14" target="_blank" rel="noopener">les cycles \(\sigma_i(\mathbf{D}) : \ell \subset V_i \subset H\) pour \(i\) de 1 à \(k-1\) engendrent la cohomologie de \(\mathc...</a></li>
+        <li><span class="source-num">[38]</span><a href="https://browse-export.arxiv.org/pdf/2609.29716#1" target="_blank" rel="noopener">HADWIGER&#39;S THEOREM ON HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[39]</span><a href="https://browse-export.arxiv.org/pdf/2609.29716#5" target="_blank" rel="noopener">for all \(P \in \mathcal{P}(e_{0}^{\perp})\) and \(\psi \in C_{c}^{\infty}(U_{0})\)</a></li>
+        <li><span class="source-num">[40]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.07105v1#9" target="_blank" rel="noopener">Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - dHe(A,B)≔max{supa∈Ainfb∈Bdiste(a,b),supb∈Binfa∈Adiste(a,b)}</a></li>
+        <li><span class="source-num">[41]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.29716v1#2" target="_blank" rel="noopener">Hadwiger’s Theorem on hyperbolic space - - (1)</a></li>
+        <li><span class="source-num">[42]</span><a href="https://www.imath.kiev.ua/~sigma/2025/004/sigma25-004.pdf#3" target="_blank" rel="noopener">This is implemented in SnapPy 18 and these equations can be computed using the code:</a></li>
+        <li><span class="source-num">[43]</span><a href="https://github.com/Sekinal/atg-theory/blob/main/theorems/05_hyperbolic_existence.md" target="_blank" rel="noopener">atg-theory/theorems/05_hyperbolic_existence.md at main · Sekinal/atg-theory</a></li>
+        <li><span class="source-num">[44]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li>
+        <li><span class="source-num">[45]</span><a href="http://www.math.elte.hu/thesisupload/thesisfiles/2023bsc_alkmat3y-a7zjpa.pdf#7" target="_blank" rel="noopener">\\int_{a}^{b} \|\gamma&#39;(t)\| \int_{0}^{\pi} |\cos(\theta)| \, d\theta \, dt = \int_{a}^{b} \|\gamma&#39;(t)\| \cdot 2 \, dt = 2\ell...</a></li>
+        <li><span class="source-num">[46]</span><a href="https://ricerca.sns.it/retrieve/e3aacdfe-001e-4c98-e053-3705fe0acb7e/ANTONELLI_Tesi.pdf#9" target="_blank" rel="noopener">Footnote 6: While of course \({\rm dS}_{2}={\rm AdS}_{2}\) up to exchanging time and space, the higher-dimensional equivalent of...</a></li>
+        <li><span class="source-num">[47]</span><a href="https://ru.dgb.unam.mx/server/api/core/bitstreams/05d739ba-1457-4327-b531-d3e12e186977/content#7" target="_blank" rel="noopener">It is convenient first to analyze the case at constant time since the geometry in the bulk is represented by the hyperbolic plan...</a></li>
+        <li><span class="source-num">[48]</span><a href="https://export.arxiv.org/pdf/2612.08594#12" target="_blank" rel="noopener">arXiv:2612.08594v1 cs - \tag{120}$$</a></li>
+        <li><span class="source-num">[49]</span><a href="https://hexagonmath.org/2612.03160v1#1" target="_blank" rel="noopener">Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices</a></li>
+        <li><span class="source-num">[50]</span><a href="https://arxiv.org/html/2612.39031v1#2" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Main results</a></li>
+        <li><span class="source-num">[51]</span><a href="https://export.arxiv.org/pdf/2501.10691v1#6" target="_blank" rel="noopener">as shown in figure 11, where \(\alpha\) corresponds to the half- opening angle of the geodesic, and \(\theta\) marks the center ...</a></li>
+        <li><span class="source-num">[52]</span><a href="http://www.math.elte.hu/thesisupload/thesisfiles/2023bsc_alkmat3y-a7zjpa.pdf#6" target="_blank" rel="noopener">a felszíne is könnyen megkapható a gömb- és a henger képletéből</a></li>
+        <li><span class="source-num">[53]</span><a href="https://d-nb.info/1229514767/34#49" target="_blank" rel="noopener">\\mathbb{E}\leftf(C_{0})\right =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)\ \=\gamma_{X^...</a></li>
+        <li><span class="source-num">[54]</span><a href="https://scoap3-prod-backend.s3.cern.ch/media/harvested_files/10.1103/qpjk-nmtr/qpjk-nmtr.pdf#5" target="_blank" rel="noopener">It is worth noting that, since in the situation of multiflows, the threads are not necessarily locally parallel, there are vario...</a></li>
+        <li><span class="source-num">[55]</span><a href="https://arxivlens.com/PaperView/ViewPdf/a-geodesic-route-toward-holography-beyond-ads-tessellating-the-schwarzschild-black-hole-4069-7747ac26#1" target="_blank" rel="noopener">arXiv:2609.21471v4 hep-th 1 Dec 2026 - arXiv:2609.21471v4 hep-th 1 Dec 2026</a></li>
+        <li><span class="source-num">[56]</span><a href="https://data.math.au.dk/publications/phd/2025/math-phd-2025-ed.pdf#2" target="_blank" rel="noopener">Originally, these estimators concerned basic real- valued quantities such as volume, surface area or mean width</a></li>
+        <li><span class="source-num">[57]</span><a href="https://d-nb.info/1229514767/34#38" target="_blank" rel="noopener">Proof</a></li>
+        <li><span class="source-num">[58]</span><a href="https://www.ihes.fr/~gromov/wp-content/uploads/2019/02/boundary-Princeton-Febr16-2019-1.pdf#3" target="_blank" rel="noopener">**(H\({}_{3}\))** Min-Oo&#39;s proof of his rigidity and the positive mass theorems uses a version of Witten&#39;s Dirac operator method...</a></li>
+        <li><span class="source-num">[59]</span><a href="https://www.ihes.fr/%7Egromov/wp-content/uploads/2019/04/scalar-lectures-IHES-2019.pdf#6" target="_blank" rel="noopener">What exactly happens in the limit when \(\varepsilon\to 0\) to the Dirac operator used in the proof of \(\big{}\underline{X}^{-...</a></li>
+        <li><span class="source-num">[60]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2606.25132v1#3" target="_blank" rel="noopener">Band Width Estimates and Rigidity of Manifolds with Negative Curvature - The second variation formula (3) gives, for,φ=1\varphi=1</a></li>
+        <li><span class="source-num">[61]</span><a href="https://export.arxiv.org/pdf/2607.20055#10" target="_blank" rel="noopener">\\operatorname {Per}(E_{\mathcal{A}})\geq \omega_{n - 1}\mathfrak{q}_n(b)\geq \omega_{n - 1}\mathfrak{q}_n(\ell) = \operatornam...</a></li>
+        <li><span class="source-num">[62]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1#8" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - (prh)′(θ)=−2(n−1)r(1−r2)n−1sinθ(1−2rcosθ+r2)n&lt;0,0&lt;θ&lt;π</a></li>
+        <li><span class="source-num">[63]</span><a href="https://www.math.uchicago.edu/~wilkinso/papers/GDRFinalDraft1-16-2026.pdf#134" target="_blank" rel="noopener">Denote by \(h(g)\) the topological entropy \(h_{\mathrm{top}}(\phi_t^g)\) of the geodesic flow \(\phi_t^g\)</a></li>
+        <li><span class="source-num">[64]</span><a href="https://repositum.tuwien.at/bitstream/20.500.12708/14631/2/Haberl%20Christoph%20-%202007%20-%20Valuations%20and%20the%20dual%20Lp%20Brunn-Minkowski%20theory.pdf#16" target="_blank" rel="noopener">\\overline{\mathrm{Z}}P:=a_{2}(\psi_{\pi/2},\mathrm{Z}\,P),\qquad\text{for every }\,P\in\overline{\mathcal{P}}_{0}^{2}</a></li>
+        <li><span class="source-num">[65]</span><a href="https://londmathsoc.onlinelibrary.wiley.com/doi/pdfdirect/10.1112/topo.70096?download=true#11" target="_blank" rel="noopener">In this section we discuss the second ingredient of the proof of Theorem A</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="010.html">← #010</a>  <a href="../index.html">↑ Archive</a>
+<a href="012.html">#012 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

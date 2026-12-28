@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>#006 Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D) — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
-<link rel="icon" href="../assets/favicon.png">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -24,36 +24,41 @@
   <header class="topbar">
     <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
     <nav class="nav">
-      <a href="https://stochastic-philosophy.github.io/research-portal/">← Portaali</a>
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
       <a href="../index.html" class="active">Arkisto</a>
       <a href="../tree.html">Päätöspuu</a>
       <a href="../sources.html">Lähteet</a>
-      <a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>
-      <a href="../llms.txt">llms.txt</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/006.html">EN</a>
+      </span>
     </nav>
   </header>
-  
-        <div class="hero" style="padding:20px 24px">
-          <div class="role-label"><span>#006 · MATG 01</span><span>2026-12-25 16:45</span></div>
-          <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D)</h1>
-          
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <a class="badge" href="../memory/clean/006.md">clean/006.md</a>
-            
-            
-          </div>
-        </div>
 
-        <section class="card prompt-card">
-          <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 16:45</span></div>
-          
-          <div class="md-body"><p>Edetään ehdotuksesi mukaan.</p></div>
-          
-        </section>
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#006 · MATG 01</span><span>2026-12-25 16:45</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D)</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/006.md">clean/006.md</a>
+  </div>
+</div>
 
-        <section class="card answer-card">
-          <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-25 16:45</span></div>
-          <details class="fold"><summary><span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 22.3 s)</span><span style="font-size:0.8rem">Avaa</span></summary><div class="fold-body"><div class="thinking-step"><div class="thinking-meta">Vaihe 1 · 22.336061785 s</div><div class="thinking-text">The user wants to proceed with formulating a new geometric functional for Minkowski space. Let me try to develop this carefully.
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-25 16:45</span></div>
+  <div class="md-body"><p>Edetään ehdotuksesi mukaan.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-25 16:45</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 22.3 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 22.336061785 s</div>
+        <div class="thinking-text">The user wants to proceed with formulating a new geometric functional for Minkowski space. Let me try to develop this carefully.
 
 We need to think about what makes the Euclidean functional work:
 - F is non-negative
@@ -96,7 +101,7 @@ Approach F: Vector-valued / Lorentz-vector-valued functional
 - F = (F^μ) 4-vector
 - Transforms covariantly under Lorentz
 - Non-negativity requirement dropped, replaced by Lorentz invariance
-- The &quot;cost&quot; is a 4-vector
+- The &#34;cost&#34; is a 4-vector
 
 Let me think about which is most promising.
 
@@ -106,9 +111,9 @@ Actually, let me think more carefully. The Euclidean mean-width law works becaus
 - Convex hull has well-defined perimeter/mean width
 - These are positive and satisfy monotonicity
 
-In Minkowski, we could try to define &quot;mean-width&quot; for spacelike configurations only. For a set S of points all with spacelike mutual separations (chronologically ordered), the convex hull in the spacelike slice is well-defined and Euclidean within that slice.
+In Minkowski, we could try to define &#34;mean-width&#34; for spacelike configurations only. For a set S of points all with spacelike mutual separations (chronologically ordered), the convex hull in the spacelike slice is well-defined and Euclidean within that slice.
 
-Wait, but if all mutual separations are spacelike, the points lie on a spacelike hypersurface (in 2D, just a spacelike curve/hypersurface). Then locally it&#x27;s just Euclidean geometry restricted to that hypersurface. This gives a partial generalization.
+Wait, but if all mutual separations are spacelike, the points lie on a spacelike hypersurface (in 2D, just a spacelike curve/hypersurface). Then locally it&#39;s just Euclidean geometry restricted to that hypersurface. This gives a partial generalization.
 
 For a more complete Minkowski functional, we need to handle mixed configurations.
 
@@ -118,9 +123,9 @@ Define F: placements → Lorentz vectors (in R^{1,n})
 - F(T;x) ∈ R^{1,n}
 - Transform under Lorentz: F(ΛT; Λx) = Λ F(T;x)
 
-Then &quot;cost&quot; could be the norm of F. But Lorentz norm is indefinite...
+Then &#34;cost&#34; could be the norm of F. But Lorentz norm is indefinite...
 
-Actually, let&#x27;s think about this differently. In Euclidean case:
+Actually, let&#39;s think about this differently. In Euclidean case:
 - F is a real number
 - F = correlation × distance
 
@@ -129,14 +134,14 @@ In Minkowski case, what should F measure?
 - For an EPR pair between p and q: F = Δx^μ log d (a 4-vector)
 - Norm-squared: F·F = Δx² log² d
 
-Problem: this can be negative. So &quot;cost&quot; as norm is negative for timelike pairs.
+Problem: this can be negative. So &#34;cost&#34; as norm is negative for timelike pairs.
 
 Alternative: F measures Minkowski interval:
 - F = |Δx²|^{1/2} log d (absolute value, real)
 - Non-negative, but loses sign information
-- Triangle inequality fails in weird ways: if spacelike + timelike paths exist between two points, F can &quot;jump&quot;
+- Triangle inequality fails in weird ways: if spacelike + timelike paths exist between two points, F can &#34;jump&#34;
 
-The key insight: in Euclidean, the &quot;cost&quot; is fundamentally a distance function. In Minkowski, there&#x27;s no distance function that&#x27;s non-negative, symmetric, and satisfies triangle inequality for all pairs. The closest is the absolute interval |Δs|, but this violates triangle inequality: |Δs(p,r)| can exceed |Δs(p,q)| + |Δs(q,r)|.
+The key insight: in Euclidean, the &#34;cost&#34; is fundamentally a distance function. In Minkowski, there&#39;s no distance function that&#39;s non-negative, symmetric, and satisfies triangle inequality for all pairs. The closest is the absolute interval |Δs|, but this violates triangle inequality: |Δs(p,r)| can exceed |Δs(p,q)| + |Δs(q,r)|.
 
 So we need to think about what structure to preserve.
 
@@ -148,7 +153,7 @@ Option 1: Drop triangle inequality, keep non-negativity
 Option 2: Keep triangle inequality, allow signed F
 - F = Δs log d (signed)
 - F can be negative (for timelike separations)
-- &quot;Cost&quot; can be negative, which is weird but might be interpretable
+- &#34;Cost&#34; can be negative, which is weird but might be interpretable
 
 Option 3: Use light-cone coordinates
 - In 1+1D: u = t+x, v = t-x, ds² = du·dv
@@ -159,7 +164,7 @@ Option 3: Use light-cone coordinates
 - For timelike: Δu and Δv have opposite signs → F &lt; 0
 - For null: F = 0
 
-This null structure is actually very natural. The &quot;cost&quot; is bilinear in light-cone directions. And in 1+1D, any 4-point configuration has a partial order via light cones.
+This null structure is actually very natural. The &#34;cost&#34; is bilinear in light-cone directions. And in 1+1D, any 4-point configuration has a partial order via light cones.
 
 Let me explore this. In 1+1D Minkowski:
 - Points are (t, x)
@@ -170,7 +175,7 @@ Let me explore this. In 1+1D Minkowski:
 - Timelike: |Δt| &gt; |Δx| → Δu, Δv opposite signs → Δs² &lt; 0
 - Null: |Δx| = |Δt| → Δu or Δv = 0 → Δs² = 0
 
-So if we define F = Δu · Δv · log d, this is bilinear. But it&#x27;s negative for timelike separations.
+So if we define F = Δu · Δv · log d, this is bilinear. But it&#39;s negative for timelike separations.
 
 Alternatively: F = √(|Δu · Δv|) log d, or F = (Δu, Δv) as a 2-vector.
 
@@ -178,21 +183,21 @@ The 2-vector version: F = (Δu, Δv) log d
 - Both components can be positive or negative
 - Lorentz transformations in 1+1D: u → λu, v → v/λ (boost)
 - So F transforms as F = (Δu, Δv) → (λΔu, Δv/λ) log d
-- This is well-defined but the &quot;cost&quot; is a 2-vector
+- This is well-defined but the &#34;cost&#34; is a 2-vector
 
 To get a scalar cost, options:
 - F_u + F_v (sum of null coordinates) = Δt + Δx + Δt - Δx = 2Δt... just time component
 - F_u · F_v = Δu · Δv = Δs² (Minkowski interval squared)
 
-So we&#x27;re back to the same problem: any scalar derived from F has indefinite sign.
+So we&#39;re back to the same problem: any scalar derived from F has indefinite sign.
 
-The key realization: **in Minkowski space, there&#x27;s no natural non-negative &quot;distance&quot; that respects the causal structure**. The best we can do is either:
+The key realization: **in Minkowski space, there&#39;s no natural non-negative &#34;distance&#34; that respects the causal structure**. The best we can do is either:
 (a) Use absolute interval |Δs|, sacrificing causal structure
 (b) Use signed interval Δs, sacrificing non-negativity
 (c) Use complex interval √(Δs²), where spacelike→real, timelike→imaginary
 (d) Use 4-vector Δx^μ, sacrificing scalar nature
 
-Let me try to be more creative. Maybe the &quot;cost&quot; in Minkowski should be a **Lorentz scalar that&#x27;s not a distance but something else**. 
+Let me try to be more creative. Maybe the &#34;cost&#34; in Minkowski should be a **Lorentz scalar that&#39;s not a distance but something else**. 
 
 Consider: in Euclidean, mean-width W(S) of point set S. In Minkowski, what replaces this?
 
@@ -219,7 +224,7 @@ For spacelike configuration: points along x-axis. u = x, v = -x. So W_+ = Δx, W
 
 For null: points along u-axis (x = t). u = 2t, v = 0. So W_+ = 2Δt, W_- = 0. Product = 0. F = 0. Hmm, null separations give zero cost.
 
-Actually this is interesting: **null separations become &quot;free&quot;** in this metric. This could have physical meaning: null-separated events are &quot;on the same light ray&quot; and information can travel freely along null lines (speed of light). This actually makes physical sense!
+Actually this is interesting: **null separations become &#34;free&#34;** in this metric. This could have physical meaning: null-separated events are &#34;on the same light ray&#34; and information can travel freely along null lines (speed of light). This actually makes physical sense!
 
 Let me formalize this:
 
@@ -227,45 +232,45 @@ Let me formalize this:
 - For a set S of points, define
   - W_+(S) = max_{(t,x)∈S} (t+x) - min_{(t,x)∈S} (t+x)
   - W_-(S) = max_{(t,x)∈S} (t-x) - min_{(t,x)∈S} (t-x)
-- Define the &quot;Minkowski mean-width&quot; as W_M(S) = √(W_+(S) · W_-(S))
+- Define the &#34;Minkowski mean-width&#34; as W_M(S) = √(W_+(S) · W_-(S))
 - For shared q-ary index across S: F = W_M(S) log_2 q
 
 Let me check the four basic laws:
 
-1. **Monotonicity**: Adding points to S increases W_+ and W_- (both non-negative), so W_M increases. Local linear maps don&#x27;t add points, so F doesn&#x27;t increase. ✓
+1. **Monotonicity**: Adding points to S increases W_+ and W_- (both non-negative), so W_M increases. Local linear maps don&#39;t add points, so F doesn&#39;t increase. ✓
 
-2. **Additivity in tensor product**: If T has points S and U has points S&#x27;, then T⊗U has points S ∪ S&#x27; (or S + S&#x27;, depending on placement rules). In Euclidean, F(T⊗U) = F(T) + F(U). In the light-cone case: W_+(S ∪ S&#x27;) = max(max_+ S, max_+ S&#x27;) - min(min_+ S, min_+ S&#x27;). This is NOT simply W_+(S) + W_+(S&#x27;) unless sets are causally separated. So additivity fails in general.
+2. **Additivity in tensor product**: If T has points S and U has points S&#39;, then T⊗U has points S ∪ S&#39; (or S + S&#39;, depending on placement rules). In Euclidean, F(T⊗U) = F(T) + F(U). In the light-cone case: W_+(S ∪ S&#39;) = max(max_+ S, max_+ S&#39;) - min(min_+ S, min_+ S&#39;). This is NOT simply W_+(S) + W_+(S&#39;) unless sets are causally separated. So additivity fails in general.
 
-Hmm, that&#x27;s a problem. In Euclidean, additivity works because distances add when tensor factors are placed far apart. We could similarly require that tensor factors are &quot;causally separated&quot; (all points in S are spacelike/timelike related to all points in S&#x27;), but this is restrictive.
+Hmm, that&#39;s a problem. In Euclidean, additivity works because distances add when tensor factors are placed far apart. We could similarly require that tensor factors are &#34;causally separated&#34; (all points in S are spacelike/timelike related to all points in S&#39;), but this is restrictive.
 
 Alternative: define F directly on tensor rather than on point set, so F(T⊗U) = F(T) + F(U) by fiat for the algebra, and then geometry constrains only specific configurations.
 
 Actually, in the Euclidean theory, the additivity is an axiom, not a consequence. Similarly, we can posit additivity and then check whether specific geometric constructions (like mean-width) realize it.
 
-Let me think again. In Euclidean, the mean-width is a consequence of the axioms (via EPR value + the other axioms). The proof uses convex geometry tricks (Carathéodory, etc.) that don&#x27;t obviously generalize.
+Let me think again. In Euclidean, the mean-width is a consequence of the axioms (via EPR value + the other axioms). The proof uses convex geometry tricks (Carathéodory, etc.) that don&#39;t obviously generalize.
 
-Let me try a cleaner approach. Maybe in Minkowski, the &quot;cost&quot; should be a **vector** not a scalar. Define F(T;x) ∈ R^{1,n} (Lorentz 4-vector), with:
+Let me try a cleaner approach. Maybe in Minkowski, the &#34;cost&#34; should be a **vector** not a scalar. Define F(T;x) ∈ R^{1,n} (Lorentz 4-vector), with:
 
-1. Monotonicity: F(AT;x) = A&#x27;F(T;x) where A&#x27; is induced... hmm, needs care.
-2. Additivity: F(T⊗U; x∪x&#x27;) = F(T;x) + F(U;x&#x27;) (vector addition)
+1. Monotonicity: F(AT;x) = A&#39;F(T;x) where A&#39; is induced... hmm, needs care.
+2. Additivity: F(T⊗U; x∪x&#39;) = F(T;x) + F(U;x&#39;) (vector addition)
 3. EPR: F = Δx^μ log d (4-vector)
-4. Then &quot;cost&quot; as norm ||F||_M = |F·F|^{1/2}
+4. Then &#34;cost&#34; as norm ||F||_M = |F·F|^{1/2}
 
-But additivity in vector form is not preserved by norm (||F+G|| ≠ ||F|| + ||G|| in general). So the norm version doesn&#x27;t inherit additivity.
+But additivity in vector form is not preserved by norm (||F+G|| ≠ ||F|| + ||G|| in general). So the norm version doesn&#39;t inherit additivity.
 
-OK here&#x27;s another thought. What if we accept the trade-off and choose:
+OK here&#39;s another thought. What if we accept the trade-off and choose:
 
 **Signed interval functional**:
 - F(T;x) = sum over correlations of Δs(p,q) · correlation_strength
-- Where Δs = sign(Δs²) · |Δs²|^{1/2} = &quot;signed proper distance&quot;
+- Where Δs = sign(Δs²) · |Δs²|^{1/2} = &#34;signed proper distance&#34;
 - Additivity: F(T⊗U) = F(T) + F(U) ✓ (signed sum is additive)
 - Monotonicity: F(AT) ≤ F(T) — needs reinterpretation since F can be negative
 
-The problem: if F can be negative, &quot;monotonicity&quot; is ambiguous. Does F decrease mean more negative? Or is |F| the relevant quantity?
+The problem: if F can be negative, &#34;monotonicity&#34; is ambiguous. Does F decrease mean more negative? Or is |F| the relevant quantity?
 
 We could define |F| as the cost, but then |F(T⊗U)| ≤ |F(T)| + |F(U)| (triangle inequality), not equality.
 
-So we&#x27;d have sub-additivity, not additivity. This breaks the multiplicative scaling argument that leads to Strassen&#x27;s spectrum.
+So we&#39;d have sub-additivity, not additivity. This breaks the multiplicative scaling argument that leads to Strassen&#39;s spectrum.
 
 **Complexified functional**:
 - F(T;x) = sum over correlations of √(Δs²) · correlation_strength
@@ -282,11 +287,11 @@ For a general tensor: F² = sum of Δs²(p,q) · (correlation between p and q)²
 
 Lorentz invariance ✓ (automatically, since F² is a scalar built from Lorentz-invariant quantities)
 
-But &quot;cost&quot; = √|F²| can still fail additivity: |F²(T⊗U)|^{1/2} ≠ |F²(T)|^{1/2} + |F²(U)|^{1/2} in general.
+But &#34;cost&#34; = √|F²| can still fail additivity: |F²(T⊗U)|^{1/2} ≠ |F²(T)|^{1/2} + |F²(U)|^{1/2} in general.
 
 However: F²(T⊗U) = F²(T) + F²(U) if we use signed F². Then √|F²(T) + F²(U)| ≠ √|F²(T)| + √|F²(U)|.
 
-So we have a bilinear, Lorentz-invariant &quot;energy&quot; that&#x27;s additive but not the cost.
+So we have a bilinear, Lorentz-invariant &#34;energy&#34; that&#39;s additive but not the cost.
 
 OK let me step back and think about what would actually be useful.
 
@@ -297,11 +302,11 @@ Physical applications might be:
 2. Modeling tensor networks with causal structure
 3. Quantum information in relativistic settings
 
-For (3), the key thing is: **spacelike-separated correlations are &quot;resources&quot;** (violate Bell inequality), while **timelike-separated correlations can be established by communication** (classical or quantum). Null-separated are on the boundary.
+For (3), the key thing is: **spacelike-separated correlations are &#34;resources&#34;** (violate Bell inequality), while **timelike-separated correlations can be established by communication** (classical or quantum). Null-separated are on the boundary.
 
-So the &quot;cost&quot; should perhaps measure something like: **how much spacelike correlation is there**?
+So the &#34;cost&#34; should perhaps measure something like: **how much spacelike correlation is there**?
 
-In this view, timelike correlations are &quot;free&quot; (can be created by sending signals), while spacelike correlations are &quot;costly&quot; (require entanglement).
+In this view, timelike correlations are &#34;free&#34; (can be created by sending signals), while spacelike correlations are &#34;costly&#34; (require entanglement).
 
 This suggests:
 - F measures spacelike correlation content
@@ -313,12 +318,12 @@ Define:
 
 Wait, this restricts to spacelike pairs. Let me check:
 - EPR pair with spacelike separation: F = |Δx| log d (positive, meaningful)
-- EPR pair with timelike separation: F = 0 (timelike EPR is &quot;free&quot; because communication is possible)
+- EPR pair with timelike separation: F = 0 (timelike EPR is &#34;free&#34; because communication is possible)
 - EPR pair with null separation: F = 0 (boundary)
 
 But then F(T⊗U) = F(T) + F(U) fails when spacelike correlations become timelike after combining (e.g., adding time offsets to different tensor factors could make them timelike relative to each other... though within each factor they remain spacelike).
 
-Actually if we place tensor factors far apart (in spacelike directions), the internal spacelike correlations of each factor are preserved, and cross-factor correlations are timelike/null, so F(T⊗U) = F(T) + F(U) might hold if we&#x27;re careful about placements.
+Actually if we place tensor factors far apart (in spacelike directions), the internal spacelike correlations of each factor are preserved, and cross-factor correlations are timelike/null, so F(T⊗U) = F(T) + F(U) might hold if we&#39;re careful about placements.
 
 Hmm this could work for a restricted class of placements. Let me formalize.
 
@@ -339,29 +344,29 @@ For sets S with all mutual separations spacelike (points on spacelike hypersurfa
 - Reduces to Euclidean case on that hypersurface ✓
 
 For sets S with mixed separations:
-- F = &quot;spacelike part&quot; of configuration
+- F = &#34;spacelike part&#34; of configuration
 - Meaningful geometrically
 
 This is promising! Let me also check the four laws:
 
-1. Monotonicity: local linear maps don&#x27;t increase correlations, so F doesn&#x27;t increase ✓
+1. Monotonicity: local linear maps don&#39;t increase correlations, so F doesn&#39;t increase ✓
 2. Additivity: for tensor products with spacelike-separated factors, F adds ✓
 3. Rearrangement at same point: unchanged ✓
 4. EPR pair: spacelike gives Δx log d, timelike gives 0, null gives 0
 
-Hmm, but there&#x27;s a subtlety: what about a set of 3 points where all pairs are spacelike? In Minkowski 1+1D, can 3 points all be pairwise spacelike? Yes: e.g., (0,0), (0,1), (0,2) — all at same time, different positions. All pairwise spacelike. Then F = mean-width of collinear points × log q = 2 log q (roughly).
+Hmm, but there&#39;s a subtlety: what about a set of 3 points where all pairs are spacelike? In Minkowski 1+1D, can 3 points all be pairwise spacelike? Yes: e.g., (0,0), (0,1), (0,2) — all at same time, different positions. All pairwise spacelike. Then F = mean-width of collinear points × log q = 2 log q (roughly).
 
 But what about 3 points where two are spacelike and one pair is timelike? E.g., (0,0), (0,1), (1,1). Pairs: (0,0)-(0,1) spacelike (Δx=1), (0,0)-(1,1) null (Δx=Δt=1), (0,1)-(1,1) timelike (Δt=1). So 1 spacelike pair, 1 timelike, 1 null. F would be 1 · log q for the spacelike pair.
 
-But this depends on how we define the multi-point correlation! For a shared q-ary index at 3 points, what&#x27;s the cost?
+But this depends on how we define the multi-point correlation! For a shared q-ary index at 3 points, what&#39;s the cost?
 
 In Euclidean: mean-width of triangle. Here, we could either:
 (a) Sum pairwise spacelike costs: but correlation is shared, not pairwise
-(b) Define &quot;spacelike mean-width&quot; of the configuration: measure of spacelike extent
+(b) Define &#34;spacelike mean-width&#34; of the configuration: measure of spacelike extent
 
-Option (b): Define the spacelike projection of S. In 1+1D, take the &quot;spacelike hull&quot; of S — the smallest spacelike-connected set containing all &quot;spacelike-accessible&quot; pairs. This is essentially the connected component in the spacelike graph.
+Option (b): Define the spacelike projection of S. In 1+1D, take the &#34;spacelike hull&#34; of S — the smallest spacelike-connected set containing all &#34;spacelike-accessible&#34; pairs. This is essentially the connected component in the spacelike graph.
 
-For a connected spacelike set, define W_M(S) = &quot;spacelike mean-width&quot; — but this is ad-hoc.
+For a connected spacelike set, define W_M(S) = &#34;spacelike mean-width&#34; — but this is ad-hoc.
 
 Alternatively: **F = total spacelike correlation content**, defined pairwise.
 
@@ -374,7 +379,7 @@ Hmm, but this requires defining correlation structure for general tensors, which
 
 This is getting quite involved. Let me try to summarize what we have and propose next steps.
 
-Actually, let me reconsider. The problem is fundamentally that in Minkowski, the &quot;cost&quot; is not a single number. Let me propose a concrete structure and see if it works.
+Actually, let me reconsider. The problem is fundamentally that in Minkowski, the &#34;cost&#34; is not a single number. Let me propose a concrete structure and see if it works.
 
 **Proposal: Vector-valued or two-component cost**
 
@@ -399,7 +404,7 @@ Actually, I realize I should be more pedagogical and structured. Let me present:
 3. Detailed development of the most promising (spacelike correlation)
 4. Open problems
 
-Let me also be honest that this is speculative research and I&#x27;m not aware of published work on this exact topic.
+Let me also be honest that this is speculative research and I&#39;m not aware of published work on this exact topic.
 
 Let me structure the response:
 
@@ -426,11 +431,11 @@ I think this is the way to go. Let me write it clearly.
 
 Actually, one more idea worth exploring: **causal diamonds / causal structure**.
 
-In Minkowski, there&#x27;s a partial order (causal order): p ≤ q if q is in the future light cone of p. This gives structure.
+In Minkowski, there&#39;s a partial order (causal order): p ≤ q if q is in the future light cone of p. This gives structure.
 
-For tensor theory, we could require that F respects the causal order: F(T;x) ≥ 0 always, but &quot;effective cost&quot; depends on whether points are causally ordered.
+For tensor theory, we could require that F respects the causal order: F(T;x) ≥ 0 always, but &#34;effective cost&#34; depends on whether points are causally ordered.
 
-Hmm, let me think about what &quot;computational cost&quot; means physically. If points are causally ordered, information can flow freely (speed of light). If spacelike, information cannot flow — requires entanglement (a &quot;resource&quot;).
+Hmm, let me think about what &#34;computational cost&#34; means physically. If points are causally ordered, information can flow freely (speed of light). If spacelike, information cannot flow — requires entanglement (a &#34;resource&#34;).
 
 So a sensible cost function might be:
 - Cost = entanglement needed to establish the correlation
@@ -439,10 +444,14 @@ So a sensible cost function might be:
 
 This is essentially approach D. Good.
 
-Let me finalize the response structure. I&#x27;ll be honest about limitations and propose concrete next steps.
+Let me finalize the response structure. I&#39;ll be honest about limitations and propose concrete next steps.
 
-Length: this should be substantial but not endless. Maybe 800-1200 words. Let me aim for clear, structured writing.</div></div></div></details>
-          <div class="md-body"><p>Selvä. Lähdetään liikkeelle siitä, mitä vaihe 2 paljasti: <strong>suora korvaus ei toimi</strong>, koska indefiniitti metriikka rikkoo sekä EPR-arvon että keskileveyslain ja katkaisee yhteyden Strassenin spektriin. Siksi tarvitsemme uudenlaisen geometrisen funktionaalin. Tässä on neljä mahdollista lähestymistapaa, niiden analyysi ja yksi lupaava kandidaatti, jota ehdotan kehitettäväksi pidemmälle.</p>
+Length: this should be substantial but not endless. Maybe 800-1200 words. Let me aim for clear, structured writing.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Selvä. Lähdetään liikkeelle siitä, mitä vaihe 2 paljasti: <strong>suora korvaus ei toimi</strong>, koska indefiniitti metriikka rikkoo sekä EPR-arvon että keskileveyslain ja katkaisee yhteyden Strassenin spektriin. Siksi tarvitsemme uudenlaisen geometrisen funktionaalin. Tässä on neljä mahdollista lähestymistapaa, niiden analyysi ja yksi lupaava kandidaatti, jota ehdotan kehitettäväksi pidemmälle.</p>
 <h3>🧱 Neljä kandidaattia ja niiden ongelmat</h3>
 <p><strong>A. Itseisarvollinen intervalli.</strong> Määritellään EPR-parin hinnaksi \(|d^2(p,q)|^{1/2} \log d\). Ei-negatiivisuus säilyy, mutta kausaalinen rakenne katoaa: aikamainen ja avaruudellinen väli käsitellään samalla tavalla. Lisäksi kolmioepäyhtälö rikkoutuu rajusti: jos p:stä q:hun on sekä avaruudellinen että aikamainen polku, \(|d^2|\):n neliöjuuri voi "hypätä" epäjohdonmukaisesti. <strong>Hylätään.</strong></p>
 <p><strong>B. Etumerkillinen intervalli.</strong> Määritellään hinta \(d^2(p,q)^{1/2} \log d\), joka on reaalinen avaruudellisille ja imaginaarinen aikamaisille pareille. Tämä säilyttää kausaalisen rakenteen ja on Lorentz-invariantti (hinta on Lorentz-skalaari). Mutta hinta voi olla negatiivinen tai imaginaarinen, ja additiivisuus tensoritulossa toimii vain etumerkilliselle suureelle — ei sen itseisarvolle. <strong>Ongelmallinen, mutta ei hylätty.</strong></p>
@@ -505,15 +514,17 @@ F = W_{\text{space}}(S) \log_2 q,
 <li><strong>Fysikaalisten sovellusten hahmottelu.</strong> Voidaanko funktionaalia käyttää esimerkiksi relativististen tensoriverkkojen tai kausaalisten kvanttipiirien resurssirajojen analyysiin?</li>
 </ol>
 <p>Haluatko, että jatkamme <strong>kausaalisen summalain</strong> muotoilemiseen (askel 1), vai teemmekö ensin <strong>konkreettisia laskuesimerkkejä</strong> (askel 2) kandidaatti D:n toimivuuden testaamiseksi?</p></div>
-          
-          
-        </section>
 
-        <nav class="pager"><a href="005.html">← #005</a><a href="../index.html">↑ Arkisto</a><a href="007.html">#007 →</a></nav>
-        
+
+</section>
+
+<nav class="pager">
+<a href="005.html">← #005</a>  <a href="../index.html">↑ Arkisto</a>
+<a href="007.html">#007 →</a></nav>
   <footer class="footer">
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 12:04
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 17:55
   </footer>
 </div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

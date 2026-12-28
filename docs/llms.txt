@@ -1,12 +1,13 @@
-# Aritmeettinen tensorigeometria Minkowskin metriikassa
+# Aritmeettinen tensorigeometria Minkowskin metriikassa / Arithmetic Tensor Geometry in Minkowski Metric
 
 > Indefiniitti metriikka → hyperbolinen Crofton-leveys → heikko subadditiivisuus ja preflat-teoria
 
-## Käynnistysmuisti (lue nämä ensin)
-- [CURRENT_STATE.md](https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md): Verifioitu tilannekuva, tulokset ja seuraavat askeleet
-- [DECISION_TREE.md](https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md): Päätöspuu, hylätyt haarat ja avoimet paluupisteet
-- [index.json](https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json): Koneluettava koko arkiston hakemisto (52 vuoroa)
-- [sources.json](https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json): Deduplikoitu lähdehakemisto (1160 uniikkia URL:ia)
+## Käynnistysmuisti / Bootstrap Memory (read these first)
+- [CURRENT_STATE.md (FI)](https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md): Verifioitu tilannekuva, tulokset ja seuraavat askeleet
+- [DECISION_TREE.md (FI)](https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md): Päätöspuu, hylätyt haarat ja avoimet paluupisteet
+- [English Web Archive](https://stochastic-philosophy.github.io/atg-minkowski/en/index.html): Human-readable English version of this archive
+- [index.json](https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json): Machine-readable index (52 turns)
+- [sources.json](https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json): Deduplicated source index (1160 unique URLs)
 
 ## Merkinnät (puhtaat koneluettavat MD-tiedostot)
 - [#001] Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/001.md

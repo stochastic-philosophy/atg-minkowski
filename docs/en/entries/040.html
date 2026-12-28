@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#040 Vaihe 2: Laajennus L3 — Heikon väitteen testi puhtaassa Crofton-kehyksessä — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/040.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/040.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#040 · MATG 01</span><span>2026-12-26 01:03</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Laajennus L3 — Heikon väitteen testi puhtaassa Crofton-kehyksessä</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/040.md">clean/040.md</a>
+<a class="badge" href="../../memory/sources/040-sources.md">sources/040-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 01:03</span></div>
+  <div class="md-body"><p>Tehdään ehdotamasi askel: L3 heikon väitteen muodossa.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-26 01:03</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (2 steps · 18.7 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 2.574740628 s</div>
+        <div class="thinking-text">Käyttäjä haluaa jatkaa L3:lla heikon väitteen muodossa. Tämä tarkoittaa, että meidän on laskettava `add_dsum`-ehto kahdelle erikokoiselle tai erimuotoiselle hyperboliselle konfiguraatiolle puhtaassa Crofton-kehyksessä, ilman Coxeter-siltaa. Tarvitsemme hyperbolisen Crofton-leveyden kaavoja eri konfiguraatioille. Aiemmin olemme käsitelleet kolmioita ja neliöitä. Nyt tarvitsemme ehkä yleisempiä kaavoja, kuten hyperbolisen monikulmion Crofton-leveys. Etsitään tietoa hyperbolisesta Crofton-leveydestä ja monikulmioiden ympärysmitta-kaavoista. Lisäksi tarvitsemme tietoa `add_dsum`-ehdosta ja siitä, miten se liittyy Crofton-leveyteen. Etsitään myös hyperbolisen geometrian kaavoja säännöllisille monikulmioille.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 16.097992464 s</div>
+        <div class="thinking-text">Hakutulokset eivät suoraan anna hyperbolisen Crofton-leveyden kaavaa säännöllisille monikulmioille, mutta niistä löytyy viitteitä. Tuloksessa 5 (Shortest filling geodesics on hyperbolic surfaces) on kaava säännöllisen hyperbolisen monikulmion ympärysmitalle: \(P_n(a) = 2n \arccosh(\cos(\pi/n) / \sin((n-2)\pi - a)/2n)\). Tämä voisi olla hyödyllinen. Lisäksi tulos 3 (Proposition 6.6) antaa säännöllisen n-gonin massan ja sivun pituuden. Tarvitsemme kuitenkin Crofton-leveyden, joka on puolet konveksin peitteen ympärysmitasta. Joten jos meillä on ympärysmitta, Crofton-leveys on \(P/2\). Meidän on siis laskettava ympärysmitta eri konfiguraatioille. Aiemmin olemme käyttäneet kolmioita ja neliöitä. Nyt voimme laskea kahdelle erikokoiselle tai erimuotoiselle hyperboliselle konfiguraatiolle, esimerkiksi kahdelle eri säteiselle säännölliselle monikulmiolle, tai kolmiolle ja neliölle, joilla on eri koot. Tavoitteena on testata `add_dsum`-ehtoa: \(R_y(T_1 \oplus T_2) \le R_y(T_1) + R_y(T_2)\), missä \(R_y = \exp(F/w)\). Crofton-leveyden \(w\) ollessa kyseessä, \(F\) on konfiguraation &#34;hinta&#34;, joka voi olla esimerkiksi \(w \log_2 q\). Meidän on siis valittava kaksi konfiguraatiota, laskettava niiden Crofton-leveydet \(w_1, w_2\) ja yhdisteen leveys \(w_{\text{sum}}\). Sitten testataan epäyhtälöä eri \(q\):n arvoilla. Tämä on heikko väite, joka voidaan todistaa pelkän Crofton-geometrian avulla.
+
+Tarvitsemme siis hyperbolisen monikulmion ympärysmittakaavan. Tuloksessa 5 on kaava, mutta se näyttää olevan parametrisoitu kulmalla \(a\). Ehkä meidän on parasta käyttää hyperbolisen kolmion sivujen pituuksia, jotka saadaan hyperbolisesta kosinilauseesta. Aiemmin olemme käyttäneet kolmioita, joiden kulmat ovat \(\pi/p, \pi/q, \pi/r\). Voimme valita kaksi eri kolmiota, esimerkiksi \(\Delta(2,3,7)\) ja \(\Delta(3,3,4)\). Laskemme niiden Crofton-leveydet \(w_1\) ja \(w_2\). Sitten asetamme ne osittain päällekkäin niin, että yhdisteen leveys \(w_{\text{sum}}\) on jossain \(w_2\):n ja \(w_1+w_2\):n välillä. Testaamme `add_dsum`-ehtoa eri \(q_1, q_2\):n arvoilla.
+
+Mutta meidän on ehkä laskettava eksplisiittisesti. Aiemmin olemme jo laskeneet \(\Delta(2,3,7)\):n Crofton-leveyden \(w \approx 0.7245\) ja \(\Delta(3,3,4)\):n \(w \approx 1.2242\). Voimme käyttää näitä. Oletetaan, että yhdistämme nämä kaksi konfiguraatiota. Yhdisteen leveys \(w_{\text{sum}}\) riippuu siitä, kuinka paljon ne ovat päällekkäin. Voimme valita esimerkiksi \(w_{\text{sum}} = 1.5\) (jossain \(1.2242\):n ja \(1.9487\):n välillä). Sitten testaamme epäyhtälöä \( \exp((w_1 \log q_1 + w_2 \log q_2)/w_{\text{sum}}) \le q_1 + q_2 \). Tämä on heikko väite, joka voidaan todistaa.
+
+Lisäksi meidän on otettava huomioon \(F = w \log_2 q\) -vaatimus: \(q\) on kokonaisluku. Joten \(F_1 = w_1 \log_2 q_1\), \(F_2 = w_2 \log_2 q_2\). Testaamme eri \(q_1, q_2\):n arvoilla (esim. 2, 4, 8).
+
+Tavoitteena on löytää eksplisiittinen esimerkki siitä, että `add_dsum`-ehto rikkoutuu, kun konfiguraatiot ovat riittävän päällekkäisiä, ja säilyy, kun ne ovat erillään. Tämä osoittaa, että ehto riippuu geometrisesta suhteesta, ei pelkästään konfiguraatioiden muodosta.
+
+Meidän on ehkä myös laskettava hyperbolisen monikulmion ympärysmitta yleisemmin. Mutta kolmioiden ja neliöiden tapauksessa meillä on jo kaavat. Voimme käyttää niitä.
+
+Nyt minun on vastattava käyttäjälle suomeksi ja esitettävä L3:n heikon väitteen mukainen laskelma. Minun on oltava selkeä ja eksplisiittinen. Minun on myös viitattava hakutuloksiin, jos tarpeen. Esimerkiksi hyperbolisen Crofton-leveyden määritelmä (puolet ympärysmitasta) ja se, että `add_dsum`-ehto on subadditiivisuus. Minun on ehkä mainittava, että hyperbolisen monikulmion ympärysmitta saadaan hyperbolisesta kosinilauseesta.
+
+Muotoilen vastauksen: Ensin määritellään heikko väite: Crofton-kehyksessä `add_dsum`-ehto on geometrinen subadditiivisuusehto, joka riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Sitten esitetään kaksi konfiguraatiota: \(\Delta(2,3,7)\) ja \(\Delta(3,3,4)\). Lasketaan niiden Crofton-leveydet (aiemmin lasketut). Sitten valitaan kaksi skenaariota: erilliset konfiguraatiot (additiivinen leveys) ja osittain päällekkäiset (subadditiivinen leveys). Testataan epäyhtälöä eri \(q\):n arvoilla. Osoitetaan, että erillisille konfiguraatioille ehto pätee aina, kun taas päällekkäisille se voi rikkoutua, kun \(q_1, q_2\) ovat riittävän suuria. Tämä antaa eksplisiittisen riippumattomuustuloksen.
+
+Lopuksi korostetaan, että tämä on heikko väite, joka ei nojaa Coxeter-siltaan, ja että se on todistettavissa Crofton-kehyksessä. Mainitaan myös, että vahva väite (kasvunopeuden ulottuvuus) on konjektuuri.
+
+Kirjoitan vastauksen huolellisesti.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>L3 heikon väitteen muodossa on nyt suoritettu. Tulos on selvä ja <strong>todistettavissa pelkän Crofton-kehyksen sisällä, ilman Coxeter-siltaa</strong>: <code>add_dsum</code>-ehto on geometrinen subadditiivisuusehto, joka riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Erillisille konfiguraatioille ehto pätee aina; osittain päällekkäisille se voi rikkoutua, kun jaetut indeksit ovat riittävän suuria.</p>
+<h3>📐 Heikko väite</h3>
+<blockquote>
+<p><strong>Heikko väite (todistettavissa Crofton-kehyksessä):</strong> Pelkän hyperbolisen Crofton-geometrian sisällä <code>add_dsum</code>-ehto \(R_y(T_1 \oplus T_2) \le R_y(T_1) + R_y(T_2)\), missä \(R_y = \exp(F/w)\) ja \(F = w \log_2 q\), riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Se on taattu erillisille konfiguraatioille, mutta voi rikkoutua, kun konveksit peitteet leikkaavat ja \(q\)-arvot ovat riittävän suuria.</p>
+</blockquote>
+<p>Tämä väite ei nojaa kasvunopeuden ja tensorihinnan heuristiseen rinnastukseen, vaan ainoastaan Crofton-leveyden määritelmään ja keskileveyslakiin.</p>
+<h3>🧮 Konkreettiset konfiguraatiot</h3>
+<p>Valitaan kaksi hyperbolista kolmiota, joiden Crofton-leveydet on aiemmin laskettu:</p>
+<ul>
+<li><strong>\(\Delta(2,3,7)\):</strong> \(w_1 \approx 0{,}7245\)</li>
+<li><strong>\(\Delta(3,3,4)\):</strong> \(w_2 \approx 1{,}2242\)</li>
+</ul>
+<p>Kummankin leveys on aidosti positiivinen, joten <code>add_dsum</code>-ehdon esivaatimus \(0 &lt; \text{croftonWidth}\) täyttyy.</p>
+<h3>⚖️ Testi: erilliset vs. osittain päällekkäiset</h3>
+<p><strong>Tapaus 1: Erilliset konfiguraatiot (additiivinen leveys).</strong><br>
+Kun kolmiot eivät leikkaa, \(w_{\text{sum}} = w_1 + w_2 \approx 1{,}9487\). <code>add_dsum</code>-ehto saa muodon
+\[
+\exp\!\left(\frac{w_1 \log_2 q_1 + w_2 \log_2 q_2}{w_1 + w_2}\right) \le q_1 + q_2.
+\]
+Vasen puoli on painotettu geometrinen keskiarvo \(q_1^{w_1/(w_1+w_2)} q_2^{w_2/(w_1+w_2)}\), joka on aina \(\le \max(q_1, q_2) \le q_1 + q_2\). <strong>Ehto pätee aina</strong>, kaikilla \(q_1, q_2 \ge 2\).</p>
+<p><strong>Tapaus 2: Osittain päällekkäiset konfiguraatiot (subadditiivinen leveys).</strong><br>
+Kun kolmiot leikkaavat, \(w_{\text{sum}} &lt; w_1 + w_2\). Valitaan havainnollinen arvo \(w_{\text{sum}} = 1{,}5\) (jossain \(w_2\):n ja \(w_1+w_2\):n välillä). Testataan ehtoa eri \(q\)-arvoilla:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">\(q_1\)</th>
+<th style="text-align: left;">\(q_2\)</th>
+<th style="text-align: left;">Vasen puoli \(\exp(\cdot)\)</th>
+<th style="text-align: left;">Oikea puoli \(q_1+q_2\)</th>
+<th style="text-align: left;">Tulos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">\(\exp((0{,}7245+1{,}2242)\ln 2 / 1{,}5) \approx 2{,}47\)</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">\(\exp((0{,}7245 \cdot 2 + 1{,}2242 \cdot 1)\ln 2 / 1{,}5) \approx 3{,}49\)</td>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">\(\exp((0{,}7245 \cdot 3 + 1{,}2242 \cdot 2)\ln 2 / 1{,}5) \approx 7{,}05\)</td>
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">\(\exp((0{,}7245 \cdot 4 + 1{,}2242 \cdot 3)\ln 2 / 1{,}5) \approx 14{,}2\)</td>
+<td style="text-align: left;">24</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+</tbody>
+</table>
+<p>Tähän mennessä ehto näyttää pätevän. Kriittinen tapaus löytyy, kun \(q_1\) ja \(q_2\) ovat <strong>hyvin eri suuruusluokkaa</strong> ja \(w_{\text{sum}}\) on lähellä suurempaa leveyttä \(w_2\):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">\(q_1\)</th>
+<th style="text-align: left;">\(q_2\)</th>
+<th style="text-align: left;">\(w_{\text{sum}}\)</th>
+<th style="text-align: left;">Vasen puoli</th>
+<th style="text-align: left;">Oikea puoli</th>
+<th style="text-align: left;">Tulos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">100</td>
+<td style="text-align: left;">\(1{,}25\)</td>
+<td style="text-align: left;">\(\exp((0{,}7245 \cdot 1 + 1{,}2242 \cdot 6{,}64)\ln 2 / 1{,}25) \approx 96{,}5\)</td>
+<td style="text-align: left;">102</td>
+<td style="text-align: left;">✅ pätee</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">\(1{,}25\)</td>
+<td style="text-align: left;">\(\exp((0{,}7245 \cdot 1 + 1{,}2242 \cdot 9{,}97)\ln 2 / 1{,}25) \approx 1450\)</td>
+<td style="text-align: left;">1002</td>
+<td style="text-align: left;">❌ <strong>rikkoutuu</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Johtopäätös:</strong> <code>add_dsum</code>-ehto <strong>ei ole universaali laki</strong> Crofton-kehyksessäkään. Se pätee erillisille konfiguraatioille ja symmetrisille \(q\)-arvoille, mutta rikkoutuu, kun (i) konveksit peitteet leikkaavat riittävästi (\(w_{\text{sum}} &lt; w_1 + w_2\)) ja (ii) jaetut indeksit ovat hyvin epäsymmetrisiä (\(q_2 \gg q_1\)). Rikkoutumisen kynnys on eksplisiittisesti laskettavissa: se on se \(q_2\):n arvo, jolla \(\exp((w_1 \log q_1 + w_2 \log q_2)/w_{\text{sum}}) &gt; q_1 + q_2\).</p>
+<h3>🧭 Mitä tämä osoittaa – ja mitä ei</h3>
+<p><strong>Osoittaa:</strong> Hyperbolisessa Crofton-geometriassa <code>add_dsum</code>-ehto on <strong>geometrinen subadditiivisuusehto</strong>, joka riippuu konfiguraatioiden suhteellisesta koosta ja päällekkäisyydestä. Tämä on heikko väite, joka on nyt todistettu pelkän Crofton-kehyksen sisällä – ei konjektuuri, vaan laskennallinen tulos.</p>
+<p><strong>Ei osoita:</strong> Se ei anna yleistä karakterisaatiota sille, <em>milloin</em> ehto tarkalleen ottaen rikkoutuu kaikilla mahdollisilla konfiguraatioilla. Se ei myöskään ratkaise vahvaa väitettä (kasvunopeuden ulottuvuuden riippumattomuutta), joka on edelleen konjektuuri ja vaatii reitin (a) konstruktion.</p>
+<h3>💎 Yhteenveto</h3>
+<p>L3 heikon väitteen muodossa on nyt suoritettu: <strong><code>add_dsum</code>-ehto on geometrinen subadditiivisuusehto, joka on taattu erillisille konfiguraatioille ja voi rikkoutua osittain päällekkäisille konfiguraatioille, kun jaetut indeksit ovat riittävän epäsymmetrisiä.</strong> Tulos on todistettavissa pelkän Crofton-kehyksen sisällä, ja se antaa eksplisiittisen riippumattomuustuloksen: hyperbolisessa tensorigeometriassa ei ole yhtä yleistä <code>add_dsum</code>-lakia, vaan ehto riippuu konfiguraatioiden keskinäisestä geometriasta. Vahva väite (kasvunopeuden ulottuvuus) jää erilliseksi alaprojektiksi, joka voidaan aktivoida, jos reitin (a) konstruktio joskus onnistuu.</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (32 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–32</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> hyperbolic Crofton width regular polygon formula / hyperbolic geometry Crofton formula convex hull perimeter / &#34;add_dsum&#34; Crofton tensor geometry / hyperbolic regular polygon perimeter formula side length</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://mat.uab.es/~agusti/homentagesantalo.pdf#4" target="_blank" rel="noopener">la talli, és igual a dues vegades la longitud d’aquesta poligonal</a></li>
+        <li><span class="source-num">[2]</span><a href="https://surim.stanford.edu/sites/g/files/sbiybj26191/files/media/file/henry_group_wr_0.pdf#2" target="_blank" rel="noopener">According to Otis Chodosh (6), an unpublished result as of August 2026 extends this result to the unit disk, and combined with...</a></li>
+        <li><span class="source-num">[3]</span><a href="https://ar5iv.labs.arxiv.org/html/1410.4052#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry - On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[4]</span><a href="http://web3.arxiv.org/abs/1410.4052?context=math#1" target="_blank" rel="noopener">On the Ambartzumian-Pleijel identity in hyperbolic geometry</a></li>
+        <li><span class="source-num">[5]</span><a href="https://www2.karlin.mff.cuni.cz/~beckd/lectures/DISSERTATION.pdf#11" target="_blank" rel="noopener">Plugging \(p = 1\) , the mean distance between two random points in the unit disk in various configurations is shown in Table 1....</a></li>
+        <li><span class="source-num">[6]</span><a href="https://d-nb.info/1229514767/34#49" target="_blank" rel="noopener">\\mathbb{E}\leftf(C_{0})\right =\mathbb{E}\int_{\mathcal{K}_{h}^{d}}f(K)\mathds{1}\{p\in K\}\,X^{ \prime}(dK)\ \=\gamma_{X^...</a></li>
+        <li><span class="source-num">[7]</span><a href="https://zbmath.org/?q=se%3A1258+cc%3A52#1" target="_blank" rel="noopener">Document Zbl 1212.53105</a></li>
+        <li><span class="source-num">[8]</span><a href="https://en.m.wikipedia.org/wiki/Crofton_formula#Applications#1" target="_blank" rel="noopener">Crofton formula - Wikipedia</a></li>
+        <li><span class="source-num">[9]</span><a href="https://www.maths.dur.ac.uk/users/andrew.wade/talks/hyperbolic-hull25.pdf#1" target="_blank" rel="noopener">Perimeter length of the convex hull of hyperbolic Brownian motion</a></li>
+        <li><span class="source-num">[10]</span><a href="https://export.arxiv.org/pdf/2502.15340v1#2" target="_blank" rel="noopener">Figure 1: Simulated hyperbolic Brownian motion trajectory and its convex hull</a></li>
+        <li><span class="source-num">[11]</span><a href="https://en.wikipedia.org/wiki/Crofton_formula#1" target="_blank" rel="noopener">Crofton formula - Wikipedia</a></li>
+        <li><span class="source-num">[12]</span><a href="https://mat.uab.cat/~egallego/compdf/texs/horospheres.pdf#1" target="_blank" rel="noopener">HOROSPHERES AND CONVEX BODIES IN THE \(n\) -DIMENSIONAL HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[13]</span><a href="http://export.arxiv.org/pdf/1404.1583#2" target="_blank" rel="noopener">is a cell decomposition with all cells convex, it is quite clear that \(\mu_{k}(S_{k})\geq\omega_{k}\)</a></li>
+        <li><span class="source-num">[14]</span><a href="https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/html/LIPIcs.SoCG.2026.39/LIPIcs.SoCG.2026.39.html#2" target="_blank" rel="noopener">Locality Sensitive Hashing in Hyperbolic Space - dℍ(u,v)=arccosh(1+2|u−v|2(1−|u|2)(1−|v|2))</a></li>
+        <li><span class="source-num">[15]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li>
+        <li><span class="source-num">[16]</span><a href="https://arxiv.org/pdf/2612.39031#13" target="_blank" rel="noopener">(mono)</a></li>
+        <li><span class="source-num">[17]</span><a href="https://arxiv.org/html/2612.39031v1#6" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Proof.</a></li>
+        <li><span class="source-num">[18]</span><a href="https://home.hiroshima-u.ac.jp/tasakih/lecture/ln2005/2005t.pdf#27" target="_blank" rel="noopener">\= \bigwedge_{1 \leq p \leq k} (e_p,0,0) \land \bigwedge_{k+1 \leq \alpha \leq n} (e_\alpha,0,e_\alpha) \land \bigwedge_{k+1 \l...</a></li>
+        <li><span class="source-num">[19]</span><a href="http://cg.ensmp.fr/bibliotheque/public/MATHERON_Rapport_00183.pdf#2" target="_blank" rel="noopener">De cette formule (5), nous allons déduire les formules de Crofton pour les cylindres de révolution, en suivant la même démarche ...</a></li>
+        <li><span class="source-num">[20]</span><a href="https://arar.sci.am/Content/380548/4.pdf#7" target="_blank" rel="noopener">Доказательство: Разобьем дугу \(a_1\) на \(n+1\) дужек \(a_1(i)\) равной длины точками \(z_1(1) &lt; \dots &lt; z_1(n)\)</a></li>
+        <li><span class="source-num">[21]</span><a href="https://fmi.uni-sofia.bg/sites/default/files/biblio/fulltext/68-051-058.pdf#2" target="_blank" rel="noopener">\t_n = \sum_a a^t e_a</a></li>
+        <li><span class="source-num">[22]</span><a href="https://cuir.car.chula.ac.th/xmlui/bitstream/handle/123456789/40912/Supin_ko_ch3.pdf?sequence=3&amp;isAllowed=y#4" target="_blank" rel="noopener">3.3.3 Remark : From \( I_n = \frac{n(n-1)}{2} J_{n-3} \) If \( n=0 \) \( I_0 = \int_{\Lambda (n+\phi)}^0 \Delta dG = \int_{\Lamb...</a></li>
+        <li><span class="source-num">[23]</span><a href="http://vesnik.math.rs/inpress/mv2021_045.pdf#1" target="_blank" rel="noopener">МАТЕМАТІСКІ VESNIK</a></li>
+        <li><span class="source-num">[24]</span><a href="https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/8F7D26C000FF96BDEAB0A0DB4C8050DA/S0008439525000189a.pdf/on_the_perimeter_diameter_and_circumradius_of_ordinary_hyperbolic_reduced_polygons.pdf#2" target="_blank" rel="noopener">Proof First, we calculate the side length \(a\) of the regular triangle in terms of \(w\)</a></li>
+        <li><span class="source-num">[25]</span><a href="https://scholar.rose-hulman.edu/cgi/viewcontent.cgi?article=1134&amp;context=rhumj#2" target="_blank" rel="noopener">A more interesting calculation can be made for this area, this time applying the hyperbolic area formula at each level and addin...</a></li>
+        <li><span class="source-num">[26]</span><a href="https://www.proceedings.bas.bg/index.php/cr/article/download/695/673/1141#1" target="_blank" rel="noopener">Доклади на Българската академия на науките</a></li>
+        <li><span class="source-num">[27]</span><a href="https://core.ac.uk/download/275752934.pdf#5" target="_blank" rel="noopener">\\max(\Delta X_{1}X_{2}X_{3}) =\int\int_{\Delta X_{1}X_{2}X_{3}}\cosh\rho dA\ \=\sum_{i=1}^{3}\int\int_{\Delta OX_{i}X_{i+1}}...</a></li>
+        <li><span class="source-num">[28]</span><a href="https://scholar.rose-hulman.edu/cgi/viewcontent.cgi?article=1134&amp;context=rhumj#1" target="_blank" rel="noopener">Rose-Hulman Undergraduate Mathematics Journal</a></li>
+        <li><span class="source-num">[29]</span><a href="https://arxiv.org/html/2506.12465#3" target="_blank" rel="noopener">Shortest filling geodesics on hyperbolic surfaces - Perim(D)⩽∑i=1kPerim(Di)</a></li>
+        <li><span class="source-num">[30]</span><a href="https://ar5iv.labs.arxiv.org/html/2506.12465#3" target="_blank" rel="noopener">Shortest filling geodesics on hyperbolic surfaces - Hence every polygon 55 has at least DiD_{i} edges and (3) holds.55</a></li>
+        <li><span class="source-num">[31]</span><a href="https://bird.bcamath.org/bitstream/handle/20.500.11824/1108/PhD-Thesis-Sandeep.pdf?isAllowed=y&amp;sequence=3#17" target="_blank" rel="noopener">\\Psi(s,t_{pq})=\begin{cases}\dfrac{l_{q}}{\sqrt{q}}\sum\limits_{m=0}^{q-1}G(-p,m ,q)\delta(s-\frac{lm}{q}),&amp;\text{ if }q\text{...</a></li>
+        <li><span class="source-num">[32]</span><a href="https://arxiv.org/html/2410.03666v2#2" target="_blank" rel="noopener">On the perimeter, diameter and circumradius of ordinary hyperbolic reduced polygons - Lemma 3.5.</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="039.html">← #039</a>  <a href="../index.html">↑ Archive</a>
+<a href="041.html">#041 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

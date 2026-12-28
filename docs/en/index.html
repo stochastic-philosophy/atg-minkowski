@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Archive — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="index.html" class="active">Archive</a>
+      <a href="tree.html">Decision Tree</a>
+      <a href="sources.html">Sources</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../index.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+<div class="lang-notice">
+  <span>🌐 English view of the original Finnish research archive (0/52 full dialogues translated; overview, titles &amp; decision tree in English).</span>
+  <a class="badge accent" href="../index.html">Original Finnish →</a>
+</div>
+
+<div class="hero">
+  <h1>Arithmetic Tensor Geometry in Minkowski Metric</h1>
+<p class="sub">Indefinite metric → hyperbolic Crofton width → weak subadditivity and preflat theory</p><p style="margin:0 0 14px;font-size:0.93rem">An exploratory research log investigating whether Euclidean Arithmetic Tensor Geometry (ATG) generalizes to indefinite Minkowski signature. Through iterative course corrections and audits, the work has crystallized around hyperbolic Crofton-width preflat theory, a three-regime classification, and an exact binary-entropy constant κ.</p>  <div class="stats">
+    <span class="stat"><strong>52</strong> turns</span>
+    <span class="stat"><strong>1</strong> sessions</span>
+    <span class="stat"><strong>1160</strong> unique sources</span>
+    <span class="stat"><strong>0</strong> Colab notebooks</span>
+    <a class="stat" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener">GitHub Repo ↗</a>
+  </div>
+  <div class="hero-actions">
+    <button type="button" class="copy-btn" data-copied-label="✓ Copied to clipboard!" data-fail-label="⚠ Copy from preview" onclick="copyBootstrapPrompt(this)">📋 Copy DeepSeek Bootstrap Prompt</button>
+    <a class="ghost-btn" href="#current-state" onclick="openCurrentStateSection()">📄 Read CURRENT_STATE</a>
+    <a class="ghost-btn" href="tree.html">🌿 Decision Tree</a>
+  </div>
+</div>
+
+<section id="current-state" class="card">
+  <div class="state-header">
+    <div>
+      <div class="role-label" style="margin-bottom:2px"><span>Bootstrap Memory &amp; Current Status</span></div>
+      <h2 style="margin:0;font-size:1.18rem">CURRENT_STATE &amp; Starting a New DeepSeek Session</h2>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <button type="button" class="copy-btn" data-copied-label="✓ Copied to clipboard!" data-fail-label="⚠ Copy from preview" onclick="copyBootstrapPrompt(this)">📋 Copy DeepSeek Bootstrap Prompt</button>
+<a class="ghost-btn" href="../memory/CURRENT_STATE.md">Raw CURRENT_STATE</a>      <a class="ghost-btn" href="../memory/BOOTSTRAP_PROMPT_en.md">Prompt .md</a>
+    </div>
+  </div>
+  <details id="current-state-fold" class="fold">
+    <summary><span>📄 Read full CURRENT_STATE (rendered with mathematical notation)</span><span style="font-size:0.8rem">Open</span></summary>
+    <div class="fold-body md-body"><h1>CURRENT_STATE — Aritmeettinen tensorigeometria Minkowskin metriikassa</h1>
+<p><strong>Päivitetty:</strong> 2026-12-26 (merkinnät 001–052)
+<strong>Projekti:</strong> <code>ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC</code>
+<strong>Repository:</strong> <code>stochastic-philosophy/atg-minkowski</code></p>
+<h2>1. Tutkimuskysymys ja nykyinen linjaus (Polku 2 — Puhdas hyperbolinen preflat-teoria)</h2>
+<p>Alkuperäinen kysymys on, voidaanko OpenAI:n (2026) euklidisen aritmeettisen tensorigeometrian (ATG) viitekehys — sijoitetut tensorit, geometrinen hintafunktionaali $F(T;x)$, keskileveyslaki ja yhteys Strassenin asymptoottiseen spektriin — yleistää indefiniittiin Minkowskin metriikkaan.</p>
+<p>Merkinnöissä <code>025–026</code> valittiin <strong>Polku 2</strong> (itsenäinen <em>preflat</em>-spektriteoria hyperboliselle Crofton-leveydelle). Merkinnöissä <code>029–039</code> tutkittiin hyperbolisen spektrin moniulotteisuutta Coxeter-ryhmien kasvunopeuden kautta, mutta <strong>L1-auditointi (<code>039</code>)</strong> osoitti, että Coxeter-sillassa on skaala- ja summaoperaatioesteitä, joten <em>vahva väite</em> (kasvunopeus erillisenä tensoripreflatina) kirjattiin avoimeksi konjektuuriksi ja tutkimus keskitettiin <strong>puhtaaseen hyperboliseen Crofton-preflat-kehykseen (<code>040–052</code>)</strong>. Tässä kehyksessä on nyt saatu <strong>muodosta riippumaton yleinen preflat-teoreema (M0)</strong> sekä <strong>eksakti binäärientropiatarkennus $\kappa = 2^{-H_2(a)}$ (M2/M3)</strong>.</p>
+<h2>2. Keskeiset tulokset, itseoikaisut ja minimimallien kirjanpito (001–052)</h2>
+<h3>A. Perusta ja kurssinkorjaukset (<code>001–028</code>)</h3>
+<ul>
+<li><strong>Vaihe 1 (<code>004</code>):</strong> Euklidinen ydin, neljä peruslakia, keskileveyslaki ja summalaki (Strassen-yhteys) kirjattu auki.</li>
+<li><strong>Indefiniitin metriikan esteet (<code>005–008</code>):</strong> Suora pseudo-euklidinen korvaus rikkoutuu; parien summan kandidaatti D kumottiin (<code>007</code>); avaruudellisten suuntien hyperboloidi $\mathbb{H}^n$ on ei-kompakti, kun taas nollasuunnat eivät määrää $\ge 2$D-geometriaa.</li>
+<li><strong>Hyperbolinen Crofton-leveys (<code>009–024</code>):</strong> Quermassintegraalin $W_1$ tilalle nostettiin kanoninen hyperbolinen <strong>Crofton-leveys</strong> $W_C(S) = \tfrac{1}{2}\operatorname{perim}(\operatorname{conv}(S))$ (Liouville–Santaló-mitta, $\mathrm{SL}_2(\mathbb{R})$-invariantti; Lean 4: <code>smithian-rr/atg</code>). Eto (2026) osoittaa, että Crofton-funktionaali on <em>preflat</em>, ei automaattisesti <em>flat</em>, ja leikkaavilla peitteillä $W_C$ on aidosti subadditiivinen ($W_{\text{sum}} &lt; W_1 + W_2$).</li>
+</ul>
+<h3>B. Moniulotteinen spektri, minimimalli M1 ja L1–L2-auditointi (<code>029–039</code>)</h3>
+<ul>
+<li><strong>Kolmen spektrisuureen vertailu (<code>029–031</code>):</strong> Neljällä hyperbolisella kolmioryhmällä ($\Delta(2,3,7)$, $\Delta(2,3,8)$, $\Delta(3,3,4)$, $\Delta(4,4,4)$) geometriset suureet (Crofton-leveys $W_C$ ja pinta-ala $A = \pi(1 - \tfrac{1}{p} - \tfrac{1}{q} - \tfrac{1}{r})$) järjestyvät identtisesti, mutta Coxeter-ryhmän kasvunopeus $\tau$ järjestyy päinvastoin ($\Delta(4,4,4)$:llä pienin $\tau \approx 1{,}0322$ mutta suurin $W_C \approx 2{,}2929$).</li>
+<li><strong>Vektorimuotoinen <code>add_dsum</code> ja M1-auditointi (<code>032–038</code>):</strong> L2-testissä haettiin $\Delta(3,3,4)$:n tarkka kasvunopeus NumberDB:stä ($\tau \approx 1{,}401268$, $\log\tau \approx 0{,}3374$; suhde $\log\tau/(W_C\ln 2) \approx 0{,}398$).</li>
+<li><strong>L1-auditointi ja keskeiset korjaukset (<code>039</code>):</strong>
+  1. <strong>Korjaus suoraan tuloon:</strong> Vakiomuotoisella sanamitalla $\tau(G_1 \times G_2) = \max(\tau_1, \tau_2)$ (ei $\tau_1\tau_2$, kuten kohdassa <code>034</code> oletettiin), jolloin subadditiivisuus ei rikkoudu suorassa tulossa koskaan; sen sijaan vapaa tulo rikkoo ($\tau(\mathbb{Z}*\mathbb{Z}) = 3 &gt; 1+1$).
+  2. <strong>Kokonaislukuarvoisen $q$:n rajoite:</strong> Kohdan <code>036</code> esimerkki $F=0{,}3$ ei ole toteutettavissa kokonaisluvulla $q \ge 2$ ($\Delta(2,3,7)$:llä $q=2 \implies F \approx 0{,}502$).
+  3. <strong>Väitteen jako:</strong> <em>Vahva väite</em> (Coxeter-kasvunopeus tensoripreflatina) on avoin konjektuuri; <em>heikko väite</em> (riippuvuus suhteellisesta koosta ja päällekkäisyydestä puhtaassa Crofton-kehyksessä) on todistettavissa.</li>
+</ul>
+<h3>C. Puhdas Crofton-kehys: kolme aluetta, $\kappa = 2^{-H_2(a)}$ ja yleinen teoreema M0 (<code>040–052</code>)</h3>
+<p>Olkoot kahden konfiguraation Crofton-leveydet $w_1 \le w_2$ ja yhdisteen leveys $w_{\text{sum}} \in [w_2, w_1+w_2]$, ja määritellään $a = w_1/w_{\text{sum}}$, $b = w_2/w_{\text{sum}}$, $s = a+b \ge 1$. Kanta-2-spektripisteelle <code>add_dsum</code>-ehto pelkistyy muotoon $g(q_1, q_2) := \frac{q_1^a q_2^b}{q_1 + q_2} \le 1$ (<code>042</code>, korjasi myös <code>040–041</code>:n $w_{\text{sum}}$-taulukkosekaannuksen):</p>
+<ul>
+<li><strong>Kolmen alueen luokittelu (<code>042–044</code>):</strong></li>
+<li><strong>Alue A ($s = 1$, erilliset peitteet):</strong> Puhdas subadditiivisuus — <code>add_dsum</code> pätee aina (AM–GM).</li>
+<li><strong>Alue B ($s &gt; 1, b &lt; 1$, osittainen päällekkäisyys ilman sisältymistä):</strong> Rikkoutuminen on väistämättä <strong>ikkunoitua</strong> äärellisellä välillä $[q_2^-, q_2^+]$, kun $q_1 &gt; q_1^* = [b^b(1-b)^{1-b}]^{-1/(s-1)}$. Pysyvää rikkoutumista ei esiinny, koska $g(q_2) \to 0$ molemmissa päissä (<code>044</code>). Symmetrinen ehto $q_1=q_2=q$ rikkoutuu heti, kun $q &gt; 2^{1/(s-1)}$.</li>
+<li><strong>Alue C ($b = 1$, sisältyminen $w_{\text{sum}} = w_2$):</strong> Ainoa <strong>pysyvän rikkoutumisen</strong> tapaus ($q_2 &gt; q_1/(q_1^a - 1)$).</li>
+<li><strong>Uniformin vakion divergenssi (<code>045</code>):</strong> Homogeenisuuden $g(\lambda q_1, \lambda q_2) = \lambda^{s-1} g(q_1, q_2)$ vuoksi äärellistä uniformia weak-subadditiivisuusvakiota $C_{\min}(a,b) = \sup_{q_1,q_2\ge 2} g$ <strong>ei ole olemassa</strong> ($C_{\min} = \infty$ aina, kun $s &gt; 1$).</li>
+<li><strong>Eksakti skaalauslaki ja binäärientropiavakio $\kappa$ (<code>046–047</code>):</strong> Rajoitetulle aakkoskoolle $q_i \le Q$ saadaan <strong>korjattu eksakti tulos (<code>047</code>, korjasi kohdan <code>046</code> kaavan $h(b)$)</strong>:
+  $$C_{\min}(a,b;Q) = \kappa\, Q^{s-1}, \qquad \kappa = h(a) = a^a(1-a)^{1-a} = 2^{-H_2(a)},$$
+  joka pätee <strong>eksaktisti</strong> kaikilla $Q \ge Q_0 = 2(1-a)/a$ (varmennettu numeerisesti $\Delta(2,3,7) + \Delta(3,3,4)$ -parilla seitsemällä päällekkäisyysasteella).</li>
+<li><strong>Ei-Coxeter-monikulmiot ja muodosta riippumattomuus (<code>048–050</code>):</strong> Hyperbolisen suorakulmion mahdottomuus korjattiin (<code>049</code>, kulmasumma $&lt; 2\pi$); Sommervillen kaavoilla rakennetuilla kahdella eri muotoisella hyperbolisella <strong>suorakulmaisella viisikulmiolla</strong> ($w \approx 2{,}70$, $a = 2/3$) saatiin identtinen $\kappa \approx 0{,}529$, mikä osoittaa $\kappa$:n riippuvan vain suhteellisesta leveydestä $a$.</li>
+<li><strong>Yleinen preflat-teoreema M0 ja $\kappa$-vertailu (<code>051–052</code>):</strong> Kirjallisuuden preflat-teoria antaa kaikille preflateille (muodosta riippumatta) heikennetyn summalain
+  $$R_y(S+T) \le 2\max\bigl(R_y(S), R_y(T)\bigr) \iff F(S+T; y) \le \max\bigl(F(S;y), F(T;y)\bigr) + w(y)\log 2.$$
+  Konkreettisessa vertailussa (<code>052</code>, $\Delta(2,3,7)$ + suorakulmainen viisikulmio, $W_{\text{sum}} = 2{,}8$, $q=4$) yleinen M0-raja antaa löysän ylärajan $8{,}191$ (todellinen $5{,}6$), kun taas $\kappa$-tarkennus antaa $C_{\min}(4) \approx 0{,}77 &lt; 1$ ja eksplisiittisen kynnyksen.</li>
+</ul>
+<h3>D. Minimimallien kirjanpito</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Malli</th>
+<th style="text-align: left;">Määritelmä ja oletukset</th>
+<th style="text-align: left;">Tila &amp; kattavuus (<code>052</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>M0 (yleinen preflat)</strong></td>
+<td style="text-align: left;">$F(S+T;y) \le \max(F(S;y),F(T;y)) + w(y)\log 2$</td>
+<td style="text-align: left;"><strong>Yleinen, muodosta riippumaton</strong> tulos kaikille preflateille (<code>051</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>M1 (Coxeter-riippumattomuus)</strong></td>
+<td style="text-align: left;">$\Delta(2,3,7)$, $F=0{,}3$, $F_{\text{growth}} \equiv \log\tau$</td>
+<td style="text-align: left;"><strong>Auditoitu &amp; rajattu (<code>037–039</code>):</strong> $F=0{,}3$ ei kokonaisluku-$q$; vahva Coxeter-väite avoin konjektuuri.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>M2 (rajoitettu aakkoskoko)</strong></td>
+<td style="text-align: left;">Puhdas Crofton, 2 komponenttia, $2 \le q_i \le Q$</td>
+<td style="text-align: left;"><strong>Eksakti (<code>045, 047</code>):</strong> $C_{\min}(Q) = \kappa Q^{s-1}$ kaikilla $Q \ge Q_0 = 2(1-a)/a$.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>M3 (normalisoitu $\kappa$)</strong></td>
+<td style="text-align: left;">$\kappa = h(a) = 2^{-H_2(a)}$, $a = w_1/w_{\text{sum}}$</td>
+<td style="text-align: left;"><strong>Eksakti M2:n sisällä (<code>047–050</code>);</strong> muodosta riippumaton, riippuu vain $a$:sta.</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Hylätyt, kumotut ja korjatut linjat</h2>
+<ul>
+<li><strong>006-A:</strong> Itseisarvollinen intervalli $|d^2|^{1/2}\log d$ (rikkoo kausaalisuuden ja kolmioepäyhtälön).</li>
+<li><strong>006-D (kumottu <code>007</code>):</strong> Avaruudellisten parien summa (ei redusoidu euklidiseen keskileveyteen $\ge 3$ pisteelle).</li>
+<li><strong>007-a:</strong> Kausaalinen timantti / rajaus (rikkoo Lorentz-invarianssin).</li>
+<li><strong>008-A &amp; 008-B:</strong> Avaruudellinen halkaisija (liian karkea) ja nollasuuntien $\sqrt{W_+ W_-}$ (kolmiolla $1{,}366 \neq 1{,}5$).</li>
+<li><strong>010-$W_1$ (korvattu <code>011</code>):</strong> Hyperbolinen quermassintegraali $W_1$ korvattiin kanonisella Crofton-leveydellä $W_C$.</li>
+<li><strong>034/036 (korjattu <code>039</code>):</strong> Oletus $\tau(G_1\times G_2)=\tau_1\tau_2$ kumottu (oikea: $\max(\tau_1,\tau_2)$); $F=0{,}3$ ei toteudu kokonaisluku-$q$:lla.</li>
+<li><strong>040–041 (korjattu <code>042</code>):</strong> L3-taulukon $w_{\text{sum}}=1{,}5$ vs. $1{,}25$ -laskuvirhe korjattu yleisellä kaavalla.</li>
+<li><strong>045:</strong> Äärellinen uniformi $C_{\min}$ rajoittamattomille $q$:ille mahdoton ($C_{\min} = \infty$ aina, kun $s&gt;1$).</li>
+<li><strong>046 (korjattu <code>047</code>):</strong> $\kappa = h(b)$ korjattu muotoon $\kappa = h(a)$ ($a = w_1/w_{\text{sum}}$).</li>
+<li><strong>048 (korjattu <code>049</code>):</strong> Hyperbolista 4-kulmaista suorakulmiota ei ole olemassa; korvattu suorakulmaisella viisikulmiolla.</li>
+</ul>
+<h2>4. Keskeiset lähteet ja formalisaatiot</h2>
+<ul>
+<li><strong>Tokuhiro Eto (2026):</strong> <em>The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</em> (arXiv, Lean — preflat vs. flat, heikennetty summalaki).</li>
+<li><strong>smithian-rr/atg &amp; smithian/atg (2026):</strong> <em>Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4</em>.</li>
+<li><strong>Sekinal/atg-theory (Chapter V):</strong> <em>Hyperbolic Tensor Geometry</em> ($\le 4$ pistettä; koko taso avoin).</li>
+<li><strong>Knoerr (2026):</strong> <em>Hadwiger's Theorem on hyperbolic space</em> &amp; <em>Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets</em>.</li>
+<li><strong>Bernig, Faifman &amp; Solanes (2022):</strong> <em>Crofton formulas in pseudo-Riemannian space forms</em> (Compositio Mathematica — jakautumat, signatuuririippumattomuus).</li>
+<li><strong>Funk-geometria (tammikuu 2026):</strong> <em>Cauchy's Surface Area Formula in the Funk Geometry</em>.</li>
+<li><strong>NumberDB / Kellerhals &amp; Liechti (2023) / Howarth &amp; Nagnibeda (2025):</strong> Hyperbolisten Coxeter-kolmioryhmien kasvunopeudet ($\Delta(2,3,7)$ Lehmerin luku, $\Delta(3,3,4) \approx 1{,}401268$).</li>
+<li><strong>Sommerville / hyperbolinen trigonometria:</strong> Suorakulmaisten hyperbolisten viisikulmioiden sivukaavat.</li>
+<li><strong>hexagonmath.org (joulukuu 2026):</strong> <em>Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices</em>.</li>
+</ul>
+<h2>5. Rinnakkaiset avoimet paluupisteet (katso <code>DECISION_TREE.md</code>)</h2>
+<ul>
+<li><strong>Polku 1 (sivupolut):</strong> <strong>1a</strong> Funk-geometrian Crofton-kaava; <strong>1b</strong> pseudoriemannin Crofton-jakautumat (Bernig–Faifman–Solanes 2022); <strong>1c</strong> monotoniset Hadwiger-lauseet; <strong>1d</strong> hyperbolinen Ambartzumian–Pleijel-identiteetti.</li>
+<li><strong>Alaprojektit Polun 2 varrella:</strong> L1 reitti (a) (vahva Coxeter-konjektuuri, <code>039</code>), pinta-alakynnyksen lasku (<code>033</code>), Gromov-normi &amp; kvanttiresurssiteoria (<code>027</code>), ei-konveksit joukot / painotetut mitat (<code>044</code>), kaksikomponenttinen Minkowski-funktionaali $F=(F_{\text{space}}, F_{\text{time}})$ (<code>006/007</code>), Polku B (<code>016</code>), koko hyperbolinen taso $&gt;4$ pistettä (<code>011</code>).</li>
+</ul>
+<h2>6. Avoimet askeleet (seuraava istunto)</h2>
+<ol>
+<li><strong>Koneellinen ja formaali yhteismitallisuustarkistus (<code>042–052</code>, Colab/Python):</strong>
+   * Tarkistetaan M0-teoreeman ($F(S+T) \le \max(F_1,F_2) + W_{\text{sum}}\log 2$) ja M2/M3-mallin ($g = q_1^a q_2^b/(q_1+q_2)$, joka olettaa $F_{\text{sum}} = F_1 + F_2$) välinen tarkka suhde, sekä selkeytetään kohdan <code>052</code> merkintä ($Q_0 = 2(1-a)/a$ eksaktiuskynnyksenä vs. $Q_{\text{crit}} = \kappa^{-1/(s-1)}$ rikkoutumiskynnyksenä).
+   * Lasketaan Pythonilla/Colabissa todellinen hyperbolisen yhdisteen $\operatorname{conv}(P_1 \cup P_2)$ ympärysmitta ja $W_{\text{sum}}$ konkreettisille päällekkäisille kärkipisteille (tähän asti $W_{\text{sum}}$ on valittu havainnollisena parametrina kuten $1{,}5$ tai $2{,}8$).</li>
+<li><strong>Yleistys $N \ge 3$ komponenttiin:</strong> Tutkitaan, miten kolmijako (Alueet A, B, C) ja entropiavakio $\kappa = 2^{-H_2(a)}$ yleistyvät $N$ päällekkäiselle hyperboliselle konfiguraatiolle (Shannonin $N$-osainen entropia $2^{-H(a_1,\dots,a_N)}$?).</li>
+<li><strong>Sillan rakentaminen takaisin Minkowskin metriikkaan (Vaihe 3 tai Polku 1a/1b):</strong> Nyt kun hyperbolisen avaruudellisen sektorin heikennetty summalaki (M0) ja eksakti $\kappa$-rakenne (M2/M3) on selvitetty, tutkitaan joko (i) siirtyykö M0-tyyppinen heikennetty preflat-summalaki <strong>Funk-geometriaan (Polku 1a)</strong> tai <strong>pseudoriemannin Crofton-jakautumiin (Polku 1b)</strong>, tai (ii) miten aikamainen komponentti $F_{\text{time}}$ kytketään rinnalle kaksikomponenttisessa Minkowskin teoriassa.</li>
+</ol>
+<h2>7. Työskentelyperiaate: Umpikujat, uudelleenmuotoilu ja uuden matematiikan luonnostelu</h2>
+<p>Tämä on tutkiva kehitysohjelma, ei pelkkä kirjallisuuskatsaus. Valmista, suoraan sovellettavaa matematiikkaa ei todennäköisesti ole vielä olemassa. Jos tutkimus törmää umpikujaan tai rakenteelliseen esteeseen (kuten tunnettujen aksioomien rikkoutumiseen), <strong>älä pysähdy pelkkään "tämä on avoin ongelma" -toteamukseen</strong>, vaan siirry tutkivaan ja konstruktiiviseen moodiin:</p>
+<ol>
+<li><strong>Tavoitteen tai esitystavan uudelleenmuotoilu:</strong> Arvioi, vaatiiko este nykyisen käsitteen (esim. Crofton-leveyden tai summalain) vaihtamista uuteen esitystapaan, heikennettyyn/muokattuun aksioomajoukkoon tai kokonaan uuden matemaattisen objektin määrittelemiseen.</li>
+<li><strong>Rohkeat ja epäintuitiiviset kokeilut:</strong> Ehdota avoimesti myös ratkaisuja, jotka eivät ensisilmäyksellä näytä intuitiivisesti oikeilta tai vakiintuneen teorian mukaisilta (esim. poikkeavat mitta-, allekirjoitus-, normalisointi- tai korvausrakenteet).</li>
+<li><strong>Rakenneanalogiat muilta aloilta:</strong> Hae aktiivisesti innovatiivisia analogioita sekä euklidisen ja hyperbolisen geometrian että lineaaristen ja epälineaaristen systeemien matemaattisista työkaluista (esim. integraaligeometria, kartio- ja operaattoriduaalisuus, tropikaalinen / max-plus-algebra, epälineaarinen analyysi, geodeettiset virtaukset, subadditiivinen ergoditeoria, termodynaaminen formalismi, faasisiirtymät ja renormalisointi).</li>
+<li><strong>Episteeminen kuri ja testattavuus:</strong> Erota aina selkeästi toisistaan <em>(a) vakiintunut/kirjallisuudesta löytyvä tulos</em> ja <em>(b) oma spekulatiivinen konstruktio tai analogia</em>. Liitä jokaiseen uuteen ehdotukseen vähintään yksi konkreettinen pienois- tai vastaesimerkki (esim. 2–4 pisteen konfiguraatio tai laskettava rajatapaus), jolla idea voidaan välittömästi testata tai kumota.</li>
+</ol></div>
+  </details>
+  <details class="fold" style="margin-bottom:0">
+    <summary><span>🚀 Preview copyable bootstrap prompt (last 5 active turns)</span><span style="font-size:0.8rem">Show</span></summary>
+    <div class="fold-body"><pre class="prompt-preview"><code>Let&#39;s continue the research project: Arithmetic Tensor Geometry in Minkowski Metric.
+The full external research memory and log are published in this GitHub Pages archive (original primary logs in Finnish, English overview available).
+
+Please read these bootstrap files first:
+- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
+- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Full archive directory (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
+- Machine-readable index (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
+- Web source index (1160 unique sources): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
+
+Most recent 5 research turns (clean .md files):
+- [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
+- [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
+- [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
+- [#051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2) (2026-12-26 01:53): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
+- [#052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus (2026-12-26 01:57): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
+
+After reading the bootstrap memory:
+1. Confirm briefly which files you were able to open directly from the archive.
+2. Maintain strict epistemic separation between (i) established literature, (ii) explicitly derived/verified results in this log, and (iii) open questions or conjectures.
+3. Briefly summarize the current state and propose the best-justified next step based on the open branches in CURRENT_STATE and DECISION_TREE.</code></pre></div>
+  </details>
+  <script type="text/plain" id="bootstrap-prompt-src">Let's continue the research project: Arithmetic Tensor Geometry in Minkowski Metric.
+The full external research memory and log are published in this GitHub Pages archive (original primary logs in Finnish, English overview available).
+
+Please read these bootstrap files first:
+- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
+- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Full archive directory (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
+- Machine-readable index (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
+- Web source index (1160 unique sources): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
+
+Most recent 5 research turns (clean .md files):
+- [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
+- [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
+- [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
+- [#051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2) (2026-12-26 01:53): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
+- [#052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus (2026-12-26 01:57): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
+
+After reading the bootstrap memory:
+1. Confirm briefly which files you were able to open directly from the archive.
+2. Maintain strict epistemic separation between (i) established literature, (ii) explicitly derived/verified results in this log, and (iii) open questions or conjectures.
+3. Briefly summarize the current state and propose the best-justified next step based on the open branches in CURRENT_STATE and DECISION_TREE.</script>
+</section>
+
+
+<div class="controls">
+  <input class="search-input" id="q" type="search" placeholder="Search titles, turn numbers, or summaries..." oninput="applyFilters()">
+  <input type="checkbox" id="showMeta" checked hidden>
+</div>
+
+<h2 class="phase-title">Osa I: Tausta ja tutkimusohjelman tiekartta (001–003)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="001 aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet  aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet " href="entries/001.html">
+    <span class="entry-num">#001</span>
+    <span>
+      <span class="entry-title">Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 15</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="002 euklidinen lähtökohta ja minkowskin yleistyksen kysymys  euklidinen lähtökohta ja minkowskin yleistyksen kysymys " href="entries/002.html">
+    <span class="entry-num">#002</span>
+    <span>
+      <span class="entry-title">Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 35</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="003 minkowskin aritmeettisen tensorigeometrian tiekartta (vaiheet 1–4)  minkowskin aritmeettisen tensorigeometrian tiekartta (vaiheet 1–4) " href="entries/003.html">
+    <span class="entry-num">#003</span>
+    <span>
+      <span class="entry-title">Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 80</span>    </span>
+  </a>
+</div>
+<h2 class="phase-title">Osa II: Vaihe 1 — Euklidinen ydin (004)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="004 vaihe 1: euklidinen ydin, peruslait ja strassenin spektri  vaihe 1: euklidinen ydin, peruslait ja strassenin spektri " href="entries/004.html">
+    <span class="entry-num">#004</span>
+    <span>
+      <span class="entry-title">Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 63</span>    </span>
+  </a>
+</div>
+<h2 class="phase-title">Osa III: Vaihe 2a — Indefiniitti metriikka ja hyperbolinen Crofton-geometria (005–018)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="005 vaihe 2: indefiniitin metriikan aiheuttama hajoaminen  vaihe 2: indefiniitin metriikan aiheuttama hajoaminen " href="entries/005.html">
+    <span class="entry-num">#005</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 43</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="006 vaihe 2: uuden geometrisen funktionaalin kandidaatit (a–d)  vaihe 2: uuden geometrisen funktionaalin kandidaatit (a–d) " href="entries/006.html">
+    <span class="entry-num">#006</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D)</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="007 vaihe 2: laskuesimerkit, kandidaatti d:n kumoutuminen ja kolme avointa ongelmaa  vaihe 2: laskuesimerkit, kandidaatti d:n kumoutuminen ja kolme avointa ongelmaa " href="entries/007.html">
+    <span class="entry-num">#007</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Laskuesimerkit, kandidaatti D:n kumoutuminen ja kolme avointa ongelmaa</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="008 vaihe 2: minkowskin keskileveyden korvike (kandidaatit a–d)  vaihe 2: minkowskin keskileveyden korvike (kandidaatit a–d) " href="entries/008.html">
+    <span class="entry-num">#008</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Minkowskin keskileveyden korvike (kandidaatit A–D)</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="009 vaihe 2: hyperbolinen crofton-kaava ja aleskerin valuaatioteoria  vaihe 2: hyperbolinen crofton-kaava ja aleskerin valuaatioteoria " href="entries/009.html">
+    <span class="entry-num">#009</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 63</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="010 vaihe 2: hyperbolinen hadwigerin lause ja quermassintegraalit  vaihe 2: hyperbolinen hadwigerin lause ja quermassintegraalit " href="entries/010.html">
+    <span class="entry-num">#010</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 98</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="011 vaihe 2: kurssinkorjaus — crofton-leveys korvaa w₁:n  vaihe 2: kurssinkorjaus — crofton-leveys korvaa w₁:n " href="entries/011.html">
+    <span class="entry-num">#011</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 65</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="012 vaihe 2: crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit  vaihe 2: crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit " href="entries/012.html">
+    <span class="entry-num">#012</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 58</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="013 vaihe 2: kausaalisen summalain muotoilu hyperbolisessa crofton-kehyksessä  vaihe 2: kausaalisen summalain muotoilu hyperbolisessa crofton-kehyksessä " href="entries/013.html">
+    <span class="entry-num">#013</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 63</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="014 vaihe 2: lean-formalisaation croftonspectralsystem.add_dsum -ehto  vaihe 2: lean-formalisaation croftonspectralsystem.add_dsum -ehto " href="entries/014.html">
+    <span class="entry-num">#014</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 40</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="015 vaihe 2: hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen  vaihe 2: hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen " href="entries/015.html">
+    <span class="entry-num">#015</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 41</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="016 vaihe 2: eteneminen ilman yleistä add_dsum-teoriaa (polku a vs. polku b)  vaihe 2: eteneminen ilman yleistä add_dsum-teoriaa (polku a vs. polku b) " href="entries/016.html">
+    <span class="entry-num">#016</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 26</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="017 vaihe 2: polun a valinta — rajoitetut hyperboliset konfiguraatiot  vaihe 2: polun a valinta — rajoitetut hyperboliset konfiguraatiot " href="entries/017.html">
+    <span class="entry-num">#017</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 37</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="018 vaihe 2: hyperbolisen säännöllisen neliön (s=600) crofton-leveys ja add_dsum-testi  vaihe 2: hyperbolisen säännöllisen neliön (s=600) crofton-leveys ja add_dsum-testi " href="entries/018.html">
+    <span class="entry-num">#018</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 60</span>    </span>
+  </a>
+</div>
+<h2 class="phase-title">Osa IV: Vaihe 2b — add_dsum-kartoitus, k-gonit ja päällekkäisten peitteiden rikkoutuminen (019–024)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="019 vaihe 2: epäsymmetrinen add_dsum-testi (kolmio + neliö) ja crofton-leveyden subadditiivisuus  vaihe 2: epäsymmetrinen add_dsum-testi (kolmio + neliö) ja crofton-leveyden subadditiivisuus " href="entries/019.html">
+    <span class="entry-num">#019</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 46</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="020 vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)  vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet) " href="entries/020.html">
+    <span class="entry-num">#020</span>
+    <span>
+      <span class="entry-title">Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 59</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="021 vaihe 2: numeerinen kartoitus lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)  vaihe 2: numeerinen kartoitus lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta) " href="entries/021.html">
+    <span class="entry-num">#021</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 29</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="022 vaihe 2: lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin  vaihe 2: lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin " href="entries/022.html">
+    <span class="entry-num">#022</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 26</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="023 vaihe 2: hyperbolisten säännöllisten k-gonien (k=3–6) crofton-leveyskartoitus  vaihe 2: hyperbolisten säännöllisten k-gonien (k=3–6) crofton-leveyskartoitus " href="entries/023.html">
+    <span class="entry-num">#023</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 69</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="024 vaihe 2: osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys  vaihe 2: osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys " href="entries/024.html">
+    <span class="entry-num">#024</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 52</span>    </span>
+  </a>
+</div>
+<h2 class="phase-title">Osa V: Vaihe 2c — Polku 2: Preflat-spektri, Coxeter-vertailu ja minimimallin M1 auditointi (025–039)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="025 vaihe 2: vaihtoehtoiset kehykset ja analogiat (funk-geometria, pseudoriemannin crofton, preflat-spektri)  vaihe 2: vaihtoehtoiset kehykset ja analogiat (funk-geometria, pseudoriemannin crofton, preflat-spektri) " href="entries/025.html">
+    <span class="entry-num">#025</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 47</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="026 vaihe 2: kurssinmuutos polulle 2 — itsenäinen preflat-spektriteoria  vaihe 2: kurssinmuutos polulle 2 — itsenäinen preflat-spektriteoria " href="entries/026.html">
+    <span class="entry-num">#026</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Kurssinmuutos Polulle 2 — itsenäinen preflat-spektriteoria</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="027 vaihe 2: preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa  vaihe 2: preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa " href="entries/027.html">
+    <span class="entry-num">#027</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 42</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="028 vaihe 2: hyperbolisen spektrin (y, δ) muotoilu ja coxeter-ryhmän δ(2,3,7) kasvunopeustesti  vaihe 2: hyperbolisen spektrin (y, δ) muotoilu ja coxeter-ryhmän δ(2,3,7) kasvunopeustesti " href="entries/028.html">
+    <span class="entry-num">#028</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 43</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="029 vaihe 2: hyperbolisen spektrin s_h(y) tarkennus ja coxeter-järjestysvertailun suunnitelma  vaihe 2: hyperbolisen spektrin s_h(y) tarkennus ja coxeter-järjestysvertailun suunnitelma " href="entries/029.html">
+    <span class="entry-num">#029</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolisen spektrin S_H(y) tarkennus ja Coxeter-järjestysvertailun suunnitelma</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 38</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="030 vaihe 2: neljän coxeter-kolmioryhmän kasvunopeuden ja crofton-leveyden järjestysvertailu  vaihe 2: neljän coxeter-kolmioryhmän kasvunopeuden ja crofton-leveyden järjestysvertailu " href="entries/030.html">
+    <span class="entry-num">#030</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Neljän Coxeter-kolmioryhmän kasvunopeuden ja Crofton-leveyden järjestysvertailu</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 93</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="031 vaihe 2: kolmas spektrisuure (pinta-ala a) — hyperbolisen spektrin moniulotteisuus  vaihe 2: kolmas spektrisuure (pinta-ala a) — hyperbolisen spektrin moniulotteisuus " href="entries/031.html">
+    <span class="entry-num">#031</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Kolmas spektrisuure (pinta-ala A) — hyperbolisen spektrin moniulotteisuus</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 48</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="032 vaihe 2: vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait  vaihe 2: vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait " href="entries/032.html">
+    <span class="entry-num">#032</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 38</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="033 vaihe 2: vektorimuotoisen add_dsum-ehdon konkreettinen testi (crofton, pinta-ala, kasvunopeus)  vaihe 2: vektorimuotoisen add_dsum-ehdon konkreettinen testi (crofton, pinta-ala, kasvunopeus) " href="entries/033.html">
+    <span class="entry-num">#033</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Vektorimuotoisen add_dsum-ehdon konkreettinen testi (Crofton, pinta-ala, kasvunopeus)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 40</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="034 vaihe 2: kasvunopeuden (log τ) ja crofton-leveyden rikkoutumiskynnysten vertailu  vaihe 2: kasvunopeuden (log τ) ja crofton-leveyden rikkoutumiskynnysten vertailu " href="entries/034.html">
+    <span class="entry-num">#034</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Kasvunopeuden (log τ) ja Crofton-leveyden rikkoutumiskynnysten vertailu</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 51</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="035 vaihe 2: eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi  vaihe 2: eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi " href="entries/035.html">
+    <span class="entry-num">#035</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 63</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="036 vaihe 2: eksplisiittinen riippumattomuusesimerkki δ(2,3,7) ja f=0,3 (minimimalli m1; tarkennettu 039:ssä)  vaihe 2: eksplisiittinen riippumattomuusesimerkki δ(2,3,7) ja f=0,3 (minimimalli m1; tarkennettu 039:ssä) " href="entries/036.html">
+    <span class="entry-num">#036</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Eksplisiittinen riippumattomuusesimerkki Δ(2,3,7) ja F=0,3 (minimimalli M1; tarkennettu 039:ssä)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 60</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="037 vaihe 2: minimimallin m1 nimeäminen, kriittisyysauditointi ja laajennukset l1–l3  vaihe 2: minimimallin m1 nimeäminen, kriittisyysauditointi ja laajennukset l1–l3 " href="entries/037.html">
+    <span class="entry-num">#037</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="038 vaihe 2: laajennus l2 — δ(3,3,4):n tarkka kasvunopeus (τ ≈ 1,4013) tiukimpana testinä  vaihe 2: laajennus l2 — δ(3,3,4):n tarkka kasvunopeus (τ ≈ 1,4013) tiukimpana testinä " href="entries/038.html">
+    <span class="entry-num">#038</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Laajennus L2 — Δ(3,3,4):n tarkka kasvunopeus (τ ≈ 1,4013) tiukimpana testinä</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 60</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="039 vaihe 2: laajennus l1 — coxeter-sillan esteet, korjaus τ(g₁×g₂)=max ja vahva vs. heikko väite  vaihe 2: laajennus l1 — coxeter-sillan esteet, korjaus τ(g₁×g₂)=max ja vahva vs. heikko väite " href="entries/039.html">
+    <span class="entry-num">#039</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Laajennus L1 — Coxeter-sillan esteet, korjaus τ(G₁×G₂)=max ja vahva vs. heikko väite</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+</div>
+<h2 class="phase-title">Osa VI: Vaihe 2d — Puhdas Crofton-kehys, heikko subadditiivisuus, κ ja yleinen preflat-teoreema (040–052)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="040 vaihe 2: laajennus l3 — heikon väitteen testi puhtaassa crofton-kehyksessä  vaihe 2: laajennus l3 — heikon väitteen testi puhtaassa crofton-kehyksessä " href="entries/040.html">
+    <span class="entry-num">#040</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Laajennus L3 — Heikon väitteen testi puhtaassa Crofton-kehyksessä</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 32</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="041 vaihe 2: l3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi  vaihe 2: l3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi " href="entries/041.html">
+    <span class="entry-num">#041</span>
+    <span>
+      <span class="entry-title">Vaihe 2: L3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 40</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="042 vaihe 2: yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja l3-taulukon korjaus  vaihe 2: yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja l3-taulukon korjaus " href="entries/042.html">
+    <span class="entry-num">#042</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja L3-taulukon korjaus</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="043 vaihe 2: heikko subadditiivisuus, kolme aluetta (a, b, c) ja rakenteelliset analogiat  vaihe 2: heikko subadditiivisuus, kolme aluetta (a, b, c) ja rakenteelliset analogiat " href="entries/043.html">
+    <span class="entry-num">#043</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Heikko subadditiivisuus, kolme aluetta (A, B, C) ja rakenteelliset analogiat</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 76</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="044 vaihe 2: ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen)  vaihe 2: ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen) " href="entries/044.html">
+    <span class="entry-num">#044</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b &lt; 1 → ikkunoitu rikkoutuminen)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 28</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="045 vaihe 2: uniformin vakion divergenssi (c_min = ∞, s &gt; 1) ja rajoitettu malli m2 (q_i ≤ q)  vaihe 2: uniformin vakion divergenssi (c_min = ∞, s &gt; 1) ja rajoitettu malli m2 (q_i ≤ q) " href="entries/045.html">
+    <span class="entry-num">#045</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Uniformin vakion divergenssi (C_min = ∞, s &gt; 1) ja rajoitettu malli M2 (q_i ≤ Q)</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="046 vaihe 2: normalisoitu vakio κ binäärientropian funktiona (malli m3; korjattu 047:ssä)  vaihe 2: normalisoitu vakio κ binäärientropian funktiona (malli m3; korjattu 047:ssä) " href="entries/046.html">
+    <span class="entry-num">#046</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä)</span>
+    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="047 vaihe 2: korjaus κ = h(a) = 2^(-h₂(a)), eksakti skaalauslaki ja numeerinen testi  vaihe 2: korjaus κ = h(a) = 2^(-h₂(a)), eksakti skaalauslaki ja numeerinen testi " href="entries/047.html">
+    <span class="entry-num">#047</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Korjaus κ = h(a) = 2^(-H₂(a)), eksakti skaalauslaki ja numeerinen testi</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 46</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="048 vaihe 2: yleinen κ-kaava ei-coxeter-monikulmioille (suorakulmio korjattu 049:ssä)  vaihe 2: yleinen κ-kaava ei-coxeter-monikulmioille (suorakulmio korjattu 049:ssä) " href="entries/048.html">
+    <span class="entry-num">#048</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 32</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="049 vaihe 2: hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma  vaihe 2: hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma " href="entries/049.html">
+    <span class="entry-num">#049</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 80</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="050 vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla  vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla " href="entries/050.html">
+    <span class="entry-num">#050</span>
+    <span>
+      <span class="entry-title">Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 37</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="051 vaihe 2: yleinen preflat-teoreema m0 — muodosta riippumaton heikennetty summalaki (+ w log 2)  vaihe 2: yleinen preflat-teoreema m0 — muodosta riippumaton heikennetty summalaki (+ w log 2) " href="entries/051.html">
+    <span class="entry-num">#051</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2)</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 92</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="052 vaihe 2: eksplisiittinen hyperbolinen epäyhtälö — yleinen raja m0 vs. κ-tarkennus  vaihe 2: eksplisiittinen hyperbolinen epäyhtälö — yleinen raja m0 vs. κ-tarkennus " href="entries/052.html">
+    <span class="entry-num">#052</span>
+    <span>
+      <span class="entry-title">Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus</span>
+    </span>
+    <span class="badges">
+<span class="badge">🔗 35</span>    </span>
+  </a>
+</div>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

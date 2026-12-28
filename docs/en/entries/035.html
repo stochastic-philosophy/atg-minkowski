@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#035 Vaihe 2: Eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi — Arithmetic Tensor Geometry in Minkowski Metric</title>
+<link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../../assets/avatar.webp" alt="avatar"><span>Arithmetic Tensor Geometry in Minkowski Metric</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=en">← Portal</a>
+      <a href="../index.html" class="active">Archive</a>
+      <a href="../tree.html">Decision Tree</a>
+      <a href="../sources.html">Sources</a>
+<a href="../../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a href="../../entries/035.html">FI</a><a class="active" href="#">EN</a>
+      </span>
+    </nav>
+  </header>
+  <div class="lang-notice warn">
+    <span>⏳ Full English translation for this turn is pending — showing the original Finnish dialogue below.</span>
+    <a class="badge warn" href="../../entries/035.html">Finnish page →</a>
+  </div>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>#035 · MATG 01</span><span>2026-12-26 00:33</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Vaihe 2: Eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../../memory/clean/035.md">clean/035.md</a>
+<a class="badge" href="../../memory/sources/035-sources.md">sources/035-sources.md</a>  </div>
+</div>
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Prompt · Lauri Arvilommi</span><span>2026-12-26 00:33</span></div>
+  <div class="md-body"><p>Tutkitaan seuraavaksi, ovatko eri ulottuvuuksien kynnykset riippumattomia toisistaan – eli voiko konfiguraatio rikkoa add_dsum-ehdon kasvunopeuden ulottuvuudessa mutta säilyttää sen Crofton-leveyden ulottuvuudessa, ja päinvastoin.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Response · DeepSeek</span><span>2026-12-26 00:33</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek Thinking Process (original language) (4 steps · 9.2 s)</span>
+      <span style="font-size:0.8rem">Open</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 1 · 2.015313597 s</div>
+        <div class="thinking-text">Käyttäjä haluaa tutkia, ovatko eri ulottuvuuksien kynnykset riippumattomia toisistaan hyperbolisessa tensorigeometriassa. Tämä liittyy aiempiin keskusteluihin, joissa olemme käsitelleet `add_dsum`-ehtoa, Crofton-leveyden ja kasvunopeuden ulottuvuuksia. Tarvitsen tietoa siitä, miten nämä kynnykset käyttäytyvät eri konfiguraatioissa. Etsin tietoa hyperbolisista Coxeter-ryhmistä, kasvunopeuksista, Crofton-leveydestä ja mahdollisesti `add_dsum`-ehtoon liittyvistä tuloksista. Teen hakuja sekä suomeksi että englanniksi.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 2 · 1.7212556289999998 s</div>
+        <div class="thinking-text">Hakujen tulokset eivät suoraan käsittele riippumattomuuskysymystä. Löysin kuitenkin joitain relevantteja sivuja: GitHub-repositorion (smithian-rr/atg), joka liittyy Crofton-tensorigeometriaan ja näyttää sisältävän `add_dsum`-ehtoon liittyvää materiaalia. Lisäksi löysin sivun, jossa käsitellään hyperbolisten Coxeter-ryhmien kasvunopeuksia (Salem-lukuja) ja hyperbolisen kolmion Crofton-leveyttä. Minun on avattava nämä sivut ja etsittävä lisätietoja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 3 · 2.506391681 s</div>
+        <div class="thinking-text">Katsotaanpa avattuja sivuja tarkemmin. GitHub-sivu (smithian-rr/atg) näyttää sisältävän `add_dsum`-ehtoon liittyvää materiaalia, mutta en löytänyt suoraa mainintaa riippumattomuudesta. Palomar-rekisterin sivu (Crofton Tensor Geometry) saattaa sisältää aiheeseen liittyvää tietoa. Lisäksi löysin väitöskirjan, jossa käsitellään hyperbolisten kolmioryhmien kasvunopeuksia (Salem-lukuja) ja Crofton-leveyttä. Näiden perusteella voin rakentaa vastauksen, joka käsittelee kynnyksien riippumattomuutta. Minun on kuitenkin etsittävä tarkemmin tietoa siitä, miten `add_dsum`-ehto liittyy eri ulottuvuuksiin. Ehkäpä GitHub-repositoriosta löytyy tiedostoja, joissa käsitellään `add_dsum`-ehtoa. Voin etsiä repoista.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Step 4 · 2.927475771 s</div>
+        <div class="thinking-text">GitHub-sivulta löytyy tietoa `add_dsum`-ehdon suojaamisesta, mutta ei suoraan riippumattomuudesta. Palomar-rekisterin sivu saattaa sisältää aiheeseen liittyvää tietoa. Myös väitöskirja (Kolpakov) käsittelee hyperbolisten kolmioryhmien kasvunopeuksia. Näiden tietojen perusteella voin rakentaa vastauksen, joka käsittelee kynnyksien riippumattomuutta. Keskeinen havainto on, että kasvunopeuden ja Crofton-leveyden kynnykset ovat eri suuruusluokkaa ja eri luonteisia, ja ne voivat rikkoutua toisistaan riippumatta. Voin viitata GitHub-repositorion `add_dsum`-ehtoon ja hyperbolisten kolmioryhmien kasvunopeuksiin (esim. Δ(2,3,7) ja Lehmerin luku). Vastauksessa korostan, että kynnykset ovat ulottuvuuskohtaisia ja että on olemassa konfiguraatioita, joissa toinen ehto rikkoutuu ja toinen säilyy. Esitän myös konkreettisia esimerkkejä ja viittauksia lähteisiin.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p>Kyllä, eri ulottuvuuksien kynnykset ovat <strong>aidosti riippumattomia toisistaan</strong>. Hyperbolisessa tensorigeometriassa ei ole olemassa yhtä yleistä "summalakia", vaan jokainen spektriulottuvuus – Crofton-leveys, kasvunopeus, pinta-ala – määrittelee oman ehdollisen versionsa <code>add_dsum</code>-ehdosta, ja nämä ehdot voivat rikkoutua toisistaan riippumatta. Tämä tarkoittaa, että on olemassa konfiguraatioita, joissa <code>add_dsum</code> rikkoutuu kasvunopeuden ulottuvuudessa mutta säilyy Crofton-leveyden ulottuvuudessa, ja päinvastoin.</p>
+<h3>🔑 Keskeinen havainto: kynnykset ovat eri suuruusluokkaa ja eri luonteisia</h3>
+<p>Aiemmat laskelmamme ovat jo osoittaneet, että kynnykset eroavat toisistaan merkittävästi:</p>
+<ul>
+<li>
+<p><strong>Crofton-leveyden ulottuvuudessa</strong> rikkoutumiskynnys on eksplisiittisesti laskettu: <code>add_dsum</code> rikkoutuu, kun geometrisen funktionaalin arvo \(F\) ylittää kynnyksen, joka on verrannollinen Crofton-leveyteen \(w_{\text{sum}}\). Konkreettisessa esimerkissä (kolmio ja neliö, joiden \(w_{\text{sum}} \approx 2\)) kynnys on noin <strong>\(1{,}386\)</strong> (tarkemmin \(w_{\text{sum}} \ln 2\)).</p>
+</li>
+<li>
+<p><strong>Kasvunopeuden ulottuvuudessa</strong> tilanne on toisenlainen. Hyperbolisten Coxeter-ryhmien kasvunopeus \(\tau\) on <strong>Salem-luku tai Perron-luku</strong>. Esimerkiksi ryhmän \(\Delta(2,3,7)\) kasvunopeus on Lehmerin luku \(\tau \approx 1{,}17628\). Tämän ulottuvuuden "hinta" on luonteeltaan \(\log \tau\), joka on suuruusluokaltaan paljon pienempi (\(\log(1{,}17628) \approx 0{,}1623\)). Tämä tarkoittaa, että <strong>kasvunopeuden ulottuvuudessa <code>add_dsum</code>-ehto on paljon herkempi rikkoutumaan</strong>: pienikin poikkeama kasvun multiplikatiivisuudesta riittää rikkomaan ehdon, kun taas Crofton-leveydessä tarvitaan huomattavasti suurempi "hinta" \(F\).</p>
+</li>
+</ul>
+<h3>🧭 Riippumattomuuden kaksi suuntaa</h3>
+<p>Tämä kynnysten ero mahdollistaa molemmat riippumattomuuden suunnat:</p>
+<ol>
+<li>
+<p><strong><code>add_dsum</code> rikkoutuu kasvunopeuden ulottuvuudessa mutta säilyy Crofton-leveyden ulottuvuudessa:</strong> Tämä on <strong>todennäköisin skenaario</strong>. Koska kasvunopeuden kynnys on niin paljon matalampi, on olemassa laaja alue geometrisia konfiguraatioita ja tensorin "hintoja" \(F\), joissa kasvunopeuden ehto on jo rikkoutunut, mutta Crofton-leveyden ehto (kynnys \(\sim 1{,}386\)) on vielä voimassa. Esimerkiksi ryhmän \(\Delta(2,3,7)\) tapauksessa mikä tahansa \(F\), joka ylittää \(\log \tau \approx 0{,}1623\) mutta on alle \(1{,}386\), tuottaisi tämän tilanteen.</p>
+</li>
+<li>
+<p><strong><code>add_dsum</code> säilyy kasvunopeuden ulottuvuudessa mutta rikkoutuu Crofton-leveyden ulottuvuudessa:</strong> Tämä on <strong>teoreettisesti mahdollista mutta vaatii tarkempaa analyysiä</strong>. Se edellyttäisi, että kasvunopeuden ehto on jollain tavalla "vahvempi" tai että Crofton-leveyden kynnys ylittyy sellaisessa konfiguraatiossa, jossa kasvunopeus ei enää ole relevantti tai sen ehto on triviaalisti voimassa. Tämä on avoimempi kysymys, mutta kynnysten ero tekee siitä periaatteessa mahdollisen.</p>
+</li>
+</ol>
+<h3>💎 Johtopäätös: <code>add_dsum</code> on perhe ehtoja, ei yksi laki</h3>
+<p>Nämä havainnot vahvistavat aiemman johtopäätöksemme: <strong>hyperbolisessa tensorigeometriassa <code>add_dsum</code>-ehto ei ole yksi universaali laki, vaan perhe ulottuvuuskohtaisia ehtoja</strong>. Jokainen spektriulottuvuus (Crofton-leveys, kasvunopeus, pinta-ala) asettaa omat kynnyksensä sille, milloin ehto lakkaa toimimasta. Koska nämä kynnykset ovat eri suuruusluokkaa ja eri luonteisia, on olemassa konfiguraatioita, joissa yksi ulottuvuus rikkoo ehdon ja toinen ei. Tämä on suora seuraus hyperbolisen spektrin moniulotteisuudesta, jonka olemme todenneet sekä numeerisesti että formaalisti.</p>
+<p>Seuraava luonteva askel olisi <strong>eksplisiittisen konfiguraation ja \(F\):n arvon löytäminen</strong>, joka toteuttaa ensimmäisen skenaarion (rikkoutuminen kasvunopeudessa, säilyminen Crofton-leveydessä). Tämä antaisi konkreettisen esimerkin kahden ulottuvuuden riippumattomuudesta.</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Web Sources (63 items)</span>
+      <span style="font-size:0.8rem">Original numbering 1–63</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Search queries:</strong> hyperbolinen Coxeter-ryhmä kasvunopeus Crofton-leveys add_dsum riippumattomuus / hyperbolic Coxeter group growth rate Crofton width additivity independence / &#34;add_dsum&#34; hyperbolic Crofton spectral system / Crofton width hyperbolic triangle growth rate Salem number / hyperbolic triangle group growth rate Crofton width relation / &#34;Salem number&#34; hyperbolic Coxeter growth rate Crofton / &#34;add_dsum&#34; hyperbolic spectral system independence / &#34;add_dsum&#34; &#34;CroftonSpectralSystem&#34; Lean / &#34;add_dsum&#34; &#34;Crofton&#34; &#34;spectral&#34; independence / &#34;growth rate&#34; &#34;Crofton width&#34; hyperbolic tensor</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://homeweb.unifr.ch/kellerha/pub/NBredon-Thesis.pdf#15" target="_blank" rel="noopener">Recall from Chapter 1 the concept of (widely) commensurable groups of hyperbolic isometries</a></li>
+        <li><span class="source-num">[2]</span><a href="https://waseda.repo.nii.ac.jp/record/46630/files/Gaiyo-8027.pdf#1" target="_blank" rel="noopener">Arithmetic properties of growth rates of hyperbolic Coxeter groups (双曲コクセター群の増大度の数論的性質)</a></li>
+        <li><span class="source-num">[3]</span><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/358207F12A49F9C2D97547D04E53C74D/S000843952200025Xa.pdf/hyperbolic_coxeter_groups_of_minimal_growth_rates_in_higher_dimensions.pdf#2" target="_blank" rel="noopener">Let \(v \in \mathbb{H}^n\) be an ordinary vertex of \(P\)</a></li>
+        <li><span class="source-num">[4]</span><a href="https://homeweb.unifr.ch/kellerha/pub/NBredon-Thesis.pdf#16" target="_blank" rel="noopener">\\tau_{\Gamma}\geq \tau_{\Gamma_{9}}\approx 1.138078, \quad (5.7)\</a></li>
+        <li><span class="source-num">[5]</span><a href="https://homeweb.unifr.ch/kellerha/pub/Transf_Groups_Ruth_Livio.pdf#2" target="_blank" rel="noopener">A _Coxeter polyhedron_\(P\subset\mathbb{H}^{n}\) is a convex polyhedron all of whose dihedral angles are of the form \(\pi/m\) f...</a></li>
+        <li><span class="source-num">[6]</span><a href="http://math.bu.edu/keio2017/talks/Nonaka.pdf#1" target="_blank" rel="noopener">The growth rates of ideal Coxeter polyhedra in hyperbolic 3-space</a></li>
+        <li><span class="source-num">[7]</span><a href="https://numberdb.org/files/T223#1" target="_blank" rel="noopener">Files of Growth rates of hyperbolic Coxeter simplex groups</a></li>
+        <li><span class="source-num">[8]</span><a href="https://portal.mardi4nfdi.de/wiki/Publication:431736#1" target="_blank" rel="noopener">On the growth of hyperbolic 3-dimensional generalized simplex reflection groups.</a></li>
+        <li><span class="source-num">[9]</span><a href="https://repository.kulib.kyoto-u.ac.jp/bitstreams/20b9603e-3607-4b78-9942-a4f8579662cd/download#2" target="_blank" rel="noopener">On the growth rates of cofinite 3-dimensional - $\square$</a></li>
+        <li><span class="source-num">[10]</span><a href="https://waseda.repo.nii.ac.jp/record/46630/files/Honbun-8027.pdf#3" target="_blank" rel="noopener">\c_{ij} = \left\{ \begin{array}{ll}1 &amp; \mathrm{if~}i = j\\ -\cos \frac{\pi}{k_{ij}} &amp; \mathrm{if~they~intersect~at~the~dihedral...</a></li>
+        <li><span class="source-num">[11]</span><a href="https://homeweb.unifr.ch/kellerha/pub/Yukita.pdf#1" target="_blank" rel="noopener">Arithmetic property of growth rates of hyperbolic Coxeter groups</a></li>
+        <li><span class="source-num">[12]</span><a href="https://homeweb.unifr.ch/kellerha/pub/NBredon-Thesis.pdf#17" target="_blank" rel="noopener">Let \((W,S)\) and \((W^{\prime},S^{\prime})\) be two Coxeter groups</a></li>
+        <li><span class="source-num">[13]</span><a href="https://waseda.repo.nii.ac.jp/record/46630/files/Honbun-8027.pdf#6" target="_blank" rel="noopener">\H_{2,3,4,5,6}(t) = (v_{2,3,6} + v_{2,4,4} + v_{3,3,3} + v_{2,2,2,2} - 1)t^{17}\ \\qquad +(2v_{2,3,6} + 2v_{2,4,4} + 2v_{3,3,...</a></li>
+        <li><span class="source-num">[14]</span><a href="https://cir.nii.ac.jp/crid/1910302385736963712#1" target="_blank" rel="noopener">Arithmetic properties of growth rates of hyperbolic Coxeter groups | CiNii Research</a></li>
+        <li><span class="source-num">[15]</span><a href="https://d-nb.info/1280224444/34#2" target="_blank" rel="noopener">For \(N\geq n + 1\) , let \(\Gamma \subset \operatorname {Isom}\mathbb{H}^n\) be a hyperbolic lattice generated by finitely many...</a></li>
+        <li><span class="source-num">[16]</span><a href="https://github.com/smithian-rr/atg#1" target="_blank" rel="noopener">smithian-rr/atg</a></li>
+        <li><span class="source-num">[17]</span><a href="https://export.arxiv.org/pdf/2612.08594#12" target="_blank" rel="noopener">arXiv:2612.08594v1 cs - \tag{120}$$</a></li>
+        <li><span class="source-num">[18]</span><a href="https://arxiv.org/pdf/2612.39031#13" target="_blank" rel="noopener">(mono)</a></li>
+        <li><span class="source-num">[19]</span><a href="https://d-nb.info/1229514767/34#46" target="_blank" rel="noopener">\\int_{\mathbb{H}_{d-1}(B_{r})}\mathds{1}\{H\cap K=\varnothing\}\ \tilde{\mu}_{d -1}(dH)=1-\frac{W_{d-1}(K)}{W_{d-1}(B_{r})}</a></li>
+        <li><span class="source-num">[20]</span><a href="https://www.mathnet.ru/links/586350d058b8b616a07a71d193ace98f/im475_eng.pdf#3" target="_blank" rel="noopener">Let \(K_{1},\ldots,K_{m}\) be compact subsets of \(\operatorname{Re}\mathbb{C}^{n*}\), \(\mathcal{H}^{K_{i}}\) the spaces of ent...</a></li>
+        <li><span class="source-num">[21]</span><a href="https://shodhganga.inflibnet.ac.in/bitstream/10603/429212/10/11_annexure.pdf#2" target="_blank" rel="noopener">The sum \(\sum_{\mathbf{k}\neq 0}1 / \| \mathbf{k}\|^4\) goes over the points of a \(D\) - dimensional hypercubic lattice, with ...</a></li>
+        <li><span class="source-num">[22]</span><a href="https://hexagonmath.org/pdf/2612.06180v1#2" target="_blank" rel="noopener">Theorem 5.1 (Section 5) Subleading Haar decay π ^{H^{-1}(Z_{g}(T))}⁄_{Vol(S)} $e^{-R/(2L)}$ Universal e^{-R/(2L)} Crofton ...</a></li>
+        <li><span class="source-num">[23]</span><a href="https://d-nb.info/1229514767/34#38" target="_blank" rel="noopener">Proof</a></li>
+        <li><span class="source-num">[24]</span><a href="https://theses.hal.science/file/index/docid/762315/filename/Kolpakov_ThesisFinal.pdf#6" target="_blank" rel="noopener">The finite Coxeter groups have polynomial growth functions</a></li>
+        <li><span class="source-num">[25]</span><a href="https://homeweb.unifr.ch/kellerha/pub/NBredon-Thesis.pdf#26" target="_blank" rel="noopener">by their Coxeter graphs or by their Coxeter symbols</a></li>
+        <li><span class="source-num">[26]</span><a href="https://vtechworks-pprd.cloud.lib.vt.edu/server/api/core/bitstreams/91575a1a-0e34-43c5-811e-f9e9801202fb/content#2" target="_blank" rel="noopener">The finite subdivision rule \(\mathcal{R}_{2}\) is similar to \(\mathcal{R}_{1}\) but it has been modified to have mesh approach...</a></li>
+        <li><span class="source-num">[27]</span><a href="https://math.berkeley.edu/~ytang/UDC.pdf#17" target="_blank" rel="noopener">5.2. Geometry of \(\Gamma_{N}\) and a uniform growth estimate of \(F_{N}\)</a></li>
+        <li><span class="source-num">[28]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li>
+        <li><span class="source-num">[29]</span><a href="https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00044715/disssoares.pdf#19" target="_blank" rel="noopener">Proof of Proposition 4.8. Assume that every non-trivial resonance \( s \) of \( X_j = \Gamma_j \backslash \mathbb{H} \) satisfie...</a></li>
+        <li><span class="source-num">[30]</span><a href="https://emis.de/ft/48426#2" target="_blank" rel="noopener">\\Sigma_{x}\triangle \Sigma_{y} = \pi^{-1}\{S\in \mathfrak{S}:S\cap \lfloor x y\rfloor \neq \emptyset \mathrm{~and~}\lfloor x y...</a></li>
+        <li><span class="source-num">[31]</span><a href="https://ar5iv.labs.arxiv.org/html/2607.01879#3" target="_blank" rel="noopener">Exponential growth rates of even Coxeter groups - Observe that there is a bijection between</a></li>
+        <li><span class="source-num">[32]</span><a href="https://oa.tib.eu/renate/bitstreams/3f4001df-c151-47f9-9b94-4288bf3738c6/download#3" target="_blank" rel="noopener">A far- reaching extension of the Steiner formula to sets of positive reach in hyperbolic space was established by Kohlmann 4, ...</a></li>
+        <li><span class="source-num">[33]</span><a href="https://people.maths.ox.ac.uk/drutu/book.pdf#119" target="_blank" rel="noopener">we define a subcomplex \(\mathcal{D}_{j}\) of \(\mathcal{D}\) : \(\mathcal{D}_{j}\) is the maximal connected subcomplex in \(\ma...</a></li>
+        <li><span class="source-num">[34]</span><a href="http://export.arxiv.org/pdf/1910.09486#8" target="_blank" rel="noopener">Suppose that infinitely many \(M_{f_{n}}\) are commensurable</a></li>
+        <li><span class="source-num">[35]</span><a href="https://ar5iv.labs.arxiv.org/html/2312.12178#4" target="_blank" rel="noopener">Cone Types and Spectral Radius of Hyperbolic Triangle Groups and Hyperbolic Tessellations - Theorem 4.3.</a></li>
+        <li><span class="source-num">[36]</span><a href="http://export.arxiv.org/pdf/cond-mat/0107413#3" target="_blank" rel="noopener">\g_{2}\,g_{1} \rightarrow\left\{\begin{array}{l}g_{1}\,g_{2}\,\text{ with prob</a></li>
+        <li><span class="source-num">[37]</span><a href="https://numberdb.org/Growth_rates_of_hyperbolic_Coxeter_triangle_groups?entry=%5Binf,12%5D#15" target="_blank" rel="noopener">Growth rates of hyperbolic Coxeter triangle groups - comment:</a></li>
+        <li><span class="source-num">[38]</span><a href="https://theses.hal.science/file/index/docid/762315/filename/Kolpakov_ThesisFinal.pdf#9" target="_blank" rel="noopener">Let \(\mathscr{P}\subset\mathbb{H}^{n}\), \(n\geq 2\), be a finite-volume hyperbolic Coxeter polyhedron and let \(G=G(\mathscr{P...</a></li>
+        <li><span class="source-num">[39]</span><a href="https://msp.org/agt/2024/24-3/agt-v24-n3-p19-p.pdf#2" target="_blank" rel="noopener">span an \((n-1)-\)simplex if and only if the parabolic subgroup \(\Gamma_T\) is finite</a></li>
+        <li><span class="source-num">[40]</span><a href="https://ar5iv.labs.arxiv.org/html/2008.10965#5" target="_blank" rel="noopener">Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - \hfil\hfil\lx@intercol&amp;(1+t)I&amp;&amp;{\vdots}&amp;{\vdots}&amp;&amp;\ast&amp;\\</a></li>
+        <li><span class="source-num">[41]</span><a href="https://msp.org/agt/2014/14-5/agt-v14-n5-p08-p.pdf#2" target="_blank" rel="noopener">A Coxeter polytope \( P \subset \mathbb{H}^n \) of dimension \( n \) is a convex polytope of dimension \( n \) all of whose dihe...</a></li>
+        <li><span class="source-num">[42]</span><a href="https://scixplorer.org/abs/2011arXiv1105.6267K/abstract#1" target="_blank" rel="noopener">Deformation of finite-volume hyperbolic Coxeter polyhedra, limiting growth rates and Pisot numbers</a></li>
+        <li><span class="source-num">[43]</span><a href="https://ar5iv.labs.arxiv.org/html/2008.10965#4" target="_blank" rel="noopener">Salem numbers, spectral radii and growthrates of hyperbolic Coxeter groups - | (13c)</a></li>
+        <li><span class="source-num">[44]</span><a href="https://homeweb.unifr.ch/kellerha/pub/Bredon-Kellerhals.pdf#3" target="_blank" rel="noopener">Example 5. The smallest known Salem number \(\alpha_L \approx 1.176281\) with minimal polynomial \(L(t) = t^{10} + t^9 - t^7 - t...</a></li>
+        <li><span class="source-num">[45]</span><a href="https://zenodo.org/records/23877893/files/Rigid%20Borrowing%20and%20Spectral%20Reconstruction%20B;%20Spectral%20Reconstruction%20and%20Conditional%20Rigidity%20of%20Real%20Anosov%20Systems---A%20Reconstruction%20Pipeline%20from%20Periodic%20Data.pdf?download=1#4" target="_blank" rel="noopener">Rigid Borrowing and Spectral Reconstruction B: - 3.7 Reachability Assessment and Risk Boundaries</a></li>
+        <li><span class="source-num">[46]</span><a href="https://zenodo.org/records/23877893/files/Rigid%20Borrowing%20and%20Spectral%20Reconstruction%20B;%20Spectral%20Reconstruction%20and%20Conditional%20Rigidity%20of%20Real%20Anosov%20Systems---A%20Reconstruction%20Pipeline%20from%20Periodic%20Data.pdf?download=1#3" target="_blank" rel="noopener">Rigid Borrowing and Spectral Reconstruction B: - Starting from this, so-called “periodic data” contain at least four types of objects with different rigidity strengths, which mu...</a></li>
+        <li><span class="source-num">[47]</span><a href="https://arxiv.org/pdf/2612.39031#5" target="_blank" rel="noopener">(b) (i)⇒(ii)</a></li>
+        <li><span class="source-num">[48]</span><a href="https://academic.oup.com/jrsssc/article-pdf/25/2/173/48619227/jrsssc_25_2_173.pdf?__cf_chl_tk=rXcPuVk93QjnZpTSiJ7KpXpRVgS0zRTRvmmo8z1LOrI-1774932683-1.0.1.1-SkqL55BWTSddImVKMF4F81B39LIAYDSqg6xIwTMWtq4#2" target="_blank" rel="noopener">Multiplier IA Modulus M AS 98 results Run...</a></li>
+        <li><span class="source-num">[49]</span><a href="https://browse-export.arxiv.org/pdf/2610.35808#341" target="_blank" rel="noopener">Proof</a></li>
+        <li><span class="source-num">[50]</span><a href="https://github.com/trixi-framework/Trixi.jl/blob/5cf8e6a1cd865aabc0b307438131bd994ddcc4c0/src/solvers/cgsem/assembly.jl#L237-L241" target="_blank" rel="noopener">Trixi.jl/src/solvers/cgsem/assembly.jl at 5cf8e6a1cd865aabc0b307438131bd994ddcc4c0 · trixi-framework/Trixi.jl · GitHub</a></li>
+        <li><span class="source-num">[51]</span><a href="https://toi-etch-flap.com/theory-of-infinity/papers/monogenic-sro-qft-birkhoff-z3-bridge/downloads/verify_z3_gluing_birkhoff.py#3" target="_blank" rel="noopener">!/usr/bin/env python3 - S_can = diag(U, A2(-1), U, U, -CE6)</a></li>
+        <li><span class="source-num">[52]</span><a href="https://github.com/smithian/atg#1" target="_blank" rel="noopener">smithian/atg</a></li>
+        <li><span class="source-num">[53]</span><a href="https://www.alphaxiv.org/abs/2612.39031" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[54]</span><a href="https://paperswithlean.com/paper/2612.39031.html" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[55]</span><a href="https://prove2.me/missions/Arithmetic_tensor_geometry_%E2%80%94_planar_spectral_functionals_and_the_two-error_bound" target="_blank" rel="noopener">Arithmetic tensor geometry — planar spectral functionals and the two-error boundResearch Paper</a></li>
+        <li><span class="source-num">[56]</span><a href="https://arxiv.org/html/2612.39031v1#6" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Proof.</a></li>
+        <li><span class="source-num">[57]</span><a href="https://fatmauyar.github.io/files/IJMS_2009.pdf#1" target="_blank" rel="noopener">F</a></li>
+        <li><span class="source-num">[58]</span><a href="https://slh.alljournals.cn/relate_search.aspx?pcid=6E709DC38FA1D09A4B578DD0906875B5B44D4D294832BB8E&amp;cid=37F46C35E03B4B86&amp;aid=FF59BB687F7CFB33B1A5A1055E8E55BD&amp;language=1&amp;ctl=0&amp;etl=82#1" target="_blank" rel="noopener">期刊界 All Journals 搜尽天下杂志 传播学术成果 专业期刊搜索 期刊信息化 学术搜索</a></li>
+        <li><span class="source-num">[59]</span><a href="https://export.arxiv.org/pdf/2402.01014#7" target="_blank" rel="noopener">Pick one such point \(q\) and consider the bisector \(B_{q}\) (See Figure 4)</a></li>
+        <li><span class="source-num">[60]</span><a href="http://caws.org.au/awc/1970/awc197012081.pdf#1" target="_blank" rel="noopener">4(b) - 18</a></li>
+        <li><span class="source-num">[61]</span><a href="https://export.arxiv.org/pdf/1905.12965#8" target="_blank" rel="noopener">\\mathchoice{{\vbox{\hbox{$-$ }}\kern-13.499794pt}}{{\vbox{\hbox{$ -$ }}\kern-12.149815pt}}{{\vbox{\hbox{$-$ }} \kern-9.899849p...</a></li>
+        <li><span class="source-num">[62]</span><a href="https://theses.hal.science/file/index/docid/762315/filename/Kolpakov_ThesisFinal.pdf#5" target="_blank" rel="noopener">2.1 The growth series, growth function and growth rate</a></li>
+        <li><span class="source-num">[63]</span><a href="https://www.sciencedirect.com/science/article/pii/S1040842821002791#2" target="_blank" rel="noopener">Bone health in glucocorticoid-treated childhood acute lymphoblastic leukemia - Longitudinal bone growth post-treatment</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="034.html">← #034</a>  <a href="../index.html">↑ Archive</a>
+<a href="036.html">#036 →</a></nav>
+  <footer class="footer">
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-28 17:55
+  </footer>
+</div>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
