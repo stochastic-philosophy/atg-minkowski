@@ -32,12 +32,19 @@
 .mermaid-legend { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 .mermaid-controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 .mermaid-viewport {
-  overflow: auto; max-height: 76vh; padding: 14px; border-radius: 12px;
+  width: 100%; overflow: auto; max-height: 78vh; padding: 12px; border-radius: 12px;
   background: rgba(5, 8, 17, 0.72); border: 1px solid var(--border);
-  text-align: center;
 }
-#mermaid-mount { display: inline-block; transform-origin: top left; transition: width 0.15s ease; }
-#mermaid-mount svg { max-width: none !important; height: auto; }
+#mermaid-mount { width: 100%; display: block; text-align: center; }
+#mermaid-mount svg {
+  display: block; margin: 0 auto;
+  height: auto !important;
+  transition: width 0.15s ease;
+}
+#mermaid-mount.fit-mode svg {
+  width: 100% !important;
+  max-width: 100% !important;
+}
 #mermaid-mount .node { cursor: pointer; }
 #mermaid-mount .node:hover rect, #mermaid-mount .node:hover polygon { filter: brightness(1.18); }
 </style>
@@ -76,202 +83,202 @@
   classDef unexplored fill:#2e1065,stroke:#a78bfa,stroke-width:1.5px,stroke-dasharray:5 4,color:#f5f3ff;
   classDef dead_end fill:#450a0a,stroke:#f87171,stroke-width:1.5px,color:#fef2f2;
   classDef superseded fill:#451a03,stroke:#fbbf24,stroke-width:1.5px,color:#fffbeb;
-  N0["&#35;006: Uuden geometrisen<br/>funktionaalin kandidaatit (A–D)"]:::decision
+  N0["&#35;006: Uuden geometrisen<br/>funktionaalin kandidaatit<br/>(A–D)"]:::decision
   click N0 "entries/006.html" "Avaa merkintä #006"
-  N1["&#35;007: D kaatuu laskuesimerkeillä →<br/>kolme avointa pääongelmaa"]:::decision
+  N1["&#35;007: D kaatuu<br/>laskuesimerkeillä → kolme<br/>avointa pääongelmaa"]:::decision
   click N1 "entries/007.html" "Avaa merkintä #007"
-  N2["&#35;008: Minkowskin keskileveyden<br/>kandidaatit (A–D) +<br/>varasuunnitelma"]:::decision
+  N2["&#35;008: Minkowskin<br/>keskileveyden kandidaatit<br/>(A–D) + varasuunnitelma"]:::decision
   click N2 "entries/008.html" "Avaa merkintä #008"
-  N3["&#35;010: Hyperbolinen Hadwigerin<br/>lause → virittäjien valinta"]:::decision
+  N3["&#35;010: Hyperbolinen<br/>Hadwigerin lause →<br/>virittäjien valinta"]:::decision
   click N3 "entries/010.html" "Avaa merkintä #010"
-  N4["&#35;011: Kurssinkorjaus: olemassa<br/>oleva hyperbolinen Crofton-leveys<br/>(Lean 4)"]:::decision
+  N4["&#35;011: Kurssinkorjaus:<br/>olemassa oleva<br/>hyperbolinen<br/>Crofton-leveys (Lea…"]:::decision
   click N4 "entries/011.html" "Avaa merkintä #011"
-  N5["&#35;013: Kausaalinen summalaki<br/>hyperbolisessa Crofton-kehyksessä"]:::decision
+  N5["&#35;013: Kausaalinen<br/>summalaki hyperbolisessa<br/>Crofton-kehyksessä"]:::decision
   click N5 "entries/013.html" "Avaa merkintä #013"
-  N6["&#35;016: Eteneminen ilman yleistä<br/>add_dsum-teoriaa: Polku A vs.<br/>Polku B"]:::decision
+  N6["&#35;016: Eteneminen ilman<br/>yleistä add_dsum-teoriaa:<br/>Polku A vs. Polku B"]:::decision
   click N6 "entries/016.html" "Avaa merkintä #016"
-  N7["&#35;018: Hyperbolinen neliö (s=600)<br/>läpäisee symmetrisen testin →<br/>epäsymmetriset testit"]:::decision
+  N7["&#35;018: Hyperbolinen neliö<br/>(s=600) läpäisee<br/>symmetrisen testin →<br/>epäsym…"]:::decision
   click N7 "entries/018.html" "Avaa merkintä #018"
-  N8["&#35;020: Geometrinen luokittelu:<br/>erilliset (additiivinen) vs.<br/>leikkaavat (subadditiivi…"]:::decision
+  N8["&#35;020: Geometrinen<br/>luokittelu: erilliset<br/>(additiivinen) vs.<br/>leikkaavat…"]:::decision
   click N8 "entries/020.html" "Avaa merkintä #020"
-  N9["&#35;024: Päällekkäinen kolmio + neliö<br/>(w=2): rikkoutumiskynnys →<br/>strateginen tarkastelu"]:::decision
+  N9["&#35;024: Päällekkäinen kolmio<br/>+ neliö (w=2):<br/>rikkoutumiskynnys →<br/>strateg…"]:::decision
   click N9 "entries/024.html" "Avaa merkintä #024"
-  N10["&#35;025: Strateginen haarautuma:<br/>Polku 1 (uudet geometriat) vs.<br/>Polku 2 (preflat-spekt…"]:::decision
+  N10["&#35;025: Strateginen<br/>haarautuma: Polku 1 (uudet<br/>geometriat) vs. Polku 2…"]:::decision
   click N10 "entries/025.html" "Avaa merkintä #025"
-  N11["&#35;027: Polku 2: Preflat-spektri S_H<br/>= (y, δ) ja kolme hyperbolista<br/>analogiaa"]:::decision
+  N11["&#35;027: Polku 2:<br/>Preflat-spektri S_H = (y,<br/>δ) ja kolme hyperbolista<br/>ana…"]:::decision
   click N11 "entries/027.html" "Avaa merkintä #027"
-  N12["&#35;032: Moniulotteinen spektri →<br/>vektorimuotoinen add_dsum ja<br/>riippumattomuustesti"]:::decision
+  N12["&#35;032: Moniulotteinen<br/>spektri → vektorimuotoinen<br/>add_dsum ja riippumat…"]:::decision
   click N12 "entries/032.html" "Avaa merkintä #032"
-  N13["&#35;037: Minimimallin M1 auditointi →<br/>laajennukset L1, L2 ja L3"]:::decision
+  N13["&#35;037: Minimimallin M1<br/>auditointi → laajennukset<br/>L1, L2 ja L3"]:::decision
   click N13 "entries/037.html" "Avaa merkintä #037"
-  N14["&#35;038: L2 valmis → valinta<br/>kriittisen L1:n ja L3:n välillä"]:::decision
+  N14["&#35;038: L2 valmis → valinta<br/>kriittisen L1:n ja L3:n<br/>välillä"]:::decision
   click N14 "entries/038.html" "Avaa merkintä #038"
-  N15["&#35;039: L1-auditointi: korjaus<br/>τ(G₁×G₂)=max → vahva konjektuuri<br/>vs. heikko väite"]:::decision
+  N15["&#35;039: L1-auditointi:<br/>korjaus τ(G₁×G₂)=max →<br/>vahva konjektuuri vs. hei…"]:::decision
   click N15 "entries/039.html" "Avaa merkintä #039"
-  N16["&#35;044: Kolmijako (A, B, C): ei<br/>pysyvää rikkoutumista ilman<br/>sisältymistä (b &lt; 1)"]:::decision
+  N16["&#35;044: Kolmijako (A, B, C):<br/>ei pysyvää rikkoutumista<br/>ilman sisältymist…"]:::decision
   click N16 "entries/044.html" "Avaa merkintä #044"
-  N17["&#35;045: Uniformi C_min = ∞ aina kun<br/>s &gt; 1 → siirtymä malleihin M2 ja<br/>M3"]:::decision
+  N17["&#35;045: Uniformi C_min = ∞<br/>aina kun s &gt; 1 → siirtymä<br/>malleihin M2 ja M3"]:::decision
   click N17 "entries/045.html" "Avaa merkintä #045"
-  N18["&#35;047: Korjaus κ = h(a) =<br/>2^(-H₂(a)) (eksakti Q ≥ Q₀) →<br/>ei-Coxeterit ja yleinen teor…"]:::decision
+  N18["&#35;047: Korjaus κ = h(a) =<br/>2^(-H₂(a)) (eksakti Q ≥<br/>Q₀) → ei-Coxeterit j…"]:::decision
   click N18 "entries/047.html" "Avaa merkintä #047"
-  N19["&#35;052: Yleinen preflat-raja M0 (+ w<br/>log 2) vs. κ-tarkennus (0,77 &lt; 1)<br/>→ seuraavat as…"]:::decision
+  N19["&#35;052: Yleinen preflat-raja<br/>M0 (+ w log 2) vs.<br/>κ-tarkennus (0,77 &lt; 1)…"]:::decision
   click N19 "entries/052.html" "Avaa merkintä #052"
-  B0_0("✕ A: Itseisarvollinen<br/>intervalli |d²|^(1/2) log d"):::dead_end
+  B0_0("✕ A: Itseisarvollinen<br/>intervalli |d²|^(1/2)<br/>log d"):::dead_end
   N0 --> B0_0
-  B0_1("◇ B: Etumerkillinen intervalli<br/>(reaalinen/imaginaarinen)"):::unexplored
+  B0_1("◇ B: Etumerkillinen<br/>intervalli<br/>(reaalinen/imaginaarinen)"):::unexplored
   N0 -.-> B0_1
-  B0_2("◇ C: Kompleksinen /<br/>kaksikomponenttinen hinta F ∈<br/>C tai (F_space, F_time)"):::unexplored
+  B0_2("◇ C: Kompleksinen /<br/>kaksikomponenttinen<br/>hinta F ∈ C tai (F_…"):::unexplored
   N0 -.-> B0_2
-  B0_3("↻ D: Avaruudellinen projektio<br/>/ parien summa (kausaalinen<br/>kustannus)"):::superseded
+  B0_3("↻ D: Avaruudellinen<br/>projektio / parien<br/>summa (kausaalinen k…"):::superseded
   N0 ==> B0_3
   click B0_3 "entries/007.html" "Avaa merkintä #007"
   B0_3 ==> N1
-  B1_0("✓ Ongelma 1: Minkowskin<br/>keskileveyden korvike<br/>(Lorentz-invariantti,<br/>euklidine…"):::chosen
+  B1_0("✓ Ongelma 1:<br/>Minkowskin<br/>keskileveyden korvike<br/>(Lorentz-inva…"):::chosen
   N1 ==> B1_0
   click B1_0 "entries/008.html" "Avaa merkintä #008"
   B1_0 ==> N2
-  B1_1("◇ Ongelma 2:<br/>Kaksikomponenttisen /<br/>kompleksisen summalain<br/>muotoilu"):::unexplored
+  B1_1("◇ Ongelma 2:<br/>Kaksikomponenttisen /<br/>kompleksisen summalain<br/>m…"):::unexplored
   N1 -.-> B1_1
-  B1_2("◇ Ongelma 3: Strassenin<br/>spektrin kompleksinen tai<br/>vektoriarvoinen laajennus"):::unexplored
+  B1_2("◇ Ongelma 3:<br/>Strassenin spektrin<br/>kompleksinen tai<br/>vektoriar…"):::unexplored
   N1 -.-> B1_2
-  B1_3("✕ Timantti (a): Kompaktisuus<br/>rajauksella (kausaalinen<br/>timantti)"):::dead_end
+  B1_3("✕ Timantti (a):<br/>Kompaktisuus<br/>rajauksella<br/>(kausaalinen timan…"):::dead_end
   N1 --> B1_3
-  B2_0("✕ A: Avaruudellinen halkaisija<br/>max √d²"):::dead_end
+  B2_0("✕ A: Avaruudellinen<br/>halkaisija max √d²"):::dead_end
   N2 --> B2_0
-  B2_1("✕ B: Nollasuuntien geometrinen<br/>keskiarvo √(W_+ W_-)"):::dead_end
+  B2_1("✕ B: Nollasuuntien<br/>geometrinen keskiarvo<br/>√(W_+ W_-)"):::dead_end
   N2 --> B2_1
-  B2_2("✓ C: Hyperbolinen<br/>integraaligeometria<br/>(Crofton-kaava &amp;<br/>valuaatioteoria)"):::chosen
+  B2_2("✓ C: Hyperbolinen<br/>integraaligeometria<br/>(Crofton-kaava &amp; valu…"):::chosen
   N2 ==> B2_2
   click B2_2 "entries/009.html" "Avaa merkintä #009"
   B2_2 ==> N3
-  B2_3("◇ D: Lepokoordinaatisto (T^μν)<br/>+ euklidinen keskileveys"):::unexplored
+  B2_3("◇ D:<br/>Lepokoordinaatisto<br/>(T^μν) + euklidinen<br/>keskileveys"):::unexplored
   N2 -.-> B2_3
-  B2_4("◇ Varapolku: Rajoitettu teoria<br/>(vain avaruudelliset<br/>hyperpinnat)"):::unexplored
+  B2_4("◇ Varapolku:<br/>Rajoitettu teoria<br/>(vain avaruudelliset<br/>hyperpi…"):::unexplored
   N2 -.-> B2_4
-  B3_0("↻ W₁: Ensimmäinen hyperbolinen<br/>quermassintegraali W₁"):::superseded
+  B3_0("↻ W₁: Ensimmäinen<br/>hyperbolinen<br/>quermassintegraali W₁"):::superseded
   N3 ==> B3_0
   click B3_0 "entries/011.html" "Avaa merkintä #011"
   B3_0 ==> N4
-  B3_1("✕ W_k / χ: Muut<br/>quermassintegraalit (W_{n-1})<br/>ja Eulerin karakteristika χ"):::dead_end
+  B3_1("✕ W_k / χ: Muut<br/>quermassintegraalit<br/>(W_{n-1}) ja Eulerin<br/>ka…"):::dead_end
   N3 --> B3_1
-  B4_0("✓ Crofton W_C: Hyperbolinen<br/>Crofton-leveys<br/>Liouville–Santaló-mitalla<br/>(SL₂(R)-…"):::chosen
+  B4_0("✓ Crofton W_C:<br/>Hyperbolinen<br/>Crofton-leveys<br/>Liouville–Santal…"):::chosen
   N4 ==> B4_0
   click B4_0 "entries/012.html" "Avaa merkintä #012"
   B4_0 ==> N5
-  B4_1("◇ Koko taso: Kokonaisen<br/>hyperbolisen tason<br/>hintafunktion olemassaolo (&gt;4<br/>pist…"):::unexplored
+  B4_1("◇ Koko taso:<br/>Kokonaisen<br/>hyperbolisen tason<br/>hintafunktion ol…"):::unexplored
   N4 -.-> B4_1
-  B5_0("✓ add_dsum:<br/>Lean-formalisaation<br/>CroftonSpectralSystem.add_dsum<br/>-rakenteen ana…"):::chosen
+  B5_0("✓ add_dsum:<br/>Lean-formalisaation<br/>CroftonSpectralSystem.add_d…"):::chosen
   N5 ==> B5_0
   click B5_0 "entries/014.html" "Avaa merkintä #014"
   B5_0 ==> N6
-  B5_1("◇ Kaus. konveks.: Kausaalinen<br/>konveksisuus ja<br/>valuaatio-ominaisuus ilman<br/>tran…"):::unexplored
+  B5_1("◇ Kaus. konveks.:<br/>Kausaalinen<br/>konveksisuus ja<br/>valuaatio-omi…"):::unexplored
   N5 -.-> B5_1
-  B6_0("✓ Polku A: Rajoitetut<br/>konfiguraatiot, joissa<br/>add_dsum todistettu<br/>(hypRegularS…"):::chosen
+  B6_0("✓ Polku A: Rajoitetut<br/>konfiguraatiot, joissa<br/>add_dsum todis…"):::chosen
   N6 ==> B6_0
   click B6_0 "entries/017.html" "Avaa merkintä #017"
   B6_0 ==> N7
-  B6_1("◇ Polku B: Ehdolliset<br/>Strassen-rajat<br/>CroftonSpectralSystem-oletuksen<br/>alla"):::unexplored
+  B6_1("◇ Polku B: Ehdolliset<br/>Strassen-rajat<br/>CroftonSpectralSystem-…"):::unexplored
   N6 -.-> B6_1
-  B6_2("◇ Yleinen teoria: Yleinen<br/>karakterisaatio kaikille<br/>add_dsum-konfiguraatioille…"):::unexplored
+  B6_2("◇ Yleinen teoria:<br/>Yleinen<br/>karakterisaatio<br/>kaikille add_dsum…"):::unexplored
   N6 -.-> B6_2
-  B7_0("✓ Epäsymm. testi:<br/>Epäsymmetrinen add_dsum-testi<br/>(kolmio + neliö) ja subadditi…"):::chosen
+  B7_0("✓ Epäsymm. testi:<br/>Epäsymmetrinen<br/>add_dsum-testi (kolmio<br/>+ n…"):::chosen
   N7 ==> B7_0
   click B7_0 "entries/019.html" "Avaa merkintä #019"
   B7_0 ==> N8
-  B7_1("◇ Alkulukurikkomus: Eto (2026)<br/>-tyyppisen kahden alkuluvun<br/>rikkomuksen etsimi…"):::unexplored
+  B7_1("◇ Alkulukurikkomus:<br/>Eto (2026) -tyyppisen<br/>kahden alkuluvun…"):::unexplored
   N7 -.-> B7_1
-  B8_0("✓ Lean &amp; k-gonit: Numeerinen<br/>Lean-kartoitus ja säännölliset<br/>k-gonit (k=3–6) →…"):::chosen
+  B8_0("✓ Lean &amp; k-gonit:<br/>Numeerinen<br/>Lean-kartoitus ja<br/>säännölliset…"):::chosen
   N8 ==> B8_0
   click B8_0 "entries/021.html" "Avaa merkintä #021"
   B8_0 ==> N9
-  B8_1("◇ Vain erilliset: Rajoitettu<br/>hyperbolinen spektri vain<br/>erillisille (additiivi…"):::unexplored
+  B8_1("◇ Vain erilliset:<br/>Rajoitettu<br/>hyperbolinen spektri<br/>vain eril…"):::unexplored
   N8 -.-> B8_1
-  B9_0("✓ Uusi suunta: Vaihtoehtoisten<br/>kehysten ja tavoitteen<br/>uudelleenmuotoilun kart…"):::chosen
+  B9_0("✓ Uusi suunta:<br/>Vaihtoehtoisten<br/>kehysten ja tavoitteen<br/>uudel…"):::chosen
   N9 ==> B9_0
   click B9_0 "entries/025.html" "Avaa merkintä #025"
   B9_0 ==> N10
-  B9_1("◇ Kaus. eristys: Kausaalinen<br/>eristysehto tai rajoitettu<br/>leikkaus add_dsum-ehd…"):::unexplored
+  B9_1("◇ Kaus. eristys:<br/>Kausaalinen<br/>eristysehto tai<br/>rajoitettu lei…"):::unexplored
   N9 -.-> B9_1
-  B9_2("◇ Vaihe 3: 2-komp.: Paluu<br/>kaksikomponenttiseen<br/>Minkowskin funktionaaliin F =…"):::unexplored
+  B9_2("◇ Vaihe 3: 2-komp.:<br/>Paluu<br/>kaksikomponenttiseen<br/>Minkowskin f…"):::unexplored
   N9 -.-> B9_2
-  B10_0("✓ Polku 2: Tavoitteen<br/>uudelleenmuotoilu: itsenäinen<br/>preflat-spektriteoria ilm…"):::chosen
+  B10_0("✓ Polku 2: Tavoitteen<br/>uudelleenmuotoilu:<br/>itsenäinen preflat…"):::chosen
   N10 ==> B10_0
   click B10_0 "entries/026.html" "Avaa merkintä #026"
   B10_0 ==> N11
-  B10_1("◇ Polku 1a: Funk:<br/>Funk-geometria yhtenäisenä<br/>kehyksenä (euklidinen,<br/>Minkowski…"):::unexplored
+  B10_1("◇ Polku 1a: Funk:<br/>Funk-geometria<br/>yhtenäisenä kehyksenä<br/>(euk…"):::unexplored
   N10 -.-> B10_1
-  B10_2("◇ Polku 1b: Jakaut.:<br/>Pseudoriemannin Crofton-kaavat<br/>jakautumilla (Bernig–Faif…"):::unexplored
+  B10_2("◇ Polku 1b: Jakaut.:<br/>Pseudoriemannin<br/>Crofton-kaavat<br/>jakautu…"):::unexplored
   N10 -.-> B10_2
-  B10_3("◇ Polku 1c: Monot.:<br/>Monotoniset Hadwiger-lauseet<br/>hyperbolisilla konvekseilla…"):::unexplored
+  B10_3("◇ Polku 1c: Monot.:<br/>Monotoniset<br/>Hadwiger-lauseet<br/>hyperbolis…"):::unexplored
   N10 -.-> B10_3
-  B10_4("◇ Polku 1d: A–P: Hyperbolinen<br/>Ambartzumian–Pleijel-identiteetti<br/>vaihtoehtoise…"):::unexplored
+  B10_4("◇ Polku 1d: A–P:<br/>Hyperbolinen<br/>Ambartzumian–Pleijel-identite…"):::unexplored
   N10 -.-> B10_4
-  B11_0("✓ Coxeter-testi: Hyperbolisten<br/>Coxeter-ryhmien<br/>kasvunopeusanalogia (Δ(2,3,7)…"):::chosen
+  B11_0("✓ Coxeter-testi:<br/>Hyperbolisten<br/>Coxeter-ryhmien<br/>kasvunopeusa…"):::chosen
   N11 ==> B11_0
   click B11_0 "entries/028.html" "Avaa merkintä #028"
   B11_0 ==> N12
-  B11_1("◇ Gromov-normi: Hyperbolinen<br/>tilavuus ja Gromov-normi<br/>additiivisena referenss…"):::unexplored
+  B11_1("◇ Gromov-normi:<br/>Hyperbolinen tilavuus<br/>ja Gromov-normi addit…"):::unexplored
   N11 -.-> B11_1
-  B11_2("◇ Kvanttiresurssi:<br/>Kvanttipunoutumisen<br/>subadditiivisuus ja<br/>additiivisuuden es…"):::unexplored
+  B11_2("◇ Kvanttiresurssi:<br/>Kvanttipunoutumisen<br/>subadditiivisuus ja…"):::unexplored
   N11 -.-> B11_2
-  B11_3("◇ Berger/Cayley: Berger-massat<br/>ja Cayley–Menger-determinantit<br/>(euklidinen W v…"):::unexplored
+  B11_3("◇ Berger/Cayley:<br/>Berger-massat ja<br/>Cayley–Menger-determinant…"):::unexplored
   N11 -.-> B11_3
-  B12_0("✓ M1: Δ(2,3,7): Kasvunopeus<br/>vs. Crofton-kynnys:<br/>eksplisiittinen minimimalli M…"):::chosen
+  B12_0("✓ M1: Δ(2,3,7):<br/>Kasvunopeus vs.<br/>Crofton-kynnys:<br/>eksplisiitt…"):::chosen
   N12 ==> B12_0
   click B12_0 "entries/033.html" "Avaa merkintä #033"
   B12_0 ==> N13
-  B12_1("◇ Pinta-alakynnys: Pinta-alan<br/>ulottuvuuden eksakti<br/>rikkoutumiskynnys hyperbol…"):::unexplored
+  B12_1("◇ Pinta-alakynnys:<br/>Pinta-alan<br/>ulottuvuuden eksakti<br/>rikkoutu…"):::unexplored
   N12 -.-> B12_1
-  B13_0("✓ L2: Δ(3,3,4): Tiukin<br/>perhetesti: Δ(3,3,4):n tarkka<br/>kasvunopeus τ ≈ 1,4013 (…"):::chosen
+  B13_0("✓ L2: Δ(3,3,4): Tiukin<br/>perhetesti: Δ(3,3,4):n<br/>tarkka kasvun…"):::chosen
   N13 ==> B13_0
   click B13_0 "entries/038.html" "Avaa merkintä #038"
   B13_0 ==> N14
-  B13_1("↻ M1 (F=0,3): Arvo F = 0,3<br/>Δ(2,3,7)-kolmiolle<br/>kokonaislukuindekseillä"):::superseded
+  B13_1("↻ M1 (F=0,3): Arvo F =<br/>0,3 Δ(2,3,7)-kolmiolle<br/>kokonaislukui…"):::superseded
   N13 --> B13_1
   click B13_1 "entries/039.html" "Avaa merkintä #039"
-  B14_0("✓ L1 (kriittisin): F_growth ≡<br/>log τ -tunnistuksen ja<br/>Coxeter-sillan auditoint…"):::chosen
+  B14_0("✓ L1 (kriittisin):<br/>F_growth ≡ log τ<br/>-tunnistuksen ja<br/>Coxete…"):::chosen
   N14 ==> B14_0
   click B14_0 "entries/039.html" "Avaa merkintä #039"
   B14_0 ==> N15
-  B14_1("↻ L3 (suoraan): Ei-identtiset<br/>ja ei-Coxeter-konfiguraatiot<br/>ilman L1-tarkistus…"):::superseded
+  B14_1("↻ L3 (suoraan):<br/>Ei-identtiset ja<br/>ei-Coxeter-konfiguraatiot…"):::superseded
   N14 --> B14_1
   click B14_1 "entries/040.html" "Avaa merkintä #040"
-  B15_0("✓ Reitti (b) + L3: Heikko<br/>väite puhtaassa<br/>Crofton-kehyksessä ilman<br/>Coxeter-si…"):::chosen
+  B15_0("✓ Reitti (b) + L3:<br/>Heikko väite puhtaassa<br/>Crofton-kehyksess…"):::chosen
   N15 ==> B15_0
   click B15_0 "entries/040.html" "Avaa merkintä #040"
   B15_0 ==> N16
-  B15_1("◇ Reitti (a): Coxeter: Vahva<br/>väite (avoin konjektuuri):<br/>tensorisilta log τ:ll…"):::unexplored
+  B15_1("◇ Reitti (a): Coxeter:<br/>Vahva väite (avoin<br/>konjektuuri): ten…"):::unexplored
   N15 -.-> B15_1
-  B15_2("✕ log τ additiiv.: Oletus τ(G₁<br/>× G₂) = τ₁ τ₂ suoran tulon<br/>sanamitalla"):::dead_end
+  B15_2("✕ log τ additiiv.:<br/>Oletus τ(G₁ × G₂) = τ₁<br/>τ₂ suoran tulon s…"):::dead_end
   N15 --> B15_2
-  B16_0("✓ Uniformi C?: Voidaanko<br/>ei-sisältyville<br/>konfiguraatioille konstruoida<br/>tasain…"):::chosen
+  B16_0("✓ Uniformi C?:<br/>Voidaanko<br/>ei-sisältyville<br/>konfiguraatioille…"):::chosen
   N16 ==> B16_0
   click B16_0 "entries/045.html" "Avaa merkintä #045"
   B16_0 ==> N17
-  B16_1("◇ Ei-konveksit:<br/>Crofton-rajoitteen ylitys<br/>ei-konvekseilla joukoilla tai<br/>paino…"):::unexplored
+  B16_1("◇ Ei-konveksit:<br/>Crofton-rajoitteen<br/>ylitys ei-konvekseilla<br/>j…"):::unexplored
   N16 -.-> B16_1
-  B17_0("✓ M2 + M3 (κ): Rajoitettu<br/>aakkoskoko q_i ≤ Q (M2) ja<br/>normalisoitu binäärientr…"):::chosen
+  B17_0("✓ M2 + M3 (κ):<br/>Rajoitettu aakkoskoko<br/>q_i ≤ Q (M2) ja<br/>normal…"):::chosen
   N17 ==> B17_0
   click B17_0 "entries/046.html" "Avaa merkintä #046"
   B17_0 ==> N18
-  B17_1("✕ Uniformi C: Äärellinen<br/>uniformi<br/>weak-subadditiivisuusvakio<br/>rajoittamattomil…"):::dead_end
+  B17_1("✕ Uniformi C:<br/>Äärellinen uniformi<br/>weak-subadditiivisuusvaki…"):::dead_end
   N17 --> B17_1
-  B18_0("✓ Ei-Coxeter → M0:<br/>Suorakulmaiset viisikulmiot<br/>(048–050), yleinen<br/>preflat-teo…"):::chosen
+  B18_0("✓ Ei-Coxeter → M0:<br/>Suorakulmaiset<br/>viisikulmiot<br/>(048–050), y…"):::chosen
   N18 ==> B18_0
   click B18_0 "entries/048.html" "Avaa merkintä #048"
   B18_0 ==> N19
-  B18_1("↻ κ = h(b): Kohdan 046 kaava<br/>suuremman osuuden b funktiona"):::superseded
+  B18_1("↻ κ = h(b): Kohdan 046<br/>kaava suuremman<br/>osuuden b funktiona"):::superseded
   N18 --> B18_1
   click B18_1 "entries/047.html" "Avaa merkintä #047"
-  B18_2("✕ Hyp. suorakulmio: Neljän<br/>suoran kulman hyperbolinen<br/>suorakulmio (ehdotettu…"):::dead_end
+  B18_2("✕ Hyp. suorakulmio:<br/>Neljän suoran kulman<br/>hyperbolinen suora…"):::dead_end
   N18 --> B18_2
-  B19_0("◇ Colab/Lean-audit: M0 vs.<br/>M2/M3 -mallien<br/>yhteismitallisuuden ja<br/>numeeristen…"):::unexplored
+  B19_0("◇ Colab/Lean-audit: M0<br/>vs. M2/M3 -mallien<br/>yhteismitallisuud…"):::unexplored
   N19 -.-> B19_0
-  B19_1("◇ Minkowski / V3: M0-teoreeman<br/>ja κ-tarkennuksen laajennus<br/>Minkowskin signatu…"):::unexplored
+  B19_1("◇ Minkowski / V3:<br/>M0-teoreeman ja<br/>κ-tarkennuksen<br/>laajennus…"):::unexplored
   N19 -.-> B19_1
-  B19_2("◇ Polku 1a/1b: Paluu<br/>Funk-geometriaan tai<br/>pseudoriemannin<br/>Crofton-jakautumiin…"):::unexplored
+  B19_2("◇ Polku 1a/1b: Paluu<br/>Funk-geometriaan tai<br/>pseudoriemannin C…"):::unexplored
   N19 -.-> B19_2
-  B19_3("◇ N ≥ 3 komponenttia: Heikon<br/>subadditiivisuuden ja κ-vakion<br/>yleistys kolmen t…"):::unexplored
+  B19_3("◇ N ≥ 3 komponenttia:<br/>Heikon<br/>subadditiivisuuden ja<br/>κ-vakion…"):::unexplored
   N19 -.-> B19_3</script>
         </section>
         
@@ -303,11 +310,23 @@ mermaid.initialize({
   startOnLoad: false,
   theme: 'dark',
   securityLevel: 'loose',
-  flowchart: { curve: 'basis', htmlLabels: true, nodeSpacing: 28, rankSpacing: 46 }
+  themeVariables: {
+    fontSize: '13px',
+    fontFamily: 'Inter, system-ui, sans-serif'
+  },
+  flowchart: {
+    useMaxWidth: true,
+    curve: 'basis',
+    htmlLabels: true,
+    nodeSpacing: 18,
+    rankSpacing: 34,
+    padding: 10
+  }
 });
 
 let currentDir = 'TD';
-let currentZoom = 100;
+let currentZoom = 100; // 100% = sovitettu marginaaleihin
+let fitMode = true;
 let renderSeq = 0;
 
 async function renderMermaidTree() {
@@ -330,28 +349,49 @@ ${body}`;
 }
 
 function applyZoom() {
+  const mount = document.getElementById('mermaid-mount');
+  const viewport = document.querySelector('.mermaid-viewport');
   const svg = document.querySelector('#mermaid-mount svg');
   const lbl = document.getElementById('zoom-label');
+  if (!mount || !svg) return;
+
+  if (fitMode) {
+    mount.classList.add('fit-mode');
+    svg.style.width = '';
+    svg.style.maxWidth = '';
+    if (lbl) lbl.textContent = 'Sovita';
+    return;
+  }
+
+  mount.classList.remove('fit-mode');
+  const availW = Math.max(320, (viewport ? viewport.clientWidth : 900) - 28);
+  const targetW = Math.round(availW * (currentZoom / 100));
+  svg.style.maxWidth = 'none';
+  svg.style.width = targetW + 'px';
   if (lbl) lbl.textContent = currentZoom + '%';
-  if (!svg) return;
-  const vb = svg.viewBox && svg.viewBox.baseVal;
-  const baseW = (vb && vb.width > 0) ? vb.width : svg.getBoundingClientRect().width || 900;
-  svg.style.width = Math.round(baseW * (currentZoom / 100)) + 'px';
 }
 
 window.setTreeDir = function(dir, btn) {
   currentDir = dir;
+  fitMode = true;
+  currentZoom = 100;
   document.querySelectorAll('.dir-btn').forEach(b => b.classList.remove('active'));
   if (btn) btn.classList.add('active');
   renderMermaidTree();
 };
 
 window.stepZoom = function(delta) {
-  currentZoom = Math.min(220, Math.max(40, currentZoom + delta));
+  if (fitMode) {
+    fitMode = false;
+    currentZoom = 100;
+  }
+  currentZoom = Math.min(260, Math.max(50, currentZoom + delta));
+  if (currentZoom === 100) fitMode = true;
   applyZoom();
 };
 
 window.resetZoom = function() {
+  fitMode = true;
   currentZoom = 100;
   applyZoom();
 };
@@ -369,7 +409,7 @@ document.addEventListener('DOMContentLoaded', renderMermaidTree);
 </script>
 
   <footer class="footer">
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 11:54
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 12:04
   </footer>
 </div>
 </body>
