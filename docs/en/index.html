@@ -28,7 +28,7 @@
       <a href="index.html" class="active">Archive</a>
       <a href="tree.html">Decision Tree</a>
       <a href="sources.html">Sources</a>
-      <a href="../llms.txt">llms.txt</a>
+<a href="../memory/CURRENT_STATE_en.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
       <span class="lang-pair">
         <a href="../index.html">FI</a><a class="active" href="#">EN</a>
       </span>
@@ -65,13 +65,159 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
       <button type="button" class="copy-btn" data-copied-label="✓ Copied to clipboard!" data-fail-label="⚠ Copy from preview" onclick="copyBootstrapPrompt(this)">📋 Copy DeepSeek Bootstrap Prompt</button>
       <button type="button" class="ghost-btn" data-rex-copy="1" data-rex-target="rex-check-state-src" data-rex-preview="rex-check-state-fold" data-copied-label="✓ Copied to clipboard!" data-fail-label="⚠ Copy from preview" onclick="copyRexContext(this)">🧭 Verify Current State (KONTEKSTOI)</button>
-      <a class="ghost-btn" href="../memory/BOOTSTRAP_PROMPT_en.md">Prompt .md</a>
+<a class="ghost-btn" href="../memory/CURRENT_STATE_en.md">Raw CURRENT_STATE</a>      <a class="ghost-btn" href="../memory/BOOTSTRAP_PROMPT_en.md">Prompt .md</a>
       <a class="ghost-btn" href="../memory/KONTEKSTOI_PROMPT_en.md">KONTEKSTOI .md</a>
     </div>
   </div>
   <details id="current-state-fold" class="fold">
     <summary><span>📄 Read full CURRENT_STATE (rendered with mathematical notation)</span><span style="font-size:0.8rem">Open</span></summary>
-    <div class="fold-body md-body"><p>CURRENT_STATE.md is missing.</p></div>
+    <div class="fold-body md-body"><h1>CURRENT_STATE — Arithmetic Tensor Geometry in Minkowski Metric</h1>
+<p><strong>Updated:</strong> 2026-12-29 (turns 001–057)
+<strong>Project:</strong> <code>ARITHMETIC_TENSOR_GEOMETRY_IN_MINKOWSKI_METRIC</code>
+<strong>Repository:</strong> <code>stochastic-philosophy/atg-minkowski</code></p>
+<h2>1. Research Question and Current Alignment (Path 2 — Pure Hyperbolic Preflat Theory)</h2>
+<p>The original question is whether OpenAI's (2026) Euclidean arithmetic tensor geometry (ATG) framework — embedded tensors, geometric cost functional $F(T;x)$, the mean width law, and the connection to Strassen's asymptotic spectrum — can be generalized to the indefinite Minkowski metric.</p>
+<p>In turns <code>025–026</code>, <strong>Path 2</strong> (independent <em>preflat</em> spectral theory for hyperbolic Crofton width) was selected. In turns <code>029–039</code>, the multi-dimensionality of the hyperbolic spectrum was investigated via the growth rate of Coxeter groups, but the <strong>L1 audit (<code>039</code>)</strong> showed that the Coxeter bridge faces scale and sum operation obstacles; thus, the <em>strong claim</em> (a separate hyperbolic tensor preflat with a different threshold) was recorded as an open conjecture, and research was focused on the <strong>pure hyperbolic Crofton preflat framework (<code>040–052</code>)</strong>. In this framework, the <strong>shape-independent general preflat theorem (M0)</strong> and the <strong>exact binary entropy refinement $\kappa = 2^{-H_2(a)}$ (M2/M3)</strong> were obtained.</p>
+<p>In turns <code>053–057</code>, a test for the <strong>strong claim</strong> without Coxeter growth rate was initiated according to the REX 0.2.0 cycle (<code>KONTEKSTOI</code> → <code>TUTKI</code> → <code>KOETTELE</code> → <code>KIRJAA</code> → <code>VAIHDA KESKUSTELUA</code>): does another hyperbolic preflat exist outside of Crofton width? The first candidate — <strong>hyperbolic mean width (<code>V2</code>/<code>I1</code>)</strong> — failed in turn <code>055</code> due to the EPR pair value and lack of translation invariance. Next, hyperbolic volume and surface area (<strong><code>KOETTELE V3</code></strong>) will be tested as a negative control, and possible weighted/gauge field variations of Crofton width (<code>056–057</code>) will be mapped.</p>
+<h2>2. Key Results, Self-Corrections, and Model Accounting (001–057)</h2>
+<h3>A. Foundation and Course Corrections (<code>001–028</code>)</h3>
+<ul>
+<li><strong>Phase 1 (<code>004</code>):</strong> Euclidean core, four fundamental laws, mean width law, and sum law (Strassen connection) documented.</li>
+<li><strong>Obstacles of indefinite metric (<code>005–008</code>):</strong> Direct pseudo-Euclidean substitution breaks down; the candidate D for the sum of pairs was refuted (<code>007</code>); the hyperboloid of spatial directions $\mathbb{H}^n$ is non-compact, while null directions do not determine $\ge 2$D geometry.</li>
+<li><strong>Hyperbolic Crofton width (<code>009–024</code>):</strong> The quermassintegral $W_1$ was replaced by the canonical hyperbolic <strong>Crofton width</strong> $W_C(S) = \tfrac{1}{2}\operatorname{perim}(\operatorname{conv}(S))$ (Liouville–Santaló measure, $\mathrm{SL}_2(\mathbb{R})$-invariant; Lean 4: <code>smithian-rr/atg</code>). Eto (2026) shows that the Crofton functional is <em>preflat</em>, not automatically <em>flat</em>, and for intersecting covers $W_C$, it is strictly subadditive ($W_{\text{sum}} &lt; W_1 + W_2$).</li>
+</ul>
+<h3>B. Multi-dimensional Spectrum, Minimum Model M1 and L1–L2 Audit (<code>029–039</code>)</h3>
+<ul>
+<li><strong>Comparison of three spectral quantities (<code>029–031</code>):</strong> For four hyperbolic triangle groups ($\Delta(2,3,7)$, $\Delta(2,3,8)$, $\Delta(3,3,4)$, $\Delta(4,4,4)$), geometric quantities (Crofton width $W_C$ and area $A = \pi(1 - \tfrac{1}{p} - \tfrac{1}{q} - \tfrac{1}{r})$) are ordered identically, but the Coxeter group growth rate $\tau$ is ordered inversely ($\Delta(4,4,4)$ has the smallest $\tau \approx 1{,}0322$ but the largest $W_C \approx 2{,}2929$).</li>
+<li><strong>Vector-form <code>add_dsum</code> and M1 audit (<code>032–038</code>):</strong> In the L2 test, the exact growth rate of $\Delta(3,3,4)$ was retrieved from NumberDB ($\tau \approx 1{,}401268$, $\log\tau \approx 0{,}3374$; ratio $\log\tau/(W_C\ln 2) \approx 0{,}398$).</li>
+<li><strong>L1 audit and key corrections (<code>039</code>):</strong>
+  1. <strong>Correction to direct product:</strong> With constant-form word length $\tau(G_1 \times G_2) = \max(\tau_1, \tau_2)$ (not $\tau_1\tau_2$, as assumed in turn <code>034</code>), subadditivity is never broken in a direct product; instead, the free product breaks it ($\tau(\mathbb{Z}*\mathbb{Z}) = 3 &gt; 1+1$).
+  2. <strong>Constraint of integer-valued $q$:</strong> The example $F=0{,}3$ from turn <code>036</code> is not realizable with integer $q \ge 2$ (for $\Delta(2,3,7)$, $q=2 \implies F \approx 0{,}502$).
+  3. <strong>Division of the claim:</strong> The <em>strong claim</em> (another hyperbolic tensor preflat with a different threshold) is an open conjecture and Coxeter growth rate is ruled out; the <em>weak claim</em> (dependence on relative size and overlap in the pure Crofton framework) is provable.</li>
+</ul>
+<h3>C. Pure Crofton Framework: Three Regions, $\kappa = 2^{-H_2(a)}$ and General Theorem M0 (<code>040–052</code>)</h3>
+<p>Let the Crofton widths of two configurations be $w_1 \le w_2$ and the width of the union be $w_{\text{sum}} \in [w_2, w_1+w_2]$, and define $a = w_1/w_{\text{sum}}$, $b = w_2/w_{\text{sum}}$, $s = a+b \ge 1$. For a base-2 spectral point, the <code>add_dsum</code> condition reduces to the form $g(q_1, q_2) := \frac{q_1^a q_2^b}{q_1 + q_2} \le 1$ (<code>042</code>, also corrected the $w_{\text{sum}}$ table confusion in <code>040–041</code>):</p>
+<ul>
+<li><strong>Classification of three regions (<code>042–044</code>):</strong></li>
+<li><strong>Region A ($s = 1$, disjoint covers):</strong> Pure subadditivity — <code>add_dsum</code> always holds (AM–GM).</li>
+<li><strong>Region B ($s &gt; 1, b &lt; 1$, partial overlap without containment):</strong> Violation is inevitably <strong>windowed</strong> on a finite interval $[q_2^-, q_2^+]$ when $q_1 &gt; q_1^* = [b^b(1-b)^{1-b}]^{-1/(s-1)}$. Persistent violation does not occur because $g(q_2) \to 0$ at both ends (<code>044</code>). The symmetric condition $q_1=q_2=q$ is violated as soon as $q &gt; 2^{1/(s-1)}$.</li>
+<li><strong>Region C ($b = 1$, containment $w_{\text{sum}} = w_2$):</strong> The only case of <strong>persistent violation</strong> ($q_2 &gt; q_1/(q_1^a - 1)$).</li>
+<li><strong>Divergence of the uniform constant (<code>045</code>):</strong> Due to homogeneity $g(\lambda q_1, \lambda q_2) = \lambda^{s-1} g(q_1, q_2)$, a finite uniform weak-subadditivity constant $C_{\min}(a,b) = \sup_{q_1,q_2\ge 2} g$ <strong>does not exist</strong> ($C_{\min} = \infty$ whenever $s &gt; 1$).</li>
+<li><strong>Exact scaling law and binary entropy constant $\kappa$ (<code>046–047</code>):</strong> For a restricted alphabet size $q_i \le Q$, a <strong>corrected exact result (<code>047</code>, corrected the formula $h(b)$ from turn <code>046</code>)</strong> is obtained:
+  $$C_{\min}(a,b;Q) = \kappa\, Q^{s-1}, \qquad \kappa = h(a) = a^a(1-a)^{1-a} = 2^{-H_2(a)},$$
+  which holds <strong>exactly</strong> for all $Q \ge Q_0 = 2(1-a)/a$ (numerically verified with the $\Delta(2,3,7) + \Delta(3,3,4)$ pair at seven degrees of overlap).</li>
+<li><strong>Non-Coxeter polygons and shape independence (<code>048–050</code>):</strong> The impossibility of a hyperbolic rectangle was corrected (<code>049</code>, angle sum $&lt; 2\pi$); with two differently shaped hyperbolic <strong>right-angled pentagons</strong> ($w \approx 2{,}70$, $a = 2/3$) constructed using Sommerville's formulas, an identical $\kappa \approx 0{,}529$ was obtained, demonstrating that $\kappa$ depends only on the relative width $a$.</li>
+<li><strong>General preflat theorem M0 and $\kappa$ comparison (<code>051–052</code>):</strong> The preflat theory in the literature (Eto 2026, Proposition 3.7) provides a weakened sum law for all preflats (regardless of shape)
+  $$R_y(S+T) \le 2\max\bigl(R_y(S), R_y(T)\bigr) \iff F(S+T; y) \le \max\bigl(F(S;y), F(T;y)\bigr) + w(y)\log 2.$$
+  In a concrete comparison (<code>052</code>, $\Delta(2,3,7)$ + right-angled pentagon, $W_{\text{sum}} = 2{,}8$, $q=4$), the general M0 bound gives a loose upper bound $8{,}191$ (actual $5{,}6$), while the $\kappa$ refinement yields $C_{\min}(4) \approx 0{,}77 &lt; 1$ and an explicit threshold.</li>
+</ul>
+<h3>D. REX 0.2.0 testing of the strong claim: alternative hyperbolic preflats (<code>053–057</code>)</h3>
+<ul>
+<li><strong>Contextualization and research question (<code>053</code>, <code>KONTEKSTOI</code>):</strong> The question was narrowed down to whether there exists a hyperbolic preflat that does not reduce to Crofton width $W_C$ and whose <code>add_dsum</code> violation threshold differs from that of Crofton width (Coxeter growth rate excluded in L1 audit <code>039</code>). The relationship of Eto's (2026) Proposition 3.7 to previous work was confirmed: M0 is a universal upper bound for all preflats, M2/M3 is a Crofton-specific refinement, and the question of whether <code>(add)</code> follows from the full axioms remains open.</li>
+<li><strong>Candidate mapping (<code>054</code>, <code>TUTKI</code>):</strong> Eto (2026) shows that the <em>arithmetic</em> Grothendieck functional satisfies all axioms except the sum law (demonstrating the breadth of the preflat class on the arithmetic side, but not providing a hyperbolic preflat). Three claims were named for the hyperbolic side:</li>
+<li><strong>V1:</strong> In hyperbolic geometry, no preflat functional other than Crofton width $W_C$ is known.</li>
+<li><strong>V2 / I1:</strong> Hyperbolic mean width as a distinct hyperbolic preflat.</li>
+<li><strong>V3 / I2:</strong> Hyperbolic volume and surface area do not satisfy the preflat axioms (negative control).</li>
+<li><strong>Side path:</strong> Grothendieck-type hyperbolic preflat (tensor norms and Grothendieck's inequality).</li>
+<li><strong>Failure of mean width (<code>055</code>, <code>KOETTELE V2</code>):</strong> <strong>V2 failed</strong> at its weakest step (EPR pair value and lack of translation invariance). Since there is no translation invariance in hyperbolic space, integration over directions is not invariant; in hyperbolic geometry, there are several mutually incompatible concepts of width (Santaló, Fillmore, Lassak, Leichtweiss), and none of them yield a consistent EPR pair value $d_{\mathbb{H}}(p,q)\log q$ for two points. Thus, <strong>V1 was partially confirmed</strong> regarding mean width.</li>
+<li><strong>Logging and future plan (<code>056–057</code>, <code>KIRJAA</code> &amp; <code>VAIHDA KESKUSTELUA</code>):</strong> The status of the identifiers was compiled, and <strong><code>KOETTELE V3</code></strong> (hyperbolic volume and surface area as a negative control) was defined as the next discriminative test, after which potential <strong>Crofton width variants</strong> (with different weightings or measure fields) will be mapped. The return condition for the Grothendieck side path was refined: it activates only if <code>V3</code> holds and no Crofton variants are found.</li>
+</ul>
+<h3>E. Accounting of minimal models and active claims</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">ID</th>
+<th style="text-align: left;">Definition and assumptions</th>
+<th style="text-align: left;">Status &amp; coverage (<code>057</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>M0 (general preflat)</strong></td>
+<td style="text-align: left;">$F(S+T;y) \le \max(F(S;y),F(T;y)) + w(y)\log 2$</td>
+<td style="text-align: left;"><strong>General, shape-independent</strong> result for all preflats (<code>051</code>, Eto Prop. 3.7).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>M1 (Coxeter independence)</strong></td>
+<td style="text-align: left;">$\Delta(2,3,7)$, $F=0{,}3$, $F_{\text{growth}} \equiv \log\tau$</td>
+<td style="text-align: left;"><strong>Audited &amp; bounded (<code>037–039</code>):</strong> $F=0{,}3$ not integer-$q$; Coxeter growth rate excluded from preflat candidates.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>M2 (restricted alphabet size)</strong></td>
+<td style="text-align: left;">Pure Crofton, 2 components, $2 \le q_i \le Q$</td>
+<td style="text-align: left;"><strong>Exact (<code>045, 047</code>):</strong> $C_{\min}(Q) = \kappa Q^{s-1}$ for all $Q \ge Q_0 = 2(1-a)/a$.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>M3 (normalized $\kappa$)</strong></td>
+<td style="text-align: left;">$\kappa = h(a) = 2^{-H_2(a)}$, $a = w_1/w_{\text{sum}}$</td>
+<td style="text-align: left;"><strong>Exact within M2 (<code>047–050</code>);</strong> shape-independent, depends only on $a$.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>V1 (Uniqueness of Crofton)</strong></td>
+<td style="text-align: left;">No hyperbolic preflat other than $W_C$ is known</td>
+<td style="text-align: left;"><strong>Partially confirmed (<code>055–057</code>):</strong> hyperbolic mean width excluded; <code>V3</code> and Crofton variants open.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>V2 / I1 (hyp. mean width)</strong></td>
+<td style="text-align: left;">Hyperbolic mean width as a distinct preflat</td>
+<td style="text-align: left;"><strong>Failed (<code>055</code>):</strong> does not satisfy the EPR pair value $d_{\mathbb{H}}(p,q)\log q$ or translation invariance.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>V3 / I2 (volume/surface area)</strong></td>
+<td style="text-align: left;">Hyperbolic volume and surface area are not preflats</td>
+<td style="text-align: left;"><strong>Untested (<code>054–057</code>):</strong> negative control; designated as the next test (<code>KOETTELE V3</code>).</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Rejected, Overturned, and Corrected Lines</h2>
+<ul>
+<li><strong>006-A:</strong> Absolute value interval $|d^2|^{1/2}\log d$ (violates causality and the triangle inequality).</li>
+<li><strong>006-D (overturned <code>007</code>):</strong> Sum of spatial pairs (does not reduce to the Euclidean mean width $\ge 3$ for a point).</li>
+<li><strong>007-a:</strong> Causal diamond / truncation (violates Lorentz invariance).</li>
+<li><strong>008-A &amp; 008-B:</strong> Spatial diameter (too coarse) and of null directions $\sqrt{W_+ W_-}$ (with triangle $1{,}366 \neq 1{,}5$).</li>
+<li><strong>010-$W_1$ (replaced by <code>011</code>):</strong> Hyperbolic quermassintegral $W_1$ was replaced by the canonical Crofton width $W_C$.</li>
+<li><strong>034/036 (corrected <code>039</code>):</strong> Assumption $\tau(G_1\times G_2)=\tau_1\tau_2$ overturned (correct: $\max(\tau_1,\tau_2)$); $F=0{,}3$ does not hold for integer $q$.</li>
+<li><strong>040–041 (corrected <code>042</code>):</strong> Calculation error in L3 table $w_{\text{sum}}=1{,}5$ vs. $1{,}25$ corrected with a general formula.</li>
+<li><strong>045:</strong> Finite uniform $C_{\min}$ for unbounded $q$ impossible ($C_{\min} = \infty$ whenever $s&gt;1$).</li>
+<li><strong>046 (corrected <code>047</code>):</strong> $\kappa = h(b)$ corrected to the form $\kappa = h(a)$ ($a = w_1/w_{\text{sum}}$).</li>
+<li><strong>048 (corrected <code>049</code>):</strong> A hyperbolic 4-sided rectangle does not exist; replaced by a right-angled pentagon.</li>
+<li><strong>054–055 (V2 / I1, failed <code>055</code>):</strong> Hyperbolic mean width (<em>mean width</em>; Santaló, Fillmore, Lassak, Leichtweiss) as a second hyperbolic preflat — failed due to the EPR pair value $d_{\mathbb{H}}(p,q)\log q$ and the lack of translation invariance.</li>
+</ul>
+<h2>4. Key Sources and Formalizations</h2>
+<ul>
+<li><strong>Tokuhiro Eto (2026):</strong> <em>The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</em> (arXiv:2612.39031, Lean — preflat vs. flat, Proposition 3.7 weakened sum laws, arithmetic Grothendieck functional).</li>
+<li><strong>smithian-rr/atg &amp; smithian/atg (2026):</strong> <em>Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-$p^q$ Slice-Rank Rigidity in Lean 4</em>.</li>
+<li><strong>Sekinal/atg-theory (Chapter V):</strong> <em>Hyperbolic Tensor Geometry</em> ($\le 4$ points; entire plane open).</li>
+<li><strong>Knoerr (2026):</strong> <em>Hadwiger's Theorem on hyperbolic space</em> &amp; <em>Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets</em>.</li>
+<li><strong>Bernig, Faifman &amp; Solanes (2022):</strong> <em>Crofton formulas in pseudo-Riemannian space forms</em> (Compositio Mathematica — distributions, signature independence).</li>
+<li><strong>Santaló / Fillmore / Lassak / Leichtweiss:</strong> Mutually distinct concepts of width in hyperbolic space (cited <code>010</code>, <code>055</code>).</li>
+<li><strong>Funk geometry (January 2026):</strong> <em>Cauchy's Surface Area Formula in the Funk Geometry</em>.</li>
+<li><strong>NumberDB / Kellerhals &amp; Liechti (2023) / Howarth &amp; Nagnibeda (2025):</strong> Growth rates of hyperbolic Coxeter triangle groups ($\Delta(2,3,7)$ Lehmer's number, $\Delta(3,3,4) \approx 1{,}401268$).</li>
+<li><strong>Sommerville / hyperbolic trigonometry:</strong> Side formulas for right-angled hyperbolic pentagons.</li>
+<li><strong>hexagonmath.org (December 2026):</strong> <em>Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices</em>.</li>
+</ul>
+<h2>5. Parallel Open Return Points (see <code>DECISION_TREE.md</code>)</h2>
+<ul>
+<li><strong>Path 1 (side paths):</strong> <strong>1a</strong> Funk geometry Crofton formula; <strong>1b</strong> pseudo-Riemannian Crofton distributions (Bernig–Faifman–Solanes 2022); <strong>1c</strong> monotone Hadwiger theorems; <strong>1d</strong> hyperbolic Ambartzumian–Pleijel identity.</li>
+<li><strong>Sub-projects along Path 2:</strong> Grothendieck-type hyperbolic preflat (return condition <code>057</code>: activates only if <code>V3</code> holds and no Crofton variants are found), L1 route (a) (Coxeter bridge, <code>039</code>), calculation of the area threshold (<code>033</code>), Gromov norm &amp; quantum resource theory (<code>027</code>), non-convex sets / weighted measures (<code>044</code>), two-component Minkowski functional $F=(F_{\text{space}}, F_{\text{time}})$ (<code>006/007</code>), Path B (<code>016</code>), entire hyperbolic plane $&gt;4$ points (<code>011</code>).</li>
+</ul>
+<h2>6. Open Steps (Next Discussion)</h2>
+<ol>
+<li><strong><code>KOETTELE V3</code> — Hyperbolic volume and surface area as a negative control (<code>056–057</code>):</strong> Explicitly check whether hyperbolic volume and surface area satisfy the EPR pair value $F = d_{\mathbb{H}}(p,q)\log q$ and additivity in the tensor product (immediate next starting prompt from turn <code>057</code>).</li>
+<li><strong>Mapping of Crofton width variants (<code>055–057</code>):</strong> If <code>V3</code> holds, investigate whether there exist Crofton width variants defined with different weightings or different measure fields that satisfy the preflat axioms but differ in their <code>add_dsum</code> threshold. If no variants are found, activate the <strong>Grothendieck-type hyperbolic preflat</strong> side path according to the return condition.</li>
+<li><strong>Automated and formal commensurability check (<code>042–052</code>, Colab/Python):</strong>
+   * Check the exact relationship between the M0 theorem ($F(S+T) \le \max(F_1,F_2) + W_{\text{sum}}\log 2$; Note the distinction between <code>+</code> and <code>⊕</code> in Eto's Proposition 3.7) and the M2/M3 model ($g = q_1^a q_2^b/(q_1+q_2)$, which assumes $F_{\text{sum}} = F_1 + F_2$), and clarify the notation of turn <code>052</code> ($Q_0 = 2(1-a)/a$ as the exactness threshold vs. $Q_{\text{crit}} = \kappa^{-1/(s-1)}$ as the breakdown threshold).
+   * Calculate the actual perimeter of the hyperbolic union $\operatorname{conv}(P_1 \cup P_2)$ and $W_{\text{sum}}$ for concrete overlapping vertices using Python/Colab.</li>
+<li><strong>Generalization to $N \ge 3$ components &amp; bridge back to the Minkowski metric (Phase 3 or Path 1a/1b):</strong> Investigate (i) how the trichotomy (Regions A, B, C) and the entropy constant $\kappa = 2^{-H_2(a)}$ generalize to $N$ overlapping configurations, and (ii) whether the weakened preflat sum law (M0) transfers to Funk geometry (Path 1a), pseudo-Riemannian Crofton distributions (Path 1b), or two-component Minkowski theory $F = (F_{\text{space}}, F_{\text{time}})$.</li>
+</ol>
+<h2>7. Working Principle: Dead Ends, Reformulation, and Sketching New Mathematics</h2>
+<p>This is an exploratory development program, not merely a literature review. Ready-made, directly applicable mathematics likely does not yet exist. If the research hits a dead end or a structural obstacle (such as the violation of known axioms), <strong>do not stop at a mere "this is an open problem" statement</strong>, but move into an exploratory and constructive mode:</p>
+<ol>
+<li><strong>Reformulation of the objective or representation:</strong> Evaluate whether the obstacle requires replacing the current concept (e.g., Crofton width or sum law) with a new representation, a weakened/modified set of axioms, or the definition of an entirely new mathematical object.</li>
+<li><strong>Bold and counter-intuitive experiments:</strong> Openly propose solutions that may not initially appear intuitively correct or consistent with established theory (e.g., divergent measure, signature, normalization, or substitution structures).</li>
+<li><strong>Structural analogies from other fields:</strong> Actively seek innovative analogies from the mathematical tools of both Euclidean and hyperbolic geometry, as well as linear and nonlinear systems (e.g., integral geometry, cone and operator duality, tropical / max-plus algebra, nonlinear analysis, geodesic flows, subadditive ergodic theory, thermodynamic formalism, phase transitions, and renormalization).</li>
+<li><strong>Epistemic discipline and testability:</strong> Always clearly distinguish between <em>(a) established results found in the literature</em> and <em>(b) original speculative constructions or analogies</em>. Attach to each new proposal at least one concrete toy example or counter-example (e.g., a 2–4 point configuration or a computable limiting case) with which the idea can be immediately tested or refuted.</li>
+</ol></div>
   </details>
   <details class="fold">
     <summary><span>🚀 Preview copyable bootstrap prompt (last 5 active turns)</span><span style="font-size:0.8rem">Show</span></summary>
@@ -80,8 +226,8 @@ The full external research memory and log are published in this GitHub Pages arc
 Glossary: Conversation = continuous thread · Turn = user prompt + model response · Message = single participant&#39;s message · Meta turn = administrative turn. Citation: Conversation · Turn NNN · Prompt / Response (machine key: turn_key).
 
 Please read these bootstrap files first:
-- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
-- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE_en.md
+- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE_en.md
 - Full archive directory (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Machine-readable index (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
 - Web source index (1231 unique sources): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
@@ -107,8 +253,8 @@ Glossary: Conversation = continuous thread · Turn = user prompt + model respons
 
 Read-only bootstrap links:
 - Archive entry (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
-- Current state: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
-- Decision tree: https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Current state: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE_en.md
+- Decision tree: https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE_en.md
 - Machine index: https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
 
 INSTRUCTIONS (STOP AT KONTEKSTOI):
@@ -122,8 +268,8 @@ The full external research memory and log are published in this GitHub Pages arc
 Glossary: Conversation = continuous thread · Turn = user prompt + model response · Message = single participant's message · Meta turn = administrative turn. Citation: Conversation · Turn NNN · Prompt / Response (machine key: turn_key).
 
 Please read these bootstrap files first:
-- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
-- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE_en.md
+- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE_en.md
 - Full archive directory (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Machine-readable index (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
 - Web source index (1231 unique sources): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
@@ -635,7 +781,7 @@ After reading the bootstrap memory:
 </div>
   <footer class="footer">
     <div style="margin-bottom:6px">Glossary: Conversation = continuous thread · Turn = user prompt + model response · Message = single participant&#39;s message · Meta turn = administrative or technical turn.</div>
-    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-29 19:48
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-29 19:58
   </footer>
 </div>
 <script src="../assets/site.js" defer></script>

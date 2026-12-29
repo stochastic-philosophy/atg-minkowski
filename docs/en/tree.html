@@ -16,20 +16,16 @@
       <a href="index.html">Archive</a>
       <a href="tree.html" class="active">Decision Tree</a>
       <a href="sources.html">Sources</a>
-      <a href="../llms.txt">llms.txt</a>
+<a href="../memory/CURRENT_STATE_en.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
       <span class="lang-pair">
         <a href="../tree.html">FI</a><a class="active" href="#">EN</a>
       </span>
     </nav>
   </header>
-<div class="lang-notice warn">
-  <span>⏳ English translation of decision_tree.json is pending — showing Finnish labels.</span>
-  <a class="badge warn" href="../tree.html">Finnish page →</a>
-</div>
 
 <div class="hero">
   <h1>Decision Tree</h1>
-  <p class="sub">Research branches, falsified assumptions, and open return points. <a href="../memory/DECISION_TREE.md">Machine-readable DECISION_TREE.md</a></p>
+  <p class="sub">Research branches, falsified assumptions, and open return points. <a href="../memory/DECISION_TREE_en.md">Machine-readable DECISION_TREE.md</a></p>
   <div class="view-tabs">
     <button class="filter-btn view-btn active" onclick="setTreeView('both', this)">Chart + Cards</button>
     <button class="filter-btn view-btn" onclick="setTreeView('graph', this)">Chart only</button>
@@ -37,6 +33,260 @@
   </div>
 </div>
 
+<section id="tree-graph-section" class="card mermaid-card">
+  <div class="mermaid-toolbar">
+    <div class="mermaid-legend">
+      <span class="badge accent">Node = branch point</span>
+      <span class="badge ok">✓ Chosen</span>
+      <span class="badge open">◇ Open return point</span>
+      <span class="badge warn">↻ Superseded</span>
+      <span class="badge dead">✕ Dead end</span>
+    </div>
+    <div class="mermaid-controls">
+      <button class="filter-btn dir-btn active" onclick="setTreeDir('TD', this)">Vertical (TD)</button>
+      <button class="filter-btn dir-btn" onclick="setTreeDir('LR', this)">Horizontal (LR)</button>
+      <button class="filter-btn" onclick="stepZoom(-15)">−</button>
+      <button class="filter-btn" id="zoom-label" data-fit-label="Fit" onclick="resetZoom()">Fit</button>
+      <button class="filter-btn" onclick="stepZoom(15)">+</button>
+    </div>
+  </div>
+  <div class="mermaid-viewport">
+    <div id="mermaid-mount" data-err-label="Mermaid render error:">Loading diagram…</div>
+  </div>
+  <div style="margin-top:8px;font-size:0.8rem;color:var(--muted)">Tip: click any diagram node to open the corresponding turn.</div>
+  <script type="text/plain" id="mermaid-src">  classDef decision fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc,font-weight:600;
+  classDef chosen fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#ecfdf5;
+  classDef unexplored fill:#2e1065,stroke:#a78bfa,stroke-width:1.5px,stroke-dasharray:5 4,color:#f5f3ff;
+  classDef dead_end fill:#450a0a,stroke:#f87171,stroke-width:1.5px,color:#fef2f2;
+  classDef superseded fill:#451a03,stroke:#fbbf24,stroke-width:1.5px,color:#fffbeb;
+  N0["&#35;006: Candidates for a new<br/>geometric functional (A–D)"]:::decision
+  click N0 "entries/006.html" "Go to turn #006"
+  N1["&#35;007: D fails in<br/>computational examples →<br/>three open primary<br/>problems"]:::decision
+  click N1 "entries/007.html" "Go to turn #007"
+  N2["&#35;008: Candidates for<br/>Minkowski mean width (A–D)<br/>+ contingency plan"]:::decision
+  click N2 "entries/008.html" "Go to turn #008"
+  N3["&#35;010: Hyperbolic<br/>Hadwiger's theorem →<br/>selection of generators"]:::decision
+  click N3 "entries/010.html" "Go to turn #010"
+  N4["&#35;011: Course correction:<br/>existing hyperbolic<br/>Crofton width (Lean 4)"]:::decision
+  click N4 "entries/011.html" "Go to turn #011"
+  N5["&#35;013: Causal sum law in<br/>the hyperbolic Crofton<br/>framework"]:::decision
+  click N5 "entries/013.html" "Go to turn #013"
+  N6["&#35;016: Proceeding without a<br/>general add_dsum theory:<br/>Path A vs. Path B"]:::decision
+  click N6 "entries/016.html" "Go to turn #016"
+  N7["&#35;018: Hyperbolic square<br/>(s=600) passes symmetric<br/>test → asymmetric te…"]:::decision
+  click N7 "entries/018.html" "Go to turn #018"
+  N8["&#35;020: Geometric<br/>classification: disjoint<br/>(additive) vs.<br/>intersecting…"]:::decision
+  click N8 "entries/020.html" "Go to turn #020"
+  N9["&#35;024: Overlapping triangle<br/>+ square (w=2): breakdown<br/>threshold → stra…"]:::decision
+  click N9 "entries/024.html" "Go to turn #024"
+  N10["&#35;025: Strategic branch:<br/>Path 1 (new geometries)<br/>vs. Path 2 (preflat s…"]:::decision
+  click N10 "entries/025.html" "Go to turn #025"
+  N11["&#35;027: Path 2: Preflat<br/>spectrum S_H = (y, δ) and<br/>three hyperbolic anal…"]:::decision
+  click N11 "entries/027.html" "Go to turn #027"
+  N12["&#35;032: Multidimensional<br/>spectrum → vector-form<br/>add_dsum and independen…"]:::decision
+  click N12 "entries/032.html" "Go to turn #032"
+  N13["&#35;037: Audit of minimal<br/>model M1 → extensions L1,<br/>L2, and L3"]:::decision
+  click N13 "entries/037.html" "Go to turn #037"
+  N14["&#35;038: L2 complete →<br/>selection between critical<br/>L1 and L3"]:::decision
+  click N14 "entries/038.html" "Go to turn #038"
+  N15["&#35;039: L1 audit: correction<br/>τ(G₁×G₂)=max → strong<br/>conjecture vs. weak…"]:::decision
+  click N15 "entries/039.html" "Go to turn #039"
+  N16["&#35;044: Trichotomy (A, B,<br/>C): no permanent breakdown<br/>without containmen…"]:::decision
+  click N16 "entries/044.html" "Go to turn #044"
+  N17["&#35;045: Uniform C_min = ∞<br/>whenever s &gt; 1 →<br/>transition to models M2<br/>and…"]:::decision
+  click N17 "entries/045.html" "Go to turn #045"
+  N18["&#35;047: Correction κ = h(a)<br/>= 2^(-H₂(a)) (exact Q ≥<br/>Q₀) → non-Coxeters…"]:::decision
+  click N18 "entries/047.html" "Go to turn #047"
+  N19["&#35;052: General preflat<br/>bound M0 (+ w log 2) vs.<br/>κ-refinement (0.77 &lt; 1…"]:::decision
+  click N19 "entries/052.html" "Go to turn #052"
+  N20["&#35;054: REX EXPLORE<br/>(053–054): Mapping<br/>alternative hyperbolic<br/>preflat c…"]:::decision
+  click N20 "entries/054.html" "Go to turn #054"
+  N21["&#35;055: REX TEST V2:<br/>Hyperbolic mean width<br/>fails on the EPR pair<br/>value…"]:::decision
+  click N21 "entries/055.html" "Go to turn #055"
+  N22["&#35;057: REX LOG &amp; SWITCH<br/>DISCUSSION (056–057):<br/>Subsequent discriminativ…"]:::decision
+  click N22 "entries/057.html" "Go to turn #057"
+  B0_0("✕ A: Absolute value<br/>interval |d²|^(1/2)<br/>log d"):::dead_end
+  N0 --> B0_0
+  B0_1("◇ B: Signed interval<br/>(real/imaginary)"):::unexplored
+  N0 -.-> B0_1
+  B0_2("◇ C: Complex /<br/>two-component cost F ∈<br/>C or (F_space, F_time)"):::unexplored
+  N0 -.-> B0_2
+  B0_3("↻ D: Spatial<br/>projection / sum of<br/>pairs (causal cost)"):::superseded
+  N0 ==> B0_3
+  click B0_3 "entries/007.html" "Go to turn #007"
+  B0_3 ==> N1
+  B1_0("✓ Ongelma 1:<br/>Substitute for<br/>Minkowski mean width<br/>(Lorentz-i…"):::chosen
+  N1 ==> B1_0
+  click B1_0 "entries/008.html" "Go to turn #008"
+  B1_0 ==> N2
+  B1_1("◇ Ongelma 2:<br/>Formulation of the<br/>two-component /<br/>complex sum…"):::unexplored
+  N1 -.-> B1_1
+  B1_2("◇ Ongelma 3: Complex<br/>or vector-valued<br/>extension of the Stra…"):::unexplored
+  N1 -.-> B1_2
+  B1_3("✕ Timantti (a):<br/>Compactness via<br/>bounding (causal<br/>diamond)"):::dead_end
+  N1 --> B1_3
+  B2_0("✕ A: Spatial diameter<br/>max √d²"):::dead_end
+  N2 --> B2_0
+  B2_1("✕ B: Geometric mean of<br/>null directions √(W_+<br/>W_-)"):::dead_end
+  N2 --> B2_1
+  B2_2("✓ C: Hyperbolic<br/>integral geometry<br/>(Crofton formula &amp;<br/>valuat…"):::chosen
+  N2 ==> B2_2
+  click B2_2 "entries/009.html" "Go to turn #009"
+  B2_2 ==> N3
+  B2_3("◇ D: Rest frame (T^μν)<br/>+ Euclidean mean width"):::unexplored
+  N2 -.-> B2_3
+  B2_4("◇ Varapolku:<br/>Restricted theory<br/>(spatial hypersurfaces<br/>only)"):::unexplored
+  N2 -.-> B2_4
+  B3_0("↻ W₁: First hyperbolic<br/>quermassintegral W₁"):::superseded
+  N3 ==> B3_0
+  click B3_0 "entries/011.html" "Go to turn #011"
+  B3_0 ==> N4
+  B3_1("✕ W_k / χ: Other<br/>quermassintegrals<br/>(W_{n-1}) and Euler<br/>char…"):::dead_end
+  N3 --> B3_1
+  B4_0("✓ Crofton W_C:<br/>Hyperbolic Crofton<br/>width with<br/>Liouville–Sant…"):::chosen
+  N4 ==> B4_0
+  click B4_0 "entries/012.html" "Go to turn #012"
+  B4_0 ==> N5
+  B4_1("◇ Koko taso: Existence<br/>of a cost function for<br/>the entire hy…"):::unexplored
+  N4 -.-> B4_1
+  B5_0("✓ add_dsum: Analysis<br/>of the<br/>CroftonSpectralSystem.add_dsum…"):::chosen
+  N5 ==> B5_0
+  click B5_0 "entries/014.html" "Go to turn #014"
+  B5_0 ==> N6
+  B5_1("◇ Kaus. konveks.:<br/>Causal convexity and<br/>valuation property w…"):::unexplored
+  N5 -.-> B5_1
+  B6_0("✓ Polku A: Restricted<br/>configurations where<br/>add_dsum is prov…"):::chosen
+  N6 ==> B6_0
+  click B6_0 "entries/017.html" "Go to turn #017"
+  B6_0 ==> N7
+  B6_1("◇ Polku B: Conditional<br/>Strassen bounds under<br/>the CroftonSpe…"):::unexplored
+  N6 -.-> B6_1
+  B6_2("◇ Yleinen teoria:<br/>General<br/>characterization for<br/>all add_dsum…"):::unexplored
+  N6 -.-> B6_2
+  B7_0("✓ Epäsymm. testi:<br/>Asymmetric add_dsum<br/>test (triangle + squa…"):::chosen
+  N7 ==> B7_0
+  click B7_0 "entries/019.html" "Go to turn #019"
+  B7_0 ==> N8
+  B7_1("◇ Alkulukurikkomus:<br/>Searching for Eto<br/>(2026)-type two-prime…"):::unexplored
+  N7 -.-> B7_1
+  B8_0("✓ Lean &amp; k-gonit:<br/>Numerical Lean mapping<br/>and regular k-gons…"):::chosen
+  N8 ==> B8_0
+  click B8_0 "entries/021.html" "Go to turn #021"
+  B8_0 ==> N9
+  B8_1("◇ Vain erilliset:<br/>Restricted hyperbolic<br/>spectrum only for d…"):::unexplored
+  N8 -.-> B8_1
+  B9_0("✓ Uusi suunta: Mapping<br/>of alternative<br/>frameworks and goal r…"):::chosen
+  N9 ==> B9_0
+  click B9_0 "entries/025.html" "Go to turn #025"
+  B9_0 ==> N10
+  B9_1("◇ Kaus. eristys:<br/>Causal isolation<br/>condition or<br/>restricted i…"):::unexplored
+  N9 -.-> B9_1
+  B9_2("◇ Vaihe 3: 2-komp.:<br/>Return to the<br/>two-component<br/>Minkowski f…"):::unexplored
+  N9 -.-> B9_2
+  B10_0("✓ Polku 2: Goal<br/>reformulation:<br/>independent preflat<br/>spectrum…"):::chosen
+  N10 ==> B10_0
+  click B10_0 "entries/026.html" "Go to turn #026"
+  B10_0 ==> N11
+  B10_1("◇ Polku 1a: Funk: Funk<br/>geometry as a unified<br/>framework (Euc…"):::unexplored
+  N10 -.-> B10_1
+  B10_2("◇ Polku 1b: Jakaut.:<br/>Pseudo-Riemannian<br/>Crofton formulas wit…"):::unexplored
+  N10 -.-> B10_2
+  B10_3("◇ Polku 1c: Monot.:<br/>Monotonic Hadwiger<br/>theorems on hyperbol…"):::unexplored
+  N10 -.-> B10_3
+  B10_4("◇ Polku 1d: A–P:<br/>Hyperbolic<br/>Ambartzumian–Pleijel<br/>identity a…"):::unexplored
+  N10 -.-> B10_4
+  B11_0("✓ Coxeter-testi:<br/>Growth rate analogy of<br/>hyperbolic Coxeter…"):::chosen
+  N11 ==> B11_0
+  click B11_0 "entries/028.html" "Go to turn #028"
+  B11_0 ==> N12
+  B11_1("◇ Gromov-normi:<br/>Hyperbolic volume and<br/>Gromov norm as an add…"):::unexplored
+  N11 -.-> B11_1
+  B11_2("◇ Kvanttiresurssi:<br/>Subadditivity of<br/>quantum entanglement<br/>an…"):::unexplored
+  N11 -.-> B11_2
+  B11_3("◇ Berger/Cayley:<br/>Berger masses and<br/>Cayley–Menger<br/>determinan…"):::unexplored
+  N11 -.-> B11_3
+  B12_0("✓ M1: Δ(2,3,7): Growth<br/>rate vs. Crofton<br/>threshold: explicit…"):::chosen
+  N12 ==> B12_0
+  click B12_0 "entries/033.html" "Go to turn #033"
+  B12_0 ==> N13
+  B12_1("◇ Pinta-alakynnys:<br/>Exact breakdown<br/>threshold of area<br/>dimens…"):::unexplored
+  N12 -.-> B12_1
+  B13_0("✓ L2: Δ(3,3,4):<br/>Strictest family test:<br/>exact growth rate of…"):::chosen
+  N13 ==> B13_0
+  click B13_0 "entries/038.html" "Go to turn #038"
+  B13_0 ==> N14
+  B13_1("↻ M1 (F=0,3): Value F<br/>= 0.3 for the Δ(2,3,7)<br/>triangle with…"):::superseded
+  N13 --> B13_1
+  click B13_1 "entries/039.html" "Go to turn #039"
+  B14_0("✓ L1 (kriittisin):<br/>Audit of F_growth ≡<br/>log τ identification…"):::chosen
+  N14 ==> B14_0
+  click B14_0 "entries/039.html" "Go to turn #039"
+  B14_0 ==> N15
+  B14_1("↻ L3 (suoraan):<br/>Non-identical and<br/>non-Coxeter<br/>configuration…"):::superseded
+  N14 --> B14_1
+  click B14_1 "entries/040.html" "Go to turn #040"
+  B15_0("✓ Reitti (b) + L3:<br/>Weak claim in a pure<br/>Crofton framework w…"):::chosen
+  N15 ==> B15_0
+  click B15_0 "entries/040.html" "Go to turn #040"
+  B15_0 ==> N16
+  B15_1("◇ Reitti (a): Coxeter:<br/>Strong claim (open<br/>conjecture): tens…"):::unexplored
+  N15 -.-> B15_1
+  B15_2("✕ log τ additiiv.:<br/>Assumption τ(G₁ × G₂)<br/>= τ₁ τ₂ with direc…"):::dead_end
+  N15 --> B15_2
+  B16_0("✓ Uniformi C?: Can a<br/>uniform constant C &gt; 1<br/>be constructed…"):::chosen
+  N16 ==> B16_0
+  click B16_0 "entries/045.html" "Go to turn #045"
+  B16_0 ==> N17
+  B16_1("◇ Ei-konveksit:<br/>Exceeding the Crofton<br/>constraint with non-c…"):::unexplored
+  N16 -.-> B16_1
+  B17_0("✓ M2 + M3 (κ):<br/>Restricted alphabet<br/>size q_i ≤ Q (M2) and<br/>no…"):::chosen
+  N17 ==> B17_0
+  click B17_0 "entries/046.html" "Go to turn #046"
+  B17_0 ==> N18
+  B17_1("✕ Uniformi C: Finite<br/>uniform<br/>weak-subadditivity<br/>constant fo…"):::dead_end
+  N17 --> B17_1
+  B18_0("✓ Ei-Coxeter → M0:<br/>Right-angled pentagons<br/>(048–050), genera…"):::chosen
+  N18 ==> B18_0
+  click B18_0 "entries/048.html" "Go to turn #048"
+  B18_0 ==> N19
+  B18_1("↻ κ = h(b): Formula<br/>from section 046 as a<br/>function of the l…"):::superseded
+  N18 --> B18_1
+  click B18_1 "entries/047.html" "Go to turn #047"
+  B18_2("✕ Hyp. suorakulmio:<br/>Hyperbolic rectangle<br/>with four right an…"):::dead_end
+  N18 --> B18_2
+  B19_0("✓ Vahva väite (REX):<br/>Does another<br/>hyperbolic preflat<br/>exist…"):::chosen
+  N19 ==> B19_0
+  click B19_0 "entries/053.html" "Go to turn #053"
+  B19_0 ==> N20
+  B19_1("◇ Colab/Lean-audit:<br/>Verification of<br/>commensurability and<br/>nu…"):::unexplored
+  N19 -.-> B19_1
+  B19_2("◇ Minkowski / Vaihe 3:<br/>Extension of the M0<br/>theorem and κ-re…"):::unexplored
+  N19 -.-> B19_2
+  B19_3("◇ Polku 1a/1b: Return<br/>to Funk geometry or<br/>pseudo-Riemannian…"):::unexplored
+  N19 -.-> B19_3
+  B19_4("◇ N ≥ 3 komponenttia:<br/>Generalization of weak<br/>subadditivity…"):::unexplored
+  N19 -.-> B19_4
+  B20_0("↻ V2 / I1:<br/>Keskileveys:<br/>Hyperbolic mean width<br/>as a distinct…"):::superseded
+  N20 ==> B20_0
+  click B20_0 "entries/055.html" "Go to turn #055"
+  B20_0 ==> N21
+  B20_1("◇ V3 / I2:<br/>Tilavuus/ala:<br/>Hyperbolic volume and<br/>surface area…"):::unexplored
+  N20 -.-> B20_1
+  B20_2("◇ Grothendieck-sivu:<br/>Grothendieck-type<br/>hyperbolic preflat (…"):::unexplored
+  N20 -.-> B20_2
+  B21_0("✕ V2 / I1 kaatunut:<br/>Hyperbolic mean width<br/>(Santaló, Fillmor…"):::dead_end
+  N21 --> B21_0
+  B21_1("✓ Kirjaus &amp; jatko: V1<br/>partially confirmed →<br/>REX record (056…"):::chosen
+  N21 ==> B21_1
+  click B21_1 "entries/056.html" "Go to turn #056"
+  B21_1 ==> N22
+  B22_0("◇ KOETTELE V3:<br/>Negative control: do<br/>hyperbolic volume and<br/>s…"):::unexplored
+  N22 -.-> B22_0
+  B22_1("◇ Crofton-muunnelmat:<br/>Crofton width<br/>variations (different<br/>w…"):::unexplored
+  N22 -.-> B22_1
+  B22_2("◇<br/>Grothendieck-preflat:<br/>Grothendieck-type<br/>hyperbolic prefla…"):::unexplored
+  N22 -.-> B22_2</script>
+</section>
 
 <section id="tree-cards-section">
   <div class="filter-bar">
@@ -46,11 +296,684 @@
     <button class="filter-btn" onclick="filterTree('dead_end', this)">Dead ends</button>
     <button class="filter-btn" onclick="filterTree('superseded', this)">Superseded</button>
   </div>
-    <div class="card">No recorded branches yet.</div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/006.html">#006</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Candidates for a new geometric functional (A–D)</h3>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>A:</strong> Absolute value interval |d²|^(1/2) log d
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Causal structure vanishes and the triangle inequality is severely violated</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>B:</strong> Signed interval (real/imaginary)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Lorentz scalar, but additivity does not extend to the absolute value</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>C:</strong> Complex / two-component cost F ∈ C or (F_space, F_time)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Promising; reappears in section 007 as a requirement for the sum law</div>      </div>
+      <div class="branch-item" data-status="superseded">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>D:</strong> Spatial projection / sum of pairs (causal cost)
+ · <a href="entries/007.html">→ #007</a>          </span>
+          <span class="badge warn">Superseded / falsified</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected for testing; refuted in section 007 (≥3 points do not reduce to Euclidean)</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/007.html">#007</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">D fails in computational examples → three open primary problems</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Ongelma 1:</strong> Substitute for Minkowski mean width (Lorentz-invariant, Euclidean reduction)
+ · <a href="entries/008.html">→ #008</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Cornerstone of the entire framework</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Ongelma 2:</strong> Formulation of the two-component / complex sum law
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Time-like component required to prevent stacking of free terms</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Ongelma 3:</strong> Complex or vector-valued extension of the Strassen spectrum
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Complexity theory question; pending resolution of problems 1–2</div>      </div>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Timantti (a):</strong> Compactness via bounding (causal diamond)
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Violates Lorentz invariance: result depends on the chosen diamond</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/008.html">#008</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Candidates for Minkowski mean width (A–D) + contingency plan</h3>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>A:</strong> Spatial diameter max √d²
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Too coarse: fails to distinguish between collinear and non-collinear configurations</div>      </div>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>B:</strong> Geometric mean of null directions √(W_+ W_-)
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Yields 1.366 for a triangle (Euclidean 1.5); null directions do not determine ≥2D geometry</div>      </div>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>C:</strong> Hyperbolic integral geometry (Crofton formula &amp; valuation theory)
+ · <a href="entries/009.html">→ #009</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">The only Lorentz-invariant and geometrically rich candidate</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>D:</strong> Rest frame (T^μν) + Euclidean mean width
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Breaks down in degenerate cases; for limited use only</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Varapolku:</strong> Restricted theory (spatial hypersurfaces only)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Pragmatic contingency plan (e.g., holographic slices)</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/010.html">#010</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Hyperbolic Hadwiger&#39;s theorem → selection of generators</h3>
+      <div class="branch-item" data-status="superseded">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>W₁:</strong> First hyperbolic quermassintegral W₁
+ · <a href="entries/011.html">→ #011</a>          </span>
+          <span class="badge warn">Superseded / falsified</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected for testing; in step 011, Crofton width was found to replace W₁</div>      </div>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>W_k / χ:</strong> Other quermassintegrals (W_{n-1}) and Euler characteristic χ
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">χ does not scale; curvature terms dominate at small scales</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/011.html">#011</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Course correction: existing hyperbolic Crofton width (Lean 4)</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Crofton W_C:</strong> Hyperbolic Crofton width with Liouville–Santaló measure (SL₂(R)-invariant)
+ · <a href="entries/012.html">→ #012</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Exact calibration croftonDist = dist; proven for ≤4 points</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Koko taso:</strong> Existence of a cost function for the entire hyperbolic plane (&gt;4 points)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Open problem in Sekinal/atg-theory Chapter V</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/013.html">#013</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Causal sum law in the hyperbolic Crofton framework</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>add_dsum:</strong> Analysis of the CroftonSpectralSystem.add_dsum structure in Lean formalization
+ · <a href="entries/014.html">→ #014</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Clarifies the independence of the positivity condition and the sum law</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Kaus. konveks.:</strong> Causal convexity and valuation property without translation invariance
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Open candidate for additional structure to link the sum law to the Crofton measure</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/016.html">#016</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Proceeding without a general add_dsum theory: Path A vs. Path B</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku A:</strong> Restricted configurations where add_dsum is proven (hypRegularSquare, 2 points)
+ · <a href="entries/017.html">→ #017</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected in step 017: concrete, verifiable results first</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku B:</strong> Conditional Strassen bounds under the CroftonSpectralSystem assumption
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Parallel line; builds upon Path A results</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Yleinen teoria:</strong> General characterization for all add_dsum configurations (Eto 2026)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Genuinely open problem; documented but does not halt progress</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/018.html">#018</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Hyperbolic square (s=600) passes symmetric test → asymmetric tests</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Epäsymm. testi:</strong> Asymmetric add_dsum test (triangle + square) and subadditivity analysis
+ · <a href="entries/019.html">→ #019</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Implemented in steps 019–020: revealed the division between disjoint and intersecting covers</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Alkulukurikkomus:</strong> Searching for Eto (2026)-type two-prime violations in hyperbolic configurations
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Tests the boundary between preflat and flat classes on the hyperbolic plane</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/020.html">#020</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Geometric classification: disjoint (additive) vs. intersecting (subadditive) covers</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Lean &amp; k-gonit:</strong> Numerical Lean mapping and regular k-gons (k=3–6) → overlap test
+ · <a href="entries/021.html">→ #021</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Implemented in steps 021–024; led to an explicit breakdown threshold in step 024</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Vain erilliset:</strong> Restricted hyperbolic spectrum only for disjoint (additive) configurations
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Safe subclass where W_C is additive and add_dsum holds</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/024.html">#024</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Overlapping triangle + square (w=2): breakdown threshold → strategic review</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Uusi suunta:</strong> Mapping of alternative frameworks and goal reformulation
+ · <a href="entries/025.html">→ #025</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Initiated at point 025 after the publication of the GitHub Pages archive</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Kaus. eristys:</strong> Causal isolation condition or restricted intersection to preserve the add_dsum condition
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Investigates whether causal isolation suffices for a physically meaningful hyperbolic spectrum</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Vaihe 3: 2-komp.:</strong> Return to the two-component Minkowski functional F = (F_space, F_time)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Couples the hyperbolic spatial sector to the timelike component</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/025.html">#025</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Strategic branch: Path 1 (new geometries) vs. Path 2 (preflat spectrum)</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku 2:</strong> Goal reformulation: independent preflat spectrum theory without the Strassen add_dsum condition
+ · <a href="entries/026.html">→ #026</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected at point 026 as the primary line; the obstacle is interpreted as a characteristic of hyperbolic theory</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku 1a: Funk:</strong> Funk geometry as a unified framework (Euclidean, Minkowski, Hilbert, hyperbolic)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Side path (return point 1): January 2026 Cauchy–Crofton formula in Funk geometry</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku 1b: Jakaut.:</strong> Pseudo-Riemannian Crofton formulas with distributions (Bernig–Faifman–Solanes 2022)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Side path (return point 2): formally signature-independent Alesker Radon transform</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku 1c: Monot.:</strong> Monotonic Hadwiger theorems on hyperbolic convex sets (September 2026)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Side path: coupling of monotonic valuations to subadditivity</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku 1d: A–P:</strong> Hyperbolic Ambartzumian–Pleijel identity as an alternative Crofton structure
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Side path: alternative route to the Crofton formula and isoperimetric inequality</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/027.html">#027</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Path 2: Preflat spectrum S_H = (y, δ) and three hyperbolic analogies</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Coxeter-testi:</strong> Growth rate analogy of hyperbolic Coxeter groups (Δ(2,3,7) → 4 triangle groups)
+ · <a href="entries/028.html">→ #028</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Extended at points 028–031: growth rate τ and geometric size (W_C, A) are ordered differently</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Gromov-normi:</strong> Hyperbolic volume and Gromov norm as an additive reference point
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Additive for compositions (||M#N|| = ||M||+||N||), subadditive in isometric gluing (Kuessner)</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Kvanttiresurssi:</strong> Subadditivity of quantum entanglement and obstacles to additivity in resource theory
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Direct structural connection: tensor-additive vs. subadditive resource monotones</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Berger/Cayley:</strong> Berger masses and Cayley–Menger determinants (Euclidean W vs. hyperbolic semi-perimeter)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Literature hint from sources in point 027 (hexagonmath.org, December 2026)</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/032.html">#032</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Multidimensional spectrum → vector-form add_dsum and independence test</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>M1: Δ(2,3,7):</strong> Growth rate vs. Crofton threshold: explicit minimal model M1 (033–037)
+ · <a href="entries/033.html">→ #033</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Led to the M1 audit and the naming of extensions L1–L3 in section 037</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Pinta-alakynnys:</strong> Exact breakdown threshold of area dimension for hyperbolic configurations
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Remained a side branch from section 033 (area correlates with W_C but scales differently)</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/037.html">#037</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Audit of minimal model M1 → extensions L1, L2, and L3</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>L2: Δ(3,3,4):</strong> Strictest family test: exact growth rate of Δ(3,3,4) τ ≈ 1.4013 (ratio 0.398)
+ · <a href="entries/038.html">→ #038</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Implemented in section 038: confirmed the independence direction within the family, left L1 open</div>      </div>
+      <div class="branch-item" data-status="superseded">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>M1 (F=0,3):</strong> Value F = 0.3 for the Δ(2,3,7) triangle with integer indices
+ · <a href="entries/039.html">→ #039</a>          </span>
+          <span class="badge warn">Superseded / falsified</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">In section 039, it was shown that F = 0.3 is not satisfied for integer-valued q ≥ 2 (q=2 → F ≈ 0.502)</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/038.html">#038</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">L2 complete → selection between critical L1 and L3</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>L1 (kriittisin):</strong> Audit of F_growth ≡ log τ identification and Coxeter bridge (paths a and b)
+ · <a href="entries/039.html">→ #039</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected in section 039: revealed scale mismatch and ambiguity of the sum operation</div>      </div>
+      <div class="branch-item" data-status="superseded">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>L3 (suoraan):</strong> Non-identical and non-Coxeter configurations without L1 verification
+ · <a href="entries/040.html">→ #040</a>          </span>
+          <span class="badge warn">Superseded / falsified</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Moved to pure Crofton form after L1 in section 040</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/039.html">#039</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">L1 audit: correction τ(G₁×G₂)=max → strong conjecture vs. weak claim</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Reitti (b) + L3:</strong> Weak claim in a pure Crofton framework without Coxeter bridge (040–044)
+ · <a href="entries/040.html">→ #040</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Led to the general breakdown threshold (042) and classification into three regions (043–044)</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Reitti (a): Coxeter:</strong> Strong claim (open conjecture): tensor bridge for log τ &amp; sum operation (× vs. *)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Separate subproject: in direct product τ=max (no breakdown), in free product τ(Z*Z)=3&gt;2; strong claim tested for other functionals in steps 053–057</div>      </div>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>log τ additiiv.:</strong> Assumption τ(G₁ × G₂) = τ₁ τ₂ with direct product word metric
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Refuted in section 039: with standard word metric τ(G₁ × G₂) = max(τ₁, τ₂)</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/044.html">#044</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Trichotomy (A, B, C): no permanent breakdown without containment (b &lt; 1)</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Uniformi C?:</strong> Can a uniform constant C &gt; 1 be constructed for non-contained configurations?
+ · <a href="entries/045.html">→ #045</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Tested in section 045: homogeneity forces C_min = ∞ for all s &gt; 1</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Ei-konveksit:</strong> Exceeding the Crofton constraint with non-convex sets or weighted measures
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Open direction if permanent breakdown is sought without containment</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/045.html">#045</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Uniform C_min = ∞ whenever s &gt; 1 → transition to models M2 and M3</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>M2 + M3 (κ):</strong> Restricted alphabet size q_i ≤ Q (M2) and normalized binary entropy constant κ (M3)
+ · <a href="entries/046.html">→ #046</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Led to the exact scaling law C_min(Q) = κ Q^(s-1) and correction κ = h(a) in section 047</div>      </div>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Uniformi C:</strong> Finite uniform weak-subadditivity constant for unbounded q ≥ 2
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Impossible whenever s &gt; 1 due to the homogeneity g(λq₁, λq₂) = λ^(s-1)g</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/047.html">#047</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">Correction κ = h(a) = 2^(-H₂(a)) (exact Q ≥ Q₀) → non-Coxeters and general theorem</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Ei-Coxeter → M0:</strong> Right-angled pentagons (048–050), general preflat theorem M0 (051), and comparison (052)
+ · <a href="entries/048.html">→ #048</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Confirmed the independence of κ from form and the general M0 bound F(S+T) ≤ max(F₁,F₂) + w log 2</div>      </div>
+      <div class="branch-item" data-status="superseded">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>κ = h(b):</strong> Formula from section 046 as a function of the larger share b
+ · <a href="entries/047.html">→ #047</a>          </span>
+          <span class="badge warn">Superseded / falsified</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Corrected in section 047: the constraint q_i ≤ Q forces the optimum to the smaller share a = w₁/w_sum</div>      </div>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Hyp. suorakulmio:</strong> Hyperbolic rectangle with four right angles (proposed in 048)
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Corrected in section 049: angle sum of a hyperbolic quadrilateral &lt; 2π → replaced with a pentagon</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/052.html">#052</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">General preflat bound M0 (+ w log 2) vs. κ-refinement (0.77 &lt; 1) → REX follow-up question</h3>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Vahva väite (REX):</strong> Does another hyperbolic preflat exist outside Crofton width (without Coxeter growth rate)?
+ · <a href="entries/053.html">→ #053</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected in turn 053 (REX 0.2.0 CONTEXTUALIZE) to test the multi-dimensionality of the hyperbolic spectrum</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Colab/Lean-audit:</strong> Verification of commensurability and numerical values (042–052) between M0 and M2/M3 models
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Checks the direct sum F_sum definition (w_sum log q vs. F₁+F₂) and exact hyperbolic perimeters in Colab</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Minkowski / Vaihe 3:</strong> Extension of the M0 theorem and κ-refinement to Minkowski signature (2-component F)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Links the achieved hyperbolic preflat theory back to the project&#39;s original Minkowski objective</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Polku 1a/1b:</strong> Return to Funk geometry or pseudo-Riemannian Crofton distributions in light of the M0 bound
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Tests whether the weakened preflat sum law (+ w log 2) transfers directly to the Funk or pseudo-Riemannian framework</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>N ≥ 3 komponenttia:</strong> Generalization of weak subadditivity and the κ-constant to the sum of three or more configurations
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Deconstructs the two-component constraint of the M2/M3 minimal models</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/054.html">#054</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">REX EXPLORE (053–054): Mapping alternative hyperbolic preflat candidates (V1–V3)</h3>
+      <div class="branch-item" data-status="superseded">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>V2 / I1: Keskileveys:</strong> Hyperbolic mean width as a distinct hyperbolic preflat
+ · <a href="entries/055.html">→ #055</a>          </span>
+          <span class="badge warn">Superseded / falsified</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Selected for testing in turn 054; failed in turn 055 due to the EPR pair value and lack of translation invariance</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>V3 / I2: Tilavuus/ala:</strong> Hyperbolic volume and surface area as a negative control (EPR condition &amp; tensor product)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Remained untested in turn 054; promoted as the next discriminative test in turns 056–057 (TEST V3)</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Grothendieck-sivu:</strong> Grothendieck-type hyperbolic preflat (inspired by Eto 2026&#39;s arithmetic functional)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Return condition refined in turn 057: activates only if V3 holds and no Crofton width variants are found</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/055.html">#055</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">REX TEST V2: Hyperbolic mean width fails on the EPR pair value → V1 is partially confirmed</h3>
+      <div class="branch-item" data-status="dead_end">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>V2 / I1 kaatunut:</strong> Hyperbolic mean width (Santaló, Fillmore, Lassak, Leichtweiss) as a preflat candidate
+          </span>
+          <span class="badge dead">Dead end / obstacle</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">No translation invariance and no consistent EPR pair value d_H(p,q) log q for two points</div>      </div>
+      <div class="branch-item" data-status="chosen">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Kirjaus &amp; jatko:</strong> V1 partially confirmed → REX record (056) and change of discussion (057)
+ · <a href="entries/056.html">→ #056</a>          </span>
+          <span class="badge ok">Chosen</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Distinguishes tested V2 from untested V3 and introduces the question of Crofton width variations</div>      </div>
+    </div>
+    <div class="card tree-node">
+      <div class="role-label">
+        <span>Branch point <a href="entries/057.html">#057</a></span>
+      </div>
+      <h3 style="margin:0 0 8px">REX LOG &amp; SWITCH DISCUSSION (056–057): Subsequent discriminative tests for the strong claim</h3>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>KOETTELE V3:</strong> Negative control: do hyperbolic volume and surface area satisfy the EPR condition and tensor product additivity?
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Designated as the next starting prompt in turn 057</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Crofton-muunnelmat:</strong> Crofton width variations (different weightings or measure fields) with preflat axioms
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Tested after V3; if a variation with a different threshold is found, the strong claim gains its first candidate</div>      </div>
+      <div class="branch-item" data-status="unexplored">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <span>
+            <strong>Grothendieck-preflat:</strong> Grothendieck-type hyperbolic preflat (tensor norms &amp; Grothendieck inequality)
+          </span>
+          <span class="badge open">Open return point</span>
+        </div>
+<div style="font-size:0.84rem;color:var(--muted);margin-top:4px">Fallback condition (057): activated only if V3 holds and no Crofton variations are found</div>      </div>
+    </div>
 </section>
   <footer class="footer">
     <div style="margin-bottom:6px">Glossary: Conversation = continuous thread · Turn = user prompt + model response · Message = single participant&#39;s message · Meta turn = administrative or technical turn.</div>
-    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-29 19:48
+    Stochastic Philosophy · Lauri Arvilommi · Content CC BY 4.0 · Code MIT · Generated 2026-12-29 19:58
   </footer>
 </div>
 <script src="../assets/site.js" defer></script>

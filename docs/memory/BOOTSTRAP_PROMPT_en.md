@@ -3,8 +3,8 @@ The full external research memory and log are published in this GitHub Pages arc
 Glossary: Conversation = continuous thread · Turn = user prompt + model response · Message = single participant's message · Meta turn = administrative turn. Citation: Conversation · Turn NNN · Prompt / Response (machine key: turn_key).
 
 Please read these bootstrap files first:
-- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
-- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Current state (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE_en.md
+- Decision tree (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE_en.md
 - Full archive directory (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Machine-readable index (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
 - Web source index (1231 unique sources): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
