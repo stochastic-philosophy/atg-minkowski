@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vuoro 053 — Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
+      <a href="../index.html" class="active">Arkisto</a>
+      <a href="../tree.html">Päätöspuu</a>
+      <a href="../sources.html">Lähteet</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/053.html">EN</a>
+      </span>
+    </nav>
+  </header>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>MATG 01 · Vuoro 053</span><span>2026-12-29 18:37</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi</h1>
+<p class="sub" style="margin-bottom:8px">Tutkimus vahvistaa hyperbolisen Crofton-leveyden preflat-aksioomien täyttäjäksi ja erottaa sen universaalista subadditiivisuuden ylärajasta.</p>  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/053.md">clean/053.md</a>
+<a class="badge" href="../memory/sources/053-sources.md">sources/053-sources.md</a>  </div>
+</div>
+
+
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Kehote · Lauri Arvilommi</span><span>2026-12-29 18:37</span></div>
+  <div style="margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap">
+<span class="badge">📎 02_DEEPSEEK.md</span>  </div>
+  <div class="md-body"><p>Liitteenä ohjeet tämän vuoron suorittamniseksi. eli otetaan mielestäsi järkevin tutkimuskysymys seuraavaksi ja kontekstualisoi käyttäen projektin kertynyttä aineistoa osoitteesta: https://stochastic-philosophy.github.io/atg-minkowski/ sekä tarpeenvaatiessa hakien lähteitä verkosta. Tässä en vielä halua että suoraan tutkit, vaan vain että saat hyvän ja hedelmällisen yleiskuvan valitsemastasi tutkimuskysymyksestä.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-29 18:37</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (2 vaihetta · 27.5 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 3.043190566 s</div>
+        <div class="thinking-text">Aion vastata käyttäjän pyyntöön REX 0.2.0 -ohjeen mukaisesti. Käyttäjä haluaa, että valitsen seuraavan tutkimuskysymyksen, kontekstualisoin sen projektin aineiston pohjalta ja haen tarvittaessa lähteitä verkosta, mutta en vielä tutki sitä suoraan. Minun tulee noudattaa KONTEKSTOI-vaiheen ohjetta: lukea tilannekuva ja viimeinen vahvistettu kohta, antaa lukukuittaus, erottaa lähteet, nimetä yhteinen määritelmä, olennainen ero, korjattu oletus ja avoin asia, ja päättää tilaan READY, PARTIAL tai BLOCKED. Vastauksen tulee päättyä REX-riviin.
+
+Ensin avaan projektin etusivun ja CURRENT_STATE.md:n saadakseni tilannekuvan. Sitten etsin verkosta tietoa preflat-käsitteestä ja heikennetystä summal aista, koska ne liittyvät keskeisesti viimeisimpään keskusteluun. Teen nämä haut rinnakkain.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 2 · 24.409559329 s</div>
+        <div class="thinking-text">KONTEKSTOI-vaiheen lukukuittaus: Olen avannut projektin etusivun ja CURRENT_STATE.md:n. Etusivu vahvistaa, että tutkimus on edennyt hyperbolisen Crofton-leveyden preflat-spektriteoriaan, ja CURRENT_STATE.md (päivitetty 2026-12-26) kertoo, että Polku 2 on valittu ja että yleinen preflat-teoreema (M0) sekä eksakti binäärientropiatarkennus κ = 2^{-H_2(a)} (M2/M3) on saatu. Avoimena on vahva väite kasvunopeuden erillisestä tensoripreflatista (konjektuuri) sekä kysymys siitä, seuraako summalaki täysistä aksioomista (Eto 2026: avoin).
+
+Verkkohaut löysivät Eto (2026) -paperin &#34;THE INTEGERS WE THOUGHT WE KNEW: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI&#34;, joka sisältää Proposition 3.7 (Weakened sum laws) ja toteaa, että preflatit toteuttavat keskileveyslain ja että Crofton-tyyppinen preflat rikkoo (add)-ehdon. Tämä vahvistaa aiemman keskustelun.
+
+Nyt minun on valittava seuraava tutkimuskysymys. Projektin tila: hyperbolinen Crofton-preflat on karakterisoitu heikon subadditiivisuuden kautta (κ = 2^{-H_2(a)}). Avoin kysymys: **seuraako summalaki (add) täysistä aksioomista?** Eto (2026) sanoo, että tämä on avoin. Toinen avoin kysymys: **vahva väite kasvunopeuden ulottuvuudesta** (onko olemassa toinen preflat, jonka kynnys eroaa Crofton-leveydestä). Kolmas: **miten κ käyttäytyy yleisemmissä konfiguraatioissa, esimerkiksi useamman kuin kahden komponentin summassa?** Tai **onko olemassa hyperbolisia konfiguraatioita, joissa heikon subadditiivisuuden vakio C &gt; 1 kaikilla q?** (aiemmin todettiin, että ei-sisältymistapauksissa C_min = ∞, mutta se oli rajoittamattomalla q:lla; rajoitetulla q:lla κ &lt; 1).
+
+Käyttäjä sanoo: &#34;ota mielestäsi järkevin tutkimuskysymys seuraavaksi ja kontekstualisoi käyttäen projektin kertynyttä aineistoa... Tässä en vielä halua että suoraan tutkit, vaan vain että saat hyvän ja hedelmällisen yleiskuvan valitsemastasi tutkimuskysymyksestä.&#34;
+
+Joten minun pitää valita kysymys, kontekstualisoida se, ja päättää KONTEKSTOI-vaiheen tilaan (READY/PARTIAL/BLOCKED). En saa vielä tutkia.
+
+Mikä on järkevin seuraava kysymys? Projektin tavoite on ymmärtää hyperbolisen tensorigeometrian preflat-spektriä. Tällä hetkellä on karakterisoitu yhden preflatin (Crofton-leveys) heikko subadditiivisuus. Avoin ja keskeinen kysymys on: **Onko olemassa muita hyperbolisia preflatteja, joiden `add_dsum`-kynnys eroaa Crofton-leveyden kynnyksestä?** Tämä on suoraan vahva väite, joka jäi konjektuuriksi. Sen ratkaiseminen vaatisi joko konstruktion tai osoittamisen mahdottomuudesta. Tämä on mielestäni järkevin, koska se testaa hyperbolisen spektrin moniulotteisuutta ja preflat-luokan rikkautta. Vaihtoehtoisesti voisi kysyä: **Seuraako summalaki (add) preflatin muista aksioomista hyperbolisessa kontekstissa?** Tämä on Eton avoin kysymys, ja se on perustavanlaatuinen. Mutta se on hyvin yleinen ja vaikea. Vahva väite on konkreettisempi ja liittyy suoraan aiempaan työhön.
+
+Toinen mahdollisuus: **Miten κ = 2^{-H_2(a)} yleistyy useamman kuin kahden komponentin summalle?** Tämä on laskennallisesti lähestyttävä ja jatkaa suoraan viimeisintä työtä. Se olisi &#34;seuraava luonteva askel&#34; -tyyppinen. Mutta käyttäjä sanoo &#34;ota mielestäsi järkevin tutkimuskysymys&#34;. Järkevin voisi olla se, joka vie projektia eniten eteenpäin. Mielestäni moniulotteisuuden testaaminen (onko olemassa toista preflatia, jolla on eri kynnys) on tärkeämpää, koska se ratkaisee, onko hyperbolinen spektri aidosti moniulotteinen vai vain yksiulotteinen Crofton-leveyden suhteen. Aiemmat Coxeter-kasvunopeusyritykset osoittautuivat ongelmallisiksi (L1-auditointi). Siksi kysymys siitä, onko olemassa **toinen hyperbolinen geometrinen funktionaali**, joka toteuttaa preflat-aksioomat mutta ei ole Crofton-leveys, ja jonka `add_dsum`-käyttäytyminen eroaa, on keskeinen.
+
+Voin muotoilla kysymyksen: **&#34;Onko olemassa hyperbolinen preflat, joka ei ole Crofton-leveyden funktio ja jonka `add_dsum`-rikkoutumiskynnys eroaa Crofton-leveyden kynnyksestä?&#34;** Tämä on vahva väite. Kontekstualisoin sen: aiemmin κ = 2^{-H_2(a)} karakterisoi Crofton-preflatin; jos löytyy toinen preflat, jolla on eri κ tai eri kynnysrakenne, hyperbolinen spektri on aidosti moniulotteinen. Jos ei löydy, Crofton-leveys saattaa olla ainoa hyperbolinen preflat, ja spektri on yksiulotteinen.
+
+Vaihtoehtoisesti voisin valita kysymyksen: **&#34;Seuraako summalaki (add) preflatin muista aksioomista hyperbolisessa Crofton-kehyksessä?&#34;** Tämä on Eton avoin kysymys, ja se on suoraan relevantti. Mutta se on hyvin tekninen ja saattaa vaatia syvällistä aksioomien analyysiä. Vahva väite on konkreettisempi.
+
+Mielestäni järkevin seuraava kysymys on **vahvan väitteen testaaminen**: onko olemassa toista hyperbolista preflatia, joka ei redusoidu Crofton-leveyteen? Tämä kysymys on keskeinen hyperbolisen spektrin moniulotteisuuden kannalta, ja se liittyy suoraan aiempaan L1-auditointiin, jossa Coxeter-kasvunopeus ei toiminut. Nyt voisimme etsiä muita geometrisia funktionaaleja, kuten hyperbolinen pinta-ala, tai yleisempiä valuaatioita, jotka toteuttavat preflat-aksioomat. Mutta pitääkö minun valita kysymys, joka on &#34;seuraava&#34; eikä liian laaja? Käyttäjä sanoo &#34;ota mielestäsi järkevin tutkimuskysymys seuraavaksi&#34;. Voin valita vahvan väitteen.
+
+KONTEKSTOI-vaiheen lopuksi minun tulee antaa lyhyt lukukuittaus, erottaa lähteet, nimetä yhteinen määritelmä, olennainen ero, korjattu oletus ja avoin asia, ja päättää tila. Tila on READY, koska minulla on riittävä aineisto kontekstualisointiin. En kuitenkaan vielä tutki. Vastauksen tulee päättyä REX-riviin.
+
+Muotoilen vastauksen suomeksi.
+
+Lukukuittaus:
+- Avattu: projektin etusivu (index.html) ja CURRENT_STATE.md (päivitetty 2026-12-26).
+- Haku: Eto (2026) arXiv-paperi &#34;THE INTEGERS WE THOUGHT WE KNEW&#34;, Proposition 3.7 (Weakened sum laws) ja preflat-määritelmä.
+- Havainto: preflat = Alpögen lait ilman summalakia; keskileveyslaki seuraa; Crofton-tyyppinen preflat rikkoo (add)-ehdon; summalain seuraaminen täysistä aksioomista on avoin.
+- Yhteinen määritelmä: hyperbolinen Crofton-leveys W_C(S) = ½ perim(conv(S)).
+- Olennainen ero: aiempi κ = 2^{-H_2(a)} karakterisoi Crofton-preflatin rajoitetulla q:lla; yleinen preflat-teoreema antaa heikon subadditiivisuuden vakiona w log 2.
+- Korjattu oletus: hyperbolista suorakulmiota ei ole olemassa; Coxeter-kasvunopeus ei kelpaa toiseksi preflatiksi skaala- ja summaoperaatioesteiden vuoksi.
+- Avoin asia: onko olemassa toinen hyperbolinen preflat, jonka kynnys eroaa Crofton-leveydestä? (vahva väite, konjektuuri).
+
+Valittu tutkimuskysymys: &#34;Onko olemassa hyperbolinen preflat, joka ei ole Crofton-leveyden funktio ja jonka `add_dsum`-rikkoutumiskynnys eroaa Crofton-leveyden kynnyksestä?&#34; Tämä testaa hyperbolisen spektrin moniulotteisuutta.
+
+Tila: READY.
+
+Lopuksi REX-rivi: `REX | KONTEKSTOI | valittu vahva väite (toinen hyperbolinen preflat) | rajaus: hyperbolinen preflat-luokka, ei Coxeter-kasvunopeus | avoin: vahva väite | seuraava: TUTKI-käsky`.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p><strong>KONTEKSTOI</strong></p>
+<p><strong>Lukukuittaus.</strong> Avasin projektin etusivun (<code>index.html</code>) ja <code>CURRENT_STATE.md</code>:n (päivitetty 2026-12-26, merkinnät 001–052). Lisäksi hain verkosta Eto (2026) -paperin <em>"THE INTEGERS WE THOUGHT WE KNEW: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI"</em>, josta löytyivät preflat-määritelmä ja Proposition 3.7 (Weakened sum laws). Itse avattu lähde: <code>CURRENT_STATE.md</code> ja Eto (2026) -hakutulos. Käyttäjän ote: REX 0.2.0 -ohje. Pelkkä viite: projektin etusivu. Puuttuva tieto: Eton paperin koko tekstiä ei ole avattu rivi riviltä, vain hakutulos ja siihen liittyvät katkelmat.</p>
+<p><strong>Yhteinen määritelmä.</strong> Hyperbolinen Crofton-leveys \(W_C(S) = \tfrac12 \operatorname{perim}(\operatorname{conv}(S))\) on kanoninen hyperbolinen geometrinen funktionaali, joka toteuttaa preflat-aksioomat mutta ei automaattisesti summalakia <code>(add)</code>.</p>
+<p><strong>Olennainen ero.</strong> Aiempi tarkennus \(\kappa = 2^{-H_2(a)}\) (M2/M3) koskee <strong>Crofton-preflatin</strong> käyttäytymistä rajoitetulla \(q \le Q\). Yleinen preflat-teoreema (M0) antaa heikon subadditiivisuuden vakiona \(w \log 2\) kaikille preflateille. Nämä eivät ole ristiriidassa: M0 on universaali yläraja, M2/M3 on Crofton-spesifinen eksakti tarkennus.</p>
+<p><strong>Korjattu oletus.</strong> Hyperbolista suorakulmiota (neljää suoraa kulmaa) ei ole olemassa; Coxeter-kasvunopeus ei kelpaa toiseksi tensoripreflatiksi skaala- ja summaoperaatioesteiden vuoksi (L1-auditointi, merkintä 039).</p>
+<p><strong>Avoin asia.</strong> Eto (2026) toteaa, että kysymys siitä, seuraako summalaki täysistä aksioomista, on avoin. Lisäksi vahva väite — onko olemassa <strong>toinen hyperbolinen preflat</strong>, jonka <code>add_dsum</code>-kynnys eroaa Crofton-leveyden kynnyksestä — on kirjattu konjektuuriksi.</p>
+<p><strong>Valittu tutkimuskysymys.</strong> Valitsen seuraavaksi <strong>vahvan väitteen testaamisen</strong>: <em>"Onko olemassa hyperbolinen preflat, joka ei redusoidu Crofton-leveyteen ja jonka <code>add_dsum</code>-rikkoutumiskynnys eroaa Crofton-leveyden kynnyksestä?"</em> Tämä on järkevin, koska se ratkaisee hyperbolisen spektrin moniulotteisuuden ytimen: jos tällainen preflat löytyy, spektri on aidosti moniulotteinen; jos ei, Crofton-leveys saattaa olla ainoa hyperbolinen preflat ja spektri yksiulotteinen. Kysymys liittyy suoraan aiempaan L1-auditointiin ja Eton avoimeen ongelmaan.</p>
+<p><strong>Tila: READY.</strong> Aineisto riittää kontekstualisointiin; itse tutkimusta ei vielä tehdä.</p>
+<p>REX | KONTEKSTOI | valittu vahva väite (toinen hyperbolinen preflat) | rajaus: hyperbolinen preflat-luokka, ei Coxeter-kasvunopeus | avoin: vahva väite (konjektuuri) | seuraava: TUTKI-käsky</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Verkkolähteet (28 kpl)</span>
+      <span style="font-size:0.8rem">Alkuperäinen numerointi 1–28</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Hakukyselyt:</strong> preflat geometric functional tensor sum law weakened / &#34;preflat&#34; &#34;geometric functional&#34; tensor / &#34;weakly subadditive&#34; Crofton width hyperbolic / &#34;preflat&#34; site:arxiv.org tensor</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://stochastic-philosophy.github.io/atg-minkowski/index.html" target="_blank" rel="noopener">Tutkimusarkisto — Aritmeettinen tensorigeometria Minkowskin metriikassa</a></li>
+        <li><span class="source-num">[2]</span><a href="https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md" target="_blank" rel="noopener">stochastic-philosophy.github.io</a></li>
+        <li><span class="source-num">[3]</span><a href="https://arxiv.org/html/2612.39031v1#5" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Uk=S⊗k⊗T⊗(n−k)⊗⟨m⟩≤(S⊕T)⊗n</a></li>
+        <li><span class="source-num">[4]</span><a href="https://arxiv.org/html/2612.39031v1#2" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Every preflat satisfies the mean-width law: a label with</a></li>
+        <li><span class="source-num">[5]</span><a href="https://paperswithlean.com/paper/2612.39031.html#1" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[6]</span><a href="https://arxiv.org/html/2612.39031v1#6" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - - (G1) is invariant under reindexing of legs, grouping of legs placed at the same point, insertion of trivial legs, and multipli...</a></li>
+        <li><span class="source-num">[7]</span><a href="https://export.arxiv.org/pdf/2606.17580#2" target="_blank" rel="noopener">\\begin{array}{c}{P_{\mu \nu}\equiv \eta_{AB}\nabla_{\mu}\phi^{A}\nabla_{\nu}\phi^{B}\xrightarrow{SSB}v^{2}m^{2}g_{\mu \nu},}\\...</a></li>
+        <li><span class="source-num">[8]</span><a href="https://export.arxiv.org/pdf/2606.17580#3" target="_blank" rel="noopener">where \(k_R = \phi ^{- 3}\)</a></li>
+        <li><span class="source-num">[9]</span><a href="https://export.arxiv.org/pdf/2610.13777#3" target="_blank" rel="noopener">\\mathfrak{H}_a^{\mu \nu}\equiv 2\frac{\partial\mathcal{L}_{\mathrm{g}}}{\partial T^{*a}_{\mu\nu}},\qquad (j_{\mathrm{g}})_a^{\...</a></li>
+        <li><span class="source-num">[10]</span><a href="https://github.com/openai/math/blob/0a7d702ba75d/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf#8" target="_blank" rel="noopener">The extended Riemann hypothesis for Dedekind zeta functions OpenAI - It is convex along every translation line, hence constant there</a></li>
+        <li><span class="source-num">[11]</span><a href="https://zenodo.org/records/24093643/files/PSE-EN5-Advanced%20Mathematical%20Formalization.pdf?download=1#10" target="_blank" rel="noopener">Structural Principle of - Proof</a></li>
+        <li><span class="source-num">[12]</span><a href="https://x.com/TSC/status/2137891765009203563" target="_blank" rel="noopener">X 上的 niels .7331 (@TSC)</a></li>
+        <li><span class="source-num">[13]</span><a href="https://github.com/pytorch/pytorch/blob/3a8e61b3e2c6d03f35290f10e588dbbb8ae761b5/aten/src/ATen/native/native_functions.yaml#20" target="_blank" rel="noopener">pytorch/aten/src/ATen/native/native_functions.yaml at 3a8e61b3e2c6d03f35290f10e588dbbb8ae761b5 · pytorch/pytorch · GitHub - - func: __irshift__</a></li>
+        <li><span class="source-num">[14]</span><a href="https://browse-export.arxiv.org/pdf/math/0611475v2#6" target="_blank" rel="noopener">We can use Example 1.3 to overcome this difficulty</a></li>
+        <li><span class="source-num">[15]</span><a href="http://library.vu.edu.pk/cgi-bin/nph-proxy.cgi/000100A/http/arxiv.org/pdf/2404.02737#5" target="_blank" rel="noopener">For the non-extremal modified geometries, the weak monotonicity cannot be saturated due to the geometrical reasons the same as t...</a></li>
+        <li><span class="source-num">[16]</span><a href="https://d-nb.info/1229514767/34#38" target="_blank" rel="noopener">Proof</a></li>
+        <li><span class="source-num">[17]</span><a href="https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/35444/220_2011_Article_1205.pdf;jsessionid=0CBA32D5E9525641CE2A6E4EA78C68EE?sequence=2#6" target="_blank" rel="noopener">value \(\mathbb{E}_{S^{n - 1}}\sum_{k = 1}^{n}x_{k}^{2}E_{k}\) , which turns out to be the mean value \(\frac{1}{n} (E_{1} + E_{...</a></li>
+        <li><span class="source-num">[18]</span><a href="https://seminarchive.wordpress.com/wp-content/uploads/2019/07/faesslerleviconotes-6.pdf#10" target="_blank" rel="noopener">and \(\partial A\) is \((2n + 1)\) - regular</a></li>
+        <li><span class="source-num">[19]</span><a href="https://science.psu.edu/math/mass/sites/default/files/reu2004/dna1.pdf#2" target="_blank" rel="noopener">There is a Crofton formula on the sphere which is the exact analog of that in the plane</a></li>
+        <li><span class="source-num">[20]</span><a href="https://seminarchive.wordpress.com/wp-content/uploads/2018/03/faessler21feb2018jyvaskyla.pdf#2" target="_blank" rel="noopener">Lemma 2.3 (Chousionis, F, Orponen (2017))</a></li>
+        <li><span class="source-num">[21]</span><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&amp;version=1#1" target="_blank" rel="noopener">Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4</a></li>
+        <li><span class="source-num">[22]</span><a href="https://arxiv.org/html/2612.39031v1#4" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Mean width</a></li>
+        <li><span class="source-num">[23]</span><a href="https://export.arxiv.org/pdf/2502.08629#2" target="_blank" rel="noopener">**Example 3.2**</a></li>
+        <li><span class="source-num">[24]</span><a href="https://browse-export.arxiv.org/pdf/2507.05097#8" target="_blank" rel="noopener">for all \(t\geq t_{0}\)</a></li>
+        <li><span class="source-num">[25]</span><a href="https://ar5iv.labs.arxiv.org/html/2507.05097#9" target="_blank" rel="noopener">Finite extinction time of a family of homogeneous Ricci flows - ∎F(t)≔N∑i=1dfi(t)F(t)\coloneqq N\sum_{i=1}^{d}f_{i}(t)</a></li>
+        <li><span class="source-num">[26]</span><a href="https://arxiv.org/pdf/1405.1887#10" target="_blank" rel="noopener">We develop a theory of unbounded derived categories of quasi-coherent sheaves on algebraic stacks.</a></li>
+        <li><span class="source-num">[27]</span><a href="https://ar5iv.labs.arxiv.org/html/2502.08629#2" target="_blank" rel="noopener">Descending strong generation in algebraic geometry - Example 3.2.</a></li>
+        <li><span class="source-num">[28]</span><a href="https://arxiv.org/html/1405.1887v1#8" target="_blank" rel="noopener">Perfect complexes on algebraic stacksThanks: This collaboration was supported by the Göran Gustafsson foundation. The second author is also supported by the Swedish Research Council 2011-5599. - A morphism ηNi:N→i∗i∗N\eta^{i}_{N}\colon N\to i_{*}i^{*}N in j:W→Vj\colon W\to V is 𝒟\mathcal{D}-preflat if for any cartesian sq...</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="052.html">← Edellinen vuoro (052)</a>  <a href="../index.html">↑ Arkisto</a>
+<a href="054.html">Seuraava vuoro → (054)</a></nav>
+  <footer class="footer">
+    <div style="margin-bottom:6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</div>
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 17:44
+  </footer>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

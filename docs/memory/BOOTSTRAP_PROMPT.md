@@ -7,14 +7,14 @@ Lue ensin seuraavat käynnistystiedostot:
 - Päätöspuu (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
 - Koko arkiston hakemisto (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Koneluettava indeksi (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
-- Verkkolähdehakemisto (1160 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
+- Verkkolähdehakemisto (1231 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
 Viimeisimmät 5 vuoroa (puhtaat .md-tiedostot):
-- [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
-- [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
-- [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
-- [#051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2) (2026-12-26 01:53): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
-- [#052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus (2026-12-26 01:57): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
+- [#053] Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi (2026-12-29 18:37): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/053.md
+- [#054] Hyperbolisten preflat-vaihtoehtojen etsintä Crofton-leveyden ulkopuolelta (2026-12-29 18:40): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/054.md
+- [#055] Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen (2026-12-29 18:44): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/055.md
+- [#056] Hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila (2026-12-29 18:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/056.md
+- [#057] Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma (2026-12-29 18:54): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/057.md
 
 Kun olet lukenut käynnistysmuistin:
 1. Vahvista lyhyesti, mitkä tiedostot pystyit avaamaan suoraan sivustolta.

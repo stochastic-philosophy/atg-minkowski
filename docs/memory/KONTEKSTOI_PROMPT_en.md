@@ -1,6 +1,6 @@
 KONTEKSTOI | atg-minkowski | Verify current state before TUTKI
 Project: Arithmetic Tensor Geometry in Minkowski Metric
-Latest active turn covered: #052 (2026-12-26 01:57, turn_key=2026-12-25T16:22__2026-12-26T01:57__01)
+Latest active turn covered: #057 (2026-12-29 18:54, turn_key=2026-12-25T16:22__2026-12-29T18:54__01)
 Glossary: Conversation = continuous thread · Turn = user prompt + model response · Message = single participant's message · Meta turn = administrative turn. Citation: Conversation · Turn NNN · Prompt / Response (machine key: turn_key).
 
 Read-only bootstrap links:

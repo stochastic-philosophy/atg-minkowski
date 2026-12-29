@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vuoro 057 — Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
+      <a href="../index.html" class="active">Arkisto</a>
+      <a href="../tree.html">Päätöspuu</a>
+      <a href="../sources.html">Lähteet</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/057.html">EN</a>
+      </span>
+    </nav>
+  </header>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>MATG 01 · Vuoro 057</span><span>2026-12-29 18:54</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma</h1>
+<p class="sub" style="margin-bottom:8px">Tutkimus siirtyy testaamaan tilavuus- ja pinta-alafunktionaaleja, kun aiemmat yritykset löytää vaihtoehtoisia preflat-malleja ovat epäonnistuneet.</p>  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/057.md">clean/057.md</a>
+  </div>
+</div>
+
+
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Kehote · Lauri Arvilommi</span><span>2026-12-29 18:54</span></div>
+  <div style="margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap">
+<span class="badge">📎 02_DEEPSEEK.md</span>  </div>
+  <div class="md-body"><p>Siirrytään liitetidoston mukaiseen vaiheeseen VAIHDA KESKUSTELUA.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-29 18:54</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (1 vaihetta · 0.4 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 0.425981479 s</div>
+        <div class="thinking-text">The user wants me to produce the VAIHDA KESKUSTELUA (switch conversation) phase - a compact continuation memo of max ~200 words. Let me write this concisely in Finnish, capturing the essential state.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p><strong>VAIHDA KESKUSTELUA</strong></p>
+<p><strong>Tavoite.</strong> Ratkaista, onko olemassa hyperbolinen preflat, joka ei redusoidu Crofton-leveyteen ja jonka <code>add_dsum</code>-kynnys eroaa Crofton-leveyden kynnyksestä (vahva väite, konjektuuri).</p>
+<p><strong>Määritelmät ja rajat.</strong> \(W_C(S) = \tfrac12\operatorname{perim}(\operatorname{conv}(S))\) on kanoninen hyperbolinen preflat. Preflat = Alpögen aksioomat ilman summalakia <code>(add)</code>. Rajaus: ei Coxeter-kasvunopeutta (L1-auditointi, merkintä 039).</p>
+<p><strong>Perustellut tulokset.</strong>
+- <strong>V1</strong> (ei muuta hyperbolista preflatia kuin Crofton): osittain vahvistettu — keskileveys ei kelpaa.
+- <strong>V2</strong> (hyperbolinen keskileveys preflatiksi): <strong>kaatunut</strong> EPR-parin arvoon; hyperbolisessa geometriassa on useita yhteensopimattomia leveyskäsitteitä (Santaló, Fillmore, Lassak, Leichtweiss).
+- <strong>V3</strong> (tilavuus/pinta-ala eivät kelpaa): testaamatta, negatiivinen kontrolli.
+- <strong>M0</strong>: \(F(S+T) \le \max(F(S),F(T)) + w\log 2\) kaikille preflateille.
+- <strong>M2/M3</strong>: \(C_{\min}(Q) = \kappa Q^{s-1}\), \(\kappa = 2^{-H_2(a)}\), \(a = w_1/w_{\text{sum}}\); eksakti, kun \(Q \ge 2(1-a)/a\).</p>
+<p><strong>Avoin.</strong> Onko Crofton-leveyden muunnelmia (eri painotuksilla/mittakentillä), jotka toteuttavat preflat-aksioomat mutta eroavat kynnykseltään?</p>
+<p><strong>Paluuehto.</strong> Grothendieck-tyyppinen hyperbolinen preflat — aktivoituu vain, jos V3 pitää eikä muunnelmia löydy.</p>
+<p><strong>Seuraava aloitusprompti.</strong> Aja KOETTELE V3: tarkista, toteuttavatko hyperbolinen tilavuus ja pinta-ala EPR-parin arvon \(F = d_{\mathbb{H}}(p,q)\log q\) ja additiivisuuden tensoritulossa.</p>
+<p>REX | VAIHDA KESKUSTELUA | jatkomuistio kirjattu | hyperbolinen preflat-luokka | V1 avoin (muunnelmat), V3 avoin | seuraava: KOETTELE V3</p></div>
+
+
+</section>
+
+<nav class="pager">
+<a href="056.html">← Edellinen vuoro (056)</a>  <a href="../index.html">↑ Arkisto</a>
+<span></span></nav>
+  <footer class="footer">
+    <div style="margin-bottom:6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</div>
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 17:44
+  </footer>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

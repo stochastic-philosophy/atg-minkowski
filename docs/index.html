@@ -38,9 +38,9 @@
 <div class="hero">
   <h1>Aritmeettinen tensorigeometria Minkowskin metriikassa</h1>
 <p class="sub">Indefiniitti metriikka → hyperbolinen Crofton-leveys → heikko subadditiivisuus ja preflat-teoria</p><p style="margin:0 0 14px;font-size:0.93rem">Tutkiva työmuisti, jossa selvitetään euklidisen aritmeettisen tensorigeometrian (ATG) yleistettävyyttä indefiniittiin Minkowskin signatuuriin. Kurssinmuutosten ja auditointien kautta työ on tarkentunut hyperbolisen Crofton-leveyden preflat-spektriteoriaan, kolmen alueen luokitteluun ja eksaktiin binäärientropiavakioon κ.</p>  <div class="stats">
-    <span class="stat"><strong>52</strong> vuoroa</span>
+    <span class="stat"><strong>57</strong> vuoroa</span>
     <span class="stat"><strong>1</strong> keskustelua</span>
-    <span class="stat"><strong>1160</strong> uniikkia lähdettä</span>
+    <span class="stat"><strong>1231</strong> uniikkia lähdettä</span>
     <span class="stat"><strong>0</strong> Colab-työkirjaa</span>
     <a class="stat" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener">GitHub-repo ↗</a>
   </div>
@@ -196,14 +196,14 @@ Lue ensin seuraavat käynnistystiedostot:
 - Päätöspuu (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
 - Koko arkiston hakemisto (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Koneluettava indeksi (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
-- Verkkolähdehakemisto (1160 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
+- Verkkolähdehakemisto (1231 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
 Viimeisimmät 5 vuoroa (puhtaat .md-tiedostot):
-- [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
-- [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
-- [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
-- [#051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2) (2026-12-26 01:53): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
-- [#052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus (2026-12-26 01:57): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
+- [#053] Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi (2026-12-29 18:37): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/053.md
+- [#054] Hyperbolisten preflat-vaihtoehtojen etsintä Crofton-leveyden ulkopuolelta (2026-12-29 18:40): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/054.md
+- [#055] Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen (2026-12-29 18:44): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/055.md
+- [#056] Hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila (2026-12-29 18:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/056.md
+- [#057] Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma (2026-12-29 18:54): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/057.md
 
 Kun olet lukenut käynnistysmuistin:
 1. Vahvista lyhyesti, mitkä tiedostot pystyit avaamaan suoraan sivustolta.
@@ -214,7 +214,7 @@ Kun olet lukenut käynnistysmuistin:
     <summary><span>🧭 Esikatsele lähtötilanteen tarkistusprompti (KONTEKSTOI)</span><span style="font-size:0.8rem">Näytä</span></summary>
     <div class="fold-body"><pre class="prompt-preview"><code id="rex-check-state-src">KONTEKSTOI | atg-minkowski | Lähtötilanteen tarkistus ennen TUTKI-vaihetta
 Projekti: Aritmeettinen tensorigeometria Minkowskin metriikassa
-Viimeinen katettu aktiivinen vuoro: #052 (2026-12-26 01:57, turn_key=2026-12-25T16:22__2026-12-26T01:57__01)
+Viimeinen katettu aktiivinen vuoro: #057 (2026-12-29 18:54, turn_key=2026-12-25T16:22__2026-12-29T18:54__01)
 Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen vuoro. Viittaus: Keskustelu · Vuoro NNN · Kehote / Vastaus (koneavain: turn_key).
 
 Lähdelinkit (vain lukutarkistus):
@@ -238,14 +238,14 @@ Lue ensin seuraavat käynnistystiedostot:
 - Päätöspuu (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
 - Koko arkiston hakemisto (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Koneluettava indeksi (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
-- Verkkolähdehakemisto (1160 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
+- Verkkolähdehakemisto (1231 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
 Viimeisimmät 5 vuoroa (puhtaat .md-tiedostot):
-- [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
-- [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
-- [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
-- [#051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2) (2026-12-26 01:53): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
-- [#052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus (2026-12-26 01:57): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
+- [#053] Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi (2026-12-29 18:37): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/053.md
+- [#054] Hyperbolisten preflat-vaihtoehtojen etsintä Crofton-leveyden ulkopuolelta (2026-12-29 18:40): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/054.md
+- [#055] Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen (2026-12-29 18:44): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/055.md
+- [#056] Hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila (2026-12-29 18:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/056.md
+- [#057] Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma (2026-12-29 18:54): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/057.md
 
 Kun olet lukenut käynnistysmuistin:
 1. Vahvista lyhyesti, mitkä tiedostot pystyit avaamaan suoraan sivustolta.
@@ -702,9 +702,52 @@ Kun olet lukenut käynnistysmuistin:
 <span class="badge">🔗 35</span>    </span>
   </a>
 </div>
+<h2 class="phase-title">Osa VII: Uudemmat merkinnät (053+)</h2>
+<div class="entry-list">
+  <a class="entry-row" data-meta="0" data-q="053 hyperbolisten preflat-aksioomien ja crofton-leveyden teoreettinen kontekstualisointi tutkimus vahvistaa hyperbolisen crofton-leveyden preflat-aksioomien täyttäjäksi ja erottaa sen universaalista subadditiivisuuden ylärajasta. hyperbolisten preflat-aksioomien ja crofton-leveyden teoreettinen kontekstualisointi tutkimus vahvistaa hyperbolisen crofton-leveyden preflat-aksioomien täyttäjäksi ja erottaa sen universaalista subadditiivisuuden ylärajasta." href="entries/053.html">
+    <span class="entry-num">#053</span>
+    <span>
+      <span class="entry-title">Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi</span>
+<span class="entry-summary">Tutkimus vahvistaa hyperbolisen Crofton-leveyden preflat-aksioomien täyttäjäksi ja erottaa sen universaalista subadditiivisuuden ylärajasta.</span>    </span>
+    <span class="badges">
+<span class="badge">🔗 28</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="054 hyperbolisten preflat-vaihtoehtojen etsintä crofton-leveyden ulkopuolelta tutkimuksessa kartoitetaan vaihtoehtoisia hyperbolisia funktionaaleja, kuten keskileveyttä, mahdollisina ehdokkaina uusiksi preflat-luokan edustajiksi. hyperbolisten preflat-vaihtoehtojen etsintä crofton-leveyden ulkopuolelta tutkimuksessa kartoitetaan vaihtoehtoisia hyperbolisia funktionaaleja, kuten keskileveyttä, mahdollisina ehdokkaina uusiksi preflat-luokan edustajiksi." href="entries/054.html">
+    <span class="entry-num">#054</span>
+    <span>
+      <span class="entry-title">Hyperbolisten preflat-vaihtoehtojen etsintä Crofton-leveyden ulkopuolelta</span>
+<span class="entry-summary">Tutkimuksessa kartoitetaan vaihtoehtoisia hyperbolisia funktionaaleja, kuten keskileveyttä, mahdollisina ehdokkaina uusiksi preflat-luokan edustajiksi.</span>    </span>
+    <span class="badges">
+<span class="badge">🔗 61</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="055 hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen hyperbolinen keskileveys hylätään preflat-kandidaattina, koska se ei toteuta epr-parin arvon vaatimusta hyperbolisessa geometriassa. hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen hyperbolinen keskileveys hylätään preflat-kandidaattina, koska se ei toteuta epr-parin arvon vaatimusta hyperbolisessa geometriassa." href="entries/055.html">
+    <span class="entry-num">#055</span>
+    <span>
+      <span class="entry-title">Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen</span>
+<span class="entry-summary">Hyperbolinen keskileveys hylätään preflat-kandidaattina, koska se ei toteuta EPR-parin arvon vaatimusta hyperbolisessa geometriassa.</span>    </span>
+    <span class="badges">
+<span class="badge">🔗 68</span>    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="056 hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila tutkimustietue kokoaa yhteen hyperbolisen preflat-luokan määritelmät, rajaukset ja tähänastiset havainnot crofton-leveyden erityispiirteistä. hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila tutkimustietue kokoaa yhteen hyperbolisen preflat-luokan määritelmät, rajaukset ja tähänastiset havainnot crofton-leveyden erityispiirteistä." href="entries/056.html">
+    <span class="entry-num">#056</span>
+    <span>
+      <span class="entry-title">Hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila</span>
+<span class="entry-summary">Tutkimustietue kokoaa yhteen hyperbolisen preflat-luokan määritelmät, rajaukset ja tähänastiset havainnot Crofton-leveyden erityispiirteistä.</span>    </span>
+    <span class="badges">
+    </span>
+  </a>
+  <a class="entry-row" data-meta="0" data-q="057 hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma tutkimus siirtyy testaamaan tilavuus- ja pinta-alafunktionaaleja, kun aiemmat yritykset löytää vaihtoehtoisia preflat-malleja ovat epäonnistuneet. hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma tutkimus siirtyy testaamaan tilavuus- ja pinta-alafunktionaaleja, kun aiemmat yritykset löytää vaihtoehtoisia preflat-malleja ovat epäonnistuneet." href="entries/057.html">
+    <span class="entry-num">#057</span>
+    <span>
+      <span class="entry-title">Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma</span>
+<span class="entry-summary">Tutkimus siirtyy testaamaan tilavuus- ja pinta-alafunktionaaleja, kun aiemmat yritykset löytää vaihtoehtoisia preflat-malleja ovat epäonnistuneet.</span>    </span>
+    <span class="badges">
+    </span>
+  </a>
+</div>
   <footer class="footer">
     <div style="margin-bottom:6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</div>
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 17:37
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 17:44
   </footer>
 </div>
 <script src="assets/site.js" defer></script>

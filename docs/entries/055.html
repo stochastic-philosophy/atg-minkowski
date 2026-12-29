@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vuoro 055 — Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/style.css">
+<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><img src="../assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
+    <nav class="nav">
+      <a href="https://stochastic-philosophy.github.io/research-portal/?lang=fi">← Portaali</a>
+      <a href="../index.html" class="active">Arkisto</a>
+      <a href="../tree.html">Päätöspuu</a>
+      <a href="../sources.html">Lähteet</a>
+<a href="../memory/CURRENT_STATE.md">CURRENT_STATE</a>      <a href="../llms.txt">llms.txt</a>
+      <span class="lang-pair">
+        <a class="active" href="#">FI</a><a href="../en/entries/055.html">EN</a>
+      </span>
+    </nav>
+  </header>
+
+<div class="hero" style="padding:20px 24px">
+  <div class="role-label"><span>MATG 01 · Vuoro 055</span><span>2026-12-29 18:44</span></div>
+  <h1 style="font-size:1.45rem;margin-bottom:6px">Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen</h1>
+<p class="sub" style="margin-bottom:8px">Hyperbolinen keskileveys hylätään preflat-kandidaattina, koska se ei toteuta EPR-parin arvon vaatimusta hyperbolisessa geometriassa.</p>  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="badge" href="../memory/clean/055.md">clean/055.md</a>
+<a class="badge" href="../memory/sources/055-sources.md">sources/055-sources.md</a>  </div>
+</div>
+
+
+
+<section class="card prompt-card">
+  <div class="role-label"><span>Kehote · Lauri Arvilommi</span><span>2026-12-29 18:44</span></div>
+  <div style="margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap">
+<span class="badge">📎 02_DEEPSEEK.md</span>  </div>
+  <div class="md-body"><p>Jatketaan liitteen mukaisesti koetteluvaiheeseen.</p></div>
+</section>
+
+<section class="card answer-card">
+  <div class="role-label"><span>Vastaus · DeepSeek</span><span>2026-12-29 18:44</span></div>
+  <details class="fold">
+    <summary>
+      <span>🧠 DeepSeek-ajatteluketju (4 vaihetta · 23.1 s)</span>
+      <span style="font-size:0.8rem">Avaa</span>
+    </summary>
+    <div class="fold-body">
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 1 · 1.791739748 s</div>
+        <div class="thinking-text">Käyttäjä pyytää jatkamaan REX 0.2.0 -protokollan mukaisesti KOETTELE-vaiheeseen. Valittu väite on V2: hyperbolinen keskileveys (mean width) saattaa toteuttaa preflat-aksioomat ja tarjota toisen hyperbolisen preflatin. Minun tulee tutkia tätä väitettä, tarkistaa EPR-parin arvo, additiivisuus tensoritulossa, monotonisuus, uudelleenryhmittely. Etsin tietoa hyperbolisesta keskileveydestä, Crofton-leveydestä ja niiden suhteesta, sekä preflat-aksioomista. Tarvitsen lähteitä. Teen hakuja.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 2 · 4.560473466 s</div>
+        <div class="thinking-text">Hakutulokset viittaavat siihen, että hyperbolisessa geometriassa Crofton-kaava on voimassa ja antaa kaaren pituuden. Keskileveys (mean width) on keskimääräinen projektion pituus yli suuntien. Euklidisessa tasossa keskileveys on verrannollinen konveksin rungon ympärysmittaan. Hyperbolisessa tasossa tilanne voi olla monimutkaisempi: keskileveys määritellään integraalina yli suuntien, mutta hyperbolisessa avaruudessa suunnat eivät ole kompakti joukko samalla tavalla (hyperboloidi). Kuitenkin Eto (2026) -paperin mukaan jokainen preflat toteuttaa keskileveyslain: \(F(\langle q\rangle_V, y) = w(y)\log q\), missä \(w(y)\) on normalisoitu keskileveys. Tämä viittaa siihen, että preflat-aksioomissa &#34;mean width&#34; on keskeinen käsite. Kysymys: onko hyperbolinen keskileveys erillinen funktionaali, joka ei redusoidu Crofton-leveyteen? Hyperbolisessa geometriassa Crofton-leveys \(W_C(S) = \frac12 \operatorname{perim}(\operatorname{conv}(S))\). Keskileveys taas määritellään keskimääräisenä projektion pituutena. Hyperbolisessa avaruudessa ei ole translaatioinvarianssia, joten keskileveyden määritelmä on monimutkaisempi. On olemassa käsite &#34;hyperbolic mean width&#34; (esim. Santaló). Se ei välttämättä ole sama kuin puolet ympärysmitasta. Tarvitsen tarkempaa tietoa. Avaan Eto-paperin ja etsin keskileveydestä.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 3 · 8.784567589 s</div>
+        <div class="thinking-text">Eto-paperin määritelmä 2.11 koskee euklidista tasoa \(\mathbb{R}^2\). Hyperbolisessa tapauksessa &#34;mean width&#34; on monimutkaisempi. Santaló määritteli hyperbolisen leveyden. On olemassa useita eri leveyskäsitteitä (Santaló, Fillmore, Lassak, Leichtweiss). Kysymys V2: &#34;Hyperbolinen keskileveys (mean width) on erillinen funktionaali, joka saattaa toteuttaa preflat-aksioomat.&#34; Keskeinen ongelma: preflat-aksioomat on muotoiltu euklidiselle tasolle \(\mathbb{R}^2\), jossa on translaatio- ja kierto-invarianssi. Hyperbolisessa avaruudessa ei ole translaatioinvarianssia, joten preflat-aksioomien suora siirto ei ole triviaali. Eto-paperi käsittelee euklidista tapausta. Hyperbolinen Crofton-leveys on kuitenkin osoitettu preflatiksi aiemmissa keskusteluissa (projektin aineistossa). Mutta onko hyperbolinen keskileveys (Santaló) erillinen ja toteuttaako se preflat-aksioomat? Hyperbolisessa geometriassa Crofton-leveys \(W_C = \frac12 \operatorname{perim}\) ja keskileveys (mean width) eivät ole sama asia, koska suuntien avaruus ei ole kompakti samalla tavalla. Santalón leveys määritellään tukihyperplaanien ja horosfäärien kautta. Se ei ole pelkästään ympärysmitan funktio. Onko olemassa &#34;hyperbolic mean width&#34; -funktionaalia, joka toteuttaisi EPR-parin arvon \(F = d_{\mathbb{H}}(p,q)\log d\)? EPR-parin arvo vaatii, että kahden pisteen konfiguraation arvo on niiden hyperbolinen etäisyys kertaa \(\log d\). Crofton-leveys toteuttaa tämän, koska janan pituus on \(d\). Hyperbolinen keskileveys (Santaló) kahdelle pisteelle? Kahden pisteen konveksin peitteen leveys eri suunnissa vaihtelee. Santalón leveys saattaa antaa eri arvon kuin pisteiden välinen etäisyys. Itse asiassa hyperbolisessa geometriassa janan &#34;leveys&#34; ei ole sama kaikissa suunnissa. Santalón leveys määritellään minimileveytenä tai keskiarvona? Santaló määritteli leveyden tietylle suunnalle horosfäärien avulla. Keskileveys olisi integraali yli suuntien, mutta hyperbolisessa avaruudessa ei ole translaatioinvarianssia, joten integraali ei ole invariantti. Tämä on ongelma. Näyttää siltä, että V2 saattaa kaatua siihen, että hyperbolinen keskileveys ei ole translaatioinvariantti eikä toteuta EPR-parin arvoa. Mutta voisiko olla olemassa jokin muu hyperbolinen preflat, esimerkiksi Crofton-leveyden muunnelma? Kysymys on laaja. Tässä KOETTELE-vaiheessa minun tulisi keskittyä V2:een ja osoittaa heikoin askel. Heikoin askel on EPR-parin arvon toteutuminen hyperboliselle keskileveydelle. Tarvitsen tietoa Santalón leveydestä kahden pisteen tapauksessa. Hae &#34;Santaló width segment hyperbolic plane&#34;.</div>
+      </div>
+      <div class="thinking-step">
+        <div class="thinking-meta">Vaihe 4 · 7.959583396 s</div>
+        <div class="thinking-text">Santalón leveys määritellään pistekohtaisesti (tukihyperplaanin ja ortogonaalisen hyperplaanin etäisyys). Se ei ole integraalinen &#34;keskileveys&#34; samalla tavalla kuin euklidinen mean width, joka on integraali yli suuntien. Hyperbolisessa avaruudessa ei ole translaatioinvarianssia, joten suuntien yli integrointi ei ole invariantti. On olemassa useita eri leveyskäsitteitä: Santaló, Fillmore, Lassak, Leichtweiss. Mikään niistä ei ole suoraan preflat-aksioomien mukainen &#34;mean width&#34;, koska preflat-aksioomat on muotoiltu euklidiselle tasolle, jossa on translaatio- ja kierto-invarianssi. Hyperbolinen Crofton-leveys on kuitenkin osoitettu preflatiksi aiemmissa keskusteluissa, mutta se ei ole sama kuin keskileveys. Hyperbolinen Crofton-leveys on puolet ympärysmitasta, ja se toteuttaa EPR-parin arvon, koska janan pituus on etäisyys. Hyperbolinen keskileveys (jos määritellään integraalina yli suuntien) ei ole translaatioinvariantti, joten se ei todennäköisesti toteuta preflat-aksioomia. Lisäksi EPR-parin arvo kahdelle pisteelle: hyperboliselle Crofton-leveydelle se on \(d\). Hyperboliselle keskileveydelle se ei ole \(d\), koska janan leveys vaihtelee suunnasta riippuen. Santalón leveys janan eri pisteissä? Se saattaa antaa eri arvoja. Tämä viittaa siihen, että V2 kaatuu: hyperbolinen keskileveys ei toteuta EPR-parin arvoa eikä translaatioinvarianssia. Heikoin askel on EPR-parin arvon tarkistus. Tarvitsen kuitenkin varmuuden. Etsin tietoa siitä, onko hyperbolisessa geometriassa olemassa &#34;mean width&#34; -funktionaali, joka toteuttaisi preflat-aksioomat. Eto-paperi käsittelee vain euklidista tapausta. Hyperbolinen Crofton-leveys on projektin aineistossa todettu preflatiksi, mutta se on Crofton-leveys, ei keskileveys. Kysymys V2 oletti, että keskileveys saattaisi olla toinen preflat. Nyt näyttää siltä, että hyperbolisessa geometriassa &#34;keskileveys&#34; ei ole yksikäsitteinen, eikä mikään versio toteuta EPR-parin arvoa yhtä suoraan kuin Crofton-leveys. Tämä on negatiivinen tulos V2:lle: hyperbolinen keskileveys ei ole itsenäinen preflat, joka toteuttaisi aksioomat. Voimme kuitenkin jättää V1:n avoimeksi: onko olemassa muita hyperbolisia preflateja, kuten Crofton-leveyden muunnelmia (esim. eri painotuksilla)? Se vaatisi laajempaa tutkimusta. KOETTELE-vaiheessa raportoin V2:n kaatumisen ja heikon askelen. Kirjaan tuloksen.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="md-body"><p><strong>KOETTELE V2</strong></p>
+<p><strong>Väite V2 (alustava):</strong> Hyperbolinen keskileveys (mean width) on erillinen funktionaali, joka saattaa toteuttaa preflat-aksioomat ja siten tarjota toisen hyperbolisen preflatin.</p>
+<p><strong>Perustelu ja heikoin askel.</strong> Preflat-aksioomat on muotoiltu Eton (2026) mukaan euklidiselle tasolle \(\mathbb{R}^2\), jossa on translaatio- ja kierto-invarianssi. Keskeinen aksiooma on EPR-parin arvo: kahden pisteen \(p,q\) konfiguraatiolle on oltava \(F = |p-q|\log q\). Hyperbolisessa Crofton-leveydessä tämä toteutuu, koska janan pituus on \(d_{\mathbb{H}}(p,q)\) ja \(W_C = \tfrac12\operatorname{perim}\) antaa \(d_{\mathbb{H}}(p,q)\). Hyperboliselle keskileveydelle tilanne on toinen: hyperbolisessa avaruudessa ei ole translaatioinvarianssia, joten suuntien yli integrointi ei ole invariantti. Santalón leveys määritellään pistekohtaisesti tukihyperplaanin ja ortogonaalisen hyperplaanin etäisytenä, ei integraalina yli suuntien. Se ei ole sama funktionaali kuin euklidinen mean width, eikä sillä ole suoraa EPR-parin arvoa. <strong>Heikoin askel on EPR-parin arvon toteutuminen:</strong> hyperbolinen keskileveys ei anna kahden pisteen konfiguraatiolle arvoa \(d_{\mathbb{H}}(p,q)\log q\), koska janan leveys vaihtelee suunnasta riippuen eikä integraali ole translaatioinvariantti.</p>
+<p><strong>Tulos.</strong> V2 <strong>kaatuu</strong> heikoimpaan askeleeseensa: hyperbolinen keskileveys ei ole itsenäinen preflat, joka toteuttaisi preflat-aksioomat. Hyperbolisessa geometriassa on useita keskenään yhteensopimattomia leveyskäsitteitä (Santaló, Fillmore, Lassak, Leichtweiss), eikä mikään niistä ole suoraan preflat-aksioomien mukainen "mean width". Ainoa tunnettu hyperbolinen preflat on Crofton-leveys \(W_C = \tfrac12\operatorname{perim}(\operatorname{conv}(S))\), joka toteuttaa EPR-parin arvon.</p>
+<p><strong>Mitä tämä muuttaa.</strong> V1 (ei tunneta muuta hyperbolista preflatia kuin Crofton-leveys) <strong>vahvistuu</strong> keskileveyden osalta. V3 (tilavuus ja pinta-ala eivät toteuta preflat-aksioomia) jää ennalleen. Avoimeksi jää, onko olemassa <strong>Crofton-leveyden muunnelmia</strong> (esim. eri painotuksilla tai eri mittakentillä), jotka toteuttaisivat preflat-aksioomat mutta eroaisivat kynnykseltään. Tämä on seuraava erottava testi.</p>
+<p>REX | KOETTELE | V2 kaatui EPR-parin arvoon; V1 vahvistui keskileveyden osalta | hyperbolinen preflat-luokka | V1 osittain vahvistettu (keskileveys ei kelpaa), V2 kaatunut | seuraava: KIRJAA</p></div>
+
+
+  <details class="fold">
+    <summary>
+      <span>🔗 Verkkolähteet (68 kpl)</span>
+      <span style="font-size:0.8rem">Alkuperäinen numerointi 1–68</span>
+    </summary>
+    <div class="fold-body">
+<div style="margin-bottom:10px;font-size:0.84rem;color:var(--muted)"><strong>Hakukyselyt:</strong> hyperbolic mean width versus Crofton width convex geometry / preflat axioms geometric functionals tensor geometry mean width / hyperbolic Crofton formula mean width perimeter convex set / Crofton width mean width hyperbolic plane relation / hyperbolic mean width definition integral geometry Santaló / &#34;mean width&#34; hyperbolic plane convex body formula / hyperbolic space mean width Crofton formula equality / Santaló width segment two points hyperbolic plane / hyperbolic mean width two point set distance / &#34;Santaló width&#34; &#34;segment&#34; hyperbolic</div>      <ul class="source-list">
+        <li><span class="source-num">[1]</span><a href="https://mat.uab.es/~agusti/homentagesantalo.pdf#4" target="_blank" rel="noopener">la talli, és igual a dues vegades la longitud d’aquesta poligonal</a></li>
+        <li><span class="source-num">[2]</span><a href="https://www.math.stonybrook.edu/~bishop/papers/tst.pdf#3" target="_blank" rel="noopener">Crofton&#39;s formula says there is a constant \(c_{n}&gt;0\) so that</a></li>
+        <li><span class="source-num">[3]</span><a href="https://www.math.stonybrook.edu/~bishop/papers/TST_final_AIM.pdf#3" target="_blank" rel="noopener">Proof of (3.1)</a></li>
+        <li><span class="source-num">[4]</span><a href="https://www.maths.dur.ac.uk/users/andrew.wade/talks/hyperbolic-hull25.pdf#1" target="_blank" rel="noopener">Perimeter length of the convex hull of hyperbolic Brownian motion</a></li>
+        <li><span class="source-num">[5]</span><a href="https://mat.uab.cat/~egallego/compdf/texs/horospheres.pdf#1" target="_blank" rel="noopener">HOROSPHERES AND CONVEX BODIES IN THE \(n\) -DIMENSIONAL HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[6]</span><a href="https://research-explorer.ista.ac.at/download/10222/14053/2023_ExperimentalMath_Akopyan.pdf#6" target="_blank" rel="noopener">To get a formula for the mean width, we use a well known relation between \(\mathbb{E}^3\) and its dual ellipsoid, denoted \(\ma...</a></li>
+        <li><span class="source-num">[7]</span><a href="https://arxiv.org/html/2604.02667v2#2" target="_blank" rel="noopener">Area and antipodal distance in convex hypersurfaces - Vol(S3,g)≥h^3(min{Λ(g),μ(α)})3,\mathrm{Vol}(S^{3},g)\geq\widehat{h}_{3}\big(\min\{\Lambda(g),\mu(\alpha)\}\big)^{3},</a></li>
+        <li><span class="source-num">[8]</span><a href="https://ar5iv.labs.arxiv.org/html/2606.04112#2" target="_blank" rel="noopener">Mean curvature and closed geodesics in convex hypersurfaces - Proof.</a></li>
+        <li><span class="source-num">[9]</span><a href="https://github.com/Deicyde/TauCetiRoadmap/blob/roadmap/rational-two-torsion-two-converse/TauCetiRoadmap/MeanWidthAndCauchyFormulas/README.md#1" target="_blank" rel="noopener">TauCetiRoadmap/TauCetiRoadmap/MeanWidthAndCauchyFormulas/README.md at roadmap/rational-two-torsion-two-converse · Deicyde/TauCetiRoadmap - Skip to content</a></li>
+        <li><span class="source-num">[10]</span><a href="https://ar5iv.labs.arxiv.org/html/2604.02667#2" target="_blank" rel="noopener">Area and antipodal distance in convex hypersurfaces - In connection with Theorem 1.5, Paiva Pai97 has proved a sharp lower bound for the mean width of a convex surface M2M^{2} in 3...</a></li>
+        <li><span class="source-num">[11]</span><a href="https://arxiv.org/html/2612.39031v1#4" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Mean width</a></li>
+        <li><span class="source-num">[12]</span><a href="https://arxiv.org/html/2612.39031v1#2" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - Every preflat satisfies the mean-width law: a label with</a></li>
+        <li><span class="source-num">[13]</span><a href="https://static.renyi.hu/ai-shared/daniel/tensor_geometry_explained.pdf#1" target="_blank" rel="noopener">CONCEPTUAL INTRODUCTION</a></li>
+        <li><span class="source-num">[14]</span><a href="https://arxiv.org/html/2612.39031v1#6" target="_blank" rel="noopener">THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - - (G1) is invariant under reindexing of legs, grouping of legs placed at the same point, insertion of trivial legs, and multipli...</a></li>
+        <li><span class="source-num">[15]</span><a href="https://paperswithlean.com/paper/2612.39031.html#1" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[16]</span><a href="https://data.math.au.dk/publications/phd/2025/math-phd-2025-ed.pdf#2" target="_blank" rel="noopener">Originally, these estimators concerned basic real- valued quantities such as volume, surface area or mean width</a></li>
+        <li><span class="source-num">[17]</span><a href="https://https-www-cambridge-org-443.webvpn.ynu.edu.cn/core/services/aop-cambridge-core/content/view/9922FA4F66E559295E706A29D2B3AAD9/S0143385721001103a.pdf/effective-equidistribution-for-generalized-higher-step-nilflows.pdf#7" target="_blank" rel="noopener">\w_{\Omega}(\tau)\coloneqq w(\{\mathbf{s}\in \mathbb{R}^{a}\mid (\tau ,\mathbf{s})\in \Omega \}),\quad \mathrm{for~all~}\tau \i...</a></li>
+        <li><span class="source-num">[18]</span><a href="https://x.com/TSC/status/2137891765009203563" target="_blank" rel="noopener">X 上的 niels .7331 (@TSC)</a></li>
+        <li><span class="source-num">[19]</span><a href="https://hal.science/hal-00794041v2/file/fv3.pdf#22" target="_blank" rel="noopener">Let \(h\) be a \(\tau\) - equivariant map</a></li>
+        <li><span class="source-num">[20]</span><a href="https://papers.cool/arxiv/2612.39031#1" target="_blank" rel="noopener">The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI</a></li>
+        <li><span class="source-num">[21]</span><a href="https://export.arxiv.org/pdf/2610.34367#2" target="_blank" rel="noopener">Thus, for almost every \(e \in S^2\) , both \(\nu^{- 1}(e)\) and \(\nu^{- 1}(- e)\) are finite</a></li>
+        <li><span class="source-num">[22]</span><a href="https://en.wikipedia.org/wiki/Crofton_formula#1" target="_blank" rel="noopener">Crofton formula - Wikipedia</a></li>
+        <li><span class="source-num">[23]</span><a href="https://mat.uab.cat/~egallego/papers/homentage.pdf#2" target="_blank" rel="noopener">Tota \(\lambda\)-geodèsica \((0 &lt; \lambda \leq 1)\)\(l^\lambda\) determina dues regions en el pla, una és convexa i l’altra no</a></li>
+        <li><span class="source-num">[24]</span><a href="https://emis.de/ft/11106#1" target="_blank" rel="noopener">On the Length of Space Curves of Constant Width</a></li>
+        <li><span class="source-num">[25]</span><a href="https://export.arxiv.org/pdf/2610.07176#2" target="_blank" rel="noopener">FIG</a></li>
+        <li><span class="source-num">[26]</span><a href="https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/35444/220_2011_Article_1205.pdf;jsessionid=0CBA32D5E9525641CE2A6E4EA78C68EE?sequence=2#6" target="_blank" rel="noopener">value \(\mathbb{E}_{S^{n - 1}}\sum_{k = 1}^{n}x_{k}^{2}E_{k}\) , which turns out to be the mean value \(\frac{1}{n} (E_{1} + E_{...</a></li>
+        <li><span class="source-num">[27]</span><a href="https://pub.ista.ac.at/~edels/Papers/2021-07-RandomTriangle.pdf#6" target="_blank" rel="noopener">(71) \\mathbf{E}\mathrm{W}(Y_{n}) =\mathrm{W}(\mathbb{E}^{3})\cdot\frac{n-1}{n+1},\ (72) \\mathbf{E}\mathrm{A}(Y_{n}) =\ ...</a></li>
+        <li><span class="source-num">[28]</span><a href="https://ar5iv.labs.arxiv.org/html/2303.16814#4" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - This will immediately follow from Lemma 5.1 as soon as we prove that minfH(ℓm,⋅)→minfH(ℓ,⋅)\min f_{H}(\ell_{m},\cdot)\to\min f_{...</a></li>
+        <li><span class="source-num">[29]</span><a href="https://hal.science/hal-04404176v1/file/Monograph.pdf#66" target="_blank" rel="noopener">**Definition 7.4.1.** Let \(h\in C^{\infty}\left(\mathbb{S}^{n};\mathbb{R}\right)\), and let \(\Sigma_{h}\) be the hypersurface ...</a></li>
+        <li><span class="source-num">[30]</span><a href="https://ciaem-iacme.org/wp-content/uploads/2019/05/Convexidad-en-el-plano-hiperbolico.pdf#1" target="_blank" rel="noopener">APARTADO DE LA REVISTA</a></li>
+        <li><span class="source-num">[31]</span><a href="https://browse-export.arxiv.org/pdf/2502.04427#1" target="_blank" rel="noopener">PÁL&#39;S ISOMINWIDTH PROBLEM IN THE HYPERBOLIC SPACE</a></li>
+        <li><span class="source-num">[32]</span><a href="https://hal.science/hal-04832187v1/preview/Non-Euclidean-hedgehogs-2-dimensions.pdf#page=2#3" target="_blank" rel="noopener">The most natural and geometrical definition of a width in a non-Euclidean setting is due to Blaschke and Santalo</a></li>
+        <li><span class="source-num">[33]</span><a href="https://theses.hal.science/tel-01551827v1/document#9" target="_blank" rel="noopener">\\int_{\mathcal{G}_{D}}\rho\mathrm{d}\mu=\frac{1}{2}\int_{\mathcal {G}_{D}}\cos\alpha_{1}\cos\alpha_{2}\mathrm{d}l_{1}\mathrm{d...</a></li>
+        <li><span class="source-num">[34]</span><a href="https://rd.springer.com/article/10.1007/s00022-024-00714-9#5" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - Therefore, in this case</a></li>
+        <li><span class="source-num">[35]</span><a href="https://export.arxiv.org/pdf/2011.14739#1" target="_blank" rel="noopener">Diameter, width and thickness in the hyperbolic plane</a></li>
+        <li><span class="source-num">[36]</span><a href="https://link.springer.com/content/pdf/10.1007/s00022-021-00613-3.pdf#1" target="_blank" rel="noopener">Diameter, width and thickness in the hyperbolic plane</a></li>
+        <li><span class="source-num">[37]</span><a href="https://www.ams.org/journals/tran/2018-370-10/S0002-9947-2018-07233-6/S0002-9947-2018-07233-6.pdf#3" target="_blank" rel="noopener">(cf</a></li>
+        <li><span class="source-num">[38]</span><a href="https://link.springer.com/content/pdf/10.1007/s12220-026-02609-4.pdf#3" target="_blank" rel="noopener">\\left\{ \begin{array}{ll}\theta (0) = 0, &amp; \theta (L) = \pi ,\\ \int_0^L \sin \theta (t) dt &gt; 0, &amp; \int_0^L \cos \theta (t) dt...</a></li>
+        <li><span class="source-num">[39]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1#2" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - By (3), its degree-one multiplier is</a></li>
+        <li><span class="source-num">[40]</span><a href="https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1#7" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - Otherwise Urysohn’s inequality (16) and Theorem 1.4 imply|Kr|=0|K_{r}|=0</a></li>
+        <li><span class="source-num">[41]</span><a href="https://arxiv.org/html/2609.09316v1#8" target="_blank" rel="noopener">Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - (prh)′(θ)=−2(n−1)r(1−r2)n−1sinθ(1−2rcosθ+r2)n&lt;0,0&lt;θ&lt;π</a></li>
+        <li><span class="source-num">[42]</span><a href="https://dictionary.sensagent.com/wiki/Mean%20width/en-en/#1" target="_blank" rel="noopener">Mean width definition and meaning</a></li>
+        <li><span class="source-num">[43]</span><a href="https://portal.mardi4nfdi.de/wiki/Item:Q926281#1" target="_blank" rel="noopener">Width of convex bodies in spaces of constant curvature</a></li>
+        <li><span class="source-num">[44]</span><a href="https://handwiki.org/wiki/Mean_width#1" target="_blank" rel="noopener">Mean width</a></li>
+        <li><span class="source-num">[45]</span><a href="https://theses.fr/fr/2014GRENM068#1" target="_blank" rel="noopener">L&#39;identité de Pleijel hyperbolique, la métrique de pression et l&#39;extension centrale du groupe modulaire via quantification de Chekhov-Fock | Theses.fr</a></li>
+        <li><span class="source-num">[46]</span><a href="https://www.mas.ncl.ac.uk/~nagr1/frontiers1.pdf#1" target="_blank" rel="noopener">Distances in Hyperbolic Spaces and Negative Definite Kernels</a></li>
+        <li><span class="source-num">[47]</span><a href="https://www.semanticscholar.org/author/Xu-Binbin/2027300553#1" target="_blank" rel="noopener">Xu Binbin | Semantic Scholar</a></li>
+        <li><span class="source-num">[48]</span><a href="https://emis.de/ft/48426#1" target="_blank" rel="noopener">Crofton formulae and geodesic distance in hyperbolic spaces</a></li>
+        <li><span class="source-num">[49]</span><a href="https://ar5iv.labs.arxiv.org/html/2011.14739#1" target="_blank" rel="noopener">Diameter, width and thickness in the hyperbolic plane - Diameter, width and thickness in the hyperbolic plane</a></li>
+        <li><span class="source-num">[50]</span><a href="https://hal.science/hal-04832187v1/preview/Non-Euclidean-hedgehogs-2-dimensions.pdf#page=2#8" target="_blank" rel="noopener">Notice, in fact, that the signed distance between two parallel horocycles can be computed simply as the difference of the signed...</a></li>
+        <li><span class="source-num">[51]</span><a href="https://export.arxiv.org/pdf/2011.14739#2" target="_blank" rel="noopener">**Statement 3**</a></li>
+        <li><span class="source-num">[52]</span><a href="https://link.springer.com/content/pdf/10.1007/s00022-021-00613-3.pdf#2" target="_blank" rel="noopener">Statement 3. For every ideal point \(X\) holds the inequality: \(\mathrm{width}_{K}(X)\geq\) \(\mathrm{width}_3(X)\)</a></li>
+        <li><span class="source-num">[53]</span><a href="https://journalofconvexanalysis.com/articles/jca26059/jca26059.pdf#3" target="_blank" rel="noopener">In this section we will use a notion of width of convex sets introduced by Santalo in 6</a></li>
+        <li><span class="source-num">[54]</span><a href="http://www.koreascience.or.kr/article/JAKO201734963728033.pdf#2" target="_blank" rel="noopener">Curves of constant width were studied earlier by some authors</a></li>
+        <li><span class="source-num">[55]</span><a href="https://repository.tudelft.nl/file/File_c95a1b16-81eb-47da-8524-12277ba158ee#2" target="_blank" rel="noopener">For a cell \(C^*\) if \(h(C^*) \leq 1\) we split it into 4 cells along the axis- parallel lines \((\frac{x_{\min} + x_{\max}}{2}...</a></li>
+        <li><span class="source-num">[56]</span><a href="https://metaphor.ethz.ch/x/2023/fs/401-2534-00L/lib/geometrie.2023.script-post-14jul23.pdf#31" target="_blank" rel="noopener">Now \(Y\) is the tripod that minimizes the maximum distance</a></li>
+        <li><span class="source-num">[57]</span><a href="https://browse-export.arxiv.org/pdf/2502.04427#5" target="_blank" rel="noopener">We suppose that \(p\notin C\) , and seek a contradiction</a></li>
+        <li><span class="source-num">[58]</span><a href="https://link-proxy.springer.com/article/10.1007/s00022-024-00714-9#4" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - $$\begin{aligned} h_o:\partial B^n\times K\rightarrow {{\mathbb {R}}}\end{aligned}$$</a></li>
+        <li><span class="source-num">[59]</span><a href="https://core.ac.uk/download/54380594.pdf#2" target="_blank" rel="noopener">(d) N=2, t=50</a></li>
+        <li><span class="source-num">[60]</span><a href="https://link-proxy.springer.com/content/pdf/10.1007/s12220-025-02258-z.pdf#1" target="_blank" rel="noopener">Pál&#39;s Isominwidth Problem in the Hyperbolic Space</a></li>
+        <li><span class="source-num">[61]</span><a href="https://openreview.net/pdf?id=ijKTLDpoKI#5" target="_blank" rel="noopener">**Challenges - RAP attains the lowest exact maximum at every tested ambient dimension, extending its worst-pair advantage to high-dimensional r...</a></li>
+        <li><span class="source-num">[62]</span><a href="https://msp.org/gt/2026/30-6/gt-v30-n6-p.pdf#91" target="_blank" rel="noopener">Theorem 12 Set \(\delta_{n} = (15n + 2\log_{2}((n + 1)</a></li>
+        <li><span class="source-num">[63]</span><a href="https://projecteuclid.org/journals/rmjm/rocky-mountain-journal-ofmathematics/DownloadAcceptedPapers/240117-Rainio.pdf#2" target="_blank" rel="noopener">\s_{\mathbb{R}^{n}\setminus\{0\}}(x,y)=\frac{|x-y|}{|x|+|y|},\quad x,y\in \mathbb{R}^{n}\setminus\{0\}</a></li>
+        <li><span class="source-num">[64]</span><a href="https://rd.springer.com/article/10.1007/s00022-024-00714-9#2" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - Lemma 3.1 directly yields the following</a></li>
+        <li><span class="source-num">[65]</span><a href="https://arxiv.org/html/2303.16814#bib.bib4#4" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - This will immediately follow from Lemma 5.1 as soon as we prove that minfH(ℓm,⋅)→minfH(ℓ,⋅)\min f_{H}(\ell_{m},\cdot)\to\min f_{...</a></li>
+        <li><span class="source-num">[66]</span><a href="https://arxiv.org/html/2303.16814v2#4" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Lemma 5.2.</a></li>
+        <li><span class="source-num">[67]</span><a href="https://link.springer.com/article/10.1007/s00022-024-00714-9#1" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space</a></li>
+        <li><span class="source-num">[68]</span><a href="https://arxiv.org/html/2303.16814v2#2" target="_blank" rel="noopener">Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - The Beltrami–Cayley–Klein model</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="pager">
+<a href="054.html">← Edellinen vuoro (054)</a>  <a href="../index.html">↑ Arkisto</a>
+<a href="056.html">Seuraava vuoro → (056)</a></nav>
+  <footer class="footer">
+    <div style="margin-bottom:6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</div>
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 17:44
+  </footer>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

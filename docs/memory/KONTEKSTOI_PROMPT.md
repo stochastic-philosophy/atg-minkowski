@@ -1,6 +1,6 @@
 KONTEKSTOI | atg-minkowski | Lähtötilanteen tarkistus ennen TUTKI-vaihetta
 Projekti: Aritmeettinen tensorigeometria Minkowskin metriikassa
-Viimeinen katettu aktiivinen vuoro: #052 (2026-12-26 01:57, turn_key=2026-12-25T16:22__2026-12-26T01:57__01)
+Viimeinen katettu aktiivinen vuoro: #057 (2026-12-29 18:54, turn_key=2026-12-25T16:22__2026-12-29T18:54__01)
 Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen vuoro. Viittaus: Keskustelu · Vuoro NNN · Kehote / Vastaus (koneavain: turn_key).
 
 Lähdelinkit (vain lukutarkistus):

@@ -3,7 +3,7 @@
     "url": "https://d-nb.info/1229514767/34",
     "title": "which are contained in a block of \\(\\sigma\\) that has at least one element in a row below \\(p\\), and we let \\(c(p)\\) be the numb...",
     "domain": "d-nb.info",
-    "count": 67,
+    "count": 68,
     "turns": [
       11,
       12,
@@ -28,14 +28,15 @@
       44,
       48,
       51,
-      52
+      52,
+      53
     ]
   },
   {
     "url": "https://arxiv.org/html/2612.39031v1",
     "title": "THE INTEGERS WE THOUGHT WE KNEW Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI - The proofs, which compare the laws one by one, are in Section A.3.𝒢\\mathcal{G}",
     "domain": "arxiv.org",
-    "count": 30,
+    "count": 38,
     "turns": [
       1,
       2,
@@ -55,7 +56,10 @@
       40,
       41,
       44,
-      51
+      51,
+      53,
+      54,
+      55
     ]
   },
   {
@@ -96,7 +100,7 @@
     "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000094&version=1",
     "title": "Crofton Tensor Geometry: Hyperbolic Phase Shifts, Cut-Capacity Cones, and Modulo-p^q Slice-Rank Rigidity in Lean 4",
     "domain": "palomar-registry.org",
-    "count": 25,
+    "count": 26,
     "turns": [
       11,
       12,
@@ -122,14 +126,15 @@
       44,
       47,
       48,
-      52
+      52,
+      53
     ]
   },
   {
     "url": "https://mat.uab.es/~agusti/homentagesantalo.pdf",
     "title": "la talli, és igual a dues vegades la longitud d’aquesta poligonal",
     "domain": "mat.uab.es",
-    "count": 24,
+    "count": 25,
     "turns": [
       9,
       12,
@@ -154,43 +159,15 @@
       49,
       50,
       51,
-      52
-    ]
-  },
-  {
-    "url": "https://github.com/smithian/atg",
-    "title": "smithian/atg",
-    "domain": "github.com",
-    "count": 21,
-    "turns": [
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      23,
-      24,
-      27,
-      29,
-      33,
-      35,
-      36,
-      41,
-      47,
-      52
+      52,
+      55
     ]
   },
   {
     "url": "https://paperswithlean.com/paper/2612.39031.html",
     "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
     "domain": "paperswithlean.com",
-    "count": 21,
+    "count": 24,
     "turns": [
       3,
       4,
@@ -212,7 +189,40 @@
       35,
       41,
       51,
-      52
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  {
+    "url": "https://github.com/smithian/atg",
+    "title": "smithian/atg",
+    "domain": "github.com",
+    "count": 22,
+    "turns": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      27,
+      29,
+      33,
+      35,
+      36,
+      41,
+      47,
+      52,
+      54
     ]
   },
   {
@@ -393,6 +403,25 @@
     ]
   },
   {
+    "url": "https://emis.de/ft/48426",
+    "title": "\\\\Sigma_{x}\\triangle \\Sigma_{y} = \\pi^{-1}\\{S\\in \\mathfrak{S}:S\\cap \\lfloor x y\\rfloor \\neq \\emptyset \\mathrm{~and~}\\lfloor x y...",
+    "domain": "emis.de",
+    "count": 13,
+    "turns": [
+      12,
+      15,
+      20,
+      23,
+      24,
+      25,
+      35,
+      36,
+      47,
+      51,
+      55
+    ]
+  },
+  {
     "url": "https://homeweb.unifr.ch/kellerha/pub/Transf_Groups_Ruth_Livio.pdf",
     "title": "In case (i), we know by Example 4 that \\(P\\) is of dimension four and equals either one of the five Coxeter simplices or one of ...",
     "domain": "homeweb.unifr.ch",
@@ -424,21 +453,16 @@
     ]
   },
   {
-    "url": "https://emis.de/ft/48426",
-    "title": "\\\\Sigma_{x}\\triangle \\Sigma_{y} = \\pi^{-1}\\{S\\in \\mathfrak{S}:S\\cap \\lfloor x y\\rfloor \\neq \\emptyset \\mathrm{~and~}\\lfloor x y...",
-    "domain": "emis.de",
+    "url": "https://eqworld.ipmnet.ru/ru/library/books/Ninul2025en.pdf",
+    "title": "The principle of binarity also stays valid in complex adequate and Hermitean variants of tensor trigonometry, as all its prelimi...",
+    "domain": "eqworld.ipmnet.ru",
     "count": 12,
     "turns": [
-      12,
-      15,
+      5,
+      13,
       20,
-      23,
-      24,
-      25,
-      35,
-      36,
-      47,
-      51
+      32,
+      54
     ]
   },
   {
@@ -494,6 +518,25 @@
     ]
   },
   {
+    "url": "https://export.arxiv.org/pdf/2610.07176",
+    "title": "Generalized entanglement wedges in three dimensions",
+    "domain": "export.arxiv.org",
+    "count": 11,
+    "turns": [
+      14,
+      17,
+      19,
+      23,
+      24,
+      36,
+      47,
+      49,
+      51,
+      52,
+      55
+    ]
+  },
+  {
     "url": "https://scixplorer.org/abs/2014arXiv1410.4052B/abstract?data_type=BIBTEX&db_key=PRE&nocookieset=1&fromADS=true&ads_compat=1",
     "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
     "domain": "scixplorer.org",
@@ -531,24 +574,6 @@
     ]
   },
   {
-    "url": "https://export.arxiv.org/pdf/2610.07176",
-    "title": "Generalized entanglement wedges in three dimensions",
-    "domain": "export.arxiv.org",
-    "count": 10,
-    "turns": [
-      14,
-      17,
-      19,
-      23,
-      24,
-      36,
-      47,
-      49,
-      51,
-      52
-    ]
-  },
-  {
     "url": "https://export.arxiv.org/pdf/2612.08594",
     "title": "arXiv:2612.08594v1 cs - \\tag{120}$$",
     "domain": "export.arxiv.org",
@@ -567,22 +592,10 @@
     ]
   },
   {
-    "url": "https://eqworld.ipmnet.ru/ru/library/books/Ninul2025en.pdf",
-    "title": "The principle of binarity also stays valid in complex adequate and Hermitean variants of tensor trigonometry, as all its prelimi...",
-    "domain": "eqworld.ipmnet.ru",
-    "count": 9,
-    "turns": [
-      5,
-      13,
-      20,
-      32
-    ]
-  },
-  {
     "url": "https://www.mas.ncl.ac.uk/~nagr1/frontiers1.pdf",
     "title": "Distances in Hyperbolic Spaces and Negative Definite Kernels",
     "domain": "mas.ncl.ac.uk",
-    "count": 9,
+    "count": 10,
     "turns": [
       12,
       15,
@@ -592,7 +605,25 @@
       36,
       44,
       47,
-      51
+      51,
+      55
+    ]
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Crofton_formula",
+    "title": "Crofton formula - Wikipedia",
+    "domain": "en.wikipedia.org",
+    "count": 9,
+    "turns": [
+      32,
+      33,
+      40,
+      48,
+      49,
+      50,
+      51,
+      52,
+      55
     ]
   },
   {
@@ -622,19 +653,31 @@
     ]
   },
   {
-    "url": "https://en.wikipedia.org/wiki/Crofton_formula",
-    "title": "Crofton formula - Wikipedia",
-    "domain": "en.wikipedia.org",
+    "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1",
+    "title": "Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - Otherwise Urysohn’s inequality (16) and Theorem 1.4 imply|Kr|=0|K_{r}|=0",
+    "domain": "arxiv-org.ezproxy.obspm.fr",
     "count": 8,
     "turns": [
-      32,
+      9,
+      10,
+      11,
+      55
+    ]
+  },
+  {
+    "url": "https://mat.uab.cat/~egallego/papers/homentage.pdf",
+    "title": "Tota \\(\\lambda\\)-geodèsica \\((0 < \\lambda \\leq 1)\\)\\(l^\\lambda\\) determina dues regions en el pla, una és convexa i l’altra no",
+    "domain": "mat.uab.cat",
+    "count": 8,
+    "turns": [
+      12,
+      18,
+      23,
+      24,
       33,
-      40,
-      48,
       49,
-      50,
       51,
-      52
+      55
     ]
   },
   {
@@ -665,6 +708,22 @@
     ]
   },
   {
+    "url": "https://www.maths.dur.ac.uk/users/andrew.wade/talks/hyperbolic-hull25.pdf",
+    "title": "Perimeter length of the convex hull of hyperbolic Brownian motion",
+    "domain": "maths.dur.ac.uk",
+    "count": 8,
+    "turns": [
+      12,
+      18,
+      33,
+      40,
+      48,
+      49,
+      52,
+      55
+    ]
+  },
+  {
     "url": "https://numberdb.org/Side_lengths_of_hyperbolic_Coxeter_triangles",
     "title": "Side lengths of hyperbolic Coxeter triangles (T1091) - NumberDB - Side lengths of hyperbolic Coxeter triangles",
     "domain": "numberdb.org",
@@ -689,6 +748,18 @@
       35,
       36,
       41
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2609.09316v1",
+    "title": "Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - Otherwise Urysohn’s inequality (16) and Theorem 1.4 imply|Kr|=0|K_{r}|=0",
+    "domain": "arxiv.org",
+    "count": 7,
+    "turns": [
+      9,
+      10,
+      11,
+      55
     ]
   },
   {
@@ -721,33 +792,33 @@
     ]
   },
   {
-    "url": "https://mat.uab.cat/~egallego/papers/homentage.pdf",
-    "title": "Tota \\(\\lambda\\)-geodèsica \\((0 < \\lambda \\leq 1)\\)\\(l^\\lambda\\) determina dues regions en el pla, una és convexa i l’altra no",
+    "url": "https://mat.uab.cat/~egallego/compdf/texs/horospheres.pdf",
+    "title": "HOROSPHERES AND CONVEX BODIES IN THE \\(n\\) -DIMENSIONAL HYPERBOLIC SPACE",
     "domain": "mat.uab.cat",
     "count": 7,
     "turns": [
       12,
+      14,
       18,
-      23,
       24,
-      33,
-      49,
-      51
+      40,
+      51,
+      55
     ]
   },
   {
-    "url": "https://www.maths.dur.ac.uk/users/andrew.wade/talks/hyperbolic-hull25.pdf",
-    "title": "Perimeter length of the convex hull of hyperbolic Brownian motion",
-    "domain": "maths.dur.ac.uk",
+    "url": "https://www.math.stonybrook.edu/~bishop/papers/tst.pdf",
+    "title": "Crofton's formula says there is a constant \\(c_{n}>0\\) so that",
+    "domain": "math.stonybrook.edu",
     "count": 7,
     "turns": [
-      12,
+      9,
       18,
+      24,
       33,
-      40,
-      48,
+      44,
       49,
-      52
+      55
     ]
   },
   {
@@ -805,6 +876,21 @@
     ]
   },
   {
+    "url": "http://web.math.unifi.it/users/cime/Courses/2004/03/CIME_Schneider_3.pdf",
+    "title": "\\h(B^{o},u) = \\int_{S^{n - 1}}|\\langle u,v\\rangle |\\rho (\\mathrm{d}v)\\qquad \\mathrm{for} u\\in \\mathbb{R}^{n}",
+    "domain": "web.math.unifi.it",
+    "count": 7,
+    "turns": [
+      12,
+      13,
+      14,
+      16,
+      19,
+      32,
+      54
+    ]
+  },
+  {
     "url": "https://ar5iv.labs.arxiv.org/html/2312.12178",
     "title": "Cone Types and Spectral Radius of Hyperbolic Triangle Groups and Hyperbolic Tessellations - Theorem 4.3.",
     "domain": "ar5iv.labs.arxiv.org",
@@ -819,14 +905,16 @@
     ]
   },
   {
-    "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.09316v1",
-    "title": "Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - (prh)′(θ)=−2(n−1)r(1−r2)n−1sinθ(1−2rcosθ+r2)n<0,0<θ<π",
+    "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.07105v1",
+    "title": "Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\\mu(K)+\\mu(L)=\\mu(K\\cup L)+\\mu(K\\cap L)",
     "domain": "arxiv-org.ezproxy.obspm.fr",
     "count": 6,
     "turns": [
       9,
       10,
-      11
+      11,
+      19,
+      54
     ]
   },
   {
@@ -850,17 +938,6 @@
       13,
       25,
       41
-    ]
-  },
-  {
-    "url": "https://arxiv.org/html/2609.09316v1",
-    "title": "Sharp mean-width and Jacobian bounds for Euclidean and hyperbolic harmonic maps - Otherwise Urysohn’s inequality (16) and Theorem 1.4 imply|Kr|=0|K_{r}|=0",
-    "domain": "arxiv.org",
-    "count": 6,
-    "turns": [
-      9,
-      10,
-      11
     ]
   },
   {
@@ -905,31 +982,17 @@
     ]
   },
   {
-    "url": "https://mat.uab.cat/~egallego/compdf/texs/horospheres.pdf",
-    "title": "HOROSPHERES AND CONVEX BODIES IN THE \\(n\\) -DIMENSIONAL HYPERBOLIC SPACE",
-    "domain": "mat.uab.cat",
-    "count": 6,
-    "turns": [
-      12,
-      14,
-      18,
-      24,
-      40,
-      51
-    ]
-  },
-  {
-    "url": "https://www.math.stonybrook.edu/~bishop/papers/tst.pdf",
-    "title": "Crofton's formula says there is a constant \\(c_{n}>0\\) so that",
+    "url": "https://www.math.stonybrook.edu/~bishop/papers/TST_final_AIM.pdf",
+    "title": "Proof of (3.1)",
     "domain": "math.stonybrook.edu",
     "count": 6,
     "turns": [
       9,
-      18,
       24,
-      33,
+      41,
       44,
-      49
+      49,
+      55
     ]
   },
   {
@@ -1000,17 +1063,17 @@
     ]
   },
   {
-    "url": "http://web.math.unifi.it/users/cime/Courses/2004/03/CIME_Schneider_3.pdf",
-    "title": "\\h(B^{o},u) = \\int_{S^{n - 1}}|\\langle u,v\\rangle |\\rho (\\mathrm{d}v)\\qquad \\mathrm{for} u\\in \\mathbb{R}^{n}",
-    "domain": "web.math.unifi.it",
+    "url": "http://web3.arxiv.org/abs/1410.4052?context=math",
+    "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
+    "domain": "web3.arxiv.org",
     "count": 6,
     "turns": [
       12,
-      13,
-      14,
-      16,
       19,
-      32
+      28,
+      40,
+      50,
+      54
     ]
   },
   {
@@ -1027,15 +1090,16 @@
     ]
   },
   {
-    "url": "https://arxiv-org.ezproxy.obspm.fr/html/2609.07105v1",
-    "title": "Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - μ(K)+μ(L)=μ(K∪L)+μ(K∩L)\\mu(K)+\\mu(L)=\\mu(K\\cup L)+\\mu(K\\cap L)",
-    "domain": "arxiv-org.ezproxy.obspm.fr",
+    "url": "https://www.ams.org/journals/tran/2018-370-10/S0002-9947-2018-07233-6/S0002-9947-2018-07233-6.pdf",
+    "title": "(cf",
+    "domain": "ams.org",
     "count": 5,
     "turns": [
+      5,
       9,
       10,
       11,
-      19
+      55
     ]
   },
   {
@@ -1051,6 +1115,17 @@
     ]
   },
   {
+    "url": "https://browse-export.arxiv.org/pdf/2502.04427",
+    "title": "We suppose that \\(p\\notin C\\) , and seek a contradiction",
+    "domain": "browse-export.arxiv.org",
+    "count": 5,
+    "turns": [
+      5,
+      10,
+      55
+    ]
+  },
+  {
     "url": "https://browse-export.arxiv.org/pdf/2609.29716",
     "title": "for all \\(P \\in \\mathcal{P}(e_{0}^{\\perp})\\) and \\(\\psi \\in C_{c}^{\\infty}(U_{0})\\)",
     "domain": "browse-export.arxiv.org",
@@ -1059,6 +1134,17 @@
       9,
       10,
       11
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/pdf/2011.14739",
+    "title": "\\0=OQ^{2}-2\\sin\\frac{\\alpha}{k-1}\\cot\\beta OQ+\\frac{\\sin^{2}\\frac{\\alpha}{k-1}}{ \\sin^{2}\\beta}-1,\\",
+    "domain": "export.arxiv.org",
+    "count": 5,
+    "turns": [
+      9,
+      10,
+      55
     ]
   },
   {
@@ -1146,16 +1232,14 @@
     ]
   },
   {
-    "url": "https://www.math.stonybrook.edu/~bishop/papers/TST_final_AIM.pdf",
-    "title": "Proof of (3.1)",
-    "domain": "math.stonybrook.edu",
+    "url": "https://metaphor.ethz.ch/x/2023/fs/401-2534-00L/lib/geometrie.2023.script-post-14jul23.pdf",
+    "title": "Here is another image of this tiling, displaced slightly by a hyperbolic isometry",
+    "domain": "metaphor.ethz.ch",
     "count": 5,
     "turns": [
-      9,
-      24,
-      41,
-      44,
-      49
+      30,
+      50,
+      55
     ]
   },
   {
@@ -1231,6 +1315,32 @@
     ]
   },
   {
+    "url": "https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/35444/220_2011_Article_1205.pdf;jsessionid=0CBA32D5E9525641CE2A6E4EA78C68EE?sequence=2",
+    "title": "value \\(\\mathbb{E}_{S^{n - 1}}\\sum_{k = 1}^{n}x_{k}^{2}E_{k}\\) , which turns out to be the mean value \\(\\frac{1}{n} (E_{1} + E_{...",
+    "domain": "research-collection.ethz.ch",
+    "count": 5,
+    "turns": [
+      44,
+      49,
+      51,
+      53,
+      55
+    ]
+  },
+  {
+    "url": "https://research-explorer.ista.ac.at/download/10222/14053/2023_ExperimentalMath_Akopyan.pdf",
+    "title": "To get a formula for the mean width, we use a well known relation between \\(\\mathbb{E}^3\\) and its dual ellipsoid, denoted \\(\\ma...",
+    "domain": "research-explorer.ista.ac.at",
+    "count": 5,
+    "turns": [
+      9,
+      18,
+      24,
+      50,
+      55
+    ]
+  },
+  {
     "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/8F7D26C000FF96BDEAB0A0DB4C8050DA/S0008439525000189a.pdf/on_the_perimeter_diameter_and_circumradius_of_ordinary_hyperbolic_reduced_polygons.pdf",
     "title": "Clearly, from the equality case of Lemma 3.5 we imply that equality holds if and only if \\(P\\) is a regular triangle",
     "domain": "resolve.cambridge.org",
@@ -1243,16 +1353,16 @@
     ]
   },
   {
-    "url": "http://web3.arxiv.org/abs/1410.4052?context=math",
-    "title": "On the Ambartzumian-Pleijel identity in hyperbolic geometry",
-    "domain": "web3.arxiv.org",
+    "url": "https://static.renyi.hu/ai-shared/daniel/tensor_geometry_explained.pdf",
+    "title": "CONCEPTUAL INTRODUCTION",
+    "domain": "static.renyi.hu",
     "count": 5,
     "turns": [
-      12,
-      19,
+      4,
+      5,
       28,
-      40,
-      50
+      41,
+      55
     ]
   },
   {
@@ -1268,15 +1378,26 @@
     ]
   },
   {
-    "url": "https://www.ams.org/journals/tran/2018-370-10/S0002-9947-2018-07233-6/S0002-9947-2018-07233-6.pdf",
-    "title": "(cf",
+    "url": "https://www.ams.org/journals/tran/2020-373-08/S0002-9947-2020-08146-X/tran8146_AM.pdf",
+    "title": "Next, if (4.14) holds for some hyperplane \\(P\\ni 0\\) and some \\(\\epsilon_{P} > 0\\) , it also holds for all hyperplanes \\(P^{\\pri...",
     "domain": "ams.org",
     "count": 4,
     "turns": [
-      5,
-      9,
-      10,
-      11
+      13,
+      32,
+      44,
+      54
+    ]
+  },
+  {
+    "url": "https://ar5iv.labs.arxiv.org/html/2105.07665",
+    "title": "Crofton formulas in pseudo-Riemannian space forms - Crofton formulas in pseudo-Riemannian space formsMSC classification: 53C65, 53B30, 53C50, 52A22, 52A39",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 4,
+    "turns": [
+      20,
+      41,
+      54
     ]
   },
   {
@@ -1311,6 +1432,17 @@
     "turns": [
       9,
       10
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2610.07176v1",
+    "title": "Generalized entanglement wedges in three dimensions - =∂2S(p,q)∂p∂qdpdq=h(p,q)dpdq,\\displaystyle=\\frac{\\partial^{2}S(p,q)}{\\partial p\\,\\partial q}\\,dp\\,dq=h(p,q)\\,dp\\,dq, (20)",
+    "domain": "arxiv.org",
+    "count": 4,
+    "turns": [
+      44,
+      51,
+      54
     ]
   },
   {
@@ -1373,6 +1505,30 @@
     ]
   },
   {
+    "url": "https://core.ac.uk/download/588864869.pdf",
+    "title": "Recall that for \\(k\\in\\{0,1,\\ldots,d-1\\}\\)\\(\\mathbf{A}_{\\kappa}(d,k)\\) denotes the space of \\(k\\)-dimensional totally geodesic s...",
+    "domain": "core.ac.uk",
+    "count": 4,
+    "turns": [
+      12,
+      19,
+      44,
+      54
+    ]
+  },
+  {
+    "url": "https://emis.de/ft/11106",
+    "title": "On the Length of Space Curves of Constant Width",
+    "domain": "emis.de",
+    "count": 4,
+    "turns": [
+      23,
+      51,
+      52,
+      55
+    ]
+  },
+  {
     "url": "https://eu.36kr.com/en/p/4110135068083969",
     "title": "OpenAI Breakthrough: AI Now Generates Unfathomable Mathematical Theories Beyond Human Comprehension",
     "domain": "eu.36kr.com",
@@ -1394,6 +1550,40 @@
       40,
       48,
       52
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/pdf/2606.17580",
+    "title": "\\\\begin{array}{c}{P_{\\mu \\nu}\\equiv \\eta_{AB}\\nabla_{\\mu}\\phi^{A}\\nabla_{\\nu}\\phi^{B}\\xrightarrow{SSB}v^{2}m^{2}g_{\\mu \\nu},}\\\\...",
+    "domain": "export.arxiv.org",
+    "count": 4,
+    "turns": [
+      29,
+      53
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/pdf/2610.34367",
+    "title": "Thus, for almost every \\(e \\in S^2\\) , both \\(\\nu^{- 1}(e)\\) and \\(\\nu^{- 1}(- e)\\) are finite",
+    "domain": "export.arxiv.org",
+    "count": 4,
+    "turns": [
+      18,
+      49,
+      51,
+      55
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/pdf/2611.41083",
+    "title": "ALEXANDROV–FENCHEL INEQUALITIES FOR CONVEX BODIES IN HYPERBOLIC SPACE - $$",
+    "domain": "export.arxiv.org",
+    "count": 4,
+    "turns": [
+      24,
+      49,
+      51,
+      54
     ]
   },
   {
@@ -1431,6 +1621,17 @@
     ]
   },
   {
+    "url": "http://library.vu.edu.pk/cgi-bin/nph-proxy.cgi/000100A/http/arxiv.org/pdf/2404.02737",
+    "title": "For the non-extremal modified geometries, the weak monotonicity cannot be saturated due to the geometrical reasons the same as t...",
+    "domain": "library.vu.edu.pk",
+    "count": 4,
+    "turns": [
+      44,
+      51,
+      53
+    ]
+  },
+  {
     "url": "https://www.math.uci.edu/~ndonalds/math161/notes.pdf",
     "title": "\\begin{tabular}{l||c|c} Property & Hyperbolic Triangle & Euclidean Triangle \\\\ \\hline \\hline Edge lengths & 1.099 : 1.099 : 1.68...",
     "domain": "math.uci.edu",
@@ -1443,13 +1644,15 @@
     ]
   },
   {
-    "url": "https://metaphor.ethz.ch/x/2023/fs/401-2534-00L/lib/geometrie.2023.script-post-14jul23.pdf",
-    "title": "Here is another image of this tiling, displaced slightly by a hyperbolic isometry",
-    "domain": "metaphor.ethz.ch",
+    "url": "https://pub.ista.ac.at/~edels/Papers/2021-07-RandomTriangle.pdf",
+    "title": "(9) \\\\mathrm{d}\\mathbf{P}_{d}(a_{1},a_{2},\\ldots,a_{n})=c\\cdot\\mathrm{Vol}_{n-1}^{d-n +1}(\\operatorname{conv}\\left\\{u_{1},u_{2}...",
+    "domain": "pub.ista.ac.at",
     "count": 4,
     "turns": [
-      30,
-      50
+      9,
+      36,
+      50,
+      55
     ]
   },
   {
@@ -1463,18 +1666,6 @@
     ]
   },
   {
-    "url": "https://research-explorer.ista.ac.at/download/10222/14053/2023_ExperimentalMath_Akopyan.pdf",
-    "title": "To get a formula for the mean width, we use a well known relation between \\(\\mathbb{E}^3\\) and its dual ellipsoid, denoted \\(\\ma...",
-    "domain": "research-explorer.ista.ac.at",
-    "count": 4,
-    "turns": [
-      9,
-      18,
-      24,
-      50
-    ]
-  },
-  {
     "url": "https://scholar.google.co.jp/scholar_url?url=https://tesidottorato.depositolegale.it/bitstream/20.500.14242/380668/1/Tesi-Donati-PhD.pdf&hl=ja&sa=X&d=17171418123993240886&ei=Nd7Fauz4DdSQieoP0Yy-2Qw&scisig=ACTRDVFHqEOVc5M1hr9prmNDzC1W&oi=scholaralrt",
     "title": "\\\\begin{array}{r l} & {\\underset {n\\to +\\infty}{\\lim \\inf}F_{n}(u_{n},O^{\\prime}\\cup U)\\leq (1 + \\eta)\\underset {n\\to +\\infty}{...",
     "domain": "scholar.google.co.jp",
@@ -1482,6 +1673,30 @@
     "turns": [
       43,
       51
+    ]
+  },
+  {
+    "url": "https://science.psu.edu/math/mass/sites/default/files/reu2004/dna1.pdf",
+    "title": "There is a Crofton formula on the sphere which is the exact analog of that in the plane",
+    "domain": "science.psu.edu",
+    "count": 4,
+    "turns": [
+      24,
+      44,
+      52,
+      53
+    ]
+  },
+  {
+    "url": "https://seminarchive.wordpress.com/wp-content/uploads/2019/07/faesslerleviconotes-6.pdf",
+    "title": "and \\(\\partial A\\) is \\((2n + 1)\\) - regular",
+    "domain": "seminarchive.wordpress.com",
+    "count": 4,
+    "turns": [
+      22,
+      36,
+      44,
+      53
     ]
   },
   {
@@ -1494,18 +1709,6 @@
       22,
       25,
       49
-    ]
-  },
-  {
-    "url": "https://static.renyi.hu/ai-shared/daniel/tensor_geometry_explained.pdf",
-    "title": "CONCEPTUAL INTRODUCTION",
-    "domain": "static.renyi.hu",
-    "count": 4,
-    "turns": [
-      4,
-      5,
-      28,
-      41
     ]
   },
   {
@@ -1543,17 +1746,6 @@
     ]
   },
   {
-    "url": "https://www.ams.org/journals/tran/2020-373-08/S0002-9947-2020-08146-X/tran8146_AM.pdf",
-    "title": "Next, if (4.14) holds for some hyperplane \\(P\\ni 0\\) and some \\(\\epsilon_{P} > 0\\) , it also holds for all hyperplanes \\(P^{\\pri...",
-    "domain": "ams.org",
-    "count": 3,
-    "turns": [
-      13,
-      32,
-      44
-    ]
-  },
-  {
     "url": "https://ar5iv.labs.arxiv.org/html/1603.04987",
     "title": "Growth rates of 3-dimensional hyperbolic Coxeter groups are Perron numbers - 2,2,m_{1}}-\\dfrac{2t^{m_{2}+1}}{2,2,m_{2}}",
     "domain": "ar5iv.labs.arxiv.org",
@@ -1574,13 +1766,14 @@
     ]
   },
   {
-    "url": "https://ar5iv.labs.arxiv.org/html/2105.07665",
-    "title": "Crofton formulas in pseudo-Riemannian space forms - Crofton formulas in pseudo-Riemannian space formsMSC classification: 53C65, 53B30, 53C50, 52A22, 52A39",
+    "url": "https://ar5iv.labs.arxiv.org/html/2606.04112",
+    "title": "Mean curvature and closed geodesics in convex hypersurfaces - Proof.",
     "domain": "ar5iv.labs.arxiv.org",
     "count": 3,
     "turns": [
-      20,
-      41
+      9,
+      49,
+      55
     ]
   },
   {
@@ -1626,16 +1819,6 @@
     ]
   },
   {
-    "url": "https://arxiv.org/html/2610.07176v1",
-    "title": "Generalized entanglement wedges in three dimensions - =∂2S(p,q)∂p∂qdpdq=h(p,q)dpdq,\\displaystyle=\\frac{\\partial^{2}S(p,q)}{\\partial p\\,\\partial q}\\,dp\\,dq=h(p,q)\\,dp\\,dq, (20)",
-    "domain": "arxiv.org",
-    "count": 3,
-    "turns": [
-      44,
-      51
-    ]
-  },
-  {
     "url": "https://www.biodiversitylibrary.org/itempdf/245551?__cf_chl_tk=n1cf40aIQzFBal2WT0kbjFdIAEoWMwnZVJEAOAIbPuc-1782245407-1.0.1.1-LnweAP5_Nj4uozt4e6sBmmO94C337TodV8eA98y.Mcg",
     "title": "\\ \\sen^2 \\frac{1}{2} A = \\frac{1}{2} (1 - \\cos \\Delta), \\quad \\text{ch}^2 \\frac{1}{2} a = \\frac{1}{2} (\\text{ch } a + 1), \\",
     "domain": "biodiversitylibrary.org",
@@ -1647,13 +1830,14 @@
     ]
   },
   {
-    "url": "https://browse-export.arxiv.org/pdf/2502.04427",
-    "title": "We suppose that \\(p\\notin C\\) , and seek a contradiction",
+    "url": "https://browse-export.arxiv.org/pdf/2507.05097",
+    "title": "for all \\(t\\geq t_{0}\\)",
     "domain": "browse-export.arxiv.org",
     "count": 3,
     "turns": [
-      5,
-      10
+      32,
+      51,
+      53
     ]
   },
   {
@@ -1679,14 +1863,14 @@
     ]
   },
   {
-    "url": "https://core.ac.uk/download/588864869.pdf",
-    "title": "Recall that for \\(k\\in\\{0,1,\\ldots,d-1\\}\\)\\(\\mathbf{A}_{\\kappa}(d,k)\\) denotes the space of \\(k\\)-dimensional totally geodesic s...",
-    "domain": "core.ac.uk",
+    "url": "https://data.math.au.dk/publications/phd/2025/math-phd-2025-ed.pdf",
+    "title": "Originally, these estimators concerned basic real- valued quantities such as volume, surface area or mean width",
+    "domain": "data.math.au.dk",
     "count": 3,
     "turns": [
-      12,
-      19,
-      44
+      11,
+      29,
+      55
     ]
   },
   {
@@ -1696,17 +1880,6 @@
     "count": 3,
     "turns": [
       18
-    ]
-  },
-  {
-    "url": "https://emis.de/ft/11106",
-    "title": "On the Length of Space Curves of Constant Width",
-    "domain": "emis.de",
-    "count": 3,
-    "turns": [
-      23,
-      51,
-      52
     ]
   },
   {
@@ -1748,38 +1921,6 @@
       13,
       16,
       20
-    ]
-  },
-  {
-    "url": "https://export.arxiv.org/pdf/2011.14739",
-    "title": "\\0=OQ^{2}-2\\sin\\frac{\\alpha}{k-1}\\cot\\beta OQ+\\frac{\\sin^{2}\\frac{\\alpha}{k-1}}{ \\sin^{2}\\beta}-1,\\",
-    "domain": "export.arxiv.org",
-    "count": 3,
-    "turns": [
-      9,
-      10
-    ]
-  },
-  {
-    "url": "https://export.arxiv.org/pdf/2610.34367",
-    "title": "Thus, for almost every \\(e \\in S^2\\) , both \\(\\nu^{- 1}(e)\\) and \\(\\nu^{- 1}(- e)\\) are finite",
-    "domain": "export.arxiv.org",
-    "count": 3,
-    "turns": [
-      18,
-      49,
-      51
-    ]
-  },
-  {
-    "url": "https://export.arxiv.org/pdf/2611.41083",
-    "title": "ALEXANDROV–FENCHEL INEQUALITIES FOR CONVEX BODIES IN HYPERBOLIC SPACE - $$",
-    "domain": "export.arxiv.org",
-    "count": 3,
-    "turns": [
-      24,
-      49,
-      51
     ]
   },
   {
@@ -1924,16 +2065,6 @@
     ]
   },
   {
-    "url": "http://library.vu.edu.pk/cgi-bin/nph-proxy.cgi/000100A/http/arxiv.org/pdf/2404.02737",
-    "title": "For the non-extremal modified geometries, the weak monotonicity cannot be saturated due to the geometrical reasons the same as t...",
-    "domain": "library.vu.edu.pk",
-    "count": 3,
-    "turns": [
-      44,
-      51
-    ]
-  },
-  {
     "url": "http://www.mat.ufmg.br/posgrad/wp-content/uploads/TesesDissertacoes/Diss399.pdf",
     "title": "Demonstração",
     "domain": "mat.ufmg.br",
@@ -2018,6 +2149,15 @@
     ]
   },
   {
+    "url": "https://postech.dcollection.net/common/orgView/200000860874",
+    "title": "The component \\(\\tilde{\\eta}_{Y}:Y\\to \\tilde{\\omega}_{*}\\tilde{\\omega}^{*}(Y)\\) of the adjunction unit \\(\\tilde{\\eta}\\) at each ...",
+    "domain": "postech.dcollection.net",
+    "count": 3,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://www.proceedings.bas.bg/index.php/cr/article/download/695/673/1141",
     "title": "Доклади на Българската академия на науките",
     "domain": "proceedings.bas.bg",
@@ -2037,17 +2177,6 @@
       3,
       14,
       35
-    ]
-  },
-  {
-    "url": "https://pub.ista.ac.at/~edels/Papers/2021-07-RandomTriangle.pdf",
-    "title": "(9) \\\\mathrm{d}\\mathbf{P}_{d}(a_{1},a_{2},\\ldots,a_{n})=c\\cdot\\mathrm{Vol}_{n-1}^{d-n +1}(\\operatorname{conv}\\left\\{u_{1},u_{2}...",
-    "domain": "pub.ista.ac.at",
-    "count": 3,
-    "turns": [
-      9,
-      36,
-      50
     ]
   },
   {
@@ -2072,17 +2201,6 @@
     ]
   },
   {
-    "url": "https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/35444/220_2011_Article_1205.pdf;jsessionid=0CBA32D5E9525641CE2A6E4EA78C68EE?sequence=2",
-    "title": "value \\(\\mathbb{E}_{S^{n - 1}}\\sum_{k = 1}^{n}x_{k}^{2}E_{k}\\) , which turns out to be the mean value \\(\\frac{1}{n} (E_{1} + E_{...",
-    "domain": "research-collection.ethz.ch",
-    "count": 3,
-    "turns": [
-      44,
-      49,
-      51
-    ]
-  },
-  {
     "url": "https://s-space.snu.ac.kr/bitstream/10371/121273/1/000000013965.pdf",
     "title": "\\\\operatorname{Im}\\widehat{V}_{D} = \\sum_{k}\\sigma_{k}\\operatorname{Im}\\operatorname{Li}_{2}\\left( \\Delta_{k}^{\\;\\sigma_{k}}\\ri...",
     "domain": "s-space.snu.ac.kr",
@@ -2104,17 +2222,6 @@
     ]
   },
   {
-    "url": "https://science.psu.edu/math/mass/sites/default/files/reu2004/dna1.pdf",
-    "title": "There is a Crofton formula on the sphere which is the exact analog of that in the plane",
-    "domain": "science.psu.edu",
-    "count": 3,
-    "turns": [
-      24,
-      44,
-      52
-    ]
-  },
-  {
     "url": "https://www.sciencedirect.com/science/article/pii/0021869370900839/pdf?crasolve=1&r=a1bdf18b7984b152&ts=1784172786584&rtype=https&vrr=UKN&redir=UKN&redir_fr=UKN&redir_arc=UKN&vhash=UKN&host=d3d3LnNjaWVuY2VkaXJlY3QuY29t&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&re=X2JsYW5rXw%3D%3D&ns_h=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ns_e=X2JsYW5rXw%3D%3D&rh_fd=rrr%29n%5Ed%60i%5E%60_dm%60%5Eo%29%5Ejh&tsoh_fd=rrr%29n%5Ed%60i%5E%60_dm%60%5Eo%29%5Ejh&hc=%7Errr%29n%5Ed%60i%5E%60_dm%60%5Eo%29%5Ejhwrrr%29n%5Ed%60i%5E%60_dm%60%5Eo%29%5Ejhwrrr%29n%5Ed%60i%5E%60_dm%60%5Eo%29%5Ejh&iv=750a60de1ac3c5cdb20f8c37909a63e4&token=6538376361306364346666343430333165663466316463363731313530323533306539613664656333396432343930383130316631663935323138356138363234326131656539373666383961633937643033383939666162613634386561626664643731313163306535366235313036316331323864323a663561313733333337653531643565323664653336666434&text=227be365dafc0862a20eb613702dc4fad5d9563211482dd7b870db90faf106ed1ddbacfa9a72371e3d9fed32f1d45b868e2c53c0fc4c694e80c6f55ac9b24ca10ae509d1c3660e7f57e75bff5d1378978fedfd278816a7462e7cdb5afaa3426b28253e06cca1b52a9601b1c667748304a6bed1db5a7785f350002c8da7ab9a63060cbcfb5b8966e2936680149bc0662c7243d6755d7ffe537e85380a018fc906cca701bcde6167432470e393cb5937a1d4ffbe7478986ace318ca7262866e79e327ad0df37563572bab11366b3ac451904919e28af118cab416c77902699684ea900dbfccde77ab0a93e4fcf5ace7f973e1293074d387b8457f8a1210418d5ca0fe5d8303d52a9e1b3820ab2ac58a01696d6ac1e032cafdd668e69ad0d4afcef4b2011cdde193614857b7b62a0ee4f1b&original=3f6d64353d3163323239323733353665313731643562653136373966306136633461363036267069643d312d73322e302d303032313836393337303930303833392d6d61696e2e706466&chkp=1c&rack=a1bdf18b7984b152&_x_output_type_b6db407c4_=embedded_pdf",
     "title": "is co- Cartesian, where \\(i_{1}\\) and \\(i_{2}\\) are defined by: \\(i_{1}(b) = b \\otimes 1\\) , \\(i_{2}(b) = 1 \\otimes b\\) , and th...",
     "domain": "sciencedirect.com",
@@ -2122,17 +2229,6 @@
     "turns": [
       32,
       52
-    ]
-  },
-  {
-    "url": "https://seminarchive.wordpress.com/wp-content/uploads/2019/07/faesslerleviconotes-6.pdf",
-    "title": "and \\(\\partial A\\) is \\((2n + 1)\\) - regular",
-    "domain": "seminarchive.wordpress.com",
-    "count": 3,
-    "turns": [
-      22,
-      36,
-      44
     ]
   },
   {
@@ -2270,6 +2366,16 @@
     ]
   },
   {
+    "url": "https://ar5iv.labs.arxiv.org/html/1903.06502",
+    "title": "Prescribing the Gauss curvature of convex bodies in hyperbolic space - At such a point, the radial function is infinite, and therefore σ(𝕊m)2\\frac{\\sigma(\\mathbb{S}^{m})}{2} vanishes",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 2,
+    "turns": [
+      49,
+      54
+    ]
+  },
+  {
     "url": "https://ar5iv.labs.arxiv.org/html/2008.10961",
     "title": "Hyperbolic Coxeter groups and minimal growth rates in dimensions four and five - }+t^{10}-t^{11}+t^{14}-t^{15}+t^{16}-2t^{17}+2t^{18}-t^{19}+t^{20}\\\\",
     "domain": "ar5iv.labs.arxiv.org",
@@ -2299,13 +2405,13 @@
     ]
   },
   {
-    "url": "https://ar5iv.labs.arxiv.org/html/2606.04112",
-    "title": "Mean curvature and closed geodesics in convex hypersurfaces - Proof.",
+    "url": "https://ar5iv.labs.arxiv.org/html/2303.16814",
+    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space",
     "domain": "ar5iv.labs.arxiv.org",
     "count": 2,
     "turns": [
-      9,
-      49
+      10,
+      55
     ]
   },
   {
@@ -2377,6 +2483,16 @@
     ]
   },
   {
+    "url": "https://arxiv.org/html/1603.01311",
+    "title": "The Fenchel-type inequality in the 3-dimensional Lorentz space and a Crofton formula - Remark 2.3.",
+    "domain": "arxiv.org",
+    "count": 2,
+    "turns": [
+      49,
+      54
+    ]
+  },
+  {
     "url": "https://arxiv.org/html/2104.13451v3#S4.Thmtheorem21",
     "title": "The Manhattan curve, ergodic theory of topological flows and rigidity - S/S∗′(0)=43=1.33333…,andv∗v=log4log3=1.26186…",
     "domain": "arxiv.org",
@@ -2387,6 +2503,15 @@
     ]
   },
   {
+    "url": "https://arxiv.org/html/2303.16814v2",
+    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - The Beltrami–Cayley–Klein model",
+    "domain": "arxiv.org",
+    "count": 2,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://arxiv.org/html/2506.12465",
     "title": "Shortest filling geodesics on hyperbolic surfaces - Perim(D)⩽∑i=1kPerim(Di)",
     "domain": "arxiv.org",
@@ -2394,6 +2519,16 @@
     "turns": [
       40,
       48
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2609.07105v2",
+    "title": "Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - ωn+1∫Ω‖Φ‖∞dσn(x)\\displaystyle\\leq\\frac{1}{\\omega_{n+1}}\\int_{\\Omega}\\|\\Phi\\|_{\\infty}\\,\\mathrm{d}\\sigma_{n}(x)",
+    "domain": "arxiv.org",
+    "count": 2,
+    "turns": [
+      10,
+      54
     ]
   },
   {
@@ -2425,6 +2560,16 @@
     ]
   },
   {
+    "url": "http://www.boma.mpim-bonn.mpg.de/data/29screen.pdf",
+    "title": "A _proof_ of the right hand estimate can be given by looking at the concrete description of \\(M\\times N=M\\timesN\\) in term...",
+    "domain": "boma.mpim-bonn.mpg.de",
+    "count": 2,
+    "turns": [
+      27,
+      54
+    ]
+  },
+  {
     "url": "https://browse-export.arxiv.org/pdf/1902.06316v2",
     "title": "\\d(v_{2},v_{4})^{2} = (\\sin\\phi-\\sin\\phi\\cos\\theta)^{2}+-\\sin^{2}\\phi\\sin^{2}\\theta\\ \\= \\sin^{2}\\phi(2-2\\cos\\theta)",
     "domain": "browse-export.arxiv.org",
@@ -2435,16 +2580,6 @@
     ]
   },
   {
-    "url": "https://browse-export.arxiv.org/pdf/2507.05097",
-    "title": "for all \\(t\\geq t_{0}\\)",
-    "domain": "browse-export.arxiv.org",
-    "count": 2,
-    "turns": [
-      32,
-      51
-    ]
-  },
-  {
     "url": "https://browse-export.arxiv.org/pdf/2509.05757",
     "title": "provides better numerical stability for optimization (since it spreads points more evenly when far from the origin)",
     "domain": "browse-export.arxiv.org",
@@ -2452,6 +2587,16 @@
     "turns": [
       16,
       17
+    ]
+  },
+  {
+    "url": "https://browse-export.arxiv.org/pdf/2510.20626",
+    "title": "\\\\begin{array}{r l} & {S_{\\alpha \\beta}^{N} = S_{\\mu \\nu}\\Phi_{\\alpha}^{N\\mu}\\Phi_{\\beta}^{N\\nu} = S_{00} + 2(x^{a} / r)S_{a0} ...",
+    "domain": "browse-export.arxiv.org",
+    "count": 2,
+    "turns": [
+      13,
+      54
     ]
   },
   {
@@ -2512,16 +2657,6 @@
     "turns": [
       9,
       10
-    ]
-  },
-  {
-    "url": "https://data.math.au.dk/publications/phd/2025/math-phd-2025-ed.pdf",
-    "title": "Originally, these estimators concerned basic real- valued quantities such as volume, surface area or mean width",
-    "domain": "data.math.au.dk",
-    "count": 2,
-    "turns": [
-      11,
-      29
     ]
   },
   {
@@ -2701,6 +2836,16 @@
     ]
   },
   {
+    "url": "https://export.arxiv.org/pdf/2502.08629",
+    "title": "**Example 3.2**",
+    "domain": "export.arxiv.org",
+    "count": 2,
+    "turns": [
+      32,
+      53
+    ]
+  },
+  {
     "url": "https://export.arxiv.org/pdf/2601.16468",
     "title": "In this paper, we have established an explicit Cauchy- type surface area formula in the Funk geometry induced by a convex body \\...",
     "domain": "export.arxiv.org",
@@ -2711,12 +2856,23 @@
     ]
   },
   {
-    "url": "https://export.arxiv.org/pdf/2606.17580",
-    "title": "\\\\begin{array}{c}{P_{\\mu \\nu}\\equiv \\eta_{AB}\\nabla_{\\mu}\\phi^{A}\\nabla_{\\nu}\\phi^{B}\\xrightarrow{SSB}v^{2}m^{2}g_{\\mu \\nu},}\\\\...",
+    "url": "https://export.arxiv.org/pdf/2610.06466",
+    "title": "The Katok- Knieper- Weiss formula and the fixed- volume condition give \\(\\frac{d}{d s} |_{0}h(g_{s}) = 0\\)",
     "domain": "export.arxiv.org",
     "count": 2,
     "turns": [
-      29
+      32,
+      54
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/pdf/2610.13777",
+    "title": "\\\\mathfrak{H}_a^{\\mu \\nu}\\equiv 2\\frac{\\partial\\mathcal{L}_{\\mathrm{g}}}{\\partial T^{*a}_{\\mu\\nu}},\\qquad (j_{\\mathrm{g}})_a^{\\...",
+    "domain": "export.arxiv.org",
+    "count": 2,
+    "turns": [
+      29,
+      53
     ]
   },
   {
@@ -2769,6 +2925,16 @@
     ]
   },
   {
+    "url": "https://hal.science/hal-00794041v2/file/fv3.pdf",
+    "title": "Let \\(h\\) be a \\(\\tau\\) - equivariant map",
+    "domain": "hal.science",
+    "count": 2,
+    "turns": [
+      9,
+      55
+    ]
+  },
+  {
     "url": "https://hal.science/hal-00943624v1/preview/Corrections_25_janvier_2008.pdf#page=2",
     "title": "les cycles \\(\\sigma_i(\\mathbf{D}) : \\ell \\subset V_i \\subset H\\) pour \\(i\\) de 1 à \\(k-1\\) engendrent la cohomologie de \\(\\mathc...",
     "domain": "hal.science",
@@ -2786,6 +2952,25 @@
     "turns": [
       9,
       10
+    ]
+  },
+  {
+    "url": "https://hal.science/hal-04404176v1/file/Monograph.pdf",
+    "title": "**Definition 7.4.1.** Let \\(h\\in C^{\\infty}\\left(\\mathbb{S}^{n};\\mathbb{R}\\right)\\), and let \\(\\Sigma_{h}\\) be the hypersurface ...",
+    "domain": "hal.science",
+    "count": 2,
+    "turns": [
+      41,
+      55
+    ]
+  },
+  {
+    "url": "https://hal.science/hal-04832187v1/preview/Non-Euclidean-hedgehogs-2-dimensions.pdf#page=2",
+    "title": "Notice, in fact, that the signed distance between two parallel horocycles can be computed simply as the difference of the signed...",
+    "domain": "hal.science",
+    "count": 2,
+    "turns": [
+      55
     ]
   },
   {
@@ -2839,6 +3024,16 @@
     ]
   },
   {
+    "url": "https://www.imo.universite-paris-saclay.fr/~colin.guillarmou/chernsimons.pdf",
+    "title": "Define \\(\\tilde{Y}_{j}\\coloneqq (1 + \\frac{1}{2} x^{2}A)^{- 1}Y_{j}\\)",
+    "domain": "imo.universite-paris-saclay.fr",
+    "count": 2,
+    "turns": [
+      16,
+      54
+    ]
+  },
+  {
     "url": "http://www.ippt.pan.pl/attachments/wyklady-i-seminaria/Ziolkowski-Parametrization_of_Cauchy_stress_tensor_theory_and_applications.pdf",
     "title": "it is associative",
     "domain": "ippt.pan.pl",
@@ -2888,6 +3083,16 @@
     ]
   },
   {
+    "url": "https://journals.sns.it/index.php/annaliscienze/article/download/454/444/673",
+    "title": "• If H - H_0 is convex, as H and H_0 have the same area measure, by Subsubsection 4.6.1, H and H_0 differ by the restriction to ...",
+    "domain": "journals.sns.it",
+    "count": 2,
+    "turns": [
+      9,
+      54
+    ]
+  },
+  {
     "url": "https://kurser.math.su.se/pluginfile.php/16103/mod_folder/content/0/2019/2019_K14_report.pdf?forcedownload=1",
     "title": "\\\\sin\\alpha<\\cos\\beta\\Leftrightarrow\\frac{k}{r}<\\frac{(r^{2}+1^{2}-d^{2})}{2r}",
     "domain": "kurser.math.su.se",
@@ -2895,6 +3100,16 @@
     "turns": [
       31,
       36
+    ]
+  },
+  {
+    "url": "https://link-proxy.springer.com/content/pdf/10.1007/s12220-025-02258-z.pdf",
+    "title": "Pál's Isominwidth Problem in the Hyperbolic Space",
+    "domain": "link-proxy.springer.com",
+    "count": 2,
+    "turns": [
+      9,
+      55
     ]
   },
   {
@@ -2913,6 +3128,15 @@
     "count": 2,
     "turns": [
       43
+    ]
+  },
+  {
+    "url": "https://link.springer.com/content/pdf/10.1007/s00022-021-00613-3.pdf",
+    "title": "Statement 3. For every ideal point \\(X\\) holds the inequality: \\(\\mathrm{width}_{K}(X)\\geq\\) \\(\\mathrm{width}_3(X)\\)",
+    "domain": "link.springer.com",
+    "count": 2,
+    "turns": [
+      55
     ]
   },
   {
@@ -3001,6 +3225,16 @@
     "count": 2,
     "turns": [
       5
+    ]
+  },
+  {
+    "url": "https://www.math.kit.edu/user/llosa/MasterThesis_ClaudioLlosa.pdf",
+    "title": "\\\\mathfrak{cs}^{*}_{\\widetilde{N}}(A)=\\mathfrak{cs}^{*}_{\\widetilde{Q_{+}}(a,c )}(\\widehat{A_{+}})\\times\\mathfrak{cs}^{*}_{\\wid...",
+    "domain": "math.kit.edu",
+    "count": 2,
+    "turns": [
+      27,
+      54
     ]
   },
   {
@@ -3172,6 +3406,16 @@
     ]
   },
   {
+    "url": "https://projecteuclid.org/journals/rmjm/rocky-mountain-journal-ofmathematics/DownloadAcceptedPapers/240117-Rainio.pdf",
+    "title": "\\s_{\\mathbb{R}^{n}\\setminus\\{0\\}}(x,y)=\\frac{|x-y|}{|x|+|y|},\\quad x,y\\in \\mathbb{R}^{n}\\setminus\\{0\\}",
+    "domain": "projecteuclid.org",
+    "count": 2,
+    "turns": [
+      9,
+      55
+    ]
+  },
+  {
     "url": "https://publikationen.bibliothek.kit.edu/1000201093/197642324",
     "title": "We build upon these findings by exploring the *mean visible volume* around a given point $p$",
     "domain": "publikationen.bibliothek.kit.edu",
@@ -3179,6 +3423,15 @@
     "turns": [
       10,
       11
+    ]
+  },
+  {
+    "url": "https://rd.springer.com/article/10.1007/s00022-024-00714-9",
+    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - Lemma 3.1 directly yields the following",
+    "domain": "rd.springer.com",
+    "count": 2,
+    "turns": [
+      55
     ]
   },
   {
@@ -3241,6 +3494,36 @@
     ]
   },
   {
+    "url": "https://seminarchive.wordpress.com/wp-content/uploads/2018/03/faessler21feb2018jyvaskyla.pdf",
+    "title": "Lemma 2.3 (Chousionis, F, Orponen (2017))",
+    "domain": "seminarchive.wordpress.com",
+    "count": 2,
+    "turns": [
+      44,
+      53
+    ]
+  },
+  {
+    "url": "https://stochastic-philosophy.github.io/atg-minkowski/index.html",
+    "title": "Aritmeettinen tensorigeometria (Minkowski) — Tutkimusarkisto ja AI-muisti",
+    "domain": "stochastic-philosophy.github.io",
+    "count": 2,
+    "turns": [
+      25,
+      53
+    ]
+  },
+  {
+    "url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md",
+    "title": "stochastic-philosophy.github.io",
+    "domain": "stochastic-philosophy.github.io",
+    "count": 2,
+    "turns": [
+      25,
+      53
+    ]
+  },
+  {
     "url": "https://studenttheses.uu.nl/bitstream/handle/20.500.12932/40052/thesis.pdf?sequence=1",
     "title": "\\d_{H}(M,A)=\\left|\\log\\left(\\frac{he^{\\pm t}}{h}\\right)\\right|=t",
     "domain": "studenttheses.uu.nl",
@@ -3258,6 +3541,16 @@
     "turns": [
       24,
       44
+    ]
+  },
+  {
+    "url": "https://theses.hal.science/tel-01551827v1/document",
+    "title": "\\\\int_{\\mathcal{G}_{D}}\\rho\\mathrm{d}\\mu=\\frac{1}{2}\\int_{\\mathcal {G}_{D}}\\cos\\alpha_{1}\\cos\\alpha_{2}\\mathrm{d}l_{1}\\mathrm{d...",
+    "domain": "theses.hal.science",
+    "count": 2,
+    "turns": [
+      12,
+      55
     ]
   },
   {
@@ -3307,6 +3600,16 @@
     "turns": [
       22,
       28
+    ]
+  },
+  {
+    "url": "https://x.com/TSC/status/2137891765009203563",
+    "title": "X 上的 niels .7331 (@TSC)",
+    "domain": "x.com",
+    "count": 2,
+    "turns": [
+      53,
+      55
     ]
   },
   {
@@ -3755,15 +4058,6 @@
     ]
   },
   {
-    "url": "https://ar5iv.labs.arxiv.org/html/1903.06502",
-    "title": "Prescribing the Gauss curvature of convex bodies in hyperbolic space - At such a point, the radial function is infinite, and therefore σ(𝕊m)2\\frac{\\sigma(\\mathbb{S}^{m})}{2} vanishes",
-    "domain": "ar5iv.labs.arxiv.org",
-    "count": 1,
-    "turns": [
-      49
-    ]
-  },
-  {
     "url": "https://ar5iv.labs.arxiv.org/html/1911.03819",
     "title": "Complexity and Emergence of Warped \"AdS\"_𝟑 Space-time from Chiral Liouville Action - So we have",
     "domain": "ar5iv.labs.arxiv.org",
@@ -3809,6 +4103,15 @@
     ]
   },
   {
+    "url": "https://ar5iv.labs.arxiv.org/html/2011.14739",
+    "title": "Diameter, width and thickness in the hyperbolic plane - Diameter, width and thickness in the hyperbolic plane",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://ar5iv.labs.arxiv.org/html/2111.09208",
     "title": "Hyperbolic Coxeter groups of minimal growth rates in higher dimensions - Hyperbolic Coxeter groups of minimal growth rates in higher dimensions",
     "domain": "ar5iv.labs.arxiv.org",
@@ -3836,12 +4139,12 @@
     ]
   },
   {
-    "url": "https://ar5iv.labs.arxiv.org/html/2303.16814",
-    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space",
+    "url": "https://ar5iv.labs.arxiv.org/html/2205.12820",
+    "title": "Fluctuations of 𝜆-geodesic Poisson hyperplanes in hyperbolic space - Denoting d≥4d\\geq 4, we can writegR(λ)(s):=e−(d−2)R⋅ℋd−1(H(s)∩BRd)g_{R}^{(\\lambda)}(s):=e^{-(d-2)R}\\cdot\\mathcal{H}^{d-1}(H(s)\\c...",
     "domain": "ar5iv.labs.arxiv.org",
     "count": 1,
     "turns": [
-      10
+      54
     ]
   },
   {
@@ -3851,6 +4154,15 @@
     "count": 1,
     "turns": [
       10
+    ]
+  },
+  {
+    "url": "https://ar5iv.labs.arxiv.org/html/2309.13738",
+    "title": "Conformally flat structures via hyperbolic geometry - The connection splits this into the horizontal and vertical space, and via this decomposition, the derivative isTF(x)Uℍn+1T_{F(x...",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -3890,12 +4202,30 @@
     ]
   },
   {
+    "url": "https://ar5iv.labs.arxiv.org/html/2502.08629",
+    "title": "Descending strong generation in algebraic geometry - Example 3.2.",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 1,
+    "turns": [
+      53
+    ]
+  },
+  {
     "url": "https://ar5iv.labs.arxiv.org/html/2506.12465",
     "title": "Shortest filling geodesics on hyperbolic surfaces - Hence every polygon 55 has at least DiD_{i} edges and (3) holds.55",
     "domain": "ar5iv.labs.arxiv.org",
     "count": 1,
     "turns": [
       40
+    ]
+  },
+  {
+    "url": "https://ar5iv.labs.arxiv.org/html/2507.05097",
+    "title": "Finite extinction time of a family of homogeneous Ricci flows - ∎F(t)≔N∑i=1dfi(t)F(t)\\coloneqq N\\sum_{i=1}^{d}f_{i}(t)",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 1,
+    "turns": [
+      53
     ]
   },
   {
@@ -3944,6 +4274,15 @@
     ]
   },
   {
+    "url": "https://ar5iv.labs.arxiv.org/html/2604.02667",
+    "title": "Area and antipodal distance in convex hypersurfaces - In connection with Theorem 1.5, Paiva Pai97 has proved a sharp lower bound for the mean width of a convex surface M2M^{2} in 3...",
+    "domain": "ar5iv.labs.arxiv.org",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://ar5iv.labs.arxiv.org/html/2606.29217",
     "title": "The Concept of Wiener Amalgam Spaces - with the norm",
     "domain": "ar5iv.labs.arxiv.org",
@@ -3977,6 +4316,15 @@
     "count": 1,
     "turns": [
       40
+    ]
+  },
+  {
+    "url": "https://archive.intlpress.com/site/pub/files/_fulltext/journals/atmp/2020/0024/0006/ATMP-2020-0024-0006-a004.pdf",
+    "title": "In this appendix, we will review Mirzakhani's derivation of a recursion relation on volumes of moduli spaces of Riemann surfaces...",
+    "domain": "archive.intlpress.com",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -4169,6 +4517,24 @@
     ]
   },
   {
+    "url": "https://arxiv-org.ezproxy.obspm.fr/html/2508.00670v2",
+    "title": "Locally finitely presented Grothendieck categories with a flat generator - Similarly, there is a unique extension of M→:𝒜−Mod→AbM^{\\to}\\colon\\mathcal{A}\\mathrm{\\mathchar 45\\relax Mod}\\to\\mathrm{Ab} to a ...",
+    "domain": "arxiv-org.ezproxy.obspm.fr",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
+    "url": "https://arxiv-org.ezproxy.obspm.fr/html/2511.21986v2",
+    "title": "Volumes of moduli spaces of bordered Klein surfaces - The second step, which best captures Mirzakhani’s idea, is to observe that the fibres of",
+    "domain": "arxiv-org.ezproxy.obspm.fr",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://arxiv-org.ezproxy.obspm.fr/html/2602.01241v1",
     "title": "Black Hole Interior and Quantum Error Correction with Dynamical Gravity - In this appendix, we explain that the weak subadditivity (see lemma 4.3 of van Dam and Hayden (2002)) gives the bound,",
     "domain": "arxiv-org.ezproxy.obspm.fr",
@@ -4322,17 +4688,17 @@
     ]
   },
   {
-    "url": "https://arxiv.org/html/1512.02776v2",
-    "title": "Deforming hyperbolic hexagons with applications to the arc and the Thurston metrics on Teichmüller spacesThanks: Athanase Papadopoulos was partially supported by the grant ANR-12-BS01-0009 (Géométrie de Finsler et applications).Thanks: Sumio Yamada was partially supported by JSPS KAKENHI 24340009 - (12) | coshℓsinα\\displaystyle\\frac{\\cosh\\ell}{\\sin\\alpha} | =\\displaystyle= | coshdsinπ2=sinh(L+h)sinhL\\displaystyle\\frac{\\cosh ...",
+    "url": "https://arxiv.org/html/1405.1887v1",
+    "title": "Perfect complexes on algebraic stacksThanks: This collaboration was supported by the Göran Gustafsson foundation. The second author is also supported by the Swedish Research Council 2011-5599. - A morphism ηNi:N→i∗i∗N\\eta^{i}_{N}\\colon N\\to i_{*}i^{*}N in j:W→Vj\\colon W\\to V is 𝒟\\mathcal{D}-preflat if for any cartesian sq...",
     "domain": "arxiv.org",
     "count": 1,
     "turns": [
-      49
+      53
     ]
   },
   {
-    "url": "https://arxiv.org/html/1603.01311",
-    "title": "The Fenchel-type inequality in the 3-dimensional Lorentz space and a Crofton formula - Remark 2.3.",
+    "url": "https://arxiv.org/html/1512.02776v2",
+    "title": "Deforming hyperbolic hexagons with applications to the arc and the Thurston metrics on Teichmüller spacesThanks: Athanase Papadopoulos was partially supported by the grant ANR-12-BS01-0009 (Géométrie de Finsler et applications).Thanks: Sumio Yamada was partially supported by JSPS KAKENHI 24340009 - (12) | coshℓsinα\\displaystyle\\frac{\\cosh\\ell}{\\sin\\alpha} | =\\displaystyle= | coshdsinπ2=sinh(L+h)sinhL\\displaystyle\\frac{\\cosh ...",
     "domain": "arxiv.org",
     "count": 1,
     "turns": [
@@ -4394,6 +4760,15 @@
     ]
   },
   {
+    "url": "https://arxiv.org/html/2303.16814#bib.bib4",
+    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - This will immediately follow from Lemma 5.1 as soon as we prove that minfH(ℓm,⋅)→minfH(ℓ,⋅)\\min f_{H}(\\ell_{m},\\cdot)\\to\\min f_{...",
+    "domain": "arxiv.org",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://arxiv.org/html/2306.17610v1",
     "title": "Stability of the quermassintegral inequalities in hyperbolic spaceThanks: This project was funded by a DTP Programme of EPSRC, Project Reference EP/T517951/1, and in particular within the sub-project “Stability in physical systems governed by curvature quantities”, Project Reference 2601534. - Proof.",
     "domain": "arxiv.org",
@@ -4418,6 +4793,15 @@
     "count": 1,
     "turns": [
       27
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2408.03890v1",
+    "title": "Boolean models in hyperbolic space - Remark 2.6.",
+    "domain": "arxiv.org",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -4484,6 +4868,15 @@
     ]
   },
   {
+    "url": "https://arxiv.org/html/2604.02667v2",
+    "title": "Area and antipodal distance in convex hypersurfaces - Vol(S3,g)≥h^3(min{Λ(g),μ(α)})3,\\mathrm{Vol}(S^{3},g)\\geq\\widehat{h}_{3}\\big(\\min\\{\\Lambda(g),\\mu(\\alpha)\\}\\big)^{3},",
+    "domain": "arxiv.org",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://arxiv.org/html/2604.04222v1",
     "title": "Causality, the Kovtun-Son-Starinets bound, and a novel sum rule for spectral densities - ∂p⟂∂T|a\\displaystyle\\frac{\\partial p_{\\perp}}{\\partial T}\\Big|_{a} | =\\displaystyle= | −2πρAd(d−1)2Γ(d)∫0∞dμμ2K0(μρ)\\displaystyl...",
     "domain": "arxiv.org",
@@ -4504,15 +4897,6 @@
   {
     "url": "https://arxiv.org/html/2608.17315v1",
     "title": "Sharp pp-Capacity Estimates via Quermassintegrals in Hyperbolic SpaceThanks: X. Jin was supported by ‘the Fundamental Research Funds for the Central Universities’, HUST: # 2025BRSXB002; Y. Wan was supported by Hong Kong RGC grant (Early Career Scheme) of Hong Kong # 24304222 and # 14300623, and NNSF of China # 12222122; J. Xiao was supported by NSERC of Canada # 202979. - Thus, (5.10)’s first part provides a refinement of (2.5) under",
-    "domain": "arxiv.org",
-    "count": 1,
-    "turns": [
-      10
-    ]
-  },
-  {
-    "url": "https://arxiv.org/html/2609.07105v2",
-    "title": "Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets - ωn+1∫Ω‖Φ‖∞dσn(x)\\displaystyle\\leq\\frac{1}{\\omega_{n+1}}\\int_{\\Omega}\\|\\Phi\\|_{\\infty}\\,\\mathrm{d}\\sigma_{n}(x)",
     "domain": "arxiv.org",
     "count": 1,
     "turns": [
@@ -4556,6 +4940,15 @@
     ]
   },
   {
+    "url": "https://arxiv.org/html/2611.37145",
+    "title": "Poisson hyperplanes in constant curvature spaces - Using (2.6) gives𝒞κd\\mathcal{C}_{\\kappa}^{d}",
+    "domain": "arxiv.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://arxiv.org/html/2611.41083v1#S6.SS1.p7.1.1",
     "title": "Alexandrov–Fenchel inequalities for convex bodies in hyperbolic spaceThanks: This work was supported by the National Key Research and Development Program of China (2021YFA1001800), National Natural Science Foundation of China (No. 12531002) and the Fundamental Research Funds for the Central Universities. - For, the restriction formula 12*Proposition 3.1 and Remark 3.2 at order a≤j≤na\\leq j\\leq n givesn−jn-j",
     "domain": "arxiv.org",
@@ -4589,6 +4982,15 @@
     "count": 1,
     "turns": [
       38
+    ]
+  },
+  {
+    "url": "https://arxiv.org/pdf/1405.1887",
+    "title": "We develop a theory of unbounded derived categories of quasi-coherent sheaves on algebraic stacks.",
+    "domain": "arxiv.org",
+    "count": 1,
+    "turns": [
+      53
     ]
   },
   {
@@ -4691,12 +5093,12 @@
     ]
   },
   {
-    "url": "http://www.boma.mpim-bonn.mpg.de/data/29screen.pdf",
-    "title": "A _proof_ of the right hand estimate can be given by looking at the concrete description of \\(M\\times N=M\\timesN\\) in term...",
-    "domain": "boma.mpim-bonn.mpg.de",
+    "url": "http://blogs.mat.ucm.es/bombal/wp-content/uploads/sites/40/2018/11/HIS-Grothendieck2.pdf",
+    "title": "(Even more, \\({\\mathcal{L}}^{\\alpha}\\) is a (maximal) _normed operator ideal_, in the sense of the theory later developed by Pie...",
+    "domain": "blogs.mat.ucm.es",
     "count": 1,
     "turns": [
-      27
+      54
     ]
   },
   {
@@ -4772,6 +5174,15 @@
     ]
   },
   {
+    "url": "https://browse-export.arxiv.org/pdf/2411.10352",
+    "title": "\\g_{\\mathsf{N}}(\\mathbb{I}(e_i,e_j),\\mathbb{I}(e_k,e_l)) - g_{\\mathsf{N}}(\\mathbb{I}(e_i,e_l),\\mathbb{I}(e_k,e_j)) = g_{\\mathsf...",
+    "domain": "browse-export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://browse-export.arxiv.org/pdf/2501.19071",
     "title": "As shown by Braun- Ohta 41, the TCD condition of Cavalletti- Mondino 63 covers Finsler spacetimes; the analogous implication...",
     "domain": "browse-export.arxiv.org",
@@ -4841,15 +5252,6 @@
     "count": 1,
     "turns": [
       12
-    ]
-  },
-  {
-    "url": "https://browse-export.arxiv.org/pdf/2510.20626",
-    "title": "\\\\begin{array}{r l} & {S_{\\alpha \\beta}^{N} = S_{\\mu \\nu}\\Phi_{\\alpha}^{N\\mu}\\Phi_{\\beta}^{N\\nu} = S_{00} + 2(x^{a} / r)S_{a0} ...",
-    "domain": "browse-export.arxiv.org",
-    "count": 1,
-    "turns": [
-      13
     ]
   },
   {
@@ -4961,6 +5363,15 @@
     ]
   },
   {
+    "url": "https://browse-export.arxiv.org/pdf/math/0611475v2",
+    "title": "We can use Example 1.3 to overcome this difficulty",
+    "domain": "browse-export.arxiv.org",
+    "count": 1,
+    "turns": [
+      53
+    ]
+  },
+  {
     "url": "http://browse.dev.arxiv.org/src/2205.08196v1/anc/EquilateralPentagonMap.pdf",
     "title": "We compute the center and radius of the Euclidean circle that forms the long leg of \\( T_{out} \\) as follows",
     "domain": "browse.dev.arxiv.org",
@@ -5057,6 +5468,15 @@
     "count": 1,
     "turns": [
       51
+    ]
+  },
+  {
+    "url": "https://ciaem-iacme.org/wp-content/uploads/2019/05/Convexidad-en-el-plano-hiperbolico.pdf",
+    "title": "APARTADO DE LA REVISTA",
+    "domain": "ciaem-iacme.org",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -5174,6 +5594,15 @@
     "count": 1,
     "turns": [
       9
+    ]
+  },
+  {
+    "url": "https://core.ac.uk/download/54380594.pdf",
+    "title": "(d) N=2, t=50",
+    "domain": "core.ac.uk",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -5429,6 +5858,15 @@
     ]
   },
   {
+    "url": "https://dictionary.sensagent.com/wiki/Mean%20width/en-en/",
+    "title": "Mean width definition and meaning",
+    "domain": "dictionary.sensagent.com",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://digital.library.unt.edu/ark:/67531/metadc1033699/m2/1/high_res_d/4447358.pdf",
     "title": "\\\\partial_{\\frac{1}{2}}x = \\zeta^{-1}\\partial_{\\frac{1}{2}}\\hat{\\xi}_{11} + \\delta_{21}\\partial_{\\frac{1}{2}}z + z\\partial_{\\f...",
     "domain": "digital.library.unt.edu",
@@ -5489,6 +5927,15 @@
     "count": 1,
     "turns": [
       43
+    ]
+  },
+  {
+    "url": "https://doc.sagemath.org/html/en/reference/manifolds/sage/manifolds/differentiable/metric.html",
+    "title": "Pseudo-Riemannian Metrics and Degenerate Metrics¶ - g",
+    "domain": "doc.sagemath.org",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -5816,6 +6263,15 @@
     ]
   },
   {
+    "url": "http://export.arxiv.org/pdf/1111.6153",
+    "title": "since \\(g(F_{+})>p\\), the condition (4.1) is clearly satisfied",
+    "domain": "export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "http://export.arxiv.org/pdf/1112.3715",
     "title": "Since by hypothesis \\(\\int_{E}f\\geq\\Theta(|A|,|B|,|E|)-\\delta\\max(|A|,|B|)^{2}\\), it follows that",
     "domain": "export.arxiv.org",
@@ -5840,6 +6296,15 @@
     "count": 1,
     "turns": [
       35
+    ]
+  },
+  {
+    "url": "http://export.arxiv.org/pdf/2011.15075",
+    "title": "Let \\(\\mathcal{G}\\) be the category of profinite groups and continuous homomorphisms",
+    "domain": "export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -5897,6 +6362,15 @@
     ]
   },
   {
+    "url": "http://export.arxiv.org/pdf/gr-qc/0303045v1",
+    "title": "The slice \\(\\Sigma_{\\tau}^{s}\\) is a smooth Hilbert submanifold of \\({\\mathcal{C}}_{\\tau}^{s}\\)",
+    "domain": "export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "http://export.arxiv.org/pdf/math/0609045",
     "title": "**Lemma 10.9**",
     "domain": "export.arxiv.org",
@@ -5921,6 +6395,15 @@
     "count": 1,
     "turns": [
       13
+    ]
+  },
+  {
+    "url": "https://export.arxiv.org/pdf/1812.04788",
+    "title": "be the quotient space of \\(\\operatorname{Hom}\\left(\\pi_{1}(\\mathcal{M}),PSL_{2}(\\mathbb{C})\\right)\\) by the conjugate action",
+    "domain": "export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -6014,6 +6497,15 @@
     ]
   },
   {
+    "url": "https://export.arxiv.org/pdf/2402.15136",
+    "title": "2. (2)Let \\(X\\) be a scheme and \\(L\\) a line bundle",
+    "domain": "export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://export.arxiv.org/pdf/2408.08364",
     "title": "\\\\overline{\\mathcal{G}_{\\lambda A}}(\\mathbf{r}_{1},\\mathbf{r}_{2})=\\lambda^{d}{ \\rm vol}(A)-\\alpha_{d}\\lambda^{d-1}{\\rm vol}(\\p...",
     "domain": "export.arxiv.org",
@@ -6029,15 +6521,6 @@
     "count": 1,
     "turns": [
       11
-    ]
-  },
-  {
-    "url": "https://export.arxiv.org/pdf/2502.08629",
-    "title": "**Example 3.2**",
-    "domain": "export.arxiv.org",
-    "count": 1,
-    "turns": [
-      32
     ]
   },
   {
@@ -6095,6 +6578,15 @@
     ]
   },
   {
+    "url": "https://export.arxiv.org/pdf/2609.03101",
+    "title": "\\\\begin{array}{r l} & {\\mathcal{Q}\\partial W,\\partial W = \\frac{1}{2} |\\partial W|_{g}^{2} - \\frac{l^{2}l^{2}}{\\lambda^{2}}\\u...",
+    "domain": "export.arxiv.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://export.arxiv.org/pdf/2609.07252",
     "title": "Remark 2.7 (Why semidefiniteness is insufficient)",
     "domain": "export.arxiv.org",
@@ -6128,24 +6620,6 @@
     "count": 1,
     "turns": [
       20
-    ]
-  },
-  {
-    "url": "https://export.arxiv.org/pdf/2610.06466",
-    "title": "The Katok- Knieper- Weiss formula and the fixed- volume condition give \\(\\frac{d}{d s} |_{0}h(g_{s}) = 0\\)",
-    "domain": "export.arxiv.org",
-    "count": 1,
-    "turns": [
-      32
-    ]
-  },
-  {
-    "url": "https://export.arxiv.org/pdf/2610.13777",
-    "title": "\\\\mathfrak{H}_a^{\\mu \\nu}\\equiv 2\\frac{\\partial\\mathcal{L}_{\\mathrm{g}}}{\\partial T^{*a}_{\\mu\\nu}},\\qquad (j_{\\mathrm{g}})_a^{\\...",
-    "domain": "export.arxiv.org",
-    "count": 1,
-    "turns": [
-      29
     ]
   },
   {
@@ -6335,6 +6809,15 @@
     "count": 1,
     "turns": [
       14
+    ]
+  },
+  {
+    "url": "https://github.com/Deicyde/TauCetiRoadmap/blob/roadmap/rational-two-torsion-two-converse/TauCetiRoadmap/MeanWidthAndCauchyFormulas/README.md",
+    "title": "TauCetiRoadmap/TauCetiRoadmap/MeanWidthAndCauchyFormulas/README.md at roadmap/rational-two-torsion-two-converse · Deicyde/TauCetiRoadmap - Skip to content",
+    "domain": "github.com",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -6698,6 +7181,15 @@
     ]
   },
   {
+    "url": "https://github.com/openai/math/blob/0a7d702ba75d/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+    "title": "The extended Riemann hypothesis for Dedekind zeta functions OpenAI - It is convex along every translation line, hence constant there",
+    "domain": "github.com",
+    "count": 1,
+    "turns": [
+      53
+    ]
+  },
+  {
     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
     "title": "math/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex at 0a7d702ba75db81ba09de7600adeefcd637588c1 · openai/math · GitHub - When all",
     "domain": "github.com",
@@ -6713,6 +7205,15 @@
     "count": 1,
     "turns": [
       14
+    ]
+  },
+  {
+    "url": "https://github.com/pytorch/pytorch/blob/3a8e61b3e2c6d03f35290f10e588dbbb8ae761b5/aten/src/ATen/native/native_functions.yaml",
+    "title": "pytorch/aten/src/ATen/native/native_functions.yaml at 3a8e61b3e2c6d03f35290f10e588dbbb8ae761b5 · pytorch/pytorch · GitHub - - func: __irshift__",
+    "domain": "github.com",
+    "count": 1,
+    "turns": [
+      53
     ]
   },
   {
@@ -6758,6 +7259,15 @@
     "count": 1,
     "turns": [
       30
+    ]
+  },
+  {
+    "url": "https://github.com/stochastic-philosophy/atg-minkowski",
+    "title": "stochastic-philosophy/atg-minkowski",
+    "domain": "github.com",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -6878,15 +7388,6 @@
     ]
   },
   {
-    "url": "https://hal.science/hal-00794041v2/file/fv3.pdf",
-    "title": "Let \\(h\\) be a \\(\\tau\\) - equivariant map",
-    "domain": "hal.science",
-    "count": 1,
-    "turns": [
-      9
-    ]
-  },
-  {
     "url": "https://hal.science/hal-00819163v1/preview/lambdahilbert04.pdf#page=2",
     "title": "and since the \\(\\phi_{\\xi}\\) are a partition of unity we have \\(\\sum_{\\xi\\in B(\\eta_{x},3\\rho)}\\phi_{\\xi}(x)=1\\), and differenti...",
     "domain": "hal.science",
@@ -6932,15 +7433,6 @@
     ]
   },
   {
-    "url": "https://hal.science/hal-04404176v1/file/Monograph.pdf",
-    "title": "\\SO\\left(1,1\\right)=\\left\\{M=\\left(\\begin{array}{cc}x_{2}&x_{1}\\\\ x_{1}&x_{2}\\end{array}\\right)\\in M_{2}\\left(\\mathbb{R}\\righ...",
-    "domain": "hal.science",
-    "count": 1,
-    "turns": [
-      41
-    ]
-  },
-  {
     "url": "https://hal.science/hal-04676931/document",
     "title": "The term in the parenthesis starts to look like the desired one, but we must remember that we have the second pair also which be...",
     "domain": "hal.science",
@@ -6956,6 +7448,15 @@
     "count": 1,
     "turns": [
       36
+    ]
+  },
+  {
+    "url": "https://handwiki.org/wiki/Mean_width",
+    "title": "Mean width",
+    "domain": "handwiki.org",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -7064,6 +7565,15 @@
     "count": 1,
     "turns": [
       18
+    ]
+  },
+  {
+    "url": "https://https-www-cambridge-org-443.webvpn.ynu.edu.cn/core/services/aop-cambridge-core/content/view/9922FA4F66E559295E706A29D2B3AAD9/S0143385721001103a.pdf/effective-equidistribution-for-generalized-higher-step-nilflows.pdf",
+    "title": "\\w_{\\Omega}(\\tau)\\coloneqq w(\\{\\mathbf{s}\\in \\mathbb{R}^{a}\\mid (\\tau ,\\mathbf{s})\\in \\Omega \\}),\\quad \\mathrm{for~all~}\\tau \\i...",
+    "domain": "https-www-cambridge-org-443.webvpn.ynu.edu.cn",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -7193,15 +7703,6 @@
     ]
   },
   {
-    "url": "https://www.imo.universite-paris-saclay.fr/~colin.guillarmou/chernsimons.pdf",
-    "title": "Define \\(\\tilde{Y}_{j}\\coloneqq (1 + \\frac{1}{2} x^{2}A)^{- 1}Y_{j}\\)",
-    "domain": "imo.universite-paris-saclay.fr",
-    "count": 1,
-    "turns": [
-      16
-    ]
-  },
-  {
     "url": "https://www.imo.universite-paris-saclay.fr/~damien.thomine/fr/archives/Compendium/TER/VolumesMixtes.pdf",
     "title": "Soit \\(x\\in\\mathbb{R}_{+}\\)",
     "domain": "imo.universite-paris-saclay.fr",
@@ -7217,6 +7718,15 @@
     "count": 1,
     "turns": [
       10
+    ]
+  },
+  {
+    "url": "https://www.impan.pl/~pragacz/grothe.pdf",
+    "title": "Notes on the life and work of Alexander Grothendieck \\*",
+    "domain": "impan.pl",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -7445,21 +7955,21 @@
     ]
   },
   {
+    "url": "https://journalofconvexanalysis.com/articles/jca26059/jca26059.pdf",
+    "title": "In this section we will use a notion of width of convex sets introduced by Santalo in 6",
+    "domain": "journalofconvexanalysis.com",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://journals.aps.org/prl/supplemental/10.1103/PhysRevLett.120.031601/supplementary_material.pdf",
     "title": "Appendix A The Lorentzian and Euclidean geometries of the MERA network",
     "domain": "journals.aps.org",
     "count": 1,
     "turns": [
       3
-    ]
-  },
-  {
-    "url": "https://journals.sns.it/index.php/annaliscienze/article/download/454/444/673",
-    "title": "• If H - H_0 is convex, as H and H_0 have the same area measure, by Subsubsection 4.6.1, H and H_0 differ by the restriction to ...",
-    "domain": "journals.sns.it",
-    "count": 1,
-    "turns": [
-      9
     ]
   },
   {
@@ -7541,6 +8051,15 @@
     "count": 1,
     "turns": [
       50
+    ]
+  },
+  {
+    "url": "http://www.koreascience.or.kr/article/JAKO201734963728033.pdf",
+    "title": "Curves of constant width were studied earlier by some authors",
+    "domain": "koreascience.or.kr",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -7697,6 +8216,15 @@
     ]
   },
   {
+    "url": "https://link-proxy.springer.com/article/10.1007/s00022-024-00714-9",
+    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - $$\\begin{aligned} h_o:\\partial B^n\\times K\\rightarrow {{\\mathbb {R}}}\\end{aligned}$$",
+    "domain": "link-proxy.springer.com",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://link-proxy.springer.com/article/10.1007/s00220-026-05581-w",
     "title": "On Multiplicities in Length Spectra of Semi-Arithmetic Hyperbolic Surfaces - Communications in Mathematical Physics - Consider the hyperbolic surface \\(S=\\Gamma \\backslash \\mathbb {H}\\) and a lattice \\(\\Delta < \\textrm{SL}(2,\\mathbb {R})\\times \\t...",
     "domain": "link-proxy.springer.com",
@@ -7724,15 +8252,6 @@
     ]
   },
   {
-    "url": "https://link-proxy.springer.com/content/pdf/10.1007/s12220-025-02258-z.pdf",
-    "title": "Pál's Isominwidth Problem in the Hyperbolic Space",
-    "domain": "link-proxy.springer.com",
-    "count": 1,
-    "turns": [
-      9
-    ]
-  },
-  {
     "url": "https://link.springer.com/article/10.1007/s00010-024-01083-z",
     "title": "Another approach to K-subadditivity - Aequationes mathematicae - Lemma 3",
     "domain": "link.springer.com",
@@ -7748,6 +8267,15 @@
     "count": 1,
     "turns": [
       10
+    ]
+  },
+  {
+    "url": "https://link.springer.com/article/10.1007/s00022-024-00714-9",
+    "title": "Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space - Journal of Geometry - Hyperbolic width functions and characterizations of bodies of constant width in the hyperbolic space",
+    "domain": "link.springer.com",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -7784,6 +8312,15 @@
     "count": 1,
     "turns": [
       28
+    ]
+  },
+  {
+    "url": "https://link.springer.com/content/pdf/10.1007/s12220-026-02609-4.pdf",
+    "title": "\\\\left\\{ \\begin{array}{ll}\\theta (0) = 0, & \\theta (L) = \\pi ,\\\\ \\int_0^L \\sin \\theta (t) dt > 0, & \\int_0^L \\cos \\theta (t) dt...",
+    "domain": "link.springer.com",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -7976,12 +8513,12 @@
     ]
   },
   {
-    "url": "https://www.math.kit.edu/user/llosa/MasterThesis_ClaudioLlosa.pdf",
-    "title": "\\\\mathfrak{cs}^{*}_{\\widetilde{N}}(A)=\\mathfrak{cs}^{*}_{\\widetilde{Q_{+}}(a,c )}(\\widehat{A_{+}})\\times\\mathfrak{cs}^{*}_{\\wid...",
-    "domain": "math.kit.edu",
+    "url": "https://www.math.hkust.edu.hk/~ivanip/research/Dilogarithm.pdf",
+    "title": "\\\\tilde{D}(z_0, z_1, z_2, z_3) = D \\left( \\frac{z_0 - z_2}{z_0 - z_3} \\frac{z_1 - z_3}{z_1 - z_2} \\right) \\quad (z_0, z_1, z_2,...",
+    "domain": "math.hkust.edu.hk",
     "count": 1,
     "turns": [
-      27
+      54
     ]
   },
   {
@@ -8009,6 +8546,15 @@
     "count": 1,
     "turns": [
       23
+    ]
+  },
+  {
+    "url": "http://www.math.snu.ac.kr/~operator_2014/slides/junge_trial4c.pdf",
+    "title": "Grothendieck inequality for triple tensors?",
+    "domain": "math.snu.ac.kr",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -8102,12 +8648,30 @@
     ]
   },
   {
+    "url": "http://math.ucsd.edu/~thesis/thesis/ymohanty/ymohanty.pdf",
+    "title": "This was the first formula that produced the volume of the tetrahedron in terms of a sum of the Lobachevsky function (1.3) _and_...",
+    "domain": "math.ucsd.edu",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "http://www.math.uni-leipzig.de/fachschaft/alt/dateien/skripte/Stochastik-kirstein.pdf",
     "title": "Dann ist \\((X_t - X_0)_{t \\in 0,+\\infty)}\\) eine Familie von \\((\\mathbb{R}^m, \\mathfrak{B}_m)\\)-Zufallsvariablen auf \\((\\Omega,...",
     "domain": "math.uni-leipzig.de",
     "count": 1,
     "turns": [
       43
+    ]
+  },
+  {
+    "url": "https://math.univ-angers.fr/~tanlei/papers/english-reading/18.pdf",
+    "title": "18",
+    "domain": "math.univ-angers.fr",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -8435,6 +8999,15 @@
     ]
   },
   {
+    "url": "https://msp.org/gt/2026/30-6/gt-v30-n6-p.pdf",
+    "title": "Theorem 12 Set \\(\\delta_{n} = (15n + 2\\log_{2}((n + 1)",
+    "domain": "msp.org",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://msp.org/gt/2026/30-6/gt-v30-n6-p02-s.pdf",
     "title": "Now consider another hyperbolic end \\(E^{\\prime}\\) inducing the same convex ruled hyperbolic embedding structure on the pleated ...",
     "domain": "msp.org",
@@ -8540,6 +9113,15 @@
     "count": 1,
     "turns": [
       1
+    ]
+  },
+  {
+    "url": "http://newton.kias.re.kr/~kuessner/jeonju.pdf",
+    "title": "- \\( H_* (M) \\to \\mathcal{H}_* (M) \\) is an isomorphism (Zastrow, Hansen) and an isometry of \\( l^1 \\)-norms (Löh)",
+    "domain": "newton.kias.re.kr",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -8804,6 +9386,15 @@
     ]
   },
   {
+    "url": "https://openreview.net/pdf?id=ijKTLDpoKI",
+    "title": "**Challenges - RAP attains the lowest exact maximum at every tested ambient dimension, extending its worst-pair advantage to high-dimensional r...",
+    "domain": "openreview.net",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://orbiserver.uni.lu/bitstream/10993/9821/1/extended.pdf",
     "title": "Lemma 3.4. Let \\(T = (\\alpha_{1}, \\alpha_{2}, \\alpha_{3})\\) be a Möbius triangle, let \\(s = \\alpha_{1} + \\alpha_{2} + \\alpha_{3}...",
     "domain": "orbiserver.uni.lu",
@@ -8858,6 +9449,15 @@
     ]
   },
   {
+    "url": "https://papers.cool/arxiv/2612.39031",
+    "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI",
+    "domain": "papers.cool",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://par.nsf.gov/biblio/10226259/media/xml",
     "title": "Towards a geometric approach to Strassen’s asymptotic rankconjecture - Proof",
     "domain": "par.nsf.gov",
@@ -8891,6 +9491,15 @@
     "count": 1,
     "turns": [
       43
+    ]
+  },
+  {
+    "url": "https://par.nsf.gov/servlets/purl/10300243",
+    "title": "\\\\Lambda = \\mathbb{Z}h_{1},h_{2},\\dots  = \\mathbb{Z}e_{1},e_{2},\\dots ,\\",
+    "domain": "par.nsf.gov",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -9119,6 +9728,15 @@
     ]
   },
   {
+    "url": "https://portal.mardi4nfdi.de/wiki/Item:Q926281",
+    "title": "Width of convex bodies in spaces of constant curvature",
+    "domain": "portal.mardi4nfdi.de",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://portal.mardi4nfdi.de/wiki/Person:453170#List_of_research_outcomes",
     "title": "Károly jun. Böröczky",
     "domain": "portal.mardi4nfdi.de",
@@ -9137,12 +9755,12 @@
     ]
   },
   {
-    "url": "https://projecteuclid.org/journals/rmjm/rocky-mountain-journal-ofmathematics/DownloadAcceptedPapers/240117-Rainio.pdf",
-    "title": "\\s_{\\mathbb{R}^{n}\\setminus\\{0\\}}(x,y)=\\frac{|x-y|}{|x|+|y|},\\quad x,y\\in \\mathbb{R}^{n}\\setminus\\{0\\}",
-    "domain": "projecteuclid.org",
+    "url": "https://preview.ems.press/content/book-chapter-files/49497?nt=1",
+    "title": "Introduction",
+    "domain": "preview.ems.press",
     "count": 1,
     "turns": [
-      9
+      54
     ]
   },
   {
@@ -9224,6 +9842,24 @@
     "count": 1,
     "turns": [
       28
+    ]
+  },
+  {
+    "url": "https://pure.uva.nl/ws/files/3417685/26132_Thesis.pdf",
+    "title": "PROOF",
+    "domain": "pure.uva.nl",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
+    "url": "https://purl.pt/3075/1/j-5293-b-vol44-fasc1-art2_PDF/j-5293-b-vol44-fasc1-art2_PDF_01-B-R0300/j-5293-b-vol44-fasc1-art2_0000_capa1-23_t01-B-R0300.pdf",
+    "title": "Example 2. Let \\(\\zeta\\) be the category of topological spaces, i",
+    "domain": "purl.pt",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -9503,6 +10139,15 @@
     "count": 1,
     "turns": [
       43
+    ]
+  },
+  {
+    "url": "https://repository.tudelft.nl/file/File_c95a1b16-81eb-47da-8524-12277ba158ee",
+    "title": "For a cell \\(C^*\\) if \\(h(C^*) \\leq 1\\) we split it into 4 cells along the axis- parallel lines \\((\\frac{x_{\\min} + x_{\\max}}{2}...",
+    "domain": "repository.tudelft.nl",
+    "count": 1,
+    "turns": [
+      55
     ]
   },
   {
@@ -9794,6 +10439,15 @@
     ]
   },
   {
+    "url": "https://sciprofiles.com/profile/author/UjdFNFY1Sjhmb28zUURWOUNROVpqTFpWR01XMjVxZUtPdVJsQkFkbFBQOD0=",
+    "title": "Qichen He Researcher",
+    "domain": "sciprofiles.com",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://scirate.com/arxiv/math.GR?date=2024-07-22&page=124&range=36500",
     "title": "Group Theory - Group Theory (math.GR)",
     "domain": "scirate.com",
@@ -9974,6 +10628,15 @@
     ]
   },
   {
+    "url": "https://www.semanticscholar.org/author/Xu-Binbin/2027300553",
+    "title": "Xu Binbin | Semantic Scholar",
+    "domain": "semanticscholar.org",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://www.semanticscholar.org/paper/Cone-types-and-spectral-radius-of-hyperbolic-groups-Howarth-Nagnibeda/652e1941b0979d0ac0134ae3a5e7d66eba2b73b2",
     "title": "PDF Cone types and spectral radius of hyperbolic triangle groups and hyperbolic tessellations | Semantic Scholar",
     "domain": "semanticscholar.org",
@@ -10034,15 +10697,6 @@
     "count": 1,
     "turns": [
       28
-    ]
-  },
-  {
-    "url": "https://seminarchive.wordpress.com/wp-content/uploads/2018/03/faessler21feb2018jyvaskyla.pdf",
-    "title": "Lemma 2.3 (Chousionis, F, Orponen (2017))",
-    "domain": "seminarchive.wordpress.com",
-    "count": 1,
-    "turns": [
-      44
     ]
   },
   {
@@ -10154,6 +10808,15 @@
     ]
   },
   {
+    "url": "http://springer.0006.a.booktsg.com/content/pdf/10.1007/978-3-8348-8661-3_7",
+    "title": "The most important difference is this: In the euclidean plane, we have the parallel axiom, namely \"for every straight line \\(g\\)...",
+    "domain": "springer.0006.a.booktsg.com",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://static.renyi.hu/~dezso/panorama/barany.pdf",
     "title": "Redei gave a new proof (J",
     "domain": "static.renyi.hu",
@@ -10178,24 +10841,6 @@
     "count": 1,
     "turns": [
       51
-    ]
-  },
-  {
-    "url": "https://stochastic-philosophy.github.io/atg-minkowski/index.html",
-    "title": "Aritmeettinen tensorigeometria (Minkowski) — Tutkimusarkisto ja AI-muisti",
-    "domain": "stochastic-philosophy.github.io",
-    "count": 1,
-    "turns": [
-      25
-    ]
-  },
-  {
-    "url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md",
-    "title": "stochastic-philosophy.github.io",
-    "domain": "stochastic-philosophy.github.io",
-    "count": 1,
-    "turns": [
-      25
     ]
   },
   {
@@ -10298,21 +10943,21 @@
     ]
   },
   {
+    "url": "https://theses.fr/fr/2014GRENM068",
+    "title": "L'identité de Pleijel hyperbolique, la métrique de pression et l'extension centrale du groupe modulaire via quantification de Chekhov-Fock | Theses.fr",
+    "domain": "theses.fr",
+    "count": 1,
+    "turns": [
+      55
+    ]
+  },
+  {
     "url": "https://theses.hal.science/tel-01088737/document",
     "title": "where \\(\\varepsilon^{\\prime}=\\varepsilon^{\\prime}(s,t)=\\frac{\\varepsilon\\cdot\\sqrt{s^ {2}+t^{2}}}{t}\\)",
     "domain": "theses.hal.science",
     "count": 1,
     "turns": [
       10
-    ]
-  },
-  {
-    "url": "https://theses.hal.science/tel-01551827v1/document",
-    "title": "\\\\int_{\\mathcal{G}_{D}}\\rho\\mathrm{d}\\mu=\\frac{1}{2}\\int_{\\mathcal {G}_{D}}\\cos\\alpha_{1}\\cos\\alpha_{2}\\mathrm{d}l_{1}\\mathrm{d...",
-    "domain": "theses.hal.science",
-    "count": 1,
-    "turns": [
-      12
     ]
   },
   {
@@ -10424,12 +11069,30 @@
     ]
   },
   {
+    "url": "https://upcommons.upc.edu/bitstream/handle/2117/110484/memoria.pdf?sequence=1&isAllowed=y",
+    "title": "\\F(\\beta^{\\prime}\\beta)(e)=F(\\beta^{\\prime})(F(\\beta)(e))\\xrightarrow{F(\\beta^{ \\prime})(e)}F(\\beta^{\\prime})(e^{\\prime})\\xrigh...",
+    "domain": "upcommons.upc.edu",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://upcommons.upc.edu/bitstream/handle/2117/77022/memoria.pdf?sequence=1&isAllowed=y",
     "title": "Proof",
     "domain": "upcommons.upc.edu",
     "count": 1,
     "turns": [
       43
+    ]
+  },
+  {
+    "url": "https://upcommons.upc.edu/bitstream/handle/2117/84108/1602.05082.pdf?sequence=1&isAllowed=y",
+    "title": "and we denote the homotopy sum by an integral sign:",
+    "domain": "upcommons.upc.edu",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -10637,6 +11300,15 @@
     "count": 1,
     "turns": [
       50
+    ]
+  },
+  {
+    "url": "https://www2.mathematik.tu-darmstadt.de/~streicher/TALKS/PrecohFib.pdf",
+    "title": "Caveat",
+    "domain": "www2.mathematik.tu-darmstadt.de",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -10865,6 +11537,15 @@
     ]
   },
   {
+    "url": "https://www.zenodo.org/records/22674381",
+    "title": "distributionally",
+    "domain": "zenodo.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
     "url": "https://www.zenodo.org/records/22808369",
     "title": "Counterexample: the spherical meridian \\(\\gamma (t) = (R\\sin t, 0, R\\cos t)\\) (a great circle, hence a geodesic) projects along ...",
     "domain": "zenodo.org",
@@ -10952,6 +11633,15 @@
     "count": 1,
     "turns": [
       51
+    ]
+  },
+  {
+    "url": "https://zenodo.org/records/19387384/files/PFMT_Foundation.pdf?download=1",
+    "title": "PFMT: EFT Foundations of a Proto-Field Medium with Strong-Pair Characteristic Geometry and Virial Structure - so the scalar characteristics are luminal transverse to \\(\\nabla \\Phi\\) and superluminal along \\(\\nabla \\Phi\\) while remaining h...",
+    "domain": "zenodo.org",
+    "count": 1,
+    "turns": [
+      54
     ]
   },
   {
@@ -11141,6 +11831,24 @@
     "count": 1,
     "turns": [
       16
+    ]
+  },
+  {
+    "url": "https://zenodo.org/records/23480697/files/GAI-MUA-v1.0.0-Vol2-Modern-Synthesis.pdf?download=1",
+    "title": "GAI-MUA: THE GROTHENDIECKIAN MACHINE - A group homomorphism between the chosen reconstructions requires a tensor isomorphism",
+    "domain": "zenodo.org",
+    "count": 1,
+    "turns": [
+      54
+    ]
+  },
+  {
+    "url": "https://zenodo.org/records/24093643/files/PSE-EN5-Advanced%20Mathematical%20Formalization.pdf?download=1",
+    "title": "Structural Principle of - Proof",
+    "domain": "zenodo.org",
+    "count": 1,
+    "turns": [
+      53
     ]
   },
   {
