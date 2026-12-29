@@ -39,13 +39,14 @@
   <h1>Aritmeettinen tensorigeometria Minkowskin metriikassa</h1>
 <p class="sub">Indefiniitti metriikka → hyperbolinen Crofton-leveys → heikko subadditiivisuus ja preflat-teoria</p><p style="margin:0 0 14px;font-size:0.93rem">Tutkiva työmuisti, jossa selvitetään euklidisen aritmeettisen tensorigeometrian (ATG) yleistettävyyttä indefiniittiin Minkowskin signatuuriin. Kurssinmuutosten ja auditointien kautta työ on tarkentunut hyperbolisen Crofton-leveyden preflat-spektriteoriaan, kolmen alueen luokitteluun ja eksaktiin binäärientropiavakioon κ.</p>  <div class="stats">
     <span class="stat"><strong>52</strong> vuoroa</span>
-    <span class="stat"><strong>1</strong> sessiota</span>
+    <span class="stat"><strong>1</strong> keskustelua</span>
     <span class="stat"><strong>1160</strong> uniikkia lähdettä</span>
     <span class="stat"><strong>0</strong> Colab-työkirjaa</span>
     <a class="stat" href="https://github.com/stochastic-philosophy/atg-minkowski" target="_blank" rel="noopener">GitHub-repo ↗</a>
   </div>
   <div class="hero-actions">
     <button type="button" class="copy-btn" data-copied-label="✓ Kopioitu leikepöydälle!" data-fail-label="⚠ Kopioi esikatselusta" onclick="copyBootstrapPrompt(this)">📋 Kopioi DeepSeek-käynnistysprompti</button>
+    <button type="button" class="ghost-btn" data-rex-copy="1" data-rex-target="rex-check-state-src" data-rex-preview="rex-check-state-fold" data-copied-label="✓ Kopioitu leikepöydälle!" data-fail-label="⚠ Kopioi esikatselusta" onclick="copyRexContext(this)">🧭 Tarkista lähtötilanne (KONTEKSTOI)</button>
     <a class="ghost-btn" href="#current-state" onclick="openCurrentStateSection()">📄 Lue CURRENT_STATE</a>
     <a class="ghost-btn" href="tree.html">🌿 Päätöspuu</a>
   </div>
@@ -55,11 +56,13 @@
   <div class="state-header">
     <div>
       <div class="role-label" style="margin-bottom:2px"><span>Käynnistysmuisti &amp; tilannekuva</span></div>
-      <h2 style="margin:0;font-size:1.18rem">CURRENT_STATE &amp; uuden DeepSeek-session aloitus</h2>
+      <h2 style="margin:0;font-size:1.18rem">CURRENT_STATE &amp; uuden DeepSeek-keskustelun aloitus</h2>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
       <button type="button" class="copy-btn" data-copied-label="✓ Kopioitu leikepöydälle!" data-fail-label="⚠ Kopioi esikatselusta" onclick="copyBootstrapPrompt(this)">📋 Kopioi DeepSeek-käynnistysprompti</button>
+      <button type="button" class="ghost-btn" data-rex-copy="1" data-rex-target="rex-check-state-src" data-rex-preview="rex-check-state-fold" data-copied-label="✓ Kopioitu leikepöydälle!" data-fail-label="⚠ Kopioi esikatselusta" onclick="copyRexContext(this)">🧭 Tarkista lähtötilanne (KONTEKSTOI)</button>
 <a class="ghost-btn" href="memory/CURRENT_STATE.md">Raaka CURRENT_STATE.md</a>      <a class="ghost-btn" href="memory/BOOTSTRAP_PROMPT.md">Prompti .md</a>
+      <a class="ghost-btn" href="memory/KONTEKSTOI_PROMPT.md">KONTEKSTOI .md</a>
     </div>
   </div>
   <details id="current-state-fold" class="fold">
@@ -182,10 +185,11 @@
 <li><strong>Episteeminen kuri ja testattavuus:</strong> Erota aina selkeästi toisistaan <em>(a) vakiintunut/kirjallisuudesta löytyvä tulos</em> ja <em>(b) oma spekulatiivinen konstruktio tai analogia</em>. Liitä jokaiseen uuteen ehdotukseen vähintään yksi konkreettinen pienois- tai vastaesimerkki (esim. 2–4 pisteen konfiguraatio tai laskettava rajatapaus), jolla idea voidaan välittömästi testata tai kumota.</li>
 </ol></div>
   </details>
-  <details class="fold" style="margin-bottom:0">
+  <details class="fold">
     <summary><span>🚀 Esikatsele kopioitava käynnistysprompti (viimeiset 5 aktiivista vuoroa)</span><span style="font-size:0.8rem">Näytä</span></summary>
     <div class="fold-body"><pre class="prompt-preview"><code>Jatketaan tutkimusprojektia: Aritmeettinen tensorigeometria Minkowskin metriikassa.
 Koko projektin ulkoinen muisti ja tutkimushistoria on julkaistu GitHub Pages -arkistossa.
+Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen vuoro. Viittaus: Keskustelu · Vuoro NNN · Kehote / Vastaus (koneavain: turn_key).
 
 Lue ensin seuraavat käynnistystiedostot:
 - Tilannekuva (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
@@ -194,7 +198,7 @@ Lue ensin seuraavat käynnistystiedostot:
 - Koneluettava indeksi (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
 - Verkkolähdehakemisto (1160 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
-Viimeisimmät 5 tutkimusvuoroa (puhtaat .md-tiedostot):
+Viimeisimmät 5 vuoroa (puhtaat .md-tiedostot):
 - [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
 - [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
 - [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
@@ -206,8 +210,28 @@ Kun olet lukenut käynnistysmuistin:
 2. Pidä jatkossakin selvä ero (i) tunnetun kirjallisuuden, (ii) tässä ketjussa eksplisiittisesti johdettujen/verifioitujen tulosten ja (iii) avoimien kysymysten tai konjektuurien välillä.
 3. Tiivistä nykytila lyhyesti ja ehdota, mikä on perustelluin seuraava askel CURRENT_STATE.md:n ja DECISION_TREE.md:n avoimien haarojen pohjalta.</code></pre></div>
   </details>
+  <details id="rex-check-state-fold" class="fold" style="margin-bottom:0">
+    <summary><span>🧭 Esikatsele lähtötilanteen tarkistusprompti (KONTEKSTOI)</span><span style="font-size:0.8rem">Näytä</span></summary>
+    <div class="fold-body"><pre class="prompt-preview"><code id="rex-check-state-src">KONTEKSTOI | atg-minkowski | Lähtötilanteen tarkistus ennen TUTKI-vaihetta
+Projekti: Aritmeettinen tensorigeometria Minkowskin metriikassa
+Viimeinen katettu aktiivinen vuoro: #052 (2026-12-26 01:57, turn_key=2026-12-25T16:22__2026-12-26T01:57__01)
+Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen vuoro. Viittaus: Keskustelu · Vuoro NNN · Kehote / Vastaus (koneavain: turn_key).
+
+Lähdelinkit (vain lukutarkistus):
+- Arkiston reittiopas (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
+- Tilannekuva (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
+- Päätöspuu (DECISION_TREE): https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md
+- Koneluettava indeksi (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
+
+OHJE (PYSÄHDY KONTEKSTOI-VAIHEESEEN):
+1. Älä vielä ratkaise kysymystä äläkä käynnistä uutta tutkimusta.
+2. Palauta lyhyt lukukuittaus (n. 200 sanaa): erota itse avattu lähde, käyttäjän ote, pelkkä hakemistoviite ja puuttuva tieto.
+3. Paikanna viimeisin perusteltu tulos, mahdolliset myöhemmät rajaukset/korjaukset, avoimet ehdot sekä kattavuuden raja.
+4. Päätä tilaan READY, PARTIAL tai BLOCKED (ja tarvittaessa pienin SOURCE_REQUEST) ja odota TUTKI-käskyä.</code></pre></div>
+  </details>
   <script type="text/plain" id="bootstrap-prompt-src">Jatketaan tutkimusprojektia: Aritmeettinen tensorigeometria Minkowskin metriikassa.
 Koko projektin ulkoinen muisti ja tutkimushistoria on julkaistu GitHub Pages -arkistossa.
+Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen vuoro. Viittaus: Keskustelu · Vuoro NNN · Kehote / Vastaus (koneavain: turn_key).
 
 Lue ensin seuraavat käynnistystiedostot:
 - Tilannekuva (CURRENT_STATE): https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
@@ -216,7 +240,7 @@ Lue ensin seuraavat käynnistystiedostot:
 - Koneluettava indeksi (index.json): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
 - Verkkolähdehakemisto (1160 uniikkia lähdettä): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
-Viimeisimmät 5 tutkimusvuoroa (puhtaat .md-tiedostot):
+Viimeisimmät 5 vuoroa (puhtaat .md-tiedostot):
 - [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä) (2026-12-26 01:45): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
 - [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma (2026-12-26 01:47): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
 - [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla (2026-12-26 01:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
@@ -230,8 +254,17 @@ Kun olet lukenut käynnistysmuistin:
 </section>
 
 
+
+<details class="fold">
+  <summary><span>📖 Sanasto: Keskustelu, Vuoro, Kehote, Vastaus &amp; Metavuoro</span><span style="font-size:0.8rem">Näytä</span></summary>
+  <div class="fold-body">
+    <p style="margin:0 0 6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</p>
+    <p style="margin:0;color:var(--muted);font-size:0.84rem">Tarkka viittausmuoto: Keskustelu · Vuoro NNN · Kehote / Vastaus (koneellinen tunniste: turn_key).</p>
+  </div>
+</details>
+
 <div class="controls">
-  <input class="search-input" id="q" type="search" placeholder="Hae otsikoista, numeroista tai tiivistelmistä..." oninput="applyFilters()">
+  <input class="search-input" id="q" type="search" placeholder="Hae vuorojen otsikoista, numeroista tai tiivistelmistä..." oninput="applyFilters()">
   <input type="checkbox" id="showMeta" checked hidden>
 </div>
 
@@ -670,7 +703,8 @@ Kun olet lukenut käynnistysmuistin:
   </a>
 </div>
   <footer class="footer">
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-28 17:55
+    <div style="margin-bottom:6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</div>
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 17:12
   </footer>
 </div>
 <script src="assets/site.js" defer></script>

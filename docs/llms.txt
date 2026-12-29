@@ -2,63 +2,71 @@
 
 > Indefiniitti metriikka → hyperbolinen Crofton-leveys → heikko subadditiivisuus ja preflat-teoria
 
+## Sanasto / Glossary
+- Keskustelu (Conversation): Yksi yhtenäinen keskusteluketju (esim. MATG 01).
+- Vuoro (Turn): Yhden käyttäjän kehotteen (Kehote / Prompt) ja kielimallin vastauksen (Vastaus / Response) muodostama kokonaisuus.
+- Viesti (Message): Yksittäisen osapuolen tuottama viesti.
+- Metavuoro (Meta turn): Keskustelun hallinnointia tai teknisiä järjestelyjä käsittelevä vuoro (`is_meta: true`).
+- Viittaus / Citation: `Keskustelu · Vuoro NNN · Kehote / Vastaus` (koneellinen tunniste: `turn_key`).
+
 ## Käynnistysmuisti / Bootstrap Memory (read these first)
 - [CURRENT_STATE.md (FI)](https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md): Verifioitu tilannekuva, tulokset ja seuraavat askeleet
 - [DECISION_TREE.md (FI)](https://stochastic-philosophy.github.io/atg-minkowski/memory/DECISION_TREE.md): Päätöspuu, hylätyt haarat ja avoimet paluupisteet
+- [KONTEKSTOI_PROMPT.md (FI)](https://stochastic-philosophy.github.io/atg-minkowski/memory/KONTEKSTOI_PROMPT.md): Lähtötilanteen lukukuittauskehote
 - [English Web Archive](https://stochastic-philosophy.github.io/atg-minkowski/en/index.html): Human-readable English version of this archive
 - [index.json](https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json): Machine-readable index (52 turns)
 - [sources.json](https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json): Deduplicated source index (1160 unique URLs)
 
-## Merkinnät (puhtaat koneluettavat MD-tiedostot)
-- [#001] Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/001.md
-- [#002] Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/002.md
-- [#003] Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/003.md
-- [#004] Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/004.md
-- [#005] Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/005.md
-- [#006] Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/006.md
-- [#007] Vaihe 2: Laskuesimerkit, kandidaatti D:n kumoutuminen ja kolme avointa ongelmaa: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/007.md
-- [#008] Vaihe 2: Minkowskin keskileveyden korvike (kandidaatit A–D): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/008.md
-- [#009] Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/009.md
-- [#010] Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/010.md
-- [#011] Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/011.md
-- [#012] Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/012.md
-- [#013] Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/013.md
-- [#014] Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/014.md
-- [#015] Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/015.md
-- [#016] Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/016.md
-- [#017] Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/017.md
-- [#018] Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/018.md
-- [#019] Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/019.md
-- [#020] Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/020.md
-- [#021] Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/021.md
-- [#022] Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/022.md
-- [#023] Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/023.md
-- [#024] Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/024.md
-- [#025] Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/025.md
-- [#026] Vaihe 2: Kurssinmuutos Polulle 2 — itsenäinen preflat-spektriteoria: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/026.md
-- [#027] Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/027.md
-- [#028] Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/028.md
-- [#029] Vaihe 2: Hyperbolisen spektrin S_H(y) tarkennus ja Coxeter-järjestysvertailun suunnitelma: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/029.md
-- [#030] Vaihe 2: Neljän Coxeter-kolmioryhmän kasvunopeuden ja Crofton-leveyden järjestysvertailu: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/030.md
-- [#031] Vaihe 2: Kolmas spektrisuure (pinta-ala A) — hyperbolisen spektrin moniulotteisuus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/031.md
-- [#032] Vaihe 2: Vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/032.md
-- [#033] Vaihe 2: Vektorimuotoisen add_dsum-ehdon konkreettinen testi (Crofton, pinta-ala, kasvunopeus): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/033.md
-- [#034] Vaihe 2: Kasvunopeuden (log τ) ja Crofton-leveyden rikkoutumiskynnysten vertailu: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/034.md
-- [#035] Vaihe 2: Eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/035.md
-- [#036] Vaihe 2: Eksplisiittinen riippumattomuusesimerkki Δ(2,3,7) ja F=0,3 (minimimalli M1; tarkennettu 039:ssä): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/036.md
-- [#037] Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/037.md
-- [#038] Vaihe 2: Laajennus L2 — Δ(3,3,4):n tarkka kasvunopeus (τ ≈ 1,4013) tiukimpana testinä: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/038.md
-- [#039] Vaihe 2: Laajennus L1 — Coxeter-sillan esteet, korjaus τ(G₁×G₂)=max ja vahva vs. heikko väite: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/039.md
-- [#040] Vaihe 2: Laajennus L3 — Heikon väitteen testi puhtaassa Crofton-kehyksessä: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/040.md
-- [#041] Vaihe 2: L3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/041.md
-- [#042] Vaihe 2: Yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja L3-taulukon korjaus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/042.md
-- [#043] Vaihe 2: Heikko subadditiivisuus, kolme aluetta (A, B, C) ja rakenteelliset analogiat: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/043.md
-- [#044] Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b < 1 → ikkunoitu rikkoutuminen): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/044.md
-- [#045] Vaihe 2: Uniformin vakion divergenssi (C_min = ∞, s > 1) ja rajoitettu malli M2 (q_i ≤ Q): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/045.md
-- [#046] Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/046.md
-- [#047] Vaihe 2: Korjaus κ = h(a) = 2^(-H₂(a)), eksakti skaalauslaki ja numeerinen testi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/047.md
-- [#048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
-- [#049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
-- [#050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
-- [#051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
-- [#052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
+## Vuorot / Turns (puhtaat koneluettavat MD-tiedostot)
+- [Vuoro 001] Aritmeettinen tensorigeometria pähkinänkuoressa ja sovelluskohteet: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/001.md
+- [Vuoro 002] Euklidinen lähtökohta ja Minkowskin yleistyksen kysymys: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/002.md
+- [Vuoro 003] Minkowskin aritmeettisen tensorigeometrian tiekartta (Vaiheet 1–4): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/003.md
+- [Vuoro 004] Vaihe 1: Euklidinen ydin, peruslait ja Strassenin spektri: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/004.md
+- [Vuoro 005] Vaihe 2: Indefiniitin metriikan aiheuttama hajoaminen: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/005.md
+- [Vuoro 006] Vaihe 2: Uuden geometrisen funktionaalin kandidaatit (A–D): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/006.md
+- [Vuoro 007] Vaihe 2: Laskuesimerkit, kandidaatti D:n kumoutuminen ja kolme avointa ongelmaa: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/007.md
+- [Vuoro 008] Vaihe 2: Minkowskin keskileveyden korvike (kandidaatit A–D): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/008.md
+- [Vuoro 009] Vaihe 2: Hyperbolinen Crofton-kaava ja Aleskerin valuaatioteoria: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/009.md
+- [Vuoro 010] Vaihe 2: Hyperbolinen Hadwigerin lause ja quermassintegraalit: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/010.md
+- [Vuoro 011] Vaihe 2: Kurssinkorjaus — Crofton-leveys korvaa W₁:n: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/011.md
+- [Vuoro 012] Vaihe 2: Crofton-leveyden määritelmä hyperbolisessa tasossa ja esimerkit: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/012.md
+- [Vuoro 013] Vaihe 2: Kausaalisen summalain muotoilu hyperbolisessa Crofton-kehyksessä: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/013.md
+- [Vuoro 014] Vaihe 2: Lean-formalisaation CroftonSpectralSystem.add_dsum -ehto: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/014.md
+- [Vuoro 015] Vaihe 2: Hyperboliset konfiguraatiot ja add_dsum-ehdon toteutuminen: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/015.md
+- [Vuoro 016] Vaihe 2: Eteneminen ilman yleistä add_dsum-teoriaa (Polku A vs. Polku B): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/016.md
+- [Vuoro 017] Vaihe 2: Polun A valinta — rajoitetut hyperboliset konfiguraatiot: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/017.md
+- [Vuoro 018] Vaihe 2: Hyperbolisen säännöllisen neliön (s=600) Crofton-leveys ja add_dsum-testi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/018.md
+- [Vuoro 019] Vaihe 2: Epäsymmetrinen add_dsum-testi (kolmio + neliö) ja Crofton-leveyden subadditiivisuus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/019.md
+- [Vuoro 020] Vaihe 2: add_dsum-ehdon geometrinen luokittelu (erilliset vs. leikkaavat peitteet): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/020.md
+- [Vuoro 021] Vaihe 2: Numeerinen kartoitus Lean-työkaluilla (smithian-rr/atg ja 3 sijoitustapausta): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/021.md
+- [Vuoro 022] Vaihe 2: Lean-kartoituksen koonti ja siirtymä säännöllisiin k-goneihin: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/022.md
+- [Vuoro 023] Vaihe 2: Hyperbolisten säännöllisten k-gonien (k=3–6) Crofton-leveyskartoitus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/023.md
+- [Vuoro 024] Vaihe 2: Osittain päällekkäinen kolmio ja neliö — add_dsum-ehdon rikkoutumiskynnys: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/024.md
+- [Vuoro 025] Vaihe 2: Vaihtoehtoiset kehykset ja analogiat (Funk-geometria, pseudoriemannin Crofton, preflat-spektri): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/025.md
+- [Vuoro 026] Vaihe 2: Kurssinmuutos Polulle 2 — itsenäinen preflat-spektriteoria: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/026.md
+- [Vuoro 027] Vaihe 2: Preflat-luokan formaali määrittely, hyperbolinen spektri ja kolme analogiaa: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/027.md
+- [Vuoro 028] Vaihe 2: Hyperbolisen spektrin (y, δ) muotoilu ja Coxeter-ryhmän Δ(2,3,7) kasvunopeustesti: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/028.md
+- [Vuoro 029] Vaihe 2: Hyperbolisen spektrin S_H(y) tarkennus ja Coxeter-järjestysvertailun suunnitelma: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/029.md
+- [Vuoro 030] Vaihe 2: Neljän Coxeter-kolmioryhmän kasvunopeuden ja Crofton-leveyden järjestysvertailu: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/030.md
+- [Vuoro 031] Vaihe 2: Kolmas spektrisuure (pinta-ala A) — hyperbolisen spektrin moniulotteisuus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/031.md
+- [Vuoro 032] Vaihe 2: Vektorimuotoinen add_dsum ja ulottuvuuskohtaiset summalait: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/032.md
+- [Vuoro 033] Vaihe 2: Vektorimuotoisen add_dsum-ehdon konkreettinen testi (Crofton, pinta-ala, kasvunopeus): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/033.md
+- [Vuoro 034] Vaihe 2: Kasvunopeuden (log τ) ja Crofton-leveyden rikkoutumiskynnysten vertailu: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/034.md
+- [Vuoro 035] Vaihe 2: Eri spektriulottuvuuksien kynnysten riippumattomuusanalyysi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/035.md
+- [Vuoro 036] Vaihe 2: Eksplisiittinen riippumattomuusesimerkki Δ(2,3,7) ja F=0,3 (minimimalli M1; tarkennettu 039:ssä): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/036.md
+- [Vuoro 037] Vaihe 2: Minimimallin M1 nimeäminen, kriittisyysauditointi ja laajennukset L1–L3: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/037.md
+- [Vuoro 038] Vaihe 2: Laajennus L2 — Δ(3,3,4):n tarkka kasvunopeus (τ ≈ 1,4013) tiukimpana testinä: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/038.md
+- [Vuoro 039] Vaihe 2: Laajennus L1 — Coxeter-sillan esteet, korjaus τ(G₁×G₂)=max ja vahva vs. heikko väite: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/039.md
+- [Vuoro 040] Vaihe 2: Laajennus L3 — Heikon väitteen testi puhtaassa Crofton-kehyksessä: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/040.md
+- [Vuoro 041] Vaihe 2: L3-tulosten koonti ja suunnitelma yleisen rikkoutumiskynnyksen johtamiseksi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/041.md
+- [Vuoro 042] Vaihe 2: Yleisen rikkoutumiskynnyksen johtaminen (q₁ᵃ q₂ᵇ ≤ q₁+q₂) ja L3-taulukon korjaus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/042.md
+- [Vuoro 043] Vaihe 2: Heikko subadditiivisuus, kolme aluetta (A, B, C) ja rakenteelliset analogiat: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/043.md
+- [Vuoro 044] Vaihe 2: Ei pysyvää rikkoutumista ilman sisältymistä (b < 1 → ikkunoitu rikkoutuminen): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/044.md
+- [Vuoro 045] Vaihe 2: Uniformin vakion divergenssi (C_min = ∞, s > 1) ja rajoitettu malli M2 (q_i ≤ Q): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/045.md
+- [Vuoro 046] Vaihe 2: Normalisoitu vakio κ binäärientropian funktiona (malli M3; korjattu 047:ssä): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/046.md
+- [Vuoro 047] Vaihe 2: Korjaus κ = h(a) = 2^(-H₂(a)), eksakti skaalauslaki ja numeerinen testi: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/047.md
+- [Vuoro 048] Vaihe 2: Yleinen κ-kaava ei-Coxeter-monikulmioille (suorakulmio korjattu 049:ssä): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/048.md
+- [Vuoro 049] Vaihe 2: Hyperbolisen suorakulmion korjaus ja suorakulmaisen viisikulmion κ-laskelma: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/049.md
+- [Vuoro 050] Vaihe 2: κ:n muodosta riippumattomuuden testi kahdella suorakulmaisella viisikulmiolla: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/050.md
+- [Vuoro 051] Vaihe 2: Yleinen preflat-teoreema M0 — muodosta riippumaton heikennetty summalaki (+ w log 2): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/051.md
+- [Vuoro 052] Vaihe 2: Eksplisiittinen hyperbolinen epäyhtälö — yleinen raja M0 vs. κ-tarkennus: https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/052.md
