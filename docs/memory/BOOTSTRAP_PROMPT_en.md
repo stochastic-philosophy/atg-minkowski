@@ -10,11 +10,11 @@ Please read these bootstrap files first:
 - Web source index (1231 unique sources): https://stochastic-philosophy.github.io/atg-minkowski/memory/sources.json
 
 Most recent 5 turns (clean .md files):
-- [#053] Hyperbolisten preflat-aksioomien ja Crofton-leveyden teoreettinen kontekstualisointi (2026-12-29 18:37): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/053.md
-- [#054] Hyperbolisten preflat-vaihtoehtojen etsintä Crofton-leveyden ulkopuolelta (2026-12-29 18:40): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/054.md
-- [#055] Hyperbolisen keskileveyden soveltuvuus preflat-aksioomien täyttämiseen (2026-12-29 18:44): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/055.md
-- [#056] Hyperbolisten preflat-tutkimusten tiivistelmä ja nykyinen teoreettinen tila (2026-12-29 18:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/056.md
-- [#057] Hyperbolisten preflat-mallien tutkimusasetelman uudelleenmäärittely ja jatkosuunnitelma (2026-12-29 18:54): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/057.md
+- [#053] Theoretical contextualization of hyperbolic preflat axioms and Crofton width (2026-12-29 18:37): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/053.md
+- [#054] Exploring hyperbolic preflat alternatives beyond Crofton width (2026-12-29 18:40): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/054.md
+- [#055] Suitability of hyperbolic mean width for satisfying preflat axioms (2026-12-29 18:44): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/055.md
+- [#056] Summary and current theoretical status of hyperbolic preflat research (2026-12-29 18:50): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/056.md
+- [#057] Redefinition of the research framework for hyperbolic preflat models and future plans (2026-12-29 18:54): https://stochastic-philosophy.github.io/atg-minkowski/memory/clean/057.md
 
 After reading the bootstrap memory:
 1. Confirm briefly which files you were able to open directly from the archive.
