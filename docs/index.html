@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tutkimusarkisto — Aritmeettinen tensorigeometria Minkowskin metriikassa</title>
-<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="assets/style.css">
-<style>:root { --accent: #34d399; --border-accent: color-mix(in srgb, #34d399 45%, transparent); }</style>
+<link rel="icon" href="assets/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Oxanium:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>:root { --accent: #7fa68c; --border-accent: color-mix(in srgb, #7fa68c 45%, transparent); }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -19,7 +22,7 @@
     throwOnError: false
   });"></script>
 </head>
-<body>
+<body data-site="atg-minkowski">
 <div class="wrap">
   <header class="topbar">
     <a class="brand" href="index.html"><img src="assets/avatar.webp" alt="avatar"><span>Aritmeettinen tensorigeometria Minkowskin metriikassa</span></a>
@@ -73,8 +76,8 @@
 <strong>Repository:</strong> <code>stochastic-philosophy/atg-minkowski</code></p>
 <h2>1. Tutkimuskysymys ja nykyinen linjaus (Polku 2 — Puhdas hyperbolinen preflat-teoria)</h2>
 <p>Alkuperäinen kysymys on, voidaanko OpenAI:n (2026) euklidisen aritmeettisen tensorigeometrian (ATG) viitekehys — sijoitetut tensorit, geometrinen hintafunktionaali $F(T;x)$, keskileveyslaki ja yhteys Strassenin asymptoottiseen spektriin — yleistää indefiniittiin Minkowskin metriikkaan.</p>
-<p>Vuoroissa <code>025–026</code> valittiin <strong>Polku 2</strong> (itsenäinen <em>preflat</em>-spektriteoria hyperboliselle Crofton-leveydelle). Vuoroissa <code>029–039</code> tutkittiin hyperbolisen spektrin moniulotteisuutta Coxeter-ryhmien kasvunopeuden kautta, mutta <strong>L1-auditointi (<code>039</code>)</strong> osoitti, että Coxeter-sillassa on skaala- ja summaoperaatioesteitä, joten <em>vahva väite</em> (erillinen hyperbolinen tensoripreflat eri kynnyksellä) kirjattiin avoimeksi konjektuuriksi ja tutkimus keskitettiin <strong>puhtaaseen hyperboliseen Crofton-preflat-kehykseen (<code>040–052</code>)</strong>. Tässä kehyksessä saatiin <strong>muodosta riippumaton yleinen preflat-teoreema (M0)</strong> sekä <strong>eksakti binäärientropiatarkennus $\kappa = 2^{-H_2(a)}$ (M2/M3)</strong>.</p>
-<p>Vuoroissa <code>053–057</code> käynnistettiin REX 0.2.0 -työkierron (<code>KONTEKSTOI</code> → <code>TUTKI</code> → <code>KOETTELE</code> → <code>KIRJAA</code> → <code>VAIHDA KESKUSTELUA</code>) mukainen testi <strong>vahvalle väitteelle</strong> ilman Coxeter-kasvunopeutta: onko olemassa toista hyperbolista preflatia Crofton-leveyden ulkopuolelta? Ensimmäinen kandidaatti — <strong>hyperbolinen keskileveys (<code>V2</code>/<code>I1</code>)</strong> — kaatui vuorossa <code>055</code> EPR-parin arvoon ja translaatioinvarianssin puutteeseen. Seuraavaksi testataan negatiivisena kontrollina hyperbolinen tilavuus ja pinta-ala (<strong><code>KOETTELE V3</code></strong>) ja kartoitetaan mahdolliset Crofton-leveyden painotetut/mittakenttämuunnelmat (<code>056–057</code>).</p>
+<p>Vuoroissa <code>025–026</code> valittiin <strong>Polku 2</strong> (itsenäinen <em>preflat</em>-spektriteoria hyperboliselle Crofton-leveydelle). Vuoroissa <code>029–039</code> tutkittiin hyperbolisen spektrin moniulotteisuutta Coxeter-ryhmien kasvunopeuden kautta, mutta <strong>L1-auditointi (<code>039</code>)</strong> osoitti, että Coxeter-sillassa on skaala- ja summaoperaatioesteitä, joten <em>vahva väite</em> (kasvunopeus erillisenä tensoripreflatina) kirjattiin avoimeksi konjektuuriksi ja tutkimus keskitettiin <strong>puhtaaseen hyperboliseen Crofton-preflat-kehykseen (<code>040–052</code>)</strong>. Tässä kehyksessä saatiin <strong>muodosta riippumaton yleinen preflat-teoreema (M0)</strong> sekä <strong>eksakti binäärientropiatarkennus $\kappa = 2^{-H_2(a)}$ (M2/M3)</strong>.</p>
+<p>Vuoroissa <code>053–057</code> (REX 0.2.0 -sykli: <code>KONTEKSTOI</code> → <code>TUTKI</code> → <code>KOETTELE</code> → <code>KIRJAA</code> → <code>VAIHDA KESKUSTELUA</code>) palattiin testaamaan <strong>vahvaa väitettä ilman Coxeter-kasvunopeutta</strong>: <em>onko olemassa hyperbolinen preflat, joka ei redusoidu Crofton-leveyteen $W_C$ ja jonka <code>add_dsum</code>-rikkoutumiskynnys eroaa Crofton-leveyden kynnyksestä?</em> Ensimmäinen vaihtoehtoinen kandidaatti (<strong>V2 / I1: hyperbolinen keskileveys</strong>) <strong>kaatui vuorossa <code>055</code></strong> EPR-parin arvoon ja translaatioinvarianssin puutteeseen, mikä <strong>vahvisti osittain väitettä V1</strong> (Crofton-leveys on toistaiseksi ainoa tunnettu hyperbolinen preflat). Seuraavaksi erottavaksi testiksi asetettiin negatiivinen kontrolli <strong><code>KOETTELE V3</code></strong> (hyperbolinen tilavuus ja pinta-ala) ja sen jälkeen <strong>Crofton-leveyden muunnelmien</strong> kartoitus (<code>056–057</code>).</p>
 <h2>2. Keskeiset tulokset, itseoikaisut ja mallien kirjanpito (001–057)</h2>
 <h3>A. Perusta ja kurssinkorjaukset (<code>001–028</code>)</h3>
 <ul>
@@ -89,10 +92,10 @@
 <li><strong>L1-auditointi ja keskeiset korjaukset (<code>039</code>):</strong>
   1. <strong>Korjaus suoraan tuloon:</strong> Vakiomuotoisella sanamitalla $\tau(G_1 \times G_2) = \max(\tau_1, \tau_2)$ (ei $\tau_1\tau_2$, kuten vuorossa <code>034</code> oletettiin), jolloin subadditiivisuus ei rikkoudu suorassa tulossa koskaan; sen sijaan vapaa tulo rikkoo ($\tau(\mathbb{Z}*\mathbb{Z}) = 3 &gt; 1+1$).
   2. <strong>Kokonaislukuarvoisen $q$:n rajoite:</strong> Vuoron <code>036</code> esimerkki $F=0{,}3$ ei ole toteutettavissa kokonaisluvulla $q \ge 2$ ($\Delta(2,3,7)$:llä $q=2 \implies F \approx 0{,}502$).
-  3. <strong>Väitteen jako:</strong> <em>Vahva väite</em> (toinen hyperbolinen tensoripreflat eri kynnyksellä) on avoin konjektuuri ja Coxeter-kasvunopeus rajattu pois; <em>heikko väite</em> (riippuvuus suhteellisesta koosta ja päällekkäisyydestä puhtaassa Crofton-kehyksessä) on todistettavissa.</li>
+  3. <strong>Väitteen jako:</strong> <em>Vahva väite</em> (toinen, Crofton-leveydestä riippumaton hyperbolinen tensoripreflat) on avoin konjektuuri; <em>heikko väite</em> (riippuvuus suhteellisesta koosta ja päällekkäisyydestä puhtaassa Crofton-kehyksessä) on todistettavissa.</li>
 </ul>
 <h3>C. Puhdas Crofton-kehys: kolme aluetta, $\kappa = 2^{-H_2(a)}$ ja yleinen teoreema M0 (<code>040–052</code>)</h3>
-<p>Olkoot kahden konfiguraation Crofton-leveydet $w_1 \le w_2$ ja yhdisteen leveys $w_{\text{sum}} \in [w_2, w_1+w_2]$, ja määritellään $a = w_1/w_{\text{sum}}$, $b = w_2/w_{\text{sum}}$, $s = a+b \ge 1$. Kanta-2-spektripisteelle <code>add_dsum</code>-ehto pelkistyy muotoon $g(q_1, q_2) := \frac{q_1^a q_2^b}{q_1 + q_2} \le 1$ (<code>042</code>, korjasi myös <code>040–041</code>:n $w_{\text{sum}}$-taulukkosekaannuksen):</p>
+<p>Olkoot kahden konfiguraation Crofton-leveydet $w_1 \le w_2$ ja yhdisteen leveys $w_{\text{sum}} \in [w_2, w_1+w_2]$, ja määritellään $a = w_1/w_{\text{sum}}$, $b = w_2/w_{\text{sum}}$, $s = a+b \ge 1$. Kanta-2-spektripisteelle <code>add_dsum</code>-ehto pelkistyy muotoon $g(q_1, q_2) := \frac{q_1^a q_2^b}{q_1 + q_2} \le 1$ (<code>042</code>, korjasi myös vuorojen <code>040–041</code> $w_{\text{sum}}$-taulukkosekaannuksen):</p>
 <ul>
 <li><strong>Kolmen alueen luokittelu (<code>042–044</code>):</strong></li>
 <li><strong>Alue A ($s = 1$, erilliset peitteet):</strong> Puhdas subadditiivisuus — <code>add_dsum</code> pätee aina (AM–GM).</li>
@@ -107,18 +110,14 @@
   $$R_y(S+T) \le 2\max\bigl(R_y(S), R_y(T)\bigr) \iff F(S+T; y) \le \max\bigl(F(S;y), F(T;y)\bigr) + w(y)\log 2.$$
   Konkreettisessa vertailussa (<code>052</code>, $\Delta(2,3,7)$ + suorakulmainen viisikulmio, $W_{\text{sum}} = 2{,}8$, $q=4$) yleinen M0-raja antaa löysän ylärajan $8{,}191$ (todellinen $5{,}6$), kun taas $\kappa$-tarkennus antaa $C_{\min}(4) \approx 0{,}77 &lt; 1$ ja eksplisiittisen kynnyksen.</li>
 </ul>
-<h3>D. Vahvan väitteen REX 0.2.0 -testaus: vaihtoehtoiset hyperboliset preflatit (<code>053–057</code>)</h3>
+<h3>D. Vahvan väitteen koettelu Crofton-leveyden ulkopuolelta (<code>053–057</code>, REX 0.2.0)</h3>
 <ul>
-<li><strong>Kontekstualisointi ja tutkimuskysymys (<code>053</code>, <code>KONTEKSTOI</code>):</strong> Rajattiin kysymykseksi, onko olemassa hyperbolinen preflat, joka ei redusoidu Crofton-leveyteen $W_C$ ja jonka <code>add_dsum</code>-rikkoutumiskynnys eroaa Crofton-leveyden kynnyksestä (Coxeter-kasvunopeus suljettu pois L1-auditoinnissa <code>039</code>). Vahvistettiin Eton (2026) Proposition 3.7:n suhde aiempaan: M0 on universaali yläraja kaikille preflateille, M2/M3 on Crofton-spesifinen tarkennus, ja kysymys siitä, seuraako <code>(add)</code> täysistä aksioomista, on yhä avoin.</li>
-<li><strong>Kandidaattikartoitus (<code>054</code>, <code>TUTKI</code>):</strong> Eto (2026) osoittaa <em>aritmeettisen</em> Grothendieck-funktionaalin toteuttavan kaikki aksioomat paitsi summalain (mikä osoittaa preflat-luokan laajuuden aritmeettisella puolella, muttei anna hyperbolista preflatia). Hyperboliselle puolelle nimettiin kolme väitettä:</li>
-<li><strong>V1:</strong> Hyperbolisessa geometriassa ei tunneta muuta preflat-funktionaalia kuin Crofton-leveys $W_C$.</li>
-<li><strong>V2 / I1:</strong> Hyperbolinen keskileveys (<em>mean width</em>) erillisenä hyperbolisena preflatina.</li>
-<li><strong>V3 / I2:</strong> Hyperbolinen tilavuus ja pinta-ala eivät toteuta preflat-aksioomia (negatiivinen kontrolli).</li>
-<li><strong>Sivupolku:</strong> Grothendieck-tyyppinen hyperbolinen preflat (tensorinormit ja Grothendieckin epäyhtälö).</li>
-<li><strong>Keskileveyden kaatuminen (<code>055</code>, <code>KOETTELE V2</code>):</strong> <strong>V2 kaatui</strong> heikoimpaan askeleeseensa (EPR-parin arvo ja translaatioinvarianssin puute). Koska hyperbolisessa avaruudessa ei ole translaatioinvarianssia, suuntien yli integrointi ei ole invariantti; hyperbolisessa geometriassa on useita keskenään yhteensopimattomia leveyskäsitteitä (Santaló, Fillmore, Lassak, Leichtweiss), eikä mikään niistä anna kahdelle pisteelle yhdenmukaista EPR-parin arvoa $d_{\mathbb{H}}(p,q)\log q$. Näin <strong>V1 vahvistui osittain</strong> keskileveyden osalta.</li>
-<li><strong>Kirjaus ja jatkosuunnitelma (<code>056–057</code>, <code>KIRJAA</code> &amp; <code>VAIHDA KESKUSTELUA</code>):</strong> Koottiin tunnusten tila ja määriteltiin seuraavaksi erottavaksi testiksi <strong><code>KOETTELE V3</code></strong> (hyperbolinen tilavuus ja pinta-ala negatiivisena kontrollina), minkä jälkeen kartoitetaan mahdolliset <strong>Crofton-leveyden muunnelmat</strong> (eri painotuksilla tai mittakentillä). Grothendieck-sivupolun paluuehto tarkennettiin: aktivoituu vain, jos <code>V3</code> pitää eikä Crofton-muunnelmia löydy.</li>
+<li><strong>Tutkimuskysymyksen rajaus (<code>053</code>):</strong> Testattiin, onko olemassa hyperbolista preflatia, joka ei redusoidu Crofton-leveyteen $W_C$ ja jonka <code>add_dsum</code>-rikkoutumiskynnys eroaa Crofton-leveyden kynnyksestä (Coxeter-kasvunopeus suljettu pois L1-auditoinnin <code>039</code> perusteella). Samalla selkeytettiin, etteivät M0 (universaali yläraja $+ w\log 2$) ja M2/M3 (Crofton-spesifinen eksakti tarkennus $\kappa = 2^{-H_2(a)}$) ole keskenään ristiriidassa.</li>
+<li><strong>Kandidaattien kartoitus (<code>054</code>):</strong> Eton (2026) mainitsema <em>Grothendieck-funktionaali</em> osoittaa preflat-luokan ulottuvan Crofton-tyyppisten funktionaalien ulkopuolelle <strong>aritmeettisessa</strong> kontekstissa, mutta ei tarjoa suoraan hyperbolista preflatia. Muodostettiin alustavat väitteet <strong>V1</strong> (ei tunneta muuta hyperbolista preflatia kuin $W_C$), <strong>V2 / I1</strong> (hyperbolinen keskileveys kandidaattina) ja <strong>V3 / I2</strong> (hyperbolinen tilavuus ja pinta-ala negatiivisena kontrollina) sekä sivupolku <strong>Grothendieck-tyyppisestä hyperbolisesta preflatista</strong>.</li>
+<li><strong>V2:n hylkäys (<code>055</code>, <code>KOETTELE V2</code>):</strong> Hyperbolinen keskileveys (<em>mean width</em>) <strong>kaatui EPR-parin arvoon ja translaatioinvarianssin puutteeseen</strong>. Preflat-aksioomat on muotoiltu Eto (2026):ssa euklidiselle tasolle $\mathbb{R}^2$; hyperbolisessa avaruudessa suuntien yli integrointi ei ole translaatioinvarianttia, ja hyperbolisessa geometriassa on useita keskenään yhteensopimattomia leveyskäsitteitä (Santaló, Fillmore, Lassak, Leichtweiss — esim. Santalón leveys määritellään pistekohtaisesti tukihyperplaanin ja ortogonaalisen hyperplaanin etäisyytenä). Kahden pisteen konfiguraatiolle hyperbolinen keskileveys ei anna yhdenmukaisesti EPR-parin arvoa $d_{\mathbb{H}}(p,q)\log q$.</li>
+<li><strong>Kirjaus ja jatkoasetelma (<code>056–057</code>):</strong> V2:n kaatuminen <strong>vahvistaa osittain väitettä V1</strong> (keskileveyden osalta). V3 (tilavuus/pinta-ala) on vielä testaamatta, ja seuraavaksi erottavaksi kysymykseksi nostettiin, onko olemassa <strong>Crofton-leveyden muunnelmia</strong> (eri painotuksilla tai mittakentillä), jotka toteuttavat preflat-aksioomat eri kynnyksellä. Grothendieck-tyyppisen hyperbolisen preflatin paluuehto täsmennettiin: aktivoituu vasta, jos V3 pitää eikä Crofton-muunnelmia löydy.</li>
 </ul>
-<h3>E. Minimimallien ja aktiivisten väitteiden kirjanpito</h3>
+<h3>E. Minimimallien ja REX-väitteiden kirjanpito (<code>001–057</code>)</h3>
 <table>
 <thead>
 <tr>
@@ -136,7 +135,7 @@
 <tr>
 <td style="text-align: left;"><strong>M1 (Coxeter-riippumattomuus)</strong></td>
 <td style="text-align: left;">$\Delta(2,3,7)$, $F=0{,}3$, $F_{\text{growth}} \equiv \log\tau$</td>
-<td style="text-align: left;"><strong>Auditoitu &amp; rajattu (<code>037–039</code>):</strong> $F=0{,}3$ ei kokonaisluku-$q$; Coxeter-kasvunopeus suljettu pois preflat-ehdokkaista.</td>
+<td style="text-align: left;"><strong>Auditoitu &amp; rajattu (<code>037–039</code>):</strong> $F=0{,}3$ ei kokonaisluku-$q$; Coxeter-silta suljettu pois vahvasta väitteestä.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>M2 (rajoitettu aakkoskoko)</strong></td>
@@ -151,17 +150,17 @@
 <tr>
 <td style="text-align: left;"><strong>V1 (Croftonin ainutlaatuisuus)</strong></td>
 <td style="text-align: left;">Ei tunneta muuta hyperbolista preflatia kuin $W_C$</td>
-<td style="text-align: left;"><strong>Osittain vahvistettu (<code>055–057</code>):</strong> hyperbolinen keskileveys suljettu pois; <code>V3</code> ja Crofton-muunnelmat avoinna.</td>
+<td style="text-align: left;"><strong>Osittain vahvistettu (<code>055–057</code>):</strong> keskileveys ei kelpaa; V3 ja Crofton-muunnelmat yhä avoimia.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>V2 / I1 (hyp. keskileveys)</strong></td>
 <td style="text-align: left;">Hyperbolinen keskileveys erillisenä preflatina</td>
-<td style="text-align: left;"><strong>Kaatunut (<code>055</code>):</strong> ei toteuta EPR-parin arvoa $d_{\mathbb{H}}(p,q)\log q$ eikä translaatioinvarianssia.</td>
+<td style="text-align: left;"><strong>Kaatunut (<code>055</code>):</strong> ei translaatioinvarianssia eikä EPR-parin arvoa $d_{\mathbb{H}}(p,q)\log q$.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>V3 / I2 (tilavuus/pinta-ala)</strong></td>
-<td style="text-align: left;">Hyperbolinen tilavuus ja pinta-ala eivät ole preflateja</td>
-<td style="text-align: left;"><strong>Testaamatta (<code>054–057</code>):</strong> negatiivinen kontrolli; nimetty seuraavaksi testiksi (<code>KOETTELE V3</code>).</td>
+<td style="text-align: left;"><strong>V3 / I2 (tilavuus &amp; pinta-ala)</strong></td>
+<td style="text-align: left;">Hyperbolinen tilavuus ja pinta-ala eivät toteuta preflat-aksioomia</td>
+<td style="text-align: left;"><strong>Testaamatta (<code>054, 056–057</code>):</strong> seuraava negatiivinen kontrolli (<code>KOETTELE V3</code>).</td>
 </tr>
 </tbody>
 </table>
@@ -177,7 +176,7 @@
 <li><strong>045:</strong> Äärellinen uniformi $C_{\min}$ rajoittamattomille $q$:ille mahdoton ($C_{\min} = \infty$ aina, kun $s&gt;1$).</li>
 <li><strong>046 (korjattu <code>047</code>):</strong> $\kappa = h(b)$ korjattu muotoon $\kappa = h(a)$ ($a = w_1/w_{\text{sum}}$).</li>
 <li><strong>048 (korjattu <code>049</code>):</strong> Hyperbolista 4-kulmaista suorakulmiota ei ole olemassa; korvattu suorakulmaisella viisikulmiolla.</li>
-<li><strong>054–055 (V2 / I1, kaatunut <code>055</code>):</strong> Hyperbolinen keskileveys (<em>mean width</em>; Santaló, Fillmore, Lassak, Leichtweiss) toisena hyperbolisena preflatina — kaatui EPR-parin arvoon $d_{\mathbb{H}}(p,q)\log q$ ja translaatioinvarianssin puutteeseen.</li>
+<li><strong>054–055 (V2 / I1 kaatunut <code>055</code>):</strong> Hyperbolinen keskileveys (<em>mean width</em>; Santaló, Fillmore, Lassak, Leichtweiss) ei kelpaa erilliseksi hyperboliseksi preflatiksi, koska se ei ole translaatioinvariantti eikä toteuta EPR-parin arvoa $d_{\mathbb{H}}(p,q)\log q$.</li>
 </ul>
 <h2>4. Keskeiset lähteet ja formalisaatiot</h2>
 <ul>
@@ -186,7 +185,7 @@
 <li><strong>Sekinal/atg-theory (Chapter V):</strong> <em>Hyperbolic Tensor Geometry</em> ($\le 4$ pistettä; koko taso avoin).</li>
 <li><strong>Knoerr (2026):</strong> <em>Hadwiger's Theorem on hyperbolic space</em> &amp; <em>Monotone Hadwiger Theorems on Spherical and Hyperbolic Convex Sets</em>.</li>
 <li><strong>Bernig, Faifman &amp; Solanes (2022):</strong> <em>Crofton formulas in pseudo-Riemannian space forms</em> (Compositio Mathematica — jakautumat, signatuuririippumattomuus).</li>
-<li><strong>Santaló / Fillmore / Lassak / Leichtweiss:</strong> Hyperbolisen avaruuden keskenään erilaiset leveyskäsitteet (viitattu <code>010</code>, <code>055</code>).</li>
+<li><strong>Hyperboliset leveyskäsitteet (Santaló, Fillmore, Lassak, Leichtweiss; Böröczky ym. 2025):</strong> Hyperbolisen avaruuden leveysfunktioiden epäyhtenäisyys ja translaatioinvarianssin puute (<code>009–010</code>, <code>055</code>).</li>
 <li><strong>Funk-geometria (tammikuu 2026):</strong> <em>Cauchy's Surface Area Formula in the Funk Geometry</em>.</li>
 <li><strong>NumberDB / Kellerhals &amp; Liechti (2023) / Howarth &amp; Nagnibeda (2025):</strong> Hyperbolisten Coxeter-kolmioryhmien kasvunopeudet ($\Delta(2,3,7)$ Lehmerin luku, $\Delta(3,3,4) \approx 1{,}401268$).</li>
 <li><strong>Sommerville / hyperbolinen trigonometria:</strong> Suorakulmaisten hyperbolisten viisikulmioiden sivukaavat.</li>
@@ -195,16 +194,18 @@
 <h2>5. Rinnakkaiset avoimet paluupisteet (katso <code>DECISION_TREE.md</code>)</h2>
 <ul>
 <li><strong>Polku 1 (sivupolut):</strong> <strong>1a</strong> Funk-geometrian Crofton-kaava; <strong>1b</strong> pseudoriemannin Crofton-jakautumat (Bernig–Faifman–Solanes 2022); <strong>1c</strong> monotoniset Hadwiger-lauseet; <strong>1d</strong> hyperbolinen Ambartzumian–Pleijel-identiteetti.</li>
-<li><strong>Alaprojektit Polun 2 varrella:</strong> Grothendieck-tyyppinen hyperbolinen preflat (paluuehto <code>057</code>: aktivoituu vasta, jos <code>V3</code> pitää eikä Crofton-muunnelmia löydy), L1 reitti (a) (Coxeter-silta, <code>039</code>), pinta-alakynnyksen lasku (<code>033</code>), Gromov-normi &amp; kvanttiresurssiteoria (<code>027</code>), ei-konveksit joukot / painotetut mitat (<code>044</code>), kaksikomponenttinen Minkowski-funktionaali $F=(F_{\text{space}}, F_{\text{time}})$ (<code>006/007</code>), Polku B (<code>016</code>), koko hyperbolinen taso $&gt;4$ pistettä (<code>011</code>).</li>
+<li><strong>Alaprojektit Polun 2 varrella:</strong> Grothendieck-tyyppinen hyperbolinen preflat (paluuehto vuorosta <code>057</code>: aktivoituu vasta, jos V3 pitää eikä Crofton-muunnelmia löydy), L1 reitti (a) (Coxeter-konjektuuri, <code>039</code>), pinta-alakynnyksen lasku (<code>033</code>), Gromov-normi &amp; kvanttiresurssiteoria (<code>027</code>), ei-konveksit joukot / painotetut mitat (<code>044</code>), kaksikomponenttinen Minkowski-funktionaali $F=(F_{\text{space}}, F_{\text{time}})$ (<code>006/007</code>), Polku B (<code>016</code>), koko hyperbolinen taso $&gt;4$ pistettä (<code>011</code>).</li>
 </ul>
 <h2>6. Avoimet askeleet (seuraava keskustelu)</h2>
 <ol>
-<li><strong><code>KOETTELE V3</code> — Hyperbolinen tilavuus ja pinta-ala negatiivisena kontrollina (<code>056–057</code>):</strong> Tarkistetaan eksplisiittisesti, toteuttavatko hyperbolinen tilavuus ja pinta-ala EPR-parin arvon $F = d_{\mathbb{H}}(p,q)\log q$ ja additiivisuuden tensoritulossa (välitön seuraava aloitusprompti vuorosta <code>057</code>).</li>
-<li><strong>Crofton-leveyden muunnelmien kartoitus (<code>055–057</code>):</strong> Jos <code>V3</code> pitää, tutkitaan onko olemassa eri painotuksilla tai eri mittakentillä määriteltyjä Crofton-leveyden muunnelmia, jotka toteuttavat preflat-aksioomat mutta eroavat <code>add_dsum</code>-kynnykseltään. Jos muunnelmia ei löydy, aktivoidaan paluuehdon mukaisesti <strong>Grothendieck-tyyppisen hyperbolisen preflatin</strong> sivupolku.</li>
+<li><strong>Välitön jatko — <code>KOETTELE V3</code> ja Crofton-leveyden muunnelmat (<code>056–057</code>):</strong>
+   * Tarkistetaan negatiivinen kontrolli <strong>V3</strong>: toteuttavatko hyperbolinen tilavuus ja pinta-ala EPR-parin arvon $F = d_{\mathbb{H}}(p,q)\log q$ ja additiivisuuden tensoritulossa (odotettu tulos: eivät toteuta, mikä rajaa kandidaattijoukkoa).
+   * Kartoitetaan sen jälkeen <strong>Crofton-leveyden muunnelmat</strong> (eri painotuksilla tai mittakentillä): toteuttaako jokin muunnelma preflat-aksioomat niin, että sen <code>add_dsum</code>-kynnys eroaa kanonisesta Crofton-leveydestä $W_C$? Jos ei, aktivoidaan paluuehdon mukaisesti <strong>Grothendieck-tyyppisen hyperbolisen preflatin</strong> tarkastelu.</li>
 <li><strong>Koneellinen ja formaali yhteismitallisuustarkistus (<code>042–052</code>, Colab/Python):</strong>
-   * Tarkistetaan M0-teoreeman ($F(S+T) \le \max(F_1,F_2) + W_{\text{sum}}\log 2$; Huom. <code>+</code> vs. <code>⊕</code> -erottelu Eton Propositiossa 3.7) ja M2/M3-mallin ($g = q_1^a q_2^b/(q_1+q_2)$, joka olettaa $F_{\text{sum}} = F_1 + F_2$) välinen tarkka suhde, sekä selkeytetään vuoron <code>052</code> merkintä ($Q_0 = 2(1-a)/a$ eksaktiuskynnyksenä vs. $Q_{\text{crit}} = \kappa^{-1/(s-1)}$ rikkoutumiskynnyksenä).
-   * Lasketaan Pythonilla/Colabissa todellinen hyperbolisen yhdisteen $\operatorname{conv}(P_1 \cup P_2)$ ympärysmitta ja $W_{\text{sum}}$ konkreettisille päällekkäisille kärkipisteille.</li>
-<li><strong>Yleistys $N \ge 3$ komponenttiin &amp; silta takaisin Minkowskin metriikkaan (Vaihe 3 tai Polku 1a/1b):</strong> Tutkitaan (i) miten kolmijako (Alueet A, B, C) ja entropiavakio $\kappa = 2^{-H_2(a)}$ yleistyvät $N$ päällekkäiselle konfiguraatiolle, sekä (ii) siirtyykö heikennetty preflat-summalaki (M0) Funk-geometriaan (Polku 1a), pseudoriemannin Crofton-jakautumiin (Polku 1b) tai kaksikomponenttiseen Minkowskin teoriaan $F = (F_{\text{space}}, F_{\text{time}})$.</li>
+   * Tarkistetaan M0-teoreeman ($F(S+T) \le \max(F_1,F_2) + W_{\text{sum}}\log 2$; erotettava operaatiot $+$ ja $\oplus$ sekä Eton Proposition 3.7:n tarkat lisäehdot) ja M2/M3-mallin ($g = q_1^a q_2^b/(q_1+q_2)$, joka olettaa $F_{\text{sum}} = F_1 + F_2$) välinen tarkka suhde, sekä selkeytetään vuoron <code>052</code> merkintä ($Q_0 = 2(1-a)/a$ eksaktiuskynnyksenä vs. $Q_{\text{crit}} = \kappa^{-1/(s-1)}$ rikkoutumiskynnyksenä).
+   * Lasketaan Pythonilla/Colabissa todellinen hyperbolisen yhdisteen $\operatorname{conv}(P_1 \cup P_2)$ ympärysmitta ja $W_{\text{sum}}$ konkreettisille päällekkäisille kärkipisteille (tähän asti $W_{\text{sum}}$ on valittu havainnollisena parametrina kuten $1{,}5$ tai $2{,}8$).</li>
+<li><strong>Yleistys $N \ge 3$ komponenttiin:</strong> Tutkitaan, miten kolmijako (Alueet A, B, C) ja entropiavakio $\kappa = 2^{-H_2(a)}$ yleistyvät $N$ päällekkäiselle hyperboliselle konfiguraatiolle (Shannonin $N$-osainen entropia $2^{-H(a_1,\dots,a_N)}$?).</li>
+<li><strong>Sillan rakentaminen takaisin Minkowskin metriikkaan (Vaihe 3 tai Polku 1a/1b):</strong> Tutkitaan joko (i) siirtyykö M0-tyyppinen heikennetty preflat-summalaki <strong>Funk-geometriaan (Polku 1a)</strong> tai <strong>pseudoriemannin Crofton-jakautumiin (Polku 1b)</strong>, tai (ii) miten aikamainen komponentti $F_{\text{time}}$ kytketään rinnalle kaksikomponenttisessa Minkowskin teoriassa.</li>
 </ol>
 <h2>7. Työskentelyperiaate: Umpikujat, uudelleenmuotoilu ja uuden matematiikan luonnostelu</h2>
 <p>Tämä on tutkiva kehitysohjelma, ei pelkkä kirjallisuuskatsaus. Valmista, suoraan sovellettavaa matematiikkaa ei todennäköisesti ole vielä olemassa. Jos tutkimus törmää umpikujaan tai rakenteelliseen esteeseen (kuten tunnettujen aksioomien rikkoutumiseen), <strong>älä pysähdy pelkkään "tämä on avoin ongelma" -toteamukseen</strong>, vaan siirry tutkivaan ja konstruktiiviseen moodiin:</p>
@@ -777,7 +778,7 @@ Kun olet lukenut käynnistysmuistin:
 </div>
   <footer class="footer">
     <div style="margin-bottom:6px">Sanasto: Keskustelu = yhtenäinen ketju · Vuoro = käyttäjän kehote + kielimallin vastaus · Viesti = yksittäisen osapuolen viesti · Metavuoro = hallinnollinen tai tekninen vuoro.</div>
-    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-29 19:58
+    Stochastic Philosophy · Lauri Arvilommi · Sisältö CC BY 4.0 · Koodi MIT · Generoitu 2026-12-30 03:33
   </footer>
 </div>
 <script src="assets/site.js" defer></script>
